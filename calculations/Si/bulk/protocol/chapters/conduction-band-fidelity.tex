@@ -1,0 +1,215 @@
+\chapter{Conduction-Band Fidelity of Reduced Wannier Models}
+\label{ch:conduction-band-fidelity}
+
+\section{Abstract}
+
+A small average band-energy error need not preserve conduction valleys or their
+curvatures. This chapter documents the existing source-relative evaluation of
+three frozen shell-scale reductions of the rank-ten C6-B20-W21 Wannier model.
+The study follows errors from the fitted point inventory to independent dense
+meshes, then examines indirect gaps, valley positions, Hessians, principal
+masses and derived mass summaries. The intermediate H-shell-10 model has an
+all-band dense spectral RMS below $0.028$~eV but changes a principal conduction
+mass by about $53.2\%$. The near-full H-shell-16 model is much closer to the
+source across these channels. These are producer-checked development results
+relative to a fixed Wannier operator, not validated silicon parameters. The
+chapter uses the original saved results and plots; no numerical analysis is rerun.
+
+\section{Introduction}
+
+Conduction valleys connect a band model to low-energy motion. Their energies,
+locations and curvatures determine different aspects of that description, and
+none is determined by an all-band RMS alone. A useful reduction study must
+therefore examine how its global approximation affects these local features.
+It must also distinguish preservation of a chosen reference model from the
+physical adequacy of that reference.
+
+Here the reference is the full C6-B20-W21 Wannier Hamiltonian. H-shell-05,
+H-shell-10 and H-shell-16 are frozen, post-hoc shell-scale witnesses retaining
+79, 201 and 371 effective representatives, respectively. Their scale vectors
+were fitted earlier and then held fixed. They are not three newly accepted
+literal spatial cutoffs, and this evaluation does not select one as a successor.
+All comparisons use the same rank-ten Wannier coordinate space, geometry and
+native energy reference. No Slater--Koster fit or new DFT calculation enters.
+
+This study is distinct from the earlier comparison of two blocked 500- and
+1000-iteration localizations. It compares reductions of one fixed source, not
+two unconverged source candidates. It is also not a pure-gauge experiment:
+the reduced Hamiltonians differ from the source operator within the common
+represented space.
+
+\section{Theory}
+
+\subsection{Global error and local features}
+
+The complete source and reduced matrix fields, $H_{\rm W}(\mathbf q)$ and
+$H_{\rm r}(\mathbf q)$, are Hermitian rank-ten representations in the same
+Wannier basis and gauge. Reduced reciprocal coordinates $\mathbf q$ are
+dimensionless; Cartesian reciprocal coordinates $\mathbf k$ have units of
+\AA$^{-1}$. The geometry fixes their conversion. Energies are in eV with the
+same native reference and no fitted offset. The comparisons use the orthonormal
+Wannier coordinate metric; this does not replace the native ultrasoft overlap
+by the identity or identify the Wannier space with a separate trial space.
+
+Coefficient differences determine the normalized-Brillouin-zone operator RMS
+through the declared Parseval convention. Ordered spectral differences on a
+finite mesh are a separate observation. Neither a small integrated error nor
+agreement on one sampled inventory controls every derivative of a band.
+The reported indirect-gap change is the reduced-model gap minus the full-source
+gap, not an error against a DFT or experimental gap.
+
+\subsection{Curvatures and mass conventions}
+
+At an identified isolated conduction minimum, let $K$ be the Cartesian energy
+Hessian in eV\,\AA$^2$. With $C=\hbar^2/m_e$ expressed in those units, the
+reported dimensionless inverse-mass and mass tensors are
+\begin{equation}
+ M^{-1}=K/C, \qquad M=C K^{-1}.
+\end{equation}
+The inverse is meaningful only for the stated nondegenerate, invertible
+curvature object; this is not permission to repair a singular Hessian or use a
+pseudoinverse. Principal masses are eigenvalues of $M$, in electron-mass units.
+Hessian and mass changes are evaluated relative to the source using the same
+search and differentiation conventions.
+
+For valley $v$ with positive principal masses $m_{vi}$, the saved one-valley
+geometric conventions are
+\begin{equation}
+ m_{{\rm DOS},v}=(m_{v1}m_{v2}m_{v3})^{1/3}, \qquad
+ m_{{\rm cond},v}=\frac{3}{\sum_i m_{vi}^{-1}}.
+\end{equation}
+For the six identified valleys, the reported summaries are
+\begin{equation}
+ m_{{\rm DOS},6}=\left[\sum_v(m_{v1}m_{v2}m_{v3})^{1/2}\right]^{2/3},
+ \qquad
+ m_{{\rm cond},6}=\frac{3}{\operatorname{tr}[(1/6)\sum_v M_v^{-1}]}.
+\end{equation}
+These definitions describe represented curvatures. They do not solve a transport
+problem or supply carrier occupations, scattering, temperature or density.
+
+\section{Methodology}
+
+\subsection{Frozen models and evaluation inventories}
+
+The final fidelity-ladder request fixes all three shell-scale vectors before
+independent Gamma-origin $12^3$, $20^3$ and $32^3$ mesh evaluations. The fitted
+408-point inventory is a source-relative fitting inventory; its use here does
+not consume direct-parent labels. The separate 402-point confirmation values
+remain unobserved and excluded from fitting, model selection and evaluation.
+Exact coefficient-based operator RMS, sampled operator RMS and ordered spectral
+RMS are kept separate. No dense-mesh result is fed back into the frozen models.
+
+\subsection{Valley locations and gap changes}
+
+The final search maps $32^3$ mesh points to their closest periodic Cartesian
+images about Gamma and partitions them by dominant signed Cartesian axis.
+Each of the six sectors supplies its eight lowest coarse starts, together with
+the source valley coordinate. Zero-based band 4 is minimized by L-BFGS-B in a
+Cartesian displacement box $[-0.12,0.12]^3$~\AA$^{-1}$ about each start, with
+240 iterations, function tolerance $10^{-14}$ and gradient tolerance $10^{-10}$.
+The selected result is the lowest successful minimum retaining the requested
+sector identity. These are minima found by the declared search, not certified
+global Brillouin-zone minima. The preliminary source-centered search that hit
+its H-shell-05 bound is retained separately from this final v2 route.
+
+\subsection{Hessians, principal masses and stencil sensitivity}
+
+The comprehensive band-edge analysis reuses the final valley coordinates without
+reoptimization. Central Cartesian finite differences evaluate diagonal and
+mixed Hessian entries at steps $0.001$, $0.002$, $0.005$ and
+$0.010$~\AA$^{-1}$; $0.002$~\AA$^{-1}$ is the saved primary diagnostic.
+Gradients, full tensors, principal curvatures, axes, masses and derived summaries
+are retained. Variation over the four stencils is reported separately from
+reduction error, not used to waive that error. A separate saved convention audit
+checks the arithmetic of the mass summaries from the primary tensors; it does
+not independently reconstruct their valleys or Hessians.
+
+\section{Data and Results}
+
+\subsection{From fitted losses to independent interpolation}
+
+The primary records are
+\path{analysis/c6-b20-w21-wannier-only-fidelity-ladder/result-v2.json} and
+\path{evaluation/source-relative-band-edge/result.json}, relative to
+\path{calculations/Si/bulk/}. The associated requests, original programs,
+rendering records and earlier attempts retain their original identities.
+The figures below are the existing figures used by the Ragasa2026icmsep
+manuscript, not new calculations or newly rendered data.
+
+The $32^3$ all-band spectral RMS values are $0.18196$, $0.02785$ and
+$0.000657$~eV for H-shell-05, H-shell-10 and H-shell-16. Their fitted-inventory
+values are smaller. Changes between the tested $12^3$ and $32^3$ evaluations
+are about $0.58\%$, $1.38\%$ and $1.23\%$, respectively. This is stability over
+the tested meshes, not a continuum certificate.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/wannier-fidelity-ladder.pdf}
+\caption{Existing frozen-model fidelity ladder. Fitted-inventory, exact operator
+and dense spectral observations are distinct channels; models are not refitted
+between levels. Producer-checked source-relative development evidence.}
+\label{fig:protocol-conduction-ladder}
+\end{figure}
+
+\subsection{Gaps, valley displacement and tensor fidelity}
+
+The reduced-minus-source gap changes are $-65.77$, $-34.09$ and
+$-0.503$~meV. Maximum identified-valley displacements are $0.09481$,
+$0.01612$ and $0.002758$~\AA$^{-1}$. Maximum Hessian relative changes are
+$29.9\%$, $10.6\%$ and $0.259\%$, while maximum principal-mass relative
+changes are $67.7\%$, $53.2\%$ and $2.54\%$. These quantities describe the
+same three frozen witnesses in the same order. In particular, the modest
+all-band RMS of H-shell-10 does not imply a faithful conduction mass tensor.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/source-relative-feature-fidelity.pdf}
+\caption{Existing conduction-feature comparisons: indirect-gap change, maximum
+valley displacement, Hessian change and principal-mass change. The reference is
+the full Wannier operator, not DFT or experiment.}
+\label{fig:protocol-conduction-features}
+\end{figure}
+
+\subsection{DOS and conductivity summaries}
+
+The source six-valley DOS and equal-population conductivity conventions are
+$1.4764$ and $0.25063$ in electron-mass units. DOS changes for the three
+witnesses are $16.9\%$, $22.9\%$ and $0.333\%$; conductivity-summary changes
+are $20.4\%$, $6.90\%$ and $0.0216\%$. The nonmonotone DOS change does not
+mean H-shell-05 has the better mass tensors: signed principal-mass errors can
+partly cancel in this nonlinear summary.
+
+The maximum principal-mass spread over the four tested differentiation steps is
+below about $0.172\%$ for each model. Thus the much larger moderate-support
+changes are not explained by that particular stencil variation. This observation
+is not a complete differentiation-error bound or a localization-convergence test.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../evaluation/source-relative-band-edge/figures-v3/derived-electron-mass-fidelity.pdf}
+\caption{Existing derived conduction-mass summaries and finite-difference
+sensitivity. DOS and conductivity are declared curvature conventions, not
+carrier-density or transport predictions.}
+\label{fig:protocol-conduction-mass-summaries}
+\end{figure}
+
+\section{Discussion}
+
+The saved observations show why conduction fidelity needs several channels.
+Small fitted losses can understate broader interpolation errors; small global
+spectral RMS can coexist with large curvature changes; and a favorable scalar
+mass summary can conceal opposing tensor errors. A protocol that records only
+one of these numbers would lose a central finding of the existing study.
+
+H-shell-16 is substantially closer to the reference than the two moderate
+witnesses across the reported observations. That is not an adopted reduced-model
+selection or proof of optimality. More importantly, the full source itself fails
+separate DFT-parent gap and effective-mass adequacy targets. Preserving its
+conduction features therefore does not establish physical silicon accuracy.
+
+The protocol records these completed source-relative evaluations, their methods,
+figures and limitations without granting new fitting or execution authority.
+Neither dense-mesh stability nor the separate mass-convention arithmetic check
+is independent reconstruction or physical validation. The earlier blocked-source
+sensitivity study and any proposed pure-gauge experiment remain separate questions.
+\clearpage

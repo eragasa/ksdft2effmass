@@ -24,7 +24,7 @@ auxiliary products remain untracked.
 The detailed production-parent audit remains in
 [`docs/computational/bulk-silicon-production-convergence-design.md`](../../../../docs/computational/bulk-silicon-production-convergence-design.md).
 The separate external empirical development control and its source boundary are under
-[`analysis/controls/vogl-sp3s-star/`](../analysis/controls/vogl-sp3s-star/). The report
+[`controls/vogl-sp3s-star/`](../controls/vogl-sp3s-star/). The report
 does not duplicate retained result payloads, ingested source bytes, or historical
 provenance bytes.
 

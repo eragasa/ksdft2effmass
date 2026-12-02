@@ -1,0 +1,147 @@
+{
+  "scope": "Technical-report enrichment of reader-oriented protocol. Original report sources, data and figures unchanged; no numerical replay or new scientific adoption.",
+  "sources": [
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/experiment-schematic.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/experiment-schematic.pdf",
+      "bytes": 24078,
+      "sha256": "a1484c06fbc8254b677dbe30fa8eebce82c125805677ed227d2cae89b4ea9fb1"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/alignment-invariance.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/alignment-invariance.pdf",
+      "bytes": 19980,
+      "sha256": "b1786578ab4e5f410357ba951bef05e6c5c24d84e202a216fcc67946e68e264c"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/fourier-power-redistribution.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/fourier-power-redistribution.pdf",
+      "bytes": 21380,
+      "sha256": "542672803236c7b2ce03c43560a27c8c0cf1e5a2245a505ec54d31be9bebf7c5"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/pareto-support-error-frontiers.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/pareto-support-error-frontiers.pdf",
+      "bytes": 31332,
+      "sha256": "28d5b8bd5983bd8b067ad05948a76b79dc9bdc3da30f61b5e9d29d264bada76e"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/equal-attained-error-support.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/equal-attained-error-support.pdf",
+      "bytes": 22473,
+      "sha256": "bf5fb8e8f3cfb60f746959228acd38adc25ecd3e5d493043d18a2fed6f005e4b"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/complete-spectrum-equivalence.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/complete-spectrum-equivalence.pdf",
+      "bytes": 43414,
+      "sha256": "96da82751e107ce07d89a59116399785dff2cb769bfe0dafd5e7301739489adc"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/transport-diagnostics.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/transport-diagnostics.pdf",
+      "bytes": 34988,
+      "sha256": "a694c206550e790544551d2eddd4058146008861b0577b8fe63ef518953f69c6"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/displacement-block-power.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/displacement-block-power.pdf",
+      "bytes": 28625,
+      "sha256": "dc2005569c041700c1b6490beb86889c76b02d518a241f6377195658e6f025e1"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "gauge-alignment-and-locality",
+      "tex_path": "../analysis/c6-b20-w21-gauge-alignment-locality/figures/direct-parent-overlay.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/direct-parent-overlay.pdf",
+      "bytes": 63784,
+      "sha256": "4d3fc90d62682b5a6485d724aac074f413f62d26e8538ba39e8d12be46601d35"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "literal-and-refitted-shell-reduction",
+      "tex_path": "../analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v3/single-witness-surface.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v3/single-witness-surface.pdf",
+      "bytes": 30813,
+      "sha256": "2184e4b5b58040aaa48adfd8926384ea3fb49ee13618d5243e5fb87e3025beec"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "literal-and-refitted-shell-reduction",
+      "tex_path": "../analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/figures-v2/single-refitted-witness-surface.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/figures-v2/single-refitted-witness-surface.pdf",
+      "bytes": 2202166,
+      "sha256": "cabe28a205c6dfcdd955786b096011bc98c23a0f3fbb35bea8b11e1ec840a502"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/technical-report/v2/technical-report-v2.tex",
+      "bytes": 31959,
+      "sha256": "a7acee63cb7673f4f593d1dcaca9c14202b6a526b97390e7af7dee981275005d"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/technical-report/technical-report.tex",
+      "bytes": 50327,
+      "sha256": "4b83d7ac161db0b66efc79471bba92019e32d675b563b127b94909ef5a6eb6b9"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/request.json",
+      "bytes": 4908,
+      "sha256": "aa596f95e1890097e1250e4fe394d6594b19621880cf63bb4e7d3b6befd8a198"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/result.json",
+      "bytes": 799131,
+      "sha256": "0b802463af64be191b3fdedc07f732120de735efce227d1ae94cd6225f1b3ea4"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/request.json",
+      "bytes": 3524,
+      "sha256": "cefda6d7d53987abdd4f919218253a2c722dc40ecec1d28d2d2b01f99bfec050"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/result.json",
+      "bytes": 12773,
+      "sha256": "2933765cb26d4aee05dca69fd73ec45f2ab26a32a145ebf9e8af80db0fdaa503"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/request.json",
+      "bytes": 4218,
+      "sha256": "ac525f948e108e4ce4b4f7e28153504016cb6d89b224ded1ec70c0949baca609"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/result.json",
+      "bytes": 604665,
+      "sha256": "8a65cf3fbe3b08e8f7b71a802b8400515e1a0a514efd031e14783d6973a65664"
+    },
+    {
+      "role": "existing-report-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/witness-surface-v2.json",
+      "bytes": 811108,
+      "sha256": "ec26ed3e2b7e84abb7c83d1644dcaddd3b4df603eb89e7e80cad3da679052dfc"
+    }
+  ]
+}

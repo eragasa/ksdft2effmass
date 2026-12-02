@@ -1,0 +1,115 @@
+{
+  "schema": "native-shell-refitting-reader-sources-v1",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6408,
+      "sha256": "e0c35d096f31b922ca96c81365a83829a4558310c611ab5489da5d780b5922e1"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-design/truncation-design.json",
+      "bytes": 15981,
+      "sha256": "6b9863271ba8241881d62435a7c8307d3431ffe59bfdcce5d96525fe86fcb531"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/README.md",
+      "bytes": 4273,
+      "sha256": "61bfbdfb293de27c4714cb9e619a81566e818f49ae333836d45aab61b1e758cd"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/request.json",
+      "bytes": 4218,
+      "sha256": "ac525f948e108e4ce4b4f7e28153504016cb6d89b224ded1ec70c0949baca609"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/run_analysis.py",
+      "bytes": 23502,
+      "sha256": "70b44536686ef157d624fdfee4db706c8442be6426a18c8c17dd0fc945536448"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/result.json",
+      "bytes": 604665,
+      "sha256": "8a65cf3fbe3b08e8f7b71a802b8400515e1a0a514efd031e14783d6973a65664"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/render_surface.py",
+      "bytes": 12383,
+      "sha256": "07cf4112fbf395c50a7facc4d60e5402601e3c5589d42d02f24b2b6fc97dc1b4"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/witness-surface.json",
+      "bytes": 811108,
+      "sha256": "ec26ed3e2b7e84abb7c83d1644dcaddd3b4df603eb89e7e80cad3da679052dfc"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/render_surface_v2.py",
+      "bytes": 12372,
+      "sha256": "5e330e66d5ab8c6c5961a88d0f114c2f659a2b8bdd8d6e7201d40cadbada6f9d"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/witness-surface-v2.json",
+      "bytes": 811108,
+      "sha256": "ec26ed3e2b7e84abb7c83d1644dcaddd3b4df603eb89e7e80cad3da679052dfc"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/README.md",
+      "bytes": 4357,
+      "sha256": "019fbcd542aa74cbf978b33eb7487dec61eed6b88fa44fe18bce4c827ea22c76"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/result.json",
+      "bytes": 12773,
+      "sha256": "2933765cb26d4aee05dca69fd73ec45f2ab26a32a145ebf9e8af80db0fdaa503"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/request-v2.json",
+      "bytes": 5662,
+      "sha256": "3d4b513bd2b5149fa533e6a059989b7f013a9692c5945fb7b34e65a8565e9627"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+      "bytes": 10029,
+      "sha256": "30f772daece2d75f1e8313883e5cf20f02fac475ca7b45d6d07b732d45dcf066"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+      "bytes": 18500,
+      "sha256": "331c27dd30554721489f46ff33790a8e5d2880aa8ce4ae8b10506cdca19b6bc7"
+    }
+  ],
+  "numerical_replay": false,
+  "refitting_performed": false,
+  "gradient_check_reexecuted": false,
+  "witness_selection_reexecuted": false,
+  "plot_regeneration": false,
+  "formal_repo_access": false,
+  "formal_changes": false,
+  "confirmation_values_accessed": false,
+  "new_gate_acceptance": false,
+  "reported_populations": {
+    "producer_success_or_literal_start": 581,
+    "surface_success_flag": 444,
+    "raster_active_records": 414,
+    "reported_lower_active_records": 50,
+    "reported_upper_active_records": 35
+  },
+  "procedural_limits": [
+    "Continuation selects the preceding weight lowest evaluated terminal scalar without requiring success.",
+    "Rounded vector keys use 11 decimal places; first record is kept unless success replaces failure.",
+    "Producer predicate includes literal-start terminal records; surface predicate requires success but also admits unoptimized literal controls flagged true.",
+    "Raster equal-score ties retain input order; illustrative examples use additional tau1/tau2 tie breaks.",
+    "A local gradient check does not prove global differentiability or generalized derivatives at all degeneracies."
+  ],
+  "frozen_vector_source": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/request-v2.json",
+  "frozen_vector_dimensions": [
+    6,
+    11,
+    17
+  ],
+  "vector_display": "Full saved decimal values transcribed with binary64 round-trip representation, not new numerical precision."
+}

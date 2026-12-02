@@ -1,0 +1,89 @@
+\documentclass[11pt]{report}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{capt-of}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
+\addbibresource{../technical-report/references.bib}
+\addbibresource{comparison-hypotheses-references.bib}
+
+\title{Bulk-Silicon Operator Reduction\\Research Protocol}
+\author{\texttt{ksdft2effmass}}
+\date{Reader-oriented editorial draft}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+\maketitle
+\hypersetup{pageanchor=true}
+\pagenumbering{roman}
+\tableofcontents
+\vspace{1em}
+
+\noindent\textbf{Draft scope.}
+This document opens with the scientific aim and computational setting, followed by PIAB/QHO finite-representation
+calibration, scientific software/types and human--LLM development context,
+parent/source qualification,
+the empirical Vogl/LCAO control, optimizer trajectories and decision history,
+the retained-space bridge and rank failure, joint decisions and residual attribution,
+verification/retention and human decisions, cross-owner evidence and publication
+readiness, a planning-only outlook with physical-branch dependencies,
+exact rank-two compatibility
+geometry, the saved controlled dispersive rank-two benchmark and the existing
+finite-rank separation proof, detailed silicon representation and gauge
+procedures, detailed fidelity/band-edge evaluation and native-shell/refitting
+methods, proposed comparison families and source-quality hypotheses,
+and separate mini-papers on the completed gauge/locality, literal/refitted shell,
+conduction-band and valence-band analyses, with their saved results and figures. The earlier blocked-operator comparison and the proposed
+valence-gauge experiment remain separate chapters, not substitutes for those
+completed studies. No new experiment is selected, neither blocked operator is
+admitted, and no numerical analysis or plotting program was rerun. This is the
+proposed reader-oriented home of the protocol, not an adopted replacement for
+its scientific methodology. The current controlling methodology remains
+\path{research-protocol/controlled-reduction-protocol-hopping-first.tex},
+relative to the bulk-silicon calculation owner. The four existing protocol files
+and their retained-execution bindings are unchanged. The remaining scientific
+chapters have not yet been rewritten or adopted. Earlier chapter statements of
+remaining work retain their source-time scope; the coverage crosswalk records
+current editorial coverage, not scientific acceptance.
+
+\clearpage
+\pagenumbering{arabic}
+
+% Reader citations have their own scope, distinct from source catalogs below.
+\begin{refsection}
+\input{chapters/study-location-and-computational-environment}
+\input{chapters/finite-representation-piab-qho-calibration}
+\input{chapters/scientific-software-types-and-human-llm-development}
+\input{chapters/parent-model-and-source-qualification}
+\input{chapters/optimizer-trajectories-and-decision-history}
+\input{chapters/vogl-empirical-control-and-lcao}
+\input{chapters/retained-space-bridge-and-rank-failure}
+\input{chapters/rank-two-compatibility-geometry}
+\input{chapters/dispersive-rank-two-benchmark}
+\input{chapters/finite-rank-gauge-locality-separation}
+\input{chapters/gauge-alignment-and-locality}
+\input{chapters/silicon-representation-and-gauge-procedures}
+\input{chapters/literal-and-refitted-shell-reduction}
+\input{chapters/native-shell-refitting-methods-and-frozen-controls}
+\input{chapters/untested-reduction-families-and-source-hypotheses}
+\input{chapters/joint-decisions-and-residual-attribution}
+\input{chapters/silicon-fidelity-and-band-edge-evaluation-procedures}
+\input{chapters/conduction-band-fidelity}
+\input{chapters/valence-band-fidelity}
+\input{chapters/conduction-band-gauge-sensitivity}
+\input{chapters/valence-gauge-sensitivity}
+\input{chapters/verification-retention-and-human-decisions}
+\input{chapters/cross-owner-evidence-and-publication-readiness}
+\input{chapters/proposed-outlook-and-physical-branch-dependencies}
+
+\printbibliography[heading=bibintoc,title={Reader references}]
+\end{refsection}
+\input{bibliography/source-reference-catalogs}
+
+\end{document}

@@ -1,0 +1,180 @@
+\chapter{Valence Gauge Sensitivity}
+\label{ch:valence-gauge-sensitivity}
+
+\section{Abstract}
+
+A localized representation is useful only if its apparent simplicity can be
+separated from the choice of basis used to describe it. For the valence states
+of silicon, this question is especially important near degeneracies, where
+individual eigenvectors and ordered-band curvature fits need not provide stable
+labels. This chapter proposes a separate study of valence gauge sensitivity:
+which observations are properties of a fixed valence operator, and which depend
+on its representation or subsequent reduction? Exact changes of orthonormal
+frame must preserve the full represented spectrum. Spatially truncated models,
+by contrast, can depend on a reciprocal-dependent gauge. The study would examine
+that distinction without confusing a change of gauge with a change of retained
+space. No dedicated valence-gauge comparison is reported here. The chapter is a
+proposed mini-paper, not an adopted calculation plan or a report of new results.
+
+\section{Introduction}
+
+Band energies alone do not determine a useful localized model. Two descriptions
+can reproduce the same full spectrum while distributing their real-space matrix
+coefficients differently. A short-range approximation made in one description
+can therefore differ from an approximation made in another. Before interpreting
+such a difference as a physical effect, the study must establish what was held
+fixed: the parent operator, the retained states, the frame within those states,
+and the rule that removes matrix coefficients.
+
+Valence degeneracies make this separation more than a naming issue. Rotating
+vectors within a degenerate cluster does not select a different physical state
+space. Likewise, a change in the labels of individually ordered branches need
+not signal a change in the cluster itself. A comparison that treats those labels
+as globally smooth bands can mistake a representation problem for a change in
+valence curvature.
+
+The existing silicon work motivates the question but does not answer it. The
+500/1000-iteration conduction-frozen comparison examined two blocked localization
+outputs. It was not a controlled valence-gauge experiment. The saved band-edge
+analysis examined a non-SOC valence cluster and reduced models relative to a
+fixed Wannier source; it did not establish a separately varied valence-gauge
+family. A later construction that froze valence states is also not, by itself,
+a valence-gauge sensitivity study. This chapter keeps these distinctions explicit.
+
+\section{Theory}
+
+The valence space must be identified before its gauge can be varied. The four
+occupied bands of the non-spin-polarized, two-atom silicon cell and the three-band
+valence-edge cluster used in the saved Gamma-point analysis are different
+objects. Neither is identified with the entire rank-ten Wannier space. Choosing
+which valence object this study concerns remains a scientific decision; equal
+matrix sizes would not establish that two independently constructed spaces agree.
+
+Consider a fixed reciprocal point $\mathbf q$, expressed in dimensionless
+primitive reciprocal coordinates, at a fixed geometry. In orthonormal
+coordinates of an identified ambient space of dimension $M$, let $H(\mathbf q)$
+be a Hermitian represented operator in eV with a declared common energy
+reference. An $M\times r$ frame $F(\mathbf q)$ defines
+\begin{equation}
+  F(\mathbf q)^\dagger F(\mathbf q)=I_r,
+  \qquad
+  P(\mathbf q)=F(\mathbf q)F(\mathbf q)^\dagger,
+  \qquad
+  H_v(\mathbf q)=F(\mathbf q)^\dagger H(\mathbf q)F(\mathbf q).
+\end{equation}
+These equations describe orthonormal coordinates, not a replacement of the native
+ultrasoft overlap by the identity. Any use of native nonorthogonal coordinates
+must retain their metric or establish the required orthonormal representation
+explicitly.
+
+For an $r\times r$ unitary matrix $G(\mathbf q)$, the frame
+$\widehat F(\mathbf q)=F(\mathbf q)G(\mathbf q)$ spans the same space and gives
+\begin{equation}
+  \widehat P(\mathbf q)=P(\mathbf q),
+  \qquad
+  \widehat H_v(\mathbf q)
+    =G(\mathbf q)^\dagger H_v(\mathbf q)G(\mathbf q).
+\end{equation}
+Thus a pure gauge change preserves the exact pointwise eigenvalues. Where
+spectral derivatives are well defined, those derivatives are not changed by
+merely expressing the same full operator in another frame. At a degeneracy,
+this statement does not turn each independently ordered branch into a smooth
+band or justify assigning it a unique Hessian.
+
+Reciprocal-dependent gauges can redistribute Fourier coefficients between
+lattice displacements. Applying the same spatial-support rule to two such
+representations need not produce equivalent reduced operators. A constant
+unitary gauge provides a useful contrasting control: it conjugates every hopping
+block by the same unitary matrix, preserves its Frobenius norm, and preserves the
+spectrum of a truncation that keeps the same displacement set. These statements
+require the same geometry, displacement convention and energy reference. Claims
+about a continuous reciprocal domain would additionally require a declared gauge
+regularity and boundary-sewing convention; agreement on sampled points alone is
+not such a claim.
+
+If two localization outputs instead retain different projectors, their difference
+is not pure gauge sensitivity. Their spaces and the map between them must be
+specified before operator subtraction. Parent-model error, retained-space
+changes, representation changes and spatial-reduction error must remain separate.
+
+\section{Methodology}
+
+The proposed comparison would begin with one explicitly selected valence space
+and source operator, not with a collection of independently generated matrices
+assumed to be interchangeable. The source description would fix the spin
+branch, rank, state ordering, metric, geometry, reciprocal convention, energy
+reference, sampled domain and relationship to the parent space. The present
+chapter selects neither the occupied four-band space nor the three-band
+valence-edge cluster as the experimental target.
+
+The comparison would then distinguish exact frame changes within that fixed
+space from changes caused by disentanglement, projections, windows or
+localization outcomes. The latter cannot serve as pure-gauge controls merely
+because their ranks match. Any separately generated Wannier occurrence would
+retain its own convergence status and require its own authorization; a blocked
+operator would remain blocked throughout a diagnostic comparison.
+
+For a genuine frame-change experiment, the first checks would concern the full
+operators: frame unitarity, projector preservation, Hermiticity and spectral
+agreement under the declared numerical error budget. A constant-unitary control
+would test whether an apparent effect is introduced by bookkeeping or
+implementation rather than by a reciprocal-dependent representation. Only after
+these checks would the study compare real-space distributions and approximations
+made with a fixed support rule. Reported differences would identify both the
+space and the representation in which each approximation was constructed.
+
+Valence-edge observations would use a declared cluster treatment where the
+spectrum is degenerate. Cluster energies, splitting and projector information
+would be distinguished from optional ordered-branch diagnostics. Curvature
+comparisons would state whether they concern isolated-band eigenvalues or a
+multiband represented operator. Non-SOC orbital-cluster results would not be
+reported as physical heavy-hole, light-hole or split-off parameters.
+
+A concrete gauge family, valence-space selection, sampling design, support rule,
+error budget and any acceptance thresholds remain to be specified and reviewed
+before a calculation is proposed for execution. No numerical tolerances,
+calculator settings or new execution authority are supplied by this chapter.
+Parent-comparison values, including the separate 402-point validation values,
+would not be opened or reused to choose these ingredients.
+
+\section{Data and Results}
+
+No dedicated valence-gauge comparison is reported here. There are no new gauge
+families, matrices, computed differences, convergence results or acceptance
+outcomes for this proposed study. The absence of a result is not a finding of
+small sensitivity or evidence that a particular gauge is preferable.
+
+Two existing records provide context. Relative to
+\path{calculations/Si/bulk/}, the original conduction-frozen comparison is saved
+under \path{evaluation/conduction-gauge-sensitivity/}. It concerns the blocked
+500- and 1000-iteration operators and retains its original limitations. The
+non-SOC valence-edge and multiband results are saved under
+\path{evaluation/source-relative-band-edge/}. They describe source-relative
+band-edge behavior, not an independently varied valence-gauge experiment.
+Neither record is relabelled as data produced for the study proposed here.
+
+A future report would present the declared source and space, the actual gauge
+changes, full-operator invariance checks, and any changes in the reduced models
+as distinct results. Its tables would identify dimensions, units, numerical
+uncertainties and sampled domains. Failed controls and changes of retained space
+would be reported explicitly rather than absorbed into a single sensitivity
+number. Those tables cannot be populated from the present chapter alone.
+
+\section{Discussion}
+
+The central question is not whether a matrix changes when its basis changes.
+It generally does. The question is whether a claimed effect survives the
+identifications needed to describe the same physical or retained object, or
+instead arises because the approximation was made after choosing a particular
+representation. A successful full-operator gauge control would establish a
+software and representation consistency property. It would not establish that
+the chosen valence space is physically adequate or that a spatially reduced model
+reproduces silicon observables.
+
+A separate chapter makes that question visible without turning the earlier
+conduction diagnostic or the existing valence-edge plots into a study they were
+not. The next scientific requirement is a reviewed definition of the valence
+space and comparison, not a new name for old results. This proposal does not
+advance the existing common-space or hopping-first sequence, resolve its rank
+failures, select a successor, or authorize execution. The controlling methodology
+remains the frozen hopping-first protocol until an applicable amendment is adopted.

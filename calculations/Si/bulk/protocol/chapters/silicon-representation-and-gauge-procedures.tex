@@ -1,0 +1,342 @@
+\chapter{Silicon Representation and Gauge Procedures}
+\label{ch:silicon-gauge-procedures}
+
+\section{Abstract}
+
+The saved rank-ten gauge experiment compares representations of one admitted
+Wannier operator, not independent physical Hamiltonians. This chapter supplies
+its coefficient conventions, hopping convolution, frame-derived alignment,
+frozen Givens circuit, finite Fourier conversion and FCC block metric. Native
+HR/Wigner--Seitz reconstruction, cyclic sampling and deliberate support
+truncation remain distinct. The independent convention ledger authenticates
+integer mode selection and recorded radii, not missing cyclic matrices or their
+removed power. The historical protocol and saved request disagree on rank-cutoff
+controls; both descriptions are preserved rather than silently harmonized.
+No numerical reconstruction, plotting, calculator process or Formal update
+was performed for this chapter.
+
+\section{Introduction}
+
+A spectrum can be unchanged while a finite-support representation becomes more
+expensive. To interpret that observation one must specify both the coordinate
+transformation and the coefficient route. Native Wannier90 representatives,
+effective ordinary translations, finite cyclic characters and support-limited
+ordinary models are not interchangeable inventories.
+
+The earlier gauge/locality chapter presents the saved results and original
+figures. Here the purpose is procedural precision: which phase, index, overlap,
+normalization and metric each expression uses, and which operands were actually
+retained. The experiment remains a synthetic stress test on the fixed
+C6--B20--W21 represented source. It neither qualifies that source against its
+DFT parent nor constructs an atomic-orbital identification or a new fit.
+
+\clearpage
+\section{Theory}
+
+\subsection{Direct, reciprocal and internal coordinates}
+
+Write physical translations as $\mathbf R_{\mathbf m}=A\mathbf m$ with
+integer triples $\mathbf m$, and Cartesian wavevectors as
+$\mathbf k_{\rm cart}=B\boldsymbol\kappa$, where $B=2\pi A^{-\mathsf T}$.
+Then $\mathbf k_{\rm cart}\cdot\mathbf R_{\mathbf m}
+=2\pi\boldsymbol\kappa\cdot\mathbf m$. The accepted right-handed FCC basis is
+\begin{equation}
+ A=\frac a2\begin{pmatrix}1&0&1\\1&1&0\\0&1&1\end{pmatrix},
+ \qquad a=5.469182093640207\ \text{\AA}.
+\end{equation}
+Its columns are primitive vectors. Row-vector storage in an input record must
+not be mistaken for this column convention. Internal matrix indices identify
+the authenticated ten Wannier coordinates, not atomic $s,p$ orbitals. Matrices
+have energy unit eV and their common native energy reference, without a fitted
+shift. Their orthonormal retained-coordinate metric does not replace the
+ultrasoft parent overlap by the identity.
+
+\subsection{Native HR and entrywise Wigner--Seitz replicas}
+
+For native representative $\mathbf m$, let $d_{\mathbf m}$ be its HR degeneracy
+and $\mathcal S_{\mathbf m ab}$ the nonempty minimum-distance shift inventory
+for matrix entry $(a,b)$. The effective coefficient is
+\begin{equation}
+ [T_{\mathbf p}]_{ab}=
+ \sum_{\substack{\mathbf m,\,\mathbf s\in\mathcal S_{\mathbf m ab}\\
+                  \mathbf m+\mathbf s=\mathbf p}}
+ \frac{[H_{\rm HR}(\mathbf m)]_{ab}}
+ {d_{\mathbf m}|\mathcal S_{\mathbf m ab}|}.
+ \label{eq:procedures-native-coefficients}
+\end{equation}
+Each entry is shared equally among its declared replicas as well as divided
+by the block degeneracy. Equal resulting translations are collected and sorted;
+zero entries do not license dropping translations required by this map. Merely
+dividing whole HR blocks by degeneracy omits the entry-dependent replica map.
+The saved source has 279 native representatives and 383 effective ordinary
+representatives under this route.
+
+The inspected producer evaluates
+\begin{equation}
+ H_W(\boldsymbol\kappa)=\operatorname{Her}
+ \left[\sum_{\mathbf p}e^{+2\pi i\boldsymbol\kappa\cdot\mathbf p}
+ T_{\mathbf p}\right],\qquad
+ \operatorname{Her}(M)=\tfrac12(M+M^\dagger).
+\end{equation}
+This explicit Hermitian part must not disappear when translating the paper's
+coefficient formula into a runtime description. Equivalently, on a
+zero-extended ordinary inventory the represented coefficients are
+$\widetilde T_{\mathbf p}=(T_{\mathbf p}+T_{-\mathbf p}^\dagger)/2$.
+This is an algebraic description of the evaluated finite field, not a newly
+performed symmetrization or a claim that arbitrary source defects are harmless.
+Native authentication and Hermiticity checks remain separately necessary.
+
+\subsection{Gauge convolution and invariant quantities}
+
+For finite or suitably convergent Fourier expansions, use the same positive
+phase for the operator and the unitary:
+\begin{equation}
+ H(\boldsymbol\kappa)=\sum_{\mathbf r}e^{2\pi i\boldsymbol\kappa\cdot\mathbf r}T_{\mathbf r},
+ \qquad U(\boldsymbol\kappa)=\sum_{\mathbf m}e^{2\pi i\boldsymbol\kappa\cdot\mathbf m}U_{\mathbf m}.
+\end{equation}
+Substitution in $H_U=U^\dagger HU$ gives
+\begin{equation}
+ (T_U)_{\mathbf p}=\sum_{\mathbf m,\mathbf n}
+ U_{\mathbf m}^\dagger T_{\mathbf p+\mathbf m-\mathbf n}U_{\mathbf n}.
+\end{equation}
+The index follows by collecting phase $-\mathbf m+\mathbf r+\mathbf n$.
+A constant unitary conjugates each block and cannot enlarge its support;
+a momentum-dependent one mixes translation indices. Pointwise characteristic
+polynomial, complete spectrum, trace powers and unitarily invariant norms of
+the complete matrix are preserved. Entries, Fourier blocks and basis-resolved
+observables are not generally preserved without their corresponding coordinate
+transformation. Eigenvalues alone therefore cannot reconstruct a unique
+hopping distribution or supply the generating inverse.
+
+\subsection{Frame Procrustes is not matrix-conjugation optimization}
+
+Let $X_j$ be the moving column frame and $Y_j$ the target frame in an identified
+ambient inner-product space, expressed in orthonormal coordinates. The declared
+right-action problem, for nonnegative declared weights of positive total, is
+\begin{equation}
+ \min_{Q^\dagger Q=I}\sum_j w_j\|X_jQ-Y_j\|_F^2,
+ \qquad C=\sum_jw_jX_j^\dagger Y_j=L\Sigma R^\dagger,
+ \qquad Q=LR^\dagger.
+\end{equation}
+The polar solution is used only after the stated overlap-rank and validation
+gates. It supplies one global right unitary when the construction frames are
+stacked, or one unitary per point in the pointwise channel. Weight and stacking
+normalization matter to singular-value cutoffs even where they leave an
+unweighted polar action unchanged.
+
+The subsequently measured residual $\|Q^\dagger H_XQ-H_Y\|_F$ is conditional
+on that frame-derived $Q$. Minimizing it over a free matrix-conjugation action
+is a different, generally quartic problem; the frame polar solution is not
+claimed to solve it. Identity, global, pointwise polar and known inverse are
+four different alignment families. For moving frame $X=G$ and target $Y=I$,
+the generating inverse right action is $G^\dagger$ and recovers $H_W$ from
+$G^\dagger H_WG$. Pointwise and known-inverse channels are oracle controls,
+not discovery procedures from bands alone.
+
+These represented-frame gates are not the atomic-projection overlap gate of
+the separate common-space diagnosis. Passing a synthetic frame control cannot
+repair the rank-nine source/atomic bridge at two construction points.
+
+\subsection{The frozen circuit and an explicit pair-index convention}
+
+Use one-based layers $\ell=1,2$ and zero-based matrix coordinates. The pairs are
+\begin{align*}
+ \ell=1:\quad &(0,1),(2,3),(4,5),(6,7),(8,9),\\
+ \ell=2:\quad &(1,2),(3,4),(5,6),(7,8).
+\end{align*}
+In this chapter $j$ denotes the \emph{right} coordinate, so the pair is
+$(j-1,j)$. Its block is
+\begin{equation}
+ \begin{pmatrix}\cos\theta_{\ell j}&-\sin\theta_{\ell j}\\
+ \sin\theta_{\ell j}&\cos\theta_{\ell j}\end{pmatrix}.
+\end{equation}
+For integer harmonic triples $\mathbf b_1=(1,0,0)$,
+$\mathbf b_2=(0,1,0)$ and $\mathbf b_3=(0,0,1)$, define
+\begin{align}
+ g_\ell(\boldsymbol\kappa)&=\frac13\sum_{a=1}^3
+ \left[\frac34\sin(2\pi\boldsymbol\kappa\cdot\mathbf b_a)
+ +\frac14(-1)^\ell\sin(4\pi\boldsymbol\kappa\cdot\mathbf b_a)\right],\\
+ \theta_{\ell j}(\boldsymbol\kappa)&=\frac\pi8(-1)^{\ell+j}
+ \frac{1+0.15(2j-10)/9}{1.15}\,g_\ell(\boldsymbol\kappa).
+\end{align}
+The inspected implementation sets \texttt{pair\_index=left+1}; its $j$ is
+therefore the right coordinate used here. The paper lists a generic pair as
+$(p,p+1)$ but later calls $p$ the right index in its angle formula. That notation
+cannot be used with one unchanged meaning for $p$ in both places. This chapter
+makes the right-index interpretation explicit without rewriting the original
+paper or claiming independent reconstruction of the historical executable.
+
+Each layer contains disjoint rotations, and the circuit constructor multiplies
+layers in the declared order $G=G_1G_2$. Reversing layers is not the same attack.
+The circuit is real orthogonal and hence complex unitary, periodic in reduced
+coordinates, with conservative angle bound $\pi/8$ and known inverse
+$G^\dagger$. The coefficient's saved binary64 identity is
+\path{0x1.921fb54442d18p-2}. Axis-maximum normalization supplies the factor
+$1/3$; the alternative bond-RMS normalization is not substituted. The earlier
+reader's Cartesian-axis shorthand refers to these unit integer triples in
+primitive reduced coordinates, not physical Cartesian bond vectors.
+The attack was selected independently of silicon support outcomes; it is not a
+maximal-locality attack or a sample of typical Wannier90 variation.
+
+\subsection{Cyclic transform, ordinary conversion and physical block metric}
+
+Native Gamma-origin coordinates $0,1/6,\ldots,5/6$ are wrapped and permuted onto
+\begin{equation*}
+ \mathcal K_6=\{-1/2,-1/3,-1/6,0,1/6,1/3\}^{\otimes3},
+\end{equation*}
+with zero offset. The synthetic half-step offset is not used.
+On that construction tensor,
+\begin{equation}
+ C_{\mathbf m}=\frac1{216}\sum_{\boldsymbol\kappa\in\mathcal K_6}
+ e^{-2\pi i\boldsymbol\kappa\cdot\mathbf m}H(\boldsymbol\kappa),
+ \qquad H^{(6)}(\boldsymbol\kappa)=\sum_{\mathbf m}
+ e^{+2\pi i\boldsymbol\kappa\cdot\mathbf m}C_{\mathbf m}.
+\end{equation}
+This is a finite cyclic transform, not recovery of all native ordinary
+coefficients or an off-node DFT frame. The 216 centered modes have components
+$-3,-2,-1,0,1,2$. Their cyclic conjugates are wrapped negatives, not always
+ordinary integer negatives. For instance $(-3,-3,-3)$ is cyclically
+self-conjugate but its ordinary negative is absent.
+
+The size-six conversion removes every mode with any component $-3$. The 91
+removed modes are excluded before deliberate support truncation; each of the
+remaining 125 modes maps identically into $\{-2,-1,0,1,2\}^{\otimes3}$.
+This inversion-complete ordinary inventory is distinct from the 383 native
+representatives. On ordinary blocks the Hermiticity relation is
+$T_{-\mathbf m}=T_{\mathbf m}^\dagger$; cyclic closure alone does not justify
+that relation between absent ordinary partners.
+
+For either admitted ordinary inventory, physical block distance is
+\begin{equation}
+ q(\mathbf m)=2(m_1^2+m_2^2+m_3^2+m_1m_2+m_1m_3+m_2m_3),
+ \qquad r(\mathbf m)=\|A\mathbf m\|=\frac a2\sqrt{q(\mathbf m)}.
+\end{equation}
+Indeed $\|A\mathbf m\|^2=a^2q(\mathbf m)/4$.
+The finite gauge route freezes shell-metric scale $4/a^2$, with saved binary64
+identity \path{0x1.11ded5e27f418p-3}, and shell cap $q=48$. Supports use attained
+labels in ascending order and include every block at or below a label. They
+are whole-matrix lattice-displacement supports, not orbital-center distances
+or matrix-entry magnitude pruning. Native 383-block shells remain a separate
+fixed-gauge comparison family.
+
+\subsection{Normalization and the error-channel boundary}
+
+For a fixed unique ordinary coefficient convention, let $T_{\mathbf m}$ denote
+coefficients of the represented Hermitian target: $\widetilde T_{\mathbf m}$
+for the native evaluation above, not raw HR records. Normalized Brillouin-zone
+Parseval and literal support deletion give, with $E_0=1$~eV,
+\begin{align}
+ \tau_{2,\rm BZ}^2
+ &=\frac1{10E_0^2}\int_{[0,1)^3}
+ \|H_S(\boldsymbol\kappa)-H(\boldsymbol\kappa)\|_F^2\,d^3\boldsymbol\kappa\\
+ &=\frac1{10E_0^2}\sum_{\mathbf m\notin S}\|T_{\mathbf m}\|_F^2.
+\end{align}
+Here $H_S$ retains exactly support $S$ from $H$, and the reduced reciprocal
+cube has unit volume. This is an exact integrated per-state coefficient identity, not an RMS inferred
+from a finite arbitrary evaluation inventory. The full cyclic transform has its
+own discrete Parseval identity on the 216 construction nodes. Conversion loss
+cannot be evaluated independently from absent removed-mode matrices merely by
+knowing how many modes were dropped.
+
+On the ordered 408-point development inventory, uniform weights $1/408$ give
+\begin{align}
+ \tau_1^2&=\frac1{4080E_0^2}\sum_{j,n}
+ |\epsilon_n(H_{{\rm r},j})-\epsilon_n(H_{{\rm W},j})|^2,\\
+ \tau_2^2&=\frac1{4080E_0^2}\sum_j\|H_{{\rm r},j}-H_{{\rm W},j}\|_F^2.
+\end{align}
+The 1 eV scale is a reporting normalization, not an acceptance threshold.
+For Hermitian matrices on the same identified coordinates,
+$\sum_n|\lambda_n(A)-\lambda_n(B)|^2\leq\|A-B\|_F^2$;
+the converse is false. A separate uniform tail bound is
+$\sup_{\boldsymbol\kappa}\|\Delta H\|_2\leq\sum_{\mathbf m\notin S}\|T_{\mathbf m}\|_2$.
+Neither a global RMS nor that band-energy bound supplies a curvature bound.
+
+Direct-parent spectral discrepancy, exact gauge equivalence, cyclic conversion,
+off-node interpolation, deliberate truncation and represented total error are
+separate channels. A same-gauge support study uses identity alignment: fitting
+pointwise recovery there would erase part of its approximation. Signed matrix
+residuals may compose under declared common-space identities, but separately
+maximized or RMS magnitudes are not signed contributions to add.
+
+\section{Methodology}
+
+This chapter reads the saved request, producer protocol and script, result
+metadata, convention audit and conversion ledger, alongside the paper and
+current circuit implementation. It executes none of them. The bindings in
+\path{protocol/silicon-gauge-procedures-chapter-sources.json} identify the
+inspected sources; they do not authenticate a fresh native-input replay or
+certify that current imported code equals historical executable bytes.
+Original plots remain in the earlier gauge/locality chapter and are unchanged.
+
+The procedural order is source admission, coordinate permutation, frozen
+attack, complete-spectrum and frame controls, declared alignment, construction
+transform, explicit conversion, off-node interpolation and complete-support
+evaluation. The 408-point geometry is not padded into a tensor grid or replaced
+by a band path. It supplies development evidence, not the frozen 402-point
+confirmation values, which remain unopened. No new support, source or gauge is
+selected by writing down the procedure.
+
+\section{Data and Results}
+
+\subsection{Historical controls disagree; the records remain separate}
+
+The saved producer protocol declares a \texttt{maximum} Procrustes rank rule
+with absolute/relative cutoffs $(10^{-12},10^{-10})$ and transport cutoffs
+$(10^{-10},10^{-12})$. The saved request instead declares an
+\texttt{additive} rule with the same Procrustes pair and transport pair
+$(10^{-12},10^{-10})$. The inspected builder passes that latter transport pair;
+the paper describes the additive rule and the latter pair too. Procrustes
+validation tolerances are $(10^{-12},10^{-10})$ in both textual control records.
+
+For singular-value scale $s_{\max}$, maximum and additive cutoffs mean
+$\max(a,rs_{\max})$ and $a+rs_{\max}$, respectively; they must not be
+silently identified. Nor may the transport pairs be exchanged. This chapter
+records which source says what, without changing any threshold or retroactively
+selecting a new controlling policy. A future replay needs explicit authority
+to reconcile the governing contract with the actual implementation and retained
+operands. No rank repair, null-space completion, pseudoinverse or precision
+escalation is authorized. The pair-index wording issue is separately exposed
+above; it is not a reason to alter stored matrices or saved results.
+
+\subsection{What the conversion ledger establishes}
+
+The independent convention result reports 216 cyclic modes, 91 removed modes
+and 125 ordinary modes, with exact retained ordering agreement, zero metric-label
+difference and maximum physical-radius difference
+$3.552713678800501\times10^{-15}$~\AA. The ledger orders the first integer
+component outermost and the third innermost. Each record identifies cyclic
+index, wrapped conjugate, action, ordinary index and, where retained, FCC label,
+radius and per-state reference/attacked block powers.
+
+Removed records contain null ordinary indices, radii and power fields. Ordinary
+indices and radii are not assigned after removal; coefficient powers are
+unavailable. Power nulls mean unavailable operands, not zero coefficients or
+zero loss. The ledger retains ordinary-mode powers but not all 216 cyclic
+coefficient matrices. The
+independent check therefore does not reconstruct removed-mode power, full
+Hamiltonian fields, support errors, optimization or valley calculations.
+Its passing status is compatible with the broader Fourier reconstruction
+blocker remaining open.
+
+The saved producer's full-spectrum attack difference is at most approximately
+$3.197\times10^{-14}$~eV. That finite observation is distinct from the exact
+unitary-similarity identity and from the independent integer-inventory check.
+It does not establish scientific acceptance or a complete Fourier certificate.
+The underlying source still fails separate DFT-parent adequacy targets.
+
+\section{Discussion}
+
+A complete procedural description must preserve distinctions as well as
+formulas. Native replica averaging is not a finite inverse transform; ordinary
+conversion is not deliberate support deletion; frame alignment is not a global
+matrix-conjugation optimum. The circuit's right-index and layer conventions
+are essential, and the FCC metric measures blocks, not invented atomic orbitals.
+
+This chapter resolves missing narrative definitions, not the historical control
+disagreement or the absence of numerical reconstruction operands. Replaying a
+current implementation would not by itself authenticate a historical run.
+Original requests, protocol wording, scripts, ledgers, figures and failure
+records remain unchanged. Existing positive and negative results retain their
+source-time evidence status. No Formal source was read or updated, no calculator
+or numerical producer was run, and no scientific gate or fit was admitted.
+\clearpage

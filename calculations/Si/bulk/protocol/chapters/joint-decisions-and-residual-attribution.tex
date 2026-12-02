@@ -1,0 +1,272 @@
+\chapter{Joint Decisions, Development Comparisons and Residual Attribution}
+\label{ch:joint-decisions}
+
+\section{Abstract}
+
+A reduced model must satisfy its spectral and operator requirements with the
+same candidate, alignment and energy reference. This chapter relates that
+common-witness decision to the saved silicon development-parent comparison,
+complete-shell disposition and unresolved interval-Pareto synthesis. The full
+C6-B20-W21 source misses its parent-relative gap and most mass targets while
+preserving all six valley-location targets. Those comparisons limit physical
+claims; they are not deployable reduction diagnostics. The selected target
+remains the full 383-representative source because no nontrivial spatial-error
+acceptance threshold was frozen before inspecting the shell results. Two
+existing post-hoc maps illustrate finite-family witness decisions, not new
+acceptance limits. No calculation, optimization or figure generation is repeated.
+
+\section{Introduction}
+
+Different statements can all be true: a source is structurally eligible, its
+band-edge physics is inadequate relative to the parent, a shell model closely
+reproduces that source, and an atomic-model comparison is blocked by a missing
+common-space map. A decision procedure must retain these distinctions rather
+than translate every negative observation into the same rejection gate.
+
+The older report posed the joint spectral/operator decision and required
+separate withheld analysis and residual channels. The later records expose
+both completed results and remaining gaps. In particular, the identity/gap
+Pareto executions did not produce missing 408-point interval metrics, and the
+later post-hoc witness maps did not retroactively complete that distinct
+interval-based contract. This chapter documents both without conflating them.
+
+\section{Theory}
+
+\subsection{One candidate must meet both requirements}
+
+For a declared finite candidate inventory $D$, define losses $L_E(d)$ and
+$L_O(d)$ on their stated domains and cost $C(d)$. At requirement pair
+$(\tau_E,\tau_O)$, the common feasible set and minimum adequate cost are
+\begin{align}
+ F(\tau_E,\tau_O)&=\{d\in D:L_E(d)\leq\tau_E,
+                                      \ L_O(d)\leq\tau_O\},\\
+ C^*(\tau_E,\tau_O)&=\min_{d\in F(\tau_E,\tau_O)}C(d),
+ \qquad F(\tau_E,\tau_O)\ne\emptyset.
+\end{align}
+The minimum is not assigned a fabricated finite value when the set is empty.
+The same $d$ fixes support, parameters, basis, gauge, geometry, alignment and
+energy reference in both losses. Taking the spectral optimum from one model
+and the operator optimum from another does not exhibit a common witness.
+Exhaustion of a finite literal family can establish absence within that family;
+a failed local fit cannot establish absence from a continuous parameter class.
+
+In the saved shell maps, $D$ contains only the 17 proper literal reductions.
+The exact full source is a zero-loss control, excluded from reduced-family
+feasibility. Otherwise it would trivially satisfy every nonnegative pair.
+Cost is included effective-representative count, not runtime, number of fitted
+parameters or physical accuracy. The post-hoc requirement coordinates are not
+prospectively adopted acceptance thresholds.
+
+\subsection{Metrics require a common space and declared sample domain}
+
+The literal shell candidates act in the same orthonormal rank-ten Wannier
+coordinates as $H_W$, using fixed geometry, native energy zero and eV units.
+Their dimensionless RMS losses on the uniform 408-point geometry use the
+$1$~eV reporting normalization specified in Chapter~\ref{ch:shell-reduction}.
+The accompanying maximum-loss map instead uses
+\begin{equation}
+ L_E^\infty=\frac{\max_{\mathbf q,n}|\epsilon_n^d-\epsilon_n^W|}{1\,\mathrm{eV}},
+ \qquad
+ L_O^\infty=\frac{\max_{\mathbf q}\|H_d-H_W\|_F}
+ {\sqrt{10}\,(1\,\mathrm{eV})}.
+\end{equation}
+Its operator coordinate is maximum Frobenius error per retained state, not
+maximum spectral norm. RMS and maximum maps therefore answer different
+requirements. Neither a sampled RMS nor a coefficient-tail bound is an
+all-momentum ordered-spectrum or derivative certificate.
+
+A separate interval-Pareto contract uses an exact support cost $N_d$ and one
+closed objective interval $[\ell_d,u_d]$ per channel. Candidate $a$ robustly
+dominates $b$ only if $N_a\leq N_b$, $u_a\leq\ell_b$ and at least one
+coordinate is strictly better. Positive interval overlap remains unresolved;
+touching intervals follow the declared closed-interval rule. This is a
+channel-specific descriptive frontier, not a scalarized compromise selection.
+An unavailable valley or mass observable is not assigned zero or infinity.
+
+\subsection{Residual channels are conditional on identification}
+
+Let $H_P$ denote a parent-derived rank-ten comparison matrix \emph{only if}
+an admissible parent-to-retained map has first been supplied. If $H_P,H_W,H_T$
+and $H_{\rm SK}$ share state space, basis, gauge, metric, geometry, units and
+energy reference, then the algebraic bookkeeping identity is
+\begin{equation}
+ H_P-H_{\rm SK}=(H_P-H_W)+(H_W-H_T)+(H_T-H_{\rm SK}).
+\end{equation}
+No such parent operator residual is computed by the spectral comparison below.
+An injective eigenvalue match does not supply the missing physical map.
+This conditional identity does not identify an infinite Kohn--Sham operator
+with a finite matrix, nor does its first term include all parent physical-model
+or discretization error by definition.
+
+Within the admitted fixed Wannier coordinates, $H_W-H_T$ is spatial-truncation
+error and $H_T-H_{\rm SK}$ would be subsequent parameterization error. Norm
+bounds require their own assumptions; residual norms do not add in quadrature
+without an explicit relationship. Cancellation can make an isolated observable
+look favorable. Orbital, symmetry-sector or onsite/hopping attribution requires
+the corresponding representation and alignment, not labels inferred from size.
+
+\section{Methodology}
+
+The source inventory \path{protocol/joint-decision-chapter-sources.json} binds
+the unchanged development result, original disposition, role correction,
+complete-shell records, identity/gap executions and two existing diagnostic
+maps. Tables quote saved summaries; no native numerical reconstruction is run.
+
+The 216-point construction source, 408-point development geometry and 402-point
+confirmation geometry have different roles. Source-relative shell losses on
+the 408 geometry do not use its revealed direct-parent values as fit targets.
+Those parent values are a separate evaluation overlay and cannot set candidates,
+frontiers, fitting rules or thresholds. The confirmation geometry and its
+unobserved values cannot tune those choices. The reserved 108/108 construction
+split for a future Slater--Koster study is not consumed by the hopping synthesis.
+
+The development-parent comparison uses source predictions frozen before that
+comparison and the retained direct-parent valley/stencil observations. Valley
+displacement is periodic Cartesian reciprocal distance in inverse angstrom.
+Longitudinal and transverse mass directions follow the frozen axis-matching
+rule, rather than comparing independently sorted principal masses. Its
+rank-ten-to-twelve injective spectral match uses no fitted energy shift; those
+twelve comparison bands are not the twenty-band construction inventory.
+
+\section{Data and Results}
+
+\subsection{The revealed-parent comparison and role correction}
+
+The full untruncated C6-B20-W21 source gives an indirect gap of approximately
+0.689245~eV versus 0.611247~eV for the direct parent, a 12.7605\% relative
+discrepancy against the unchanged 5\% target. These are rounded displays of the
+unchanged saved gap values, not revised comparison inputs.
+All six valley locations pass the $0.03446503626832577$~\AA$^{-1}$ limit,
+with displacements about 0.0190614--0.0213373~\AA$^{-1}$.
+All six longitudinal masses fail the 8\% target, with relative discrepancies
+about 202.44--218.21\%. Eleven of twelve transverse comparisons fail; the
+only pass is the $+z$ transverse-1 channel at about 7.0718\%.
+The non-gating injective spectral residual has maximum 0.737286~eV and RMS
+0.246196~eV on the 408 points. These are source-to-parent spectral diagnostics,
+not the shell-source losses or a common-space operator residual.
+
+The initial S40 record incorrectly treated these parent-fidelity criteria as
+operational gates that stopped controlled reduction. The original result remains
+saved separately. The corrected record changes no spectrum, gap, valley,
+curvature, mass or residual value. It corrects the role of unavailable parent
+oracle information: failure limits physical-fidelity claims but does not undo
+provider eligibility, structural reconstruction or use of the fixed source for
+a separately gated internal reduction. It does not waive the later rank stop,
+admit a reduced model or reveal confirmation values.
+
+\subsection{Complete-shell characterization and the full-support decision}
+
+S100 evaluated all 18 declared complete shells on its $21^3$ and valley/stencil
+domains, relative to the same full $H_W$. All masks preserve partner closure
+with zero recorded pair-Hermiticity residual. The onsite-only source has a flat
+conduction band, so valley and mass observables remain explicitly undefined.
+The first three dispersive shells do not preserve all six declared valley
+identities. Full support reproduces the source exactly in this implementation.
+
+Near full support, the saved data show why no single favorable observable is
+a support-admission rule:
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Shell & Count & Max operator (eV) & $|\Delta\mathrm{gap}|$ (meV) & Max mass change \\
+\midrule
+H-shell-15 & 365 & 0.00984955 & 0.0779377 & 1.64969\% \\
+H-shell-16 & 371 & 0.00355134 & 0.688908 & 3.36856\% \\
+H-shell-17 & 383 & 0 & 0 & 0\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+The larger proper shell reduces direct operator error while increasing these
+gap and mass changes. The entries are descriptive source-relative changes,
+not parent-relative errors or a newly chosen tolerance.
+
+S105 retained H-shell-17, all 383 representatives, defining $H_T=H_W$.
+No nontrivial spatial-error acceptance threshold had been frozen before S100;
+parent numerical-convergence tolerances were not repurposed to accept a shell
+after inspecting it. Selected spatial-truncation error is therefore identically
+zero, not evidence that the source has zero parent error. Any later range
+restriction introduced solely inside a new parameterization belongs to that
+parameterization channel unless a different $H_T$ is separately frozen.
+
+The original S100 import failure produced no evaluation artifact. Its first
+successful result evaluated all shells but omitted required envelopes and some
+explicit observable summaries. Both the initial incomplete result and the
+additive diagnostic-completeness correction remain saved. No mask, grid,
+stencil, source or oracle role changed in that correction.
+
+\subsection{Existing common-witness maps are post-hoc evidence}
+
+The later literal map uses the 408 geometry and reports actual two-loss
+requirement points and minimum-count common witnesses. H-shell-16 minimizes
+both primary RMS losses among proper literal reductions, at approximately
+$(0.00044635917135606217,0.0015173254290054908)$ with 371 representatives.
+Thus this finite family has no global conflict at that endpoint, despite local
+nonmonotonicity among smaller shells. Separate optima do not establish a
+universal equivalence between spectral and operator fidelity.
+
+Figures~\ref{fig:joint-rms-map} and~\ref{fig:joint-max-map} reuse the existing
+version-3 supplementary maps unchanged. The left panels show each candidate's
+requirements; the right panels show the smallest support satisfying both
+requirements at the same pair. Gray cells mean no proper literal witness in
+this exhaustively evaluated finite family. They are not the gray cells of a
+bounded refitting search, where no witness found is not certified infeasibility.
+These producer-checked development maps were not independently numerically
+reconstructed, and do not change S105's full-support disposition.
+
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,keepaspectratio]{../analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v3/tau1-tau2-rms-map.pdf}
+\caption{Existing post-hoc literal-family RMS requirements and minimum-support
+common witnesses. Full support is excluded from feasibility. Both losses use
+the fixed rank-ten Wannier basis and the 408-point geometry; no DFT-parent
+values define the witness selection. Producer-checked development only.}
+\label{fig:joint-rms-map}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,keepaspectratio]{../analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v3/tau1-tau2-maximum-map.pdf}
+\caption{Existing maximum-loss counterpart, not a relabeling of RMS errors.
+The operator coordinate is maximum Frobenius error per retained state,
+normalized by 1~eV. Gray denotes finite literal-family absence, not general
+model-class infeasibility or failure of a physical silicon acceptance test.}
+\label{fig:joint-max-map}
+\end{figure}
+
+\subsection{The interval synthesis remains unresolved}
+
+The separate hopping-Pareto identity/gap runs retain all 18 candidates and ten
+channel-specific objective families. Both v1 and portable v2 report
+\path{UNRESOLVED_DEVELOPMENT_EVALUATION}. The required 408-point per-shell
+uncertainty-interval bundle was absent. There are no admitted interval-frontier
+memberships to plot from those records. Their absent metrics are not zeros,
+and neither S100 values on another domain nor the later binary64 post-hoc maps
+silently supply the missing bundle or its reviewed interval policy.
+
+V1 was superseded for portability only; its result remains unchanged. V2 changed
+implementation identity to a repository-relative record while preserving the
+scientific content. The later formatting-only v3 was not executed; subsequent
+input-location adaptation likewise does not create a new scientific result.
+The historical v2 producer bytes remain preserved separately from the live path.
+No fresh synthesis, interval construction or numerical reconstruction is
+performed here, and no support or compromise score is selected.
+
+\section{Discussion}
+
+This evidence closes neither a physical silicon acceptance question nor a
+universal two-loss compatibility question. It supplies a negative parent-fidelity
+comparison, an exact full-support disposition, finite literal-family witnesses
+and a distinct unresolved interval contract. Convergence, structural validity,
+source-relative approximation and physical adequacy remain separate statements.
+
+Residual attribution must follow the available representation. The source's
+DFT-parent spectral discrepancy is known; an aligned parent-to-model operator
+residual is not supplied by its eigenvalue matching. Full-support selection
+removes only the selected spatial-truncation channel. The failed atomic bridge
+still prevents the originally proposed Slater--Koster fit, so no fitted operator
+residual or atomic/symmetry decomposition is fabricated.
+
+All confirmation predictions, diagnostics, thresholds and model choices must
+be frozen under their controlling contracts before confirmation-parent values
+are observed. The 402-point values remain unopened and the confirmation debt
+remains open. This chapter changes no scientific gate, source, support, fit,
+threshold or execution authority. Verification/retention coverage and the wider
+paper/presentation topic audit remain separate work.
+\clearpage

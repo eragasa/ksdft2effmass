@@ -1,0 +1,250 @@
+\chapter{Exact Gauge--Locality Separation at Every Retained Dimension}
+\label{ch:finite-rank-gauge-locality}
+
+\section{Abstract}
+
+The distinction between band equivalence and representation locality is not
+restricted to two retained states. An existing exact theorem constructs, for
+every retained dimension $N\geq2$, one finite matrix field whose pointwise
+complex spectrum is unchanged by a unitary frame change, although zero-mode
+Fourier truncation does not commute with that change and the transformed field
+has strictly positive omitted coefficient power. This chapter explains the
+generic operator theorem and its strictly ordered $N$-level analytic-parent
+specialization, identified as \texttt{BG-FOURIER-GAUGE-THM-013/014}. These are
+mathematical results on a two-point finite group, not newly calculated silicon
+data. Retained dimension is not algebraic matrix rank. No Formal source,
+build, promotion or proof status is changed by this editorial account.
+
+\section{Introduction}
+
+A momentum-dependent frame can preserve every pointwise spectrum while moving
+matrix content between Fourier modes. The earlier rank-two theory resolves a
+particular loss geometry in detail; the present theorem answers a different
+question: does exact spectral equivalence force the same zero-mode locality at
+larger retained dimension? An explicit counterexample at every $N\geq2$ shows
+that it does not. No numerical extrapolation from two states to ten is needed
+for this existence statement.
+
+Two distinctions matter. First, an $N$-dimensional coordinate carrier alone
+could contain only a rank-one projector padded with zeros. The existing proof
+includes that preliminary control but also supplies a diagonal analytic parent
+with all $N$ retained energies strictly ordered. Second, the generic result is
+conditional on a supplied unitary actually changing the represented operator.
+A scalar matrix is unchanged under every unitary similarity and cannot supply
+this witness. The theorem does not say that every gauge changes locality.
+
+This exact construction is separate from the completed silicon gauge attack in
+Chapter~\ref{ch:gauge-alignment-locality}. Its two-point group is neither the
+$6^3$ construction inventory nor the 408-point development geometry. It supplies
+no identification of a DFT, Wannier or Slater--Koster state space and does not
+remove the rank failures of Chapter~\ref{ch:retained-space-bridge}.
+
+\section{Theory}
+
+\subsection{Common coordinates and finite Fourier convention}
+
+Use the same ordered orthonormal complex coordinate carrier $V=\mathbf C^N$
+at each point of the two-element integer quotient $K=\mathbf Z/2\mathbf Z$.
+The coordinate metric is the identity.
+This is an exact mathematical carrier, not an assertion about the native
+ultrasoft metric of silicon. Let $A$ be an operator matrix on $V$, and supply
+$G$ with $G^\dagger G=GG^\dagger=I_N$. Set
+\begin{equation}
+ C=G^\dagger A G,\qquad A\ne C,\qquad
+ U(0)=I_N,\quad U(1)=G,\quad
+ H_A(k)=A,\quad B(k)=U(k)^\dagger A U(k).
+ \label{eq:rankn-witness}
+\end{equation}
+Thus $B(0)=A$ and $B(1)=C$. Hermitian $A$ gives Hermitian fields, although the
+generic complex-spectrum theorem does not require Hermiticity.
+
+The characters are $\chi_0(k)=1$ and $\chi_1(k)=(-1)^k$. Forward coefficients
+and reconstruction use
+\begin{equation}
+ \widehat H(r)=\frac12\sum_{k=0}^1\overline{\chi_r(k)}H(k),\qquad
+ H(k)=\sum_{r=0}^1\chi_r(k)\widehat H(r).
+ \label{eq:rankn-transform}
+\end{equation}
+The normalization belongs in the forward transform only. The map $T_0$ keeps
+only character $\chi_0$ and reconstructs the resulting constant field. It does
+not keep only the momentum point $k=0$. There is no supplied Cartesian lattice,
+physical radius, mesh spacing or continuum interpolation between these two
+points. Matrix entries below are dimensionless exact control energies. If a
+positive energy unit $E_{\rm u}$ is attached through $H=E_{\rm u}A$, the
+squared powers acquire $E_{\rm u}^2$; this does not identify a silicon energy
+scale or change an energy reference.
+
+\subsection{Three conclusions with one witness}
+
+At each momentum, similarity gives the exact equality
+\begin{equation}
+ \operatorname{spec}_{\mathbf C}B(k)=\operatorname{spec}_{\mathbf C}A.
+ \label{eq:rankn-spectrum}
+\end{equation}
+This is the complex-spectrum-as-set conclusion recorded by the formal theorem,
+not a certificate of ordered numerical eigensolver output or multiplicity
+bookkeeping for external data.
+
+The two Fourier coefficients follow directly from
+Eq.~\eqref{eq:rankn-transform}:
+\begin{equation}
+ \widehat B(0)=\frac{A+C}{2},\qquad
+ \widehat B(1)=\frac{A-C}{2},\qquad
+ \widehat H_A(0)=A,\quad\widehat H_A(1)=0.
+ \label{eq:rankn-coefficients}
+\end{equation}
+Since $A\ne C$, the transformed field has a nonzero nonconstant coefficient.
+In particular,
+\begin{equation}
+ T_0 B(k)=\frac{A+C}{2},\qquad
+ U(k)^\dagger(T_0H_A)(k)U(k)=B(k).
+\end{equation}
+The first field is constant, the second is not, so
+\begin{equation}
+ T_0[U^\dagger H_AU]\ne U^\dagger T_0[H_A]U.
+ \label{eq:rankn-noncommutation}
+\end{equation}
+These operations are compared as matrix fields on the explicitly identified
+coordinate carrier, not as an unaligned subtraction of physical operators.
+
+For $\|M\|_F^2=\sum_{i,j}|M_{ij}|^2$, define omitted coefficient power outside
+$\{\chi_0\}$ without a division by $N$. Then
+\begin{align}
+ P_{\rm omit}(\widehat B;\{0\})
+ &=\|\widehat B(1)\|_F^2
+ =\tfrac14\|A-C\|_F^2>0,\label{eq:rankn-power}\\
+ \frac12\sum_{k=0}^1\|B(k)-T_0B(k)\|_F^2
+ &=P_{\rm omit}(\widehat B;\{0\}).
+\end{align}
+The unaveraged sum over momentum is twice this power. A per-state convention
+would divide both sides by $N$; it is not the unnormalized formal power by
+default. These closed forms explain the exact two-point construction. They are
+not floating-point measurements or a claim that each displayed formula has a
+separate mechanized declaration. The recorded theorem packages spectral
+equality, noncommutation and strict positivity for this same $A,G,U,B$, not
+three unrelated existence witnesses.
+
+\subsection{A parent at every retained dimension}
+
+For $N\geq2$, define the existing analytic-parent coordinates and energies
+\begin{align}
+ x_j&=\frac{2j-N+1}{N-1},\quad 0\leq j<N,\\
+ \varepsilon_j&=\frac25x_j+\frac14p\left(1+\frac15x_j\right)s,
+ \qquad 0\leq p\leq1,\quad -1\leq s\leq1.
+\end{align}
+The formal specialization obtains $s$ from a nonempty finite bond inventory
+with supplied exact phases,
+\begin{equation}
+ s=\frac1{|\mathcal B|}\sum_{b\in\mathcal B}
+ \left[\tfrac34\cos\phi_b+\tfrac14\cos(2\phi_b)\right].
+\end{equation}
+It fixes this one structure-factor value when making the two-point witness;
+it does not evaluate that structure factor over a physical reciprocal mesh.
+Adjacent retained levels satisfy
+\begin{equation}
+ \varepsilon_{j+1}-\varepsilon_j
+ =\frac{2}{N-1}\left(\frac25+\frac{ps}{20}\right)
+ \geq\frac{7}{10(N-1)}>0.
+ \label{eq:rankn-level-order}
+\end{equation}
+Choose $A_N=\operatorname{diag}(\varepsilon_0,\ldots,\varepsilon_{N-1})$
+and let $G_{01}$ swap coordinates 0 and 1. Their strict energy separation makes
+$A_N\ne G_{01}^\dagger A_NG_{01}$, satisfying the generic theorem's premise.
+All $N$ levels belong to the supplied parent. Only two coordinates need be
+mixed: the construction does not claim that every coordinate participates in
+the gauge, or that the matrix is nonsingular.
+
+\section{Methodology}
+
+This chapter is a source-based exposition of an existing proof, not a numerical
+experiment or a new formalization. The ICMSEP backup frame states the
+all-$N$ construction and the generic operator result. The owner module
+\path{ProjectKoios/BandGauge/Fourier/Gauge/FiniteRankLocalitySeparation.lean}
+provides the definitions and theorem statements. Its dependencies fix the
+transform normalization, Frobenius sums and strict analytic-parent ordering.
+Exact identities and inequalities, rather than sampled spectra, optimizer
+status or observed FFT agreement, supply the argument.
+
+The proof route has four steps. Unitary similarity preserves pointwise complex
+spectra. Comparing the two momentum values proves failure of zero-mode
+commutation. A nonzero reconstructed truncation residual has positive finite
+Frobenius power, and exact finite Parseval transfers positivity to omitted
+coefficient power. Finally, strict ordering of the analytic parent's first two
+levels discharges the non-invariance premise for every $N\geq2$. No tolerance,
+precision escalation, pseudoinverse or dropped direction is involved.
+
+Source identities are recorded in
+\path{protocol/rank-n-proof-chapter-sources.json}. Local publication and
+convention sources remain unchanged. External Formal paths, revision and
+inspected file hashes are recorded as read-only source observations, not as a
+new build receipt or a new dependency. The unavailable historical temporary
+worktree is not replaced by the current checkout as evidence of a historical
+execution. No Formal file was edited and no Lean command was run.
+
+\section{Data and Results}
+
+The results here are exact propositions and their explicit witness, not
+calculated material values. For the analytic parent let
+$\delta=\varepsilon_1-\varepsilon_0>0$. Conjugation swaps only these two
+entries, so the nonzero coefficient has diagonal entries $-\delta/2$ and
+$\delta/2$ at coordinates 0 and 1. Consequently,
+\begin{equation}
+ P_{\rm omit}(\widehat B;\{0\})=\frac{\delta^2}{2}>0,
+ \qquad P_{\rm omit}(\widehat H_A;\{0\})=0.
+\end{equation}
+This is an explanatory algebraic specialization of the two-point convention,
+not an additional computed dataset. Positivity at every finite $N$ is not a
+uniform dimension-independent lower bound.
+
+Three source-level results must not be conflated:
+\begin{description}
+ \item[Coordinate-projector control.] The preliminary finite-carrier theorem
+ uses one rank-one coordinate projector. Increasing the carrier dimension
+ alone does not turn that matrix into a full $N$-level parent.
+ \item[Generic operator result (THM-013).] Any supplied finite-dimensional
+ operator and unitary satisfying $A\ne G^\dagger AG$ give all three conclusions
+ with one common two-point witness.
+ \item[Analytic-parent result (THM-014).] The specified $N$-level parent,
+ $N\geq2$, $p\in[0,1]$, and nonempty bond inventory meet that premise by strict
+ first-level ordering. This is the concrete every-retained-dimension result.
+\end{description}
+
+The presentation's historical status text reports targeted development
+compilation and a no-admission scan, while leaving promotion and a frozen audit
+pending. That statement remains unchanged. The separately inspected owner
+module and manifest contain the theorem statements and list them as proved
+without admissions; inspecting those records is not rerunning their checks or
+verifying a later promotion. This chapter makes no new build, release or
+current promotion claim. Software tests and document builds performed for the
+chapter concern its composition and source bindings only.
+
+\section{Discussion}
+
+The result rules out an implication: pointwise spectral equivalence alone does
+not force equality of zero-mode Fourier locality for all finite-dimensional
+representations. It does not assert a universal amount of locality loss or a
+universal support cost. If $G$ commutes with $A$, the changed-operator premise
+fails; for a one-dimensional scalar carrier it cannot hold. The selected
+nonconstant coefficient and the finite group are essential to this witness.
+
+There is also no physical contradiction. If an orthonormal ambient frame
+$F(k)$, with $F(k)^\dagger F(k)=I_N$, is changed to $F(k)U(k)$ while $A$
+changes to $B(k)$, then
+\begin{equation}
+ [F(k)U(k)]B(k)[F(k)U(k)]^\dagger=F(k)AF(k)^\dagger.
+\end{equation}
+The represented full operator is unchanged under the accompanying frame
+transformation. Fourier deletion is instead a basis-dependent approximation
+recipe; it need not be covariant under that momentum-dependent change. This
+is not evidence that two unaligned physical Hamiltonians differ.
+
+The exact rank-two loss geometry, its smooth-angle/Bessel family, and the
+finite-rank existence theorem answer different questions. Neither supplies an
+authenticated realistic-mesh FFT, continuum decay bound or physical hopping
+radius for silicon. The source-relative rank-ten experiment remains separate
+producer-checked development evidence; this proof does not independently
+reconstruct its coefficients, valleys or masses. It also does not close CSD2,
+CSD3 or any HF gate, select a successor model, or open the 402-point values.
+The proof already existed; this chapter supplies its missing reader-oriented
+home, not a new scientific acceptance or Formal update.
+\clearpage

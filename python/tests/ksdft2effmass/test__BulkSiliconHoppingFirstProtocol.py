@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import ast
 import hashlib
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -19,6 +21,119 @@ pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 
 class TestBulkSiliconHoppingFirstProtocol:
     """Preserve historical bindings and keep the maintained protocols coherent."""
+
+    def test_reader_draft__keeps_chapter_shape_and_authority_boundary(
+        self, repository_root: Path
+    ) -> None:
+        bulk = repository_root / "calculations/Si/bulk"
+        master = (bulk / "protocol/protocol.tex").read_text(encoding="utf-8")
+        chapter = (
+            bulk / "protocol/chapters/study-location-and-computational-environment.tex"
+        ).read_text(encoding="utf-8")
+        assert re.findall(r"\\section\{([^}]+)\}", chapter) == [
+            "Abstract",
+            "Introduction",
+            "Theory",
+            "Methodology",
+            "Data and Results",
+            "Discussion",
+        ]
+        assert "~/qe/" in chapter
+        assert "~/projectkoios/ksdft2effmass/Si/bulk/" in chapter
+        assert "Expected and observed locations are deliberately separate" in chapter
+        assert "not an adopted replacement" in master
+        assert "controlled-reduction-protocol-hopping-first.tex" in master
+        assert "chapters/study-location-and-computational-environment" in master
+
+    def test_valence_gauge_chapter__is_a_separate_proposed_mini_paper(
+        self, repository_root: Path
+    ) -> None:
+        bulk = repository_root / "calculations/Si/bulk"
+        master = (bulk / "protocol/protocol.tex").read_text(encoding="utf-8")
+        chapter = (bulk / "protocol/chapters/valence-gauge-sensitivity.tex").read_text(
+            encoding="utf-8"
+        )
+        assert master.count(r"\input{chapters/valence-gauge-sensitivity}") == 1
+        assert r"\chapter{Valence Gauge Sensitivity}" in chapter
+        assert re.findall(r"\\section\{([^}]+)\}", chapter) == [
+            "Abstract",
+            "Introduction",
+            "Theory",
+            "Methodology",
+            "Data and Results",
+            "Discussion",
+        ]
+        assert "No dedicated valence-gauge comparison is reported here" in chapter
+        assert "not an adopted calculation plan" in chapter
+        assert "No numerical tolerances," in chapter
+        assert "evaluation/conduction-gauge-sensitivity/" in chapter
+        assert "evaluation/source-relative-band-edge/" in chapter
+        assert "Neither record is relabelled" in chapter
+        assert "three-band" in chapter and "four" in chapter
+        assert "not an adopted replacement" in master
+
+    def test_conduction_chapter__reports_the_exact_saved_spectral_comparison(
+        self, repository_root: Path
+    ) -> None:
+        bulk = repository_root / "calculations/Si/bulk"
+        master = (bulk / "protocol/protocol.tex").read_text()
+        chapter = (
+            bulk / "protocol/chapters/conduction-band-gauge-sensitivity.tex"
+        ).read_text()
+        assert re.findall(r"\\section\{([^}]+)\}", chapter) == [
+            "Abstract",
+            "Introduction",
+            "Theory",
+            "Methodology",
+            "Data and Results",
+            "Discussion",
+        ]
+        assert master.count(r"\input{chapters/conduction-band-gauge-sensitivity}") == 1
+        assert "No numerical analysis was" in chapter
+        assert "Both operators" in chapter and "remain blocked" in chapter
+        assert "no pure-gauge identification" in chapter
+        assert "not independently reconstructed" in chapter
+        payload = (
+            bulk
+            / "evaluation/conduction-gauge-sensitivity/gauge-sensitivity-result.json"
+        ).read_bytes()
+        digest = hashlib.sha256(payload).hexdigest()
+        assert (
+            digest == "dbe6198640b4901be4753aa1360866b4f45f8b3667d4f2a06d000f3520c76076"
+        )
+        assert digest in chapter
+        result: JsonValue = json.loads(payload)
+        assert type(result) is dict
+        source, dense = result["source_mesh"], result["dense_finite_representation"]
+        assert type(source) is dict and type(dense) is dict
+        edge = dense["edge_union"]
+        assert type(edge) is dict and edge["point_count"] == 3112
+        for label, row, scientific in [
+            (
+                "Construction mesh, conduction bands",
+                source["num_iter_500_vs_1000_conduction_bands"],
+                True,
+            ),
+            ("Dense grid, conduction bands", dense["conduction_bands"], False),
+            (
+                "Edge union, lowest conduction band",
+                edge["lowest_conduction_band"],
+                False,
+            ),
+        ]:
+            assert type(row) is dict
+            displayed: list[str] = []
+            for key in ("rms_ev", "maximum_absolute_ev"):
+                value = row[key]
+                assert type(value) is float
+                if scientific:
+                    mantissa, exponent = f"{value:.3e}".split("e")
+                    displayed.append(
+                        mantissa + r"\times10^{" + str(int(exponent)) + "}"
+                    )
+                else:
+                    displayed.append(f"{value:.3f}")
+            assert f"{label} & ${displayed[0]}$ & ${displayed[1]}$" in chapter
 
     def test_preserves_bound_protocol_bytes_and_selects_new_authority(
         self,
@@ -221,12 +336,12 @@ class TestBulkSiliconHoppingFirstProtocol:
                 "1e5ebb9dffa6a97a2f2445cfd6290aff4cd3d6c06c15e4e0e7d6bbde7826c803",
             ),
             (
-                "analysis/withheld-parent-validation-preflight/"
+                "evaluation/development-parent-comparison/inputs/"
                 "withheld-kpoint-manifest.json",
                 "754bce5030ef0e34eb092406b27d9094287b4f749e358ef36404040f44b8d2b4",
             ),
             (
-                "analysis/c6-b20-w21-revealed-408-development/development-result.json",
+                "evaluation/development-parent-comparison/development-result.json",
                 "bb1a6d0fab5d08fecaa0d86cbfe00e8670e7f089e289c6fabc59c32c6f76991d",
             ),
             (
@@ -243,9 +358,48 @@ class TestBulkSiliconHoppingFirstProtocol:
             "run_analysis.py",
         }
         action = contract_root / "run_analysis.py"
-        assert hashlib.sha256(action.read_bytes()).hexdigest() == (
+        assert hashlib.sha256(
+            (
+                bulk
+                / "protocol/path-migrations/parent-comparison-001/preserved-source"
+                / "analysis__c6-b20-w21-hopping-pareto-synthesis__run_analysis.py.txt"
+            ).read_bytes()
+        ).hexdigest() == (
             "76321e9fa38b789dadd4d6b771ac57283deadf95e0c3249569af05287ad76a86"
         )
+        original_action = (
+            bulk
+            / "protocol/path-migrations/parent-comparison-001/preserved-source"
+            / "analysis__c6-b20-w21-hopping-pareto-synthesis__run_analysis.py.txt"
+        )
+        maintained = ast.parse(action.read_text())
+        inventory_locations = [
+            node
+            for node in ast.walk(maintained)
+            if isinstance(node, ast.Constant)
+            and node.value
+            == (
+                "evaluation/development-parent-comparison/inputs/"
+                "withheld-kpoint-manifest.json"
+            )
+        ]
+        assert len(inventory_locations) == 1
+        inventory_locations[0].value = (
+            "analysis/withheld-parent-validation-preflight/"
+            "withheld-kpoint-manifest.json"
+        )
+        locations = [
+            node
+            for node in ast.walk(maintained)
+            if isinstance(node, ast.Constant)
+            and node.value
+            == "evaluation/development-parent-comparison/development-result.json"
+        ]
+        assert len(locations) == 1
+        locations[
+            0
+        ].value = "analysis/c6-b20-w21-revealed-408-development/development-result.json"
+        assert ast.dump(maintained) == ast.dump(ast.parse(original_action.read_text()))
         assert "V2 LATEST EXECUTION; FORMATTING-ONLY V3 LIVE AND UNEXECUTED" in contract
         for relative_path, expected_hash in bound_inputs:
             assert (

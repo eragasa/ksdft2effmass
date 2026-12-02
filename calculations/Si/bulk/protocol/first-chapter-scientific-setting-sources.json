@@ -1,0 +1,86 @@
+{
+  "schema": "ksdft2effmass.protocol.first-chapter-scientific-setting.v1",
+  "purpose": "Scientific opening and separation of historical operational detail; not a new calculation or qualification.",
+  "sources": [
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "specification/ksdft2Effmass.physical-specification.v1.md",
+      "bytes": 26901,
+      "sha256": "419f74a5a6b1b145f6a4ca3a276e927a551afe2d0ca448850c282573d2982708"
+    },
+    {
+      "path": "python/pyproject.toml",
+      "bytes": 4219,
+      "sha256": "cce1c0a64872cd67bc33bdd4366de6ec23d73fba54e5bcd1aa51539837822cbe"
+    },
+    {
+      "path": "python/uv.lock",
+      "bytes": 305196,
+      "sha256": "57b01f767559ec22d1cec8b24f7a516387d0176d2d58b8fc5e05827d12cc1133"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/editorial-history/first-chapter-before-scientific-rewrite.tex.txt",
+      "bytes": 12604,
+      "sha256": "c5950dc7e224aaf8a321955ece18cb487e8eb8c19d23c2c28075de27be675cf2"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/computational-environment-notes.md",
+      "bytes": 4228,
+      "sha256": "054d0d37d923f5d78213d9c647cbe8817106c5052c28b77cc0254a2f3f816dcf"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+      "bytes": 12464,
+      "sha256": "f79ebd275e3480c1ad8067f13c1188e87ef6701df989bec621a47ff4848df2e6"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+      "bytes": 15628,
+      "sha256": "62dc66f055aee417f14aa0415280b1f314bb806ae4c26e29e1ab81ec3e05a387"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex",
+      "bytes": 18617,
+      "sha256": "157ce58eb45471d628c588eae797a1b573b275eec00c00b577d370fdc78c3800"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+      "bytes": 18500,
+      "sha256": "331c27dd30554721489f46ff33790a8e5d2880aa8ce4ae8b10506cdca19b6bc7"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex",
+      "bytes": 16009,
+      "sha256": "ba464da619aeeccb773290670421e067cbc2662d95f1a40fe74e64c0a9a52586"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/proposed-outlook-and-physical-branch-dependencies.tex",
+      "bytes": 12919,
+      "sha256": "6ddba4f00b95cc4492f339ff8edec4d34643e18a192b2a854cfe44d504799ad3"
+    }
+  ],
+  "prior_chapter_sha256": "c5950dc7e224aaf8a321955ece18cb487e8eb8c19d23c2c28075de27be675cf2",
+  "historical_environment_observation_date": "2026-11-25",
+  "fresh_environment_inspection": false,
+  "numerical_replay": false,
+  "source_settings_changed": false,
+  "confirmation_values_accessed": false,
+  "formal_changes": false,
+  "scientific_acceptance": false,
+  "bibliography_authentication": false,
+  "source_narrative_units": [
+    "P03"
+  ],
+  "current_title": "Scientific Aim and Computational Setting",
+  "scientific_distinctions": [
+    "physical model versus retained operator versus finite matrix",
+    "parent adequacy versus source-relative fidelity",
+    "spectral equivalence versus matrix and hopping locality",
+    "finite sampling versus continuous-zone or physical validation",
+    "historical environment observations versus proposed installations"
+  ]
+}

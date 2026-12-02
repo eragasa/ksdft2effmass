@@ -1,0 +1,225 @@
+\chapter{Proposed Outlook and Physical-Branch Dependencies}
+\label{ch:proposed-outlook}
+
+\section{Abstract}
+
+The presentation proposes four directions: Wigner--Seitz to Slater--Koster
+reduction, doping beyond effective mass, electron--phonon coupling operators,
+and conjugated donor--acceptor polymers. This chapter develops their scientific
+questions and dependencies without selecting a future study. The shared issue
+is not merely finding smaller matrices, but preserving meaningful operator
+comparisons across state spaces, gauges, geometries and physical branches.
+Existing silicon rank failure and non-SOC limitations remain in force. No new
+material, source, settings, implementation, numerical result or execution
+permission is supplied.
+
+\section{Introduction}
+
+The completed studies show why spectra alone cannot specify a representation
+or guarantee the fidelity of its spatial reduction. That lesson motivates
+further questions, but does not answer them in a new physical system. A compact
+host Hamiltonian, a defect perturbation and an electron--phonon coupling map
+are different objects with different validation targets.
+
+The source of this outlook is the presentation frame ``What comes next:
+operator reduction beyond silicon.'' It is a planning statement, not a record
+of completed experiments. Its four directions are neither automatically
+executable stages of one pipeline nor selected successors of the blocked
+silicon common-space study. The existing physical specifications continue to
+govern the adopted silicon branches; this outlook adds no new branch decision.
+
+\clearpage
+\section{Theory}
+
+\subsection{Wigner--Seitz to Slater--Koster is not a relabeling}
+
+The retained Wigner--Seitz hopping representation is a finite description of
+a Wannier operator. Slater--Koster supplies orbital-parametric restrictions
+with specified angular, site and bond semantics. A translation list, common
+matrix dimension or successful Fourier evaluation does not establish the
+atomic basis correspondence required to compare these models as operators.
+
+The proposed question is whether an admitted common-space model could satisfy
+spectral and operator requirements together, with its locality and parameter
+constraints stated. It would first require qualified source states, basis,
+gauge, metric, geometry, energy reference and a reviewed identification map.
+Changing a subspace is not a gauge transformation inside a fixed subspace;
+projection and truncation are not interchangeable with either operation.
+
+For the current ten-state silicon source, the attempted rank-ten atomic
+anchoring fails at Gamma and another construction point. Independent rank
+verification supports that stop; it does not admit a fit. A pseudoinverse,
+renaming the Wannier coordinates or dropping a direction would change the
+question rather than supply the missing map. A rank-nine projected source or
+a different Wannier source would need its own explicit scientific selection
+and contracts. Existing software for an orbital model is not evidence that a
+silicon parameter vector was fitted or accepted.
+
+\subsection{Doping requires an aligned perturbation, not only masses}
+
+An effective-mass tensor describes local band curvature under its stated
+assumptions. A defect problem can also depend on screening, valley mixing,
+local chemistry, spin, structural relaxation and nonlocal operator terms.
+Reducing a host dispersion therefore does not by itself construct a faithful
+host--defect interaction.
+
+Only after host and doped operators have been represented on a compatible
+identified space $\mathcal K$, with a common scalar energy reference, can a
+represented operator difference such as
+\begin{equation}
+ \Delta H_{\mathcal K}
+ =H^{\rm aligned}_{\rm doped,\mathcal K}
+  -H^{\rm aligned}_{\rm host,\mathcal K}
+\end{equation}
+be interpreted under its declared model. This expression states a prerequisite,
+not an alignment algorithm or an extracted operator. Equal array shapes do not
+supply $\mathcal K$. Supercell folding, geometry/site correspondence, metric,
+spin treatment and gauge must be resolved before subtraction.
+
+A self-consistent defect difference includes the response of the chosen parent
+model. It cannot be called a bare ionized-core potential by dropping that
+interpretation. The physical specification's neutral P:Si donor branch includes
+the donor core and the additional electron; it is not the separately deferred
+charged-defect branch. A finite periodic supercell describes an array of defects
+until an observable-specific size study supports an isolated-defect claim.
+Local relaxation and finite-domain effects must remain explicit rather than
+being absorbed silently into a fitted mass or a locality radius.
+
+\subsection{Electron--phonon reduction has more than one state-space index}
+
+The slide calls for an ``EPL-like'' workflow but does not expand that label or
+define an executable interface. It is retained here as the slide's aspirational
+wording, not equated with a particular installed package, method or integration.
+Its operational meaning would need clarification before implementation.
+
+For a declared phonon mode, an electronic coupling is generally a map between
+an incoming and an outgoing electronic space, not a Hermitian Hamiltonian on
+one space. In orthonormal coordinates, a schematic map
+$B_\nu(\mathbf k,\mathbf q):\mathcal E_{\mathbf k}\to
+\mathcal E_{\mathbf k+\mathbf q}$ changes under unitary electronic frame rotations as
+\begin{equation}
+ B'_\nu(\mathbf k,\mathbf q)
+ =U(\mathbf k+\mathbf q)^\dagger
+ B_\nu(\mathbf k,\mathbf q)U(\mathbf k).
+\end{equation}
+This is two-sided covariance, not single-space similarity. Incoming and
+outgoing retained ranks can differ in a general contract, so an ordinary
+Hamiltonian eigenvalue comparison need not even be defined for the coupling.
+A phonon-basis change also transforms the mode index. Degenerate modes need
+subspace-level identification rather than independently assigned eigenvector
+phases.
+
+A derivative with respect to an atomic displacement and a normalized phonon
+matrix element need not have the same units. Mode normalization, mass factors,
+frequency conventions, electronic/phonon gauges, metrics and reciprocal
+sampling would have to be specified before a coupling norm or tolerance could
+be meaningful. None is frozen by the schematic equation above. Interpolation
+and spatial truncation errors of a coupling field are separate from errors in
+its electronic and vibrational parents. Scattering or transport claims would
+add observable, occupation and phase-space requirements; agreement of host
+bands alone does not establish them. No coupling tensor or phonon calculation
+is reported here.
+
+\subsection{Polymer donor--acceptor labels define another physical question}
+
+The deck's DFT--O label denotes a spatial/orbital representation of the
+Kohn--Sham reference, paired conceptually with its plane-wave representation.
+The diagram's complete-operator equivalence is not proof that a finite Wannier
+projection or a finite-range matrix is complete. Applying the idea to a
+conjugated donor--acceptor polymer would require a declared electronic parent,
+retained space and local/fragment correspondence before comparing operator
+residuals and spectral residuals.
+
+Donor and acceptor fragments in a polymer are not interchangeable with
+substitutional P and B charge/spin conventions in silicon. Repeat-unit sequence,
+conformation, torsion, packing, boundaries, charge and environment can change
+the parent problem, not merely its coordinates. Comparing conformations or
+fragments would need explicit state-space maps and geometry-dependent basis
+conventions; fragment names alone do not authenticate orbital identities.
+
+The proposed question is whether aligned local operators retain the targeted
+spectral and operator information before imposing finite range. It does not
+predict a compact support, transferable parameterization, charge-transfer
+energy or transport property. A Kohn--Sham single-particle gap is not by itself
+an exciton energy or an optical/charge-transfer validation. Additional physical
+models would require their own assumptions and evidence. No monomer, sequence,
+morphology, charge state or material is selected by this outlook.
+
+\section{Methodology}
+
+This is a source-bound planning account. The presentation, adopted physical
+and numerical specifications, pseudopotential-library decision and existing
+bridge, valence, comparison-hypothesis and evidence chapters supply its premises.
+Bindings are recorded in \path{protocol/proposed-outlook-chapter-sources.json}.
+No calculator, numerical producer, fit, scientific plot renderer or Formal
+build is run. The equations describe compatibility obligations, not new public
+numeric APIs or implemented workflows.
+
+A future authorized proposal would need to distinguish the following
+obligations before becoming an executable study:
+\begin{enumerate}
+\item Identify the physical question, parent model and observable, including
+spin/relativity, charge, geometry and boundary conditions. Do not transplant
+silicon numerical settings or thresholds to a new system.
+\item Identify each state space and its basis, gauge, metric, units and energy
+reference. State whether an operation changes a subspace, transforms coordinates,
+extracts a perturbation or truncates an existing operator.
+\item Declare the model family and evidence channels prospectively. Parent-model,
+discretization, interpolation, alignment and reduction errors must retain their
+own meanings. Coupling/defect observables need evidence beyond a host spectral
+RMS, and a missing optimizer witness does not prove infeasibility.
+\item Establish provenance, applicable independent checks and authority before
+execution. Freeze prediction/evaluation roles before confirmation. Retain failed
+attempts and unresolved outcomes rather than promoting a proposal into a result.
+\end{enumerate}
+These are dependency questions, not new settings, adopted thresholds or a
+replacement for the four frozen silicon methodologies. Simulations owns
+calculator integration and extraction; reusable physics/mathematics belongs
+with PhysKit, while KSD owns composition, admission, thresholds and evidence
+policy. No implementation is moved between those owners here.
+
+\section{Data and Results}
+
+The retained source frame supplies four proposed directions and no numerical
+results for an electron--phonon or polymer campaign. The current silicon
+records supply a failed atomic bridge, non-SOC source-relative valence analysis
+and unselected source/comparison hypotheses. They motivate the outlook but
+are not completed dopant extraction, a coupling benchmark or polymer evidence.
+The dedicated valence-gauge chapter itself remains proposed; it does not select
+a valence source or identify a spinor acceptor model.
+
+The adopted common B/Si/P baseline remains PseudoDojo ONCVPSP v0.5 PBE
+scalar-relativistic stringent, with exact artifacts and observable-specific
+convergence still required. The primary neutral P:Si branch is collinear,
+spin-polarized and non-SOC. Final neutral B:Si acceptor claims instead require
+the separately specified v0.4 PBE fully relativistic stringent branch and a
+matching fully relativistic Si host. A scalar host cannot be subtracted from
+a spinor doped operator. Historical SSSP ultrasoft evidence and non-SOC valence
+curvature channels do not qualify that final branch or supply physical
+HH/LH/split-off parameters. Charged defects remain separately deferred.
+
+Neither a source-window diagnostic nor the prospect of richer projectors
+selects a replacement Hamiltonian. For the silicon sequence, CSD2 electronic
+actions remain unestablished, human CSD3 has not selected a successor through
+this editorial work, and HF0--HF4 remains a separate handoff obligation.
+Construction216, revealed408 and unobserved402 keep their distinct roles.
+No confirmation values were opened or inferred, and TD-BEL-003 remains open.
+
+\clearpage
+\section{Discussion}
+
+The four directions share a requirement for controlled comparisons, but not
+a universal reduced model or a common numerical tolerance. A qualified atomic
+bridge, an aligned screened defect difference, a covariant coupling map and a
+fragment-resolved polymer operator would answer different questions. None can
+inherit silicon validation from a passed software check or from a statement
+of mathematical covariance.
+
+G10's missing outlook narrative is now supplied. ``Proposed'' here means that
+the scientific questions and dependencies are documented, not that a new
+material, branch, window, settings, remedy or calculation has been selected.
+The EPL-like label remains operationally unspecified. New physical systems,
+execution, dependency changes and publication retain their separate authority
+requirements. No scientific gate, physical validation, public deposition,
+release, submission or Formal status is advanced.
+\clearpage

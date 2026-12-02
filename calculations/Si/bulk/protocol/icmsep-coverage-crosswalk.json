@@ -1,0 +1,3557 @@
+{
+  "schema": "icmsep-reader-coverage-v1",
+  "purpose": "Editorial topic/asset coverage, not scientific validation, execution or reference verification.",
+  "source_versions": "Only Ragasa2026icmsep/v1 paper and presentation; technical-report/v2 is a different document.",
+  "status_definitions": {
+    "COVERED": "Principal topic methods/results/limits have a current narrative home; not verbatim reproduction or independent validation.",
+    "PARTIAL": "Some topic treatment exists but a substantive derivation, method, result detail or context is missing.",
+    "MISSING": "No current reader chapter develops this scientific topic.",
+    "STRUCTURAL": "Packaging or publication metadata; inventoried but not treated as a scientific result."
+  },
+  "numerical_replay": false,
+  "reference_verification": false,
+  "scientific_acceptance": false,
+  "citation_key_inventory": {
+    "paper": {
+      "inline_keys": [
+        "LuttingerKohn1955",
+        "davisKahan1970",
+        "dlmf1012",
+        "giannozzi2009",
+        "giannozzi2017",
+        "giannozzi2020",
+        "gresch2018",
+        "hamann2013",
+        "higham1986",
+        "hohenberg1964",
+        "hornJohnson2013",
+        "jung2013",
+        "kohn1965",
+        "marzari1997",
+        "marzari2012",
+        "perdew1996",
+        "pizzi2020",
+        "prandini2018",
+        "qiao2023",
+        "sakuma2013",
+        "schonemann1966",
+        "shankar1994",
+        "slaterKoster1954",
+        "souza2001",
+        "strikwerda2004",
+        "teschl2014",
+        "vitale2020",
+        "vogl1983",
+        "yates2007",
+        "zhi2022"
+      ],
+      "nocite_keys": []
+    },
+    "presentation": {
+      "inline_keys": [
+        "slater1954",
+        "vogl1983"
+      ],
+      "nocite_keys": [
+        "bect2021discretization",
+        "benzi2013",
+        "bjork1973",
+        "boykinKlimeckOyafuso2004",
+        "bravyi2011",
+        "brouder2007",
+        "cances2017",
+        "coveney2021reliability",
+        "damle2018",
+        "davis1970",
+        "desCloizeaux1964",
+        "feshbach1958",
+        "feshbach1962",
+        "freysoldt2014",
+        "giannozzi2009",
+        "giannozzi2017",
+        "giannozzi2020",
+        "golubVanLoan2013",
+        "hamann2013",
+        "higham1986",
+        "hohenberg1964",
+        "hornJohnson2013",
+        "kittel2004",
+        "klimeck2000",
+        "kohn1959",
+        "kohn1965",
+        "kohnLuttinger1955donor",
+        "kosterSlater1954impurity",
+        "lowdin1962",
+        "luttingerKohn1955",
+        "marzari1997",
+        "marzari2012",
+        "mathlib2020",
+        "milaneseEtAl1996",
+        "monkhorst1976",
+        "mooreKearfottCloud2009",
+        "mostofi2008",
+        "mustafa2015",
+        "nakamuraTadano2021",
+        "neumaier2004",
+        "perdew1996",
+        "pizzi2020",
+        "prodanKohn2005",
+        "rubel2021effectiveMass",
+        "rudin1976",
+        "sandve2013",
+        "schonemann1966",
+        "schwadeEtAl2026",
+        "shankar1994",
+        "slater1954",
+        "souza2001",
+        "starrost1996",
+        "stiles1997",
+        "strikwerda2004",
+        "teschl2014",
+        "vansetten2018",
+        "vitale2020",
+        "vogl1983",
+        "wangEtAl2021",
+        "wannier1937",
+        "ye2021uqPatterns",
+        "yuCardona2010",
+        "zhangEtAl2022"
+      ]
+    },
+    "reader": {
+      "inline_keys": [
+        "AiiDAWannier90Workflows310",
+        "ChadiCohen1975",
+        "Harrison1980",
+        "MahdisadjadiGist",
+        "Phillpot2026",
+        "Vogl1983"
+      ],
+      "nocite_keys": []
+    }
+  },
+  "units": [
+    {
+      "id": "P-ABSTRACT",
+      "kind": "abstract",
+      "title": "Abstract",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 57,
+      "end_line": 86,
+      "status": "PARTIAL",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G02",
+        "G03"
+      ],
+      "assessment": "The controlled rank-two benchmark now has a narrative home with bounded evidence and disclosed source limitations. Remaining calibration, cross-owner inventory, publication availability or wider synthesis gaps are not closed by this chapter."
+    },
+    {
+      "id": "P01",
+      "kind": "section",
+      "title": "Introduction",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 91,
+      "end_line": 177,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G01",
+        "G02",
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P02",
+      "kind": "section",
+      "title": "Background and conceptual framework",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 178,
+      "end_line": 179,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G01",
+        "G02",
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P03",
+      "kind": "subsection",
+      "title": "Physical model, represented operator, and finite matrix",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 180,
+      "end_line": 226,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+        "calculations/Si/bulk/protocol/chapters/study-location-and-computational-environment.tex",
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G01",
+        "G05",
+        "G12"
+      ],
+      "assessment": "The rewritten first chapter now introduces the physical model, retained operator and finite matrix with a declared physical inner product and frame. Existing procedure chapters supply the detailed representation and conversion definitions. Historical cutoff/index discrepancies and missing cyclic matrices/power remain unresolved; narrative coverage is not scientific acceptance."
+    },
+    {
+      "id": "P04",
+      "kind": "subsection",
+      "title": "Spectral reduction and finite representation extent",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 227,
+      "end_line": 282,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex"
+      ],
+      "gaps": [
+        "G01"
+      ],
+      "assessment": "The calibration chapter now explains spectral/coordinate representations, finite versus continuum PIAB spectra, invariant compression and leakage, normalization, QHO finite-box/grid limits and explicit coordinate injection. Generic PAW wording is not relabeled as the historical silicon USPP source."
+    },
+    {
+      "id": "P05",
+      "kind": "subsection",
+      "title": "Gauge freedom and locality",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 283,
+      "end_line": 316,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G05"
+      ],
+      "assessment": "The procedure chapter supplies explicit coefficient, phase/convolution, invariance, frame-Procrustes, Givens-index, FCC-metric and conversion-ledger definitions. Historical cutoff and index discrepancies are disclosed, not reconciled; unavailable cyclic matrices/power remain unavailable."
+    },
+    {
+      "id": "P06",
+      "kind": "subsection",
+      "title": "Gauge invariants, alignment families, and identifiability",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 317,
+      "end_line": 362,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G05"
+      ],
+      "assessment": "The procedure chapter supplies explicit coefficient, phase/convolution, invariance, frame-Procrustes, Givens-index, FCC-metric and conversion-ledger definitions. Historical cutoff and index discrepancies are disclosed, not reconciled; unavailable cyclic matrices/power remain unavailable."
+    },
+    {
+      "id": "P07",
+      "kind": "subsection",
+      "title": "Norm relations, Parseval identity, and support truncation",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 363,
+      "end_line": 419,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G05"
+      ],
+      "assessment": "The procedure chapter supplies explicit coefficient, phase/convolution, invariance, frame-Procrustes, Givens-index, FCC-metric and conversion-ledger definitions. Historical cutoff and index discrepancies are disclosed, not reconciled; unavailable cyclic matrices/power remain unavailable."
+    },
+    {
+      "id": "P08",
+      "kind": "subsection",
+      "title": "Spectral and operator losses",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 420,
+      "end_line": 446,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex"
+      ],
+      "gaps": [],
+      "assessment": "Same-gauge RMS and maximum losses, normalization and common-witness scope are documented."
+    },
+    {
+      "id": "P09",
+      "kind": "subsection",
+      "title": "Global averages and band-edge observables",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 447,
+      "end_line": 485,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Global errors, local derivatives, cluster transport and non-SOC channel limitations are documented."
+    },
+    {
+      "id": "P10",
+      "kind": "section",
+      "title": "Exact rank-two theory",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 486,
+      "end_line": 487,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "P11",
+      "kind": "subsection",
+      "title": "Trace--traceless candidate family",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 488,
+      "end_line": 578,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "P12",
+      "kind": "subsection",
+      "title": "Smooth threshold continuum",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 579,
+      "end_line": 606,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "P13",
+      "kind": "subsection",
+      "title": "Residual--locality identity",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 607,
+      "end_line": 644,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "P14",
+      "kind": "subsection",
+      "title": "What the theorem does not claim",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 645,
+      "end_line": 653,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "P15",
+      "kind": "section",
+      "title": "Controlled rank-two calculation",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 654,
+      "end_line": 655,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G03"
+      ],
+      "assessment": "The benchmark chapter now documents parent/retained-frame construction, transport/sewing, finite ordinary off-node operands, sampled cutoff decisions, failed and passing unsealed attempts, incomplete five-scale retained coverage and source mesh-description mismatch. No numerical replay or stronger verification scope is claimed."
+    },
+    {
+      "id": "P16",
+      "kind": "subsection",
+      "title": "Finite-range four-state parent",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 656,
+      "end_line": 696,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G03"
+      ],
+      "assessment": "The benchmark chapter now documents parent/retained-frame construction, transport/sewing, finite ordinary off-node operands, sampled cutoff decisions, failed and passing unsealed attempts, incomplete five-scale retained coverage and source mesh-description mismatch. No numerical replay or stronger verification scope is claimed."
+    },
+    {
+      "id": "P17",
+      "kind": "subsection",
+      "title": "Parallel-transport frame and periodic sewing",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 697,
+      "end_line": 730,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G03"
+      ],
+      "assessment": "The benchmark chapter now documents parent/retained-frame construction, transport/sewing, finite ordinary off-node operands, sampled cutoff decisions, failed and passing unsealed attempts, incomplete five-scale retained coverage and source mesh-description mismatch. No numerical replay or stronger verification scope is claimed."
+    },
+    {
+      "id": "P18",
+      "kind": "subsection",
+      "title": "Finite Fourier representation and range decision",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 731,
+      "end_line": 777,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G03"
+      ],
+      "assessment": "The benchmark chapter now documents parent/retained-frame construction, transport/sewing, finite ordinary off-node operands, sampled cutoff decisions, failed and passing unsealed attempts, incomplete five-scale retained coverage and source mesh-description mismatch. No numerical replay or stronger verification scope is claimed."
+    },
+    {
+      "id": "P19",
+      "kind": "subsection",
+      "title": "Synthetic numerical results",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 778,
+      "end_line": 868,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G03"
+      ],
+      "assessment": "The benchmark chapter now documents parent/retained-frame construction, transport/sewing, finite ordinary off-node operands, sampled cutoff decisions, failed and passing unsealed attempts, incomplete five-scale retained coverage and source mesh-description mismatch. No numerical replay or stronger verification scope is claimed."
+    },
+    {
+      "id": "P20",
+      "kind": "section",
+      "title": "Silicon source and reduction methodology",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 869,
+      "end_line": 870,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+        "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex",
+        "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex"
+      ],
+      "gaps": [
+        "G05",
+        "G07"
+      ],
+      "assessment": "The comparison-families/source-hypotheses chapter now develops entrywise, pair-distance, orbital-channel and three distinct symmetry interventions; distinguishes window/trial/projectability hypotheses and competing explanations; and states discriminating future questions. Existing window algebra is not a new localized source or a causal diagnosis. These are documented proposals, not implemented or selected remedies."
+    },
+    {
+      "id": "P21",
+      "kind": "subsection",
+      "title": "Source construction and adequacy boundary",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 871,
+      "end_line": 993,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+        "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G05"
+      ],
+      "assessment": "The procedure chapter supplies explicit coefficient, phase/convolution, invariance, frame-Procrustes, Givens-index, FCC-metric and conversion-ledger definitions. Historical cutoff and index discrepancies are disclosed, not reconciled; unavailable cyclic matrices/power remain unavailable."
+    },
+    {
+      "id": "P22",
+      "kind": "subsection",
+      "title": "Higher-rank gauge attack",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 994,
+      "end_line": 1151,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+        "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G05"
+      ],
+      "assessment": "The procedure chapter supplies explicit coefficient, phase/convolution, invariance, frame-Procrustes, Givens-index, FCC-metric and conversion-ledger definitions. Historical cutoff and index discrepancies are disclosed, not reconciled; unavailable cyclic matrices/power remain unavailable."
+    },
+    {
+      "id": "P23",
+      "kind": "subsection",
+      "title": "Native shell hierarchy and literal reduction",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1152,
+      "end_line": 1202,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex"
+      ],
+      "gaps": [
+        "G06"
+      ],
+      "assessment": "The native-shell/refitting-method chapter now supplies all 18 radii, squared-loss gradients and degeneracy scope, exact weights/starts/optimizer controls, retention/filter/tie semantics, reported bound activity and full-precision frozen vectors. Earlier evaluation procedures remain separate. No optimizer or selector was replayed."
+    },
+    {
+      "id": "P24",
+      "kind": "subsection",
+      "title": "Refitted complete-shell family and analytic gradients",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1203,
+      "end_line": 1292,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex",
+        "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex"
+      ],
+      "gaps": [
+        "G06",
+        "G07"
+      ],
+      "assessment": "The comparison-families/source-hypotheses chapter now develops entrywise, pair-distance, orbital-channel and three distinct symmetry interventions; distinguishes window/trial/projectability hypotheses and competing explanations; and states discriminating future questions. Existing window algebra is not a new localized source or a causal diagnosis. These are documented proposals, not implemented or selected remedies."
+    },
+    {
+      "id": "P25",
+      "kind": "subsection",
+      "title": "Frozen fidelity ladder",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1293,
+      "end_line": 1405,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex"
+      ],
+      "gaps": [
+        "G06"
+      ],
+      "assessment": "The native-shell/refitting-method chapter now supplies all 18 radii, squared-loss gradients and degeneracy scope, exact weights/starts/optimizer controls, retention/filter/tie semantics, reported bound activity and full-precision frozen vectors. Earlier evaluation procedures remain separate. No optimizer or selector was replayed."
+    },
+    {
+      "id": "P26",
+      "kind": "subsection",
+      "title": "Comprehensive conduction analysis",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1406,
+      "end_line": 1451,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex"
+      ],
+      "gaps": [],
+      "assessment": "The evaluation-procedure chapter now states mesh roles, valley capture and fallback flags, Cartesian stencils/units, mass conventions, ordered-branch limitations, polar cluster transport, least-squares stage, complete frozen-witness RMS ratios and evidence limits; no calculation or fit is replayed."
+    },
+    {
+      "id": "P27",
+      "kind": "subsection",
+      "title": "Gamma valence cluster and ordered-branch diagnostic",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1452,
+      "end_line": 1475,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex"
+      ],
+      "gaps": [],
+      "assessment": "The evaluation-procedure chapter now states mesh roles, valley capture and fallback flags, Cartesian stencils/units, mass conventions, ordered-branch limitations, polar cluster transport, least-squares stage, complete frozen-witness RMS ratios and evidence limits; no calculation or fit is replayed."
+    },
+    {
+      "id": "P28",
+      "kind": "subsection",
+      "title": "Transported three-band quadratic Hamiltonian",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1476,
+      "end_line": 1553,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex"
+      ],
+      "gaps": [],
+      "assessment": "The evaluation-procedure chapter now states mesh roles, valley capture and fallback flags, Cartesian stencils/units, mass conventions, ordered-branch limitations, polar cluster transport, least-squares stage, complete frozen-witness RMS ratios and evidence limits; no calculation or fit is replayed."
+    },
+    {
+      "id": "P29",
+      "kind": "section",
+      "title": "Silicon results",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1554,
+      "end_line": 1562,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex"
+      ],
+      "gaps": [
+        "G05",
+        "G06"
+      ],
+      "assessment": "The native-shell/refitting-method chapter now supplies all 18 radii, squared-loss gradients and degeneracy scope, exact weights/starts/optimizer controls, retention/filter/tie semantics, reported bound activity and full-precision frozen vectors. Earlier evaluation procedures remain separate. No optimizer or selector was replayed."
+    },
+    {
+      "id": "P30",
+      "kind": "subsection",
+      "title": "Complete spectrum is invariant while locality changes",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1563,
+      "end_line": 1654,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex"
+      ],
+      "gaps": [
+        "G05",
+        "G06"
+      ],
+      "assessment": "The native-shell/refitting-method chapter now supplies all 18 radii, squared-loss gradients and degeneracy scope, exact weights/starts/optimizer controls, retention/filter/tie semantics, reported bound activity and full-precision frozen vectors. Earlier evaluation procedures remain separate. No optimizer or selector was replayed."
+    },
+    {
+      "id": "P31",
+      "kind": "subsection",
+      "title": "Literal shell truncation has no global two-loss conflict",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1655,
+      "end_line": 1679,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex"
+      ],
+      "gaps": [
+        "G13"
+      ],
+      "assessment": "Finite literal witness result is documented. Exact surface layout version is tracked separately in the asset inventory."
+    },
+    {
+      "id": "P32",
+      "kind": "subsection",
+      "title": "Refitting creates genuine spectral--operator arcs",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1680,
+      "end_line": 1715,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex",
+        "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex"
+      ],
+      "gaps": [
+        "G06",
+        "G07"
+      ],
+      "assessment": "The comparison-families/source-hypotheses chapter now develops entrywise, pair-distance, orbital-channel and three distinct symmetry interventions; distinguishes window/trial/projectability hypotheses and competing explanations; and states discriminating future questions. Existing window algebra is not a new localized source or a causal diagnosis. These are documented proposals, not implemented or selected remedies."
+    },
+    {
+      "id": "P33",
+      "kind": "subsection",
+      "title": "Fitted-point errors understate broader behavior",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1716,
+      "end_line": 1753,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex"
+      ],
+      "gaps": [
+        "G06"
+      ],
+      "assessment": "The native-shell/refitting-method chapter now supplies all 18 radii, squared-loss gradients and degeneracy scope, exact weights/starts/optimizer controls, retention/filter/tie semantics, reported bound activity and full-precision frozen vectors. Earlier evaluation procedures remain separate. No optimizer or selector was replayed."
+    },
+    {
+      "id": "P34",
+      "kind": "subsection",
+      "title": "Conduction valleys and masses are stricter tests",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1754,
+      "end_line": 1792,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Frozen valleys/search revision, tensors, mass conventions, stencils and internal-fidelity limits are documented."
+    },
+    {
+      "id": "P35",
+      "kind": "subsection",
+      "title": "The valence manifold requires a multiband operator",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1793,
+      "end_line": 1861,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Cluster, ordered-branch diagnostics, multiband fitting, channels, equivalent points and bandwidth outcomes are documented."
+    },
+    {
+      "id": "P36",
+      "kind": "subsection",
+      "title": "High-symmetry equivalence and bandwidths",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1862,
+      "end_line": 1883,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Cluster, ordered-branch diagnostics, multiband fitting, channels, equivalent points and bandwidth outcomes are documented."
+    },
+    {
+      "id": "P37",
+      "kind": "section",
+      "title": "Discussion",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1884,
+      "end_line": 1885,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G01",
+        "G02",
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P38",
+      "kind": "subsection",
+      "title": "Related mechanism under distinct evidential roles",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1886,
+      "end_line": 1903,
+      "status": "PARTIAL",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G02",
+        "G03"
+      ],
+      "assessment": "The controlled rank-two benchmark now has a narrative home with bounded evidence and disclosed source limitations. Remaining calibration, cross-owner inventory, publication availability or wider synthesis gaps are not closed by this chapter."
+    },
+    {
+      "id": "P39",
+      "kind": "subsection",
+      "title": "Representation efficiency is not physical inequivalence",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1904,
+      "end_line": 1917,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex"
+      ],
+      "gaps": [],
+      "assessment": "Restricted alignment and representation efficiency are distinguished from physical inequivalence."
+    },
+    {
+      "id": "P40",
+      "kind": "subsection",
+      "title": "Literal deletion and refitting answer different questions",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1918,
+      "end_line": 1938,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex"
+      ],
+      "gaps": [
+        "G07"
+      ],
+      "assessment": "The comparison-families/source-hypotheses chapter now develops entrywise, pair-distance, orbital-channel and three distinct symmetry interventions; distinguishes window/trial/projectability hypotheses and competing explanations; and states discriminating future questions. Existing window algebra is not a new localized source or a causal diagnosis. These are documented proposals, not implemented or selected remedies."
+    },
+    {
+      "id": "P41",
+      "kind": "subsection",
+      "title": "A fitted inventory is not a Brillouin-zone guarantee",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1939,
+      "end_line": 1951,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex"
+      ],
+      "gaps": [],
+      "assessment": "Finite fitting inventories, broader tests and derivative/internal-cluster demands remain separate."
+    },
+    {
+      "id": "P42",
+      "kind": "subsection",
+      "title": "Band edges are structurally more demanding than global spectra",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1952,
+      "end_line": 1969,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex"
+      ],
+      "gaps": [],
+      "assessment": "Finite fitting inventories, broader tests and derivative/internal-cluster demands remain separate."
+    },
+    {
+      "id": "P43",
+      "kind": "subsection",
+      "title": "What can and cannot be said about holes",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1970,
+      "end_line": 1978,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex"
+      ],
+      "gaps": [],
+      "assessment": "Non-SOC curvature channels are not promoted to physical HH/LH/split-off or acceptor results."
+    },
+    {
+      "id": "P44",
+      "kind": "subsection",
+      "title": "Why the source inadequacy matters",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 1979,
+      "end_line": 2012,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+        "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex"
+      ],
+      "gaps": [
+        "G01",
+        "G07"
+      ],
+      "assessment": "The comparison-families/source-hypotheses chapter now develops entrywise, pair-distance, orbital-channel and three distinct symmetry interventions; distinguishes window/trial/projectability hypotheses and competing explanations; and states discriminating future questions. Existing window algebra is not a new localized source or a causal diagnosis. These are documented proposals, not implemented or selected remedies."
+    },
+    {
+      "id": "P45",
+      "kind": "subsection",
+      "title": "Slater--Koster is not the active conclusion",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2013,
+      "end_line": 2027,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex"
+      ],
+      "gaps": [],
+      "assessment": "Failed atomic alignment is separate from completed Wannier-only fitting and does not prove universal SK impossibility."
+    },
+    {
+      "id": "P46",
+      "kind": "subsection",
+      "title": "Evidence maturity",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2028,
+      "end_line": 2066,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P47",
+      "kind": "section",
+      "title": "Conclusions",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2067,
+      "end_line": 2110,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G01",
+        "G02",
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P48",
+      "kind": "section",
+      "title": "Derivation details for the rank-two loss geometry",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2111,
+      "end_line": 2185,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "P49",
+      "kind": "section",
+      "title": "Calculation inventory and evidence scope",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2186,
+      "end_line": 2279,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P50",
+      "kind": "section",
+      "title": "Consolidated numerical tables",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2280,
+      "end_line": 2286,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G06"
+      ],
+      "assessment": "The native-shell/refitting-method chapter now supplies all 18 radii, squared-loss gradients and degeneracy scope, exact weights/starts/optimizer controls, retention/filter/tie semantics, reported bound activity and full-precision frozen vectors. Earlier evaluation procedures remain separate. No optimizer or selector was replayed."
+    },
+    {
+      "id": "P51",
+      "kind": "subsection",
+      "title": "Rank-two endpoint range decisions",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2287,
+      "end_line": 2301,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G03"
+      ],
+      "assessment": "The benchmark chapter now documents parent/retained-frame construction, transport/sewing, finite ordinary off-node operands, sampled cutoff decisions, failed and passing unsealed attempts, incomplete five-scale retained coverage and source mesh-description mismatch. No numerical replay or stronger verification scope is claimed."
+    },
+    {
+      "id": "P52",
+      "kind": "subsection",
+      "title": "Frozen silicon fidelity ladder",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2302,
+      "end_line": 2317,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex"
+      ],
+      "gaps": [
+        "G06"
+      ],
+      "assessment": "The native-shell/refitting-method chapter now supplies all 18 radii, squared-loss gradients and degeneracy scope, exact weights/starts/optimizer controls, retention/filter/tie semantics, reported bound activity and full-precision frozen vectors. Earlier evaluation procedures remain separate. No optimizer or selector was replayed."
+    },
+    {
+      "id": "P53",
+      "kind": "subsection",
+      "title": "Valence and symmetry fidelity",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2318,
+      "end_line": 2334,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Cluster, ordered-branch diagnostics, multiband fitting, channels, equivalent points and bandwidth outcomes are documented."
+    },
+    {
+      "id": "P54",
+      "kind": "section",
+      "title": "Analysis procedures and reproducibility record",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2335,
+      "end_line": 2342,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P55",
+      "kind": "subsection",
+      "title": "Rank-10 gauge analysis",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2343,
+      "end_line": 2405,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+        "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G05"
+      ],
+      "assessment": "The procedure chapter supplies explicit coefficient, phase/convolution, invariance, frame-Procrustes, Givens-index, FCC-metric and conversion-ledger definitions. Historical cutoff and index discrepancies are disclosed, not reconciled; unavailable cyclic matrices/power remain unavailable."
+    },
+    {
+      "id": "P56",
+      "kind": "subsection",
+      "title": "Literal and refitted native-shell analyses",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2406,
+      "end_line": 2425,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex",
+        "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex"
+      ],
+      "gaps": [
+        "G06",
+        "G07"
+      ],
+      "assessment": "The comparison-families/source-hypotheses chapter now develops entrywise, pair-distance, orbital-channel and three distinct symmetry interventions; distinguishes window/trial/projectability hypotheses and competing explanations; and states discriminating future questions. Existing window algebra is not a new localized source or a causal diagnosis. These are documented proposals, not implemented or selected remedies."
+    },
+    {
+      "id": "P57",
+      "kind": "subsection",
+      "title": "Frozen fidelity escalation",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2426,
+      "end_line": 2453,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Frozen valleys/search revision, tensors, mass conventions, stencils and internal-fidelity limits are documented."
+    },
+    {
+      "id": "P58",
+      "kind": "subsection",
+      "title": "Transported valence quadratic analysis",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2454,
+      "end_line": 2473,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Cluster, ordered-branch diagnostics, multiband fitting, channels, equivalent points and bandwidth outcomes are documented."
+    },
+    {
+      "id": "P59",
+      "kind": "section",
+      "title": "Error-channel definitions and interpretation",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2474,
+      "end_line": 2527,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex"
+      ],
+      "gaps": [],
+      "assessment": "Stage-specific errors, nonclaims and confirmation exclusions are documented without physical-validation promotion."
+    },
+    {
+      "id": "P60",
+      "kind": "section",
+      "title": "Artifact identification and reproducibility anchors",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2528,
+      "end_line": 2581,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P61",
+      "kind": "section",
+      "title": "Scope of interpretation and remaining limitations",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2582,
+      "end_line": 2583,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G01",
+        "G02",
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P62",
+      "kind": "subsection",
+      "title": "Claims supported at the present scope",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2584,
+      "end_line": 2599,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G01",
+        "G02",
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P63",
+      "kind": "subsection",
+      "title": "Claims explicitly not supported",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2600,
+      "end_line": 2614,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex"
+      ],
+      "gaps": [],
+      "assessment": "Stage-specific errors, nonclaims and confirmation exclusions are documented without physical-validation promotion."
+    },
+    {
+      "id": "P64",
+      "kind": "subsection",
+      "title": "Before any submission or promotion",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2615,
+      "end_line": 2628,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P65",
+      "kind": "section*",
+      "title": "Data and code availability",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2629,
+      "end_line": 2647,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "P66",
+      "kind": "section*",
+      "title": "Author contributions",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2648,
+      "end_line": 2653,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Authorship/COI declarations are publication metadata, not scientific mini-paper content; this audit neither adopts nor verifies them."
+    },
+    {
+      "id": "P67",
+      "kind": "section*",
+      "title": "Conflict of interest",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2654,
+      "end_line": 2660,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Authorship/COI declarations are publication metadata, not scientific mini-paper content; this audit neither adopts nor verifies them."
+    },
+    {
+      "id": "P-TITLE",
+      "kind": "metadata",
+      "title": "Title, author, date and keywords",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 47,
+      "end_line": 89,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Packaging/identity metadata retained, not copied as scientific results."
+    },
+    {
+      "id": "P-REFS",
+      "kind": "bibliography",
+      "title": "References",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "start_line": 2658,
+      "end_line": 2658,
+      "status": "PARTIAL",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/bibliography/source-reference-catalogs.tex"
+      ],
+      "gaps": [
+        "G11"
+      ],
+      "assessment": "All 31 paper entries are integrated in a source-scoped catalog. Authentic citation and claim-to-source review remain outstanding; coverage remains PARTIAL."
+    },
+    {
+      "id": "S01",
+      "kind": "frame",
+      "title": "Title",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 108,
+      "end_line": 124,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Title/section/closing packaging; repeated take-home content is mapped by substantive frames, not counted as a new result."
+    },
+    {
+      "id": "S02",
+      "kind": "frame",
+      "title": "Introduction divider",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 131,
+      "end_line": 143,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Title/section/closing packaging; repeated take-home content is mapped by substantive frames, not counted as a new result."
+    },
+    {
+      "id": "S03",
+      "kind": "frame",
+      "title": "The time-independent Schrödinger equation",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 146,
+      "end_line": 179,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex"
+      ],
+      "gaps": [
+        "G01"
+      ],
+      "assessment": "The calibration chapter now explains spectral/coordinate representations, finite versus continuum PIAB spectra, invariant compression and leakage, normalization, QHO finite-box/grid limits and explicit coordinate injection. Generic PAW wording is not relabeled as the historical silicon USPP source."
+    },
+    {
+      "id": "S04",
+      "kind": "frame",
+      "title": "From full reconstruction to a retained subspace",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 181,
+      "end_line": 225,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex"
+      ],
+      "gaps": [
+        "G01"
+      ],
+      "assessment": "The calibration chapter now explains spectral/coordinate representations, finite versus continuum PIAB spectra, invariant compression and leakage, normalization, QHO finite-box/grid limits and explicit coordinate injection. Generic PAW wording is not relabeled as the historical silicon USPP source."
+    },
+    {
+      "id": "S05",
+      "kind": "frame",
+      "title": "The model: matrix-valued hoppings between cells",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 227,
+      "end_line": 277,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G05"
+      ],
+      "assessment": "The procedure chapter supplies explicit coefficient, phase/convolution, invariance, frame-Procrustes, Givens-index, FCC-metric and conversion-ledger definitions. Historical cutoff and index discrepancies are disclosed, not reconciled; unavailable cyclic matrices/power remain unavailable."
+    },
+    {
+      "id": "S06",
+      "kind": "frame",
+      "title": "Scientific software divider",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 283,
+      "end_line": 296,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Title/section/closing packaging; repeated take-home content is mapped by substantive frames, not counted as a new result."
+    },
+    {
+      "id": "S07",
+      "kind": "frame",
+      "title": "Spectral and spatial reductions in a common fit basis",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 299,
+      "end_line": 431,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex"
+      ],
+      "gaps": [
+        "G09"
+      ],
+      "assessment": "The software/types/human-LLM chapter now explains this frame: conditional common-fit composition, source-reported background, stack ownership and historical counts, operator-guided nondeterministic development, typed analysis-space distinctions and the software/formal/material-acceptance boundary. Counts and external revisions are not remeasured or independently authenticated."
+    },
+    {
+      "id": "S08",
+      "kind": "frame",
+      "title": "Research background and implementation capabilities",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 433,
+      "end_line": 474,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/study-location-and-computational-environment.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex"
+      ],
+      "gaps": [
+        "G09"
+      ],
+      "assessment": "The software/types/human-LLM chapter now explains this frame: conditional common-fit composition, source-reported background, stack ownership and historical counts, operator-guided nondeterministic development, typed analysis-space distinctions and the software/formal/material-acceptance boundary. Counts and external revisions are not remeasured or independently authenticated."
+    },
+    {
+      "id": "S09",
+      "kind": "frame",
+      "title": "Implementation scale: scientific software stack",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 476,
+      "end_line": 538,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex"
+      ],
+      "gaps": [
+        "G09"
+      ],
+      "assessment": "The software/types/human-LLM chapter now explains this frame: conditional common-fit composition, source-reported background, stack ownership and historical counts, operator-guided nondeterministic development, typed analysis-space distinctions and the software/formal/material-acceptance boundary. Counts and external revisions are not remeasured or independently authenticated."
+    },
+    {
+      "id": "S10",
+      "kind": "frame",
+      "title": "Human-in-the-loop control of LLM development",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 540,
+      "end_line": 589,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/study-location-and-computational-environment.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex"
+      ],
+      "gaps": [
+        "G09"
+      ],
+      "assessment": "The software/types/human-LLM chapter now explains this frame: conditional common-fit composition, source-reported background, stack ownership and historical counts, operator-guided nondeterministic development, typed analysis-space distinctions and the software/formal/material-acceptance boundary. Counts and external revisions are not remeasured or independently authenticated."
+    },
+    {
+      "id": "S11",
+      "kind": "frame",
+      "title": "Strong types encode periodic and analysis spaces",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 591,
+      "end_line": 642,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/study-location-and-computational-environment.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex"
+      ],
+      "gaps": [
+        "G09"
+      ],
+      "assessment": "The software/types/human-LLM chapter now explains this frame: conditional common-fit composition, source-reported background, stack ownership and historical counts, operator-guided nondeterministic development, typed analysis-space distinctions and the software/formal/material-acceptance boundary. Counts and external revisions are not remeasured or independently authenticated."
+    },
+    {
+      "id": "S12",
+      "kind": "frame",
+      "title": "Rank-two theory divider",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 648,
+      "end_line": 661,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Title/section/closing packaging; repeated take-home content is mapped by substantive frames, not counted as a new result."
+    },
+    {
+      "id": "S13",
+      "kind": "frame",
+      "title": "One band structure, two finite-range costs",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 664,
+      "end_line": 690,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G03"
+      ],
+      "assessment": "The benchmark chapter now documents parent/retained-frame construction, transport/sewing, finite ordinary off-node operands, sampled cutoff decisions, failed and passing unsealed attempts, incomplete five-scale retained coverage and source mesh-description mismatch. No numerical replay or stronger verification scope is claimed."
+    },
+    {
+      "id": "S14",
+      "kind": "frame",
+      "title": "How identical bands produce different hopping locality",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 693,
+      "end_line": 735,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ],
+      "gaps": [],
+      "assessment": "Same complete spectrum, restricted alignment and Fourier redistribution are documented."
+    },
+    {
+      "id": "S15",
+      "kind": "frame",
+      "title": "From two error budgets to one compatibility question",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 737,
+      "end_line": 787,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "S16",
+      "kind": "frame",
+      "title": "Periodic-$d$ rank-two proof in arbitrary periodic dimension",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 789,
+      "end_line": 848,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "S17",
+      "kind": "frame",
+      "title": "Constructing the admissible sets",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 850,
+      "end_line": 928,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "S18",
+      "kind": "frame",
+      "title": "Locality corollary: residual equals non-onsite power",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 930,
+      "end_line": 965,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "S19",
+      "kind": "frame",
+      "title": "Rank-10 divider with finite-rank claim",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 971,
+      "end_line": 988,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/finite-rank-gauge-locality-separation.tex"
+      ],
+      "gaps": [
+        "G04"
+      ],
+      "assessment": "The existing generic and strictly ordered N-level two-point proofs now have a six-section reader chapter. Spectrum-as-set, shared witness, normalization and source-time status limits are explicit; no Formal build, source edit or promotion is claimed."
+    },
+    {
+      "id": "S20",
+      "kind": "frame",
+      "title": "From DFT to Wannier90 to this reduction study",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 991,
+      "end_line": 1053,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex"
+      ],
+      "gaps": [],
+      "assessment": "Historical source, contextual parent path, localization versus reduction, and non-SOC/parent limits are covered."
+    },
+    {
+      "id": "S21",
+      "kind": "frame",
+      "title": "Can the mechanism survive in rank 10?",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1055,
+      "end_line": 1073,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex"
+      ],
+      "gaps": [],
+      "assessment": "Historical source, contextual parent path, localization versus reduction, and non-SOC/parent limits are covered."
+    },
+    {
+      "id": "S22",
+      "kind": "frame",
+      "title": "A unitary change of frame alters locality, not the spectrum",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1075,
+      "end_line": 1093,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ],
+      "gaps": [],
+      "assessment": "Spectrum invariance, power and discrete observed support frontiers are documented; not interval-synthesis completion."
+    },
+    {
+      "id": "S23",
+      "kind": "frame",
+      "title": "Support--error frontiers depend on representation",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1095,
+      "end_line": 1122,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ],
+      "gaps": [],
+      "assessment": "Spectrum invariance, power and discrete observed support frontiers are documented; not interval-synthesis completion."
+    },
+    {
+      "id": "S24",
+      "kind": "frame",
+      "title": "Wigner--Seitz deletion versus shell fitting",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1124,
+      "end_line": 1150,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex"
+      ],
+      "gaps": [
+        "G13"
+      ],
+      "assessment": "Literal/refitted families and 444 constructive records are documented. Reader chapters explicitly distinguish literal gray-cell absence from refit no-witness-found and do not treat optimizer convergence alone as threshold feasibility."
+    },
+    {
+      "id": "S25",
+      "kind": "frame",
+      "title": "Fit-sample error understates dense and integrated error",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1152,
+      "end_line": 1196,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+        "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex"
+      ],
+      "gaps": [
+        "G06"
+      ],
+      "assessment": "The native-shell/refitting-method chapter now supplies all 18 radii, squared-loss gradients and degeneracy scope, exact weights/starts/optimizer controls, retention/filter/tie semantics, reported bound activity and full-precision frozen vectors. Earlier evaluation procedures remain separate. No optimizer or selector was replayed."
+    },
+    {
+      "id": "S26",
+      "kind": "frame",
+      "title": "A small spectral RMS can hide a large mass error",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1198,
+      "end_line": 1211,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Principal-mass and DOS/inverse-tensor conventions, stencil limits and bounded arithmetic-audit scope are covered."
+    },
+    {
+      "id": "S27",
+      "kind": "frame",
+      "title": "Valence degeneracy is an internal-fidelity test",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1213,
+      "end_line": 1226,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Gamma splitting, matrix-valued curvature and unstable ordered-branch diagnostics have existing reader plots and narrative."
+    },
+    {
+      "id": "S28",
+      "kind": "frame",
+      "title": "The correct valence object is matrix-valued",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1228,
+      "end_line": 1248,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Gamma splitting, matrix-valued curvature and unstable ordered-branch diagnostics have existing reader plots and narrative."
+    },
+    {
+      "id": "S29",
+      "kind": "frame",
+      "title": "The source can fail upstream and still teach us downstream",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1250,
+      "end_line": 1291,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex"
+      ],
+      "gaps": [
+        "G09"
+      ],
+      "assessment": "The software/types/human-LLM chapter now explains this frame: conditional common-fit composition, source-reported background, stack ownership and historical counts, operator-guided nondeterministic development, typed analysis-space distinctions and the software/formal/material-acceptance boundary. Counts and external revisions are not remeasured or independently authenticated."
+    },
+    {
+      "id": "S30",
+      "kind": "frame",
+      "title": "Conclusion divider",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1297,
+      "end_line": 1309,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Title/section/closing packaging; repeated take-home content is mapped by substantive frames, not counted as a new result."
+    },
+    {
+      "id": "S31",
+      "kind": "frame",
+      "title": "Take-home messages",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1312,
+      "end_line": 1324,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex"
+      ],
+      "gaps": [],
+      "assessment": "The five take-home distinctions are present; no compact-model or physical-validation inference is admitted."
+    },
+    {
+      "id": "S32",
+      "kind": "frame",
+      "title": "What comes next: operator reduction beyond silicon",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1326,
+      "end_line": 1356,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/proposed-outlook-and-physical-branch-dependencies.tex"
+      ],
+      "gaps": [
+        "G10"
+      ],
+      "assessment": "The planning-only outlook chapter develops all four source-frame directions: WS-to-SK common-space qualification, aligned dopant operators, electronic/phonon coupling-map covariance and donor-acceptor polymer operators. It distinguishes adopted silicon branch limits from unselected future studies and retains the EPL-like wording as operationally unspecified. No material, settings, source/remedy, implementation or execution is selected."
+    },
+    {
+      "id": "S33",
+      "kind": "frame",
+      "title": "Thank you",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1358,
+      "end_line": 1369,
+      "status": "STRUCTURAL",
+      "chapter_targets": [],
+      "gaps": [],
+      "assessment": "Title/section/closing packaging; repeated take-home content is mapped by substantive frames, not counted as a new result."
+    },
+    {
+      "id": "S34",
+      "kind": "frame",
+      "title": "Backup: evidence status",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1376,
+      "end_line": 1389,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "S35",
+      "kind": "frame",
+      "title": "Backup: rank-two assumptions",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1391,
+      "end_line": 1404,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ],
+      "gaps": [
+        "G02"
+      ],
+      "assessment": "The rank-two theory chapter now derives weighted losses, the second-harmonic maximum, constrained ellipse conditions, strict-scale infima, Bessel thresholds and the conditional flat-parent Fourier identity, including periodic-d factorization. The analytic illustration retains design status; no numerical benchmark or Formal update is claimed."
+    },
+    {
+      "id": "S36",
+      "kind": "frame",
+      "title": "Backup: controlled numerical protocol",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1406,
+      "end_line": 1417,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ],
+      "gaps": [
+        "G03"
+      ],
+      "assessment": "The benchmark chapter now documents parent/retained-frame construction, transport/sewing, finite ordinary off-node operands, sampled cutoff decisions, failed and passing unsealed attempts, incomplete five-scale retained coverage and source mesh-description mismatch. No numerical replay or stronger verification scope is claimed."
+    },
+    {
+      "id": "S37",
+      "kind": "frame",
+      "title": "Backup: size-six Fourier conversion",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1419,
+      "end_line": 1442,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex"
+      ],
+      "gaps": [
+        "G05"
+      ],
+      "assessment": "The procedure chapter supplies explicit coefficient, phase/convolution, invariance, frame-Procrustes, Givens-index, FCC-metric and conversion-ledger definitions. Historical cutoff and index discrepancies are disclosed, not reconciled; unavailable cyclic matrices/power remain unavailable."
+    },
+    {
+      "id": "S38",
+      "kind": "frame",
+      "title": "Backup: six-valley mass conventions",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1444,
+      "end_line": 1458,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Principal-mass and DOS/inverse-tensor conventions, stencil limits and bounded arithmetic-audit scope are covered."
+    },
+    {
+      "id": "S39",
+      "kind": "frame",
+      "title": "Backup: Slater--Koster is not the active fit",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1460,
+      "end_line": 1480,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex"
+      ],
+      "gaps": [],
+      "assessment": "Active shell fit is distinct from the blocked joint orbital-aligned SK route."
+    },
+    {
+      "id": "S40",
+      "kind": "frame",
+      "title": "Backup: ordered valence branches are window sensitive",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1482,
+      "end_line": 1488,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ],
+      "gaps": [],
+      "assessment": "Gamma splitting, matrix-valued curvature and unstable ordered-branch diagnostics have existing reader plots and narrative."
+    },
+    {
+      "id": "S41",
+      "kind": "frame",
+      "title": "Backup: reproducibility boundary",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1490,
+      "end_line": 1501,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+        "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex"
+      ],
+      "gaps": [
+        "G03",
+        "G08"
+      ],
+      "assessment": "The cross-owner evidence/readiness chapter supplies calibration, Mathieu, rank-two, silicon and tutorial inventory; scope of convention arithmetic versus full reconstruction; source-time availability and claim/submission conditions. Existing analytic/calibration/benchmark chapters retain their detailed premises. No new verification, public deposition, causal diagnosis, admission or publication qualification is inferred."
+    },
+    {
+      "id": "S42",
+      "kind": "frame",
+      "title": "Backup: exact separation for every retained dimension",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1503,
+      "end_line": 1553,
+      "status": "COVERED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/finite-rank-gauge-locality-separation.tex"
+      ],
+      "gaps": [
+        "G04"
+      ],
+      "assessment": "The existing generic and strictly ordered N-level two-point proofs now have a six-section reader chapter. Spectrum-as-set, shared witness, normalization and source-time status limits are explicit; no Formal build, source edit or promotion is claimed."
+    },
+    {
+      "id": "S43",
+      "kind": "frame",
+      "title": "Backup: references",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "start_line": 1555,
+      "end_line": 1573,
+      "status": "PARTIAL",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/bibliography/source-reference-catalogs.tex"
+      ],
+      "gaps": [
+        "G11"
+      ],
+      "assessment": "All 63 deck-selected keys are integrated from the unchanged 138-entry monograph resource. Authentic citation and claim-to-source review remain outstanding; coverage remains PARTIAL."
+    }
+  ],
+  "assets": [
+    {
+      "id": "A01",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 809,
+      "source_unit": "P19",
+      "written_path": "../../../../../calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/band-equivalence-locality-scientific-story.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/band-equivalence-locality-scientific-story.pdf",
+        "bytes": 57110,
+        "sha256": "191d8fff0dbc777a6268c0e1e3dd481f8160da11bc9b5797510919ca9e57b2a8"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ]
+    },
+    {
+      "id": "A02",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 817,
+      "source_unit": "P19",
+      "written_path": "../../../../../calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/range-inflation-preview.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/range-inflation-preview.pdf",
+        "bytes": 33239,
+        "sha256": "08b0ad0959d083aa0e36b8f3531aed853d40f71df7b291c4235dc15fdcc542e4"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ]
+    },
+    {
+      "id": "A03",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 825,
+      "source_unit": "P19",
+      "written_path": "../../../../../calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-error-channel-decomposition.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-error-channel-decomposition.pdf",
+        "bytes": 44088,
+        "sha256": "13e48321309f56d08191cc0ae81b9940f46bbe89842a8701dc469ace217285a0"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ]
+    },
+    {
+      "id": "A04",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 832,
+      "source_unit": "P19",
+      "written_path": "../../../../../calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/frame-sewing-diagnostics.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/frame-sewing-diagnostics.pdf",
+        "bytes": 23599,
+        "sha256": "14e149980b2c8553d408fa0b14c9e104f04716315ae66cae09b05d0139cc56b8"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ]
+    },
+    {
+      "id": "A05",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 839,
+      "source_unit": "P19",
+      "written_path": "../../../../../calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/hamiltonian-spectral-diagnostics.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/hamiltonian-spectral-diagnostics.pdf",
+        "bytes": 31844,
+        "sha256": "d2481b139153b6a33c8e15544b90f4bb37f2103f65e840f3b3dd339750346ffd"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ]
+    },
+    {
+      "id": "A06",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 846,
+      "source_unit": "P19",
+      "written_path": "../../../../../calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/sampled-range-decision-map.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/sampled-range-decision-map.pdf",
+        "bytes": 31470,
+        "sha256": "cdcc4a1b5f6ca5bdb72c7ffe5d10ffee77196e83576aca17d396d3d3a185cb3e"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ]
+    },
+    {
+      "id": "A07",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 853,
+      "source_unit": "P19",
+      "written_path": "../../../../../calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-band-consequences.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-band-consequences.pdf",
+        "bytes": 36836,
+        "sha256": "1c7bfcd9507ab1673237df7bb8b409113a6ee44c0d432bbc11efe0b724935d67"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ]
+    },
+    {
+      "id": "A08",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 985,
+      "source_unit": "P21",
+      "written_path": "../../../../../calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20/figures/parent-dft-band-diagram.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20/figures/parent-dft-band-diagram.pdf",
+        "bytes": 31893,
+        "sha256": "cd96619a6c6082e63bda4ea53f36ee737ab076151a9097989cc8642f25940bcd"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex"
+      ]
+    },
+    {
+      "id": "A09",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1547,
+      "source_unit": "P28",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/experiment-schematic.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/experiment-schematic.pdf",
+        "bytes": 24078,
+        "sha256": "a1484c06fbc8254b677dbe30fa8eebce82c125805677ed227d2cae89b4ea9fb1"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A10",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1571,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/alignment-invariance.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/alignment-invariance.pdf",
+        "bytes": 19980,
+        "sha256": "b1786578ab4e5f410357ba951bef05e6c5c24d84e202a216fcc67946e68e264c"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A11",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1590,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/fourier-power-redistribution.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/fourier-power-redistribution.pdf",
+        "bytes": 21380,
+        "sha256": "542672803236c7b2ce03c43560a27c8c0cf1e5a2245a505ec54d31be9bebf7c5"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A12",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1598,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/complete-spectrum-equivalence.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/complete-spectrum-equivalence.pdf",
+        "bytes": 43414,
+        "sha256": "96da82751e107ce07d89a59116399785dff2cb769bfe0dafd5e7301739489adc"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A13",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1604,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/direct-parent-overlay.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/direct-parent-overlay.pdf",
+        "bytes": 63784,
+        "sha256": "4d3fc90d62682b5a6485d724aac074f413f62d26e8538ba39e8d12be46601d35"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A14",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1611,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/displacement-block-power.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/displacement-block-power.pdf",
+        "bytes": 28625,
+        "sha256": "dc2005569c041700c1b6490beb86889c76b02d518a241f6377195658e6f025e1"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A15",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1626,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/pareto-support-error-frontiers.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/pareto-support-error-frontiers.pdf",
+        "bytes": 31332,
+        "sha256": "28d5b8bd5983bd8b067ad05948a76b79dc9bdc3da30f61b5e9d29d264bada76e"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A16",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1634,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/support-error-frontiers.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/support-error-frontiers.pdf",
+        "bytes": 25234,
+        "sha256": "50de7f9446157fba71c40ecfaeed0380c5a44dfce5961cf4f8ce997c15e168eb"
+      },
+      "status": "MISSING",
+      "chapter_targets": []
+    },
+    {
+      "id": "A17",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1641,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/equal-attained-error-support.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/equal-attained-error-support.pdf",
+        "bytes": 22473,
+        "sha256": "bf5fb8e8f3cfb60f746959228acd38adc25ecd3e5d493043d18a2fed6f005e4b"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A18",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1648,
+      "source_unit": "P30",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/transport-diagnostics.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/transport-diagnostics.pdf",
+        "bytes": 34988,
+        "sha256": "a694c206550e790544551d2eddd4058146008861b0577b8fe63ef518953f69c6"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A19",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1673,
+      "source_unit": "P31",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v5/single-witness-surface.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v5/single-witness-surface.pdf",
+        "bytes": 30818,
+        "sha256": "cbededb84f823e64abbac41a890302e36f51d4e04b3fda2e795bcbf6457f4457"
+      },
+      "status": "ALTERNATE_VERSION",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex"
+      ]
+    },
+    {
+      "id": "A20",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1709,
+      "source_unit": "P32",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/figures-v2/single-refitted-witness-surface.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/figures-v2/single-refitted-witness-surface.pdf",
+        "bytes": 2202166,
+        "sha256": "cabe28a205c6dfcdd955786b096011bc98c23a0f3fbb35bea8b11e1ec840a502"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex"
+      ]
+    },
+    {
+      "id": "A21",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1748,
+      "source_unit": "P33",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/wannier-fidelity-ladder.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/wannier-fidelity-ladder.pdf",
+        "bytes": 22935,
+        "sha256": "55551ae572b1f6dc4f24971e758aed1b9a720c67ae967e328d54f71e23793b09"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A22",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1769,
+      "source_unit": "P34",
+      "written_path": "../../../../../calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/source-relative-feature-fidelity.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/source-relative-feature-fidelity.pdf",
+        "bytes": 23199,
+        "sha256": "0520aaf5170a640880a220ab9f28eed45e579774502fa63e4f41fec16b2a153e"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A23",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1786,
+      "source_unit": "P34",
+      "written_path": "../../../../../calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/derived-electron-mass-fidelity.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/derived-electron-mass-fidelity.pdf",
+        "bytes": 19963,
+        "sha256": "8d11be667a144e96815d65cebff909f366c76e000906c096625fdb356b4f27c4"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A24",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1802,
+      "source_unit": "P35",
+      "written_path": "../../../../../calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/gamma-valence-cluster-fidelity.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/gamma-valence-cluster-fidelity.pdf",
+        "bytes": 17294,
+        "sha256": "96c0ccfdbb1b371589321a099a324342a4c3dd06d2b26e8d82f81c23e889c7cd"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A25",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1808,
+      "source_unit": "P35",
+      "written_path": "../../../../../calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/directional-valence-cluster-dispersions.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/directional-valence-cluster-dispersions.pdf",
+        "bytes": 30746,
+        "sha256": "bbaeb4e1119150a8a5e63bc5058326be245d62b307754ec9b40715809fbcffcc"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A26",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1820,
+      "source_unit": "P35",
+      "written_path": "../../../../../calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/directional-valence-mass-sensitivity.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/directional-valence-mass-sensitivity.pdf",
+        "bytes": 36935,
+        "sha256": "c03e9de178fbe2e551367f43c86edbc51de44162b689dfb36be188c60b5c0262"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A27",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1849,
+      "source_unit": "P35",
+      "written_path": "../../../../../calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/multiband-valence-curvature-channels.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/multiband-valence-curvature-channels.pdf",
+        "bytes": 23240,
+        "sha256": "d96c1781b5e25724757be7094b63c1e9a4cb787630973c91e3efe8a1d918a2f3"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A28",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1856,
+      "source_unit": "P35",
+      "written_path": "../../../../../calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/multiband-valence-fidelity-summary.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/multiband-valence-fidelity-summary.pdf",
+        "bytes": 20663,
+        "sha256": "f89912dcb2d9ee5c47c9eb64f296901680d6c0291b80d0f4f1cac0fe92ad04ee"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A29",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "source_line": 1876,
+      "source_unit": "P36",
+      "written_path": "../../../../../calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/high-symmetry-edge-fidelity.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/high-symmetry-edge-fidelity.pdf",
+        "bytes": 17854,
+        "sha256": "01aa0f39151246f451c8ee71cee973da3c8c396d5e240c28774448bbf947c7c4"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A30",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 110,
+      "source_unit": "S01",
+      "written_path": "assets/dlsu-wordmark-white.png",
+      "identity": {
+        "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/assets/dlsu-wordmark-white.png",
+        "bytes": 9448,
+        "sha256": "1ca774000494c4b26013f9ea776d4932b4e25f099070c3f522de27b31e2c399a"
+      },
+      "status": "STRUCTURAL",
+      "chapter_targets": []
+    },
+    {
+      "id": "A31",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 134,
+      "source_unit": "S02",
+      "written_path": "assets/dlsu-wordmark-white.png",
+      "identity": {
+        "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/assets/dlsu-wordmark-white.png",
+        "bytes": 9448,
+        "sha256": "1ca774000494c4b26013f9ea776d4932b4e25f099070c3f522de27b31e2c399a"
+      },
+      "status": "STRUCTURAL",
+      "chapter_targets": []
+    },
+    {
+      "id": "A32",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 286,
+      "source_unit": "S06",
+      "written_path": "assets/dlsu-wordmark-white.png",
+      "identity": {
+        "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/assets/dlsu-wordmark-white.png",
+        "bytes": 9448,
+        "sha256": "1ca774000494c4b26013f9ea776d4932b4e25f099070c3f522de27b31e2c399a"
+      },
+      "status": "STRUCTURAL",
+      "chapter_targets": []
+    },
+    {
+      "id": "A33",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 651,
+      "source_unit": "S12",
+      "written_path": "assets/dlsu-wordmark-white.png",
+      "identity": {
+        "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/assets/dlsu-wordmark-white.png",
+        "bytes": 9448,
+        "sha256": "1ca774000494c4b26013f9ea776d4932b4e25f099070c3f522de27b31e2c399a"
+      },
+      "status": "STRUCTURAL",
+      "chapter_targets": []
+    },
+    {
+      "id": "A34",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 668,
+      "source_unit": "S13",
+      "written_path": "\\calcroot/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/range-inflation-preview.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/range-inflation-preview.pdf",
+        "bytes": 33239,
+        "sha256": "08b0ad0959d083aa0e36b8f3531aed853d40f71df7b291c4235dc15fdcc542e4"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex"
+      ]
+    },
+    {
+      "id": "A35",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 951,
+      "source_unit": "S18",
+      "written_path": "\\calcroot/periodic1d/rank2/band-equivalence-versus-hopping-locality/protocol/figures/storyboard/01-analytic-benchmark.pdf",
+      "identity": {
+        "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/protocol/figures/storyboard/01-analytic-benchmark.pdf",
+        "bytes": 30859,
+        "sha256": "4a969d5c40fd7ab0033135d803ee0f916ca92e2f26e8b61503e5d615ce77247e"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex"
+      ]
+    },
+    {
+      "id": "A36",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 974,
+      "source_unit": "S19",
+      "written_path": "assets/dlsu-wordmark-white.png",
+      "identity": {
+        "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/assets/dlsu-wordmark-white.png",
+        "bytes": 9448,
+        "sha256": "1ca774000494c4b26013f9ea776d4932b4e25f099070c3f522de27b31e2c399a"
+      },
+      "status": "STRUCTURAL",
+      "chapter_targets": []
+    },
+    {
+      "id": "A37",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1059,
+      "source_unit": "S21",
+      "written_path": "\\calcroot/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20/figures/parent-dft-band-diagram.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20/figures/parent-dft-band-diagram.pdf",
+        "bytes": 31893,
+        "sha256": "cd96619a6c6082e63bda4ea53f36ee737ab076151a9097989cc8642f25940bcd"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex"
+      ]
+    },
+    {
+      "id": "A38",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1079,
+      "source_unit": "S22",
+      "written_path": "\\calcroot/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/alignment-invariance.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/alignment-invariance.pdf",
+        "bytes": 19980,
+        "sha256": "b1786578ab4e5f410357ba951bef05e6c5c24d84e202a216fcc67946e68e264c"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A39",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1099,
+      "source_unit": "S23",
+      "written_path": "\\calcroot/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/pareto-support-error-frontiers.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/figures/pareto-support-error-frontiers.pdf",
+        "bytes": 31332,
+        "sha256": "28d5b8bd5983bd8b067ad05948a76b79dc9bdc3da30f61b5e9d29d264bada76e"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex"
+      ]
+    },
+    {
+      "id": "A40",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1128,
+      "source_unit": "S24",
+      "written_path": "\\calcroot/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v5/single-witness-surface.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v5/single-witness-surface.pdf",
+        "bytes": 30818,
+        "sha256": "cbededb84f823e64abbac41a890302e36f51d4e04b3fda2e795bcbf6457f4457"
+      },
+      "status": "ALTERNATE_VERSION",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex"
+      ]
+    },
+    {
+      "id": "A41",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1134,
+      "source_unit": "S24",
+      "written_path": "\\calcroot/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/figures-v2/single-refitted-witness-surface.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/figures-v2/single-refitted-witness-surface.pdf",
+        "bytes": 2202166,
+        "sha256": "cabe28a205c6dfcdd955786b096011bc98c23a0f3fbb35bea8b11e1ec840a502"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex"
+      ]
+    },
+    {
+      "id": "A42",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1200,
+      "source_unit": "S26",
+      "written_path": "\\calcroot/Si/bulk/evaluation/source-relative-band-edge/figures-v3/derived-electron-mass-fidelity.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/derived-electron-mass-fidelity.pdf",
+        "bytes": 19963,
+        "sha256": "8d11be667a144e96815d65cebff909f366c76e000906c096625fdb356b4f27c4"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A43",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1215,
+      "source_unit": "S27",
+      "written_path": "\\calcroot/Si/bulk/evaluation/source-relative-band-edge/figures-v3/gamma-valence-cluster-fidelity.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/gamma-valence-cluster-fidelity.pdf",
+        "bytes": 17294,
+        "sha256": "96c0ccfdbb1b371589321a099a324342a4c3dd06d2b26e8d82f81c23e889c7cd"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A44",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1239,
+      "source_unit": "S28",
+      "written_path": "\\calcroot/Si/bulk/evaluation/source-relative-band-edge/figures-v3/multiband-valence-fidelity-summary.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/multiband-valence-fidelity-summary.pdf",
+        "bytes": 20663,
+        "sha256": "f89912dcb2d9ee5c47c9eb64f296901680d6c0291b80d0f4f1cac0fe92ad04ee"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    },
+    {
+      "id": "A45",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1300,
+      "source_unit": "S30",
+      "written_path": "assets/dlsu-wordmark-white.png",
+      "identity": {
+        "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/assets/dlsu-wordmark-white.png",
+        "bytes": 9448,
+        "sha256": "1ca774000494c4b26013f9ea776d4932b4e25f099070c3f522de27b31e2c399a"
+      },
+      "status": "STRUCTURAL",
+      "chapter_targets": []
+    },
+    {
+      "id": "A46",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1361,
+      "source_unit": "S33",
+      "written_path": "assets/dlsu-wordmark-green.png",
+      "identity": {
+        "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/assets/dlsu-wordmark-green.png",
+        "bytes": 95683,
+        "sha256": "77a5774a26133a6477c5ae0959733d0f7870b6daca8392338e0ce789aaa48876"
+      },
+      "status": "STRUCTURAL",
+      "chapter_targets": []
+    },
+    {
+      "id": "A47",
+      "source": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "source_line": 1484,
+      "source_unit": "S40",
+      "written_path": "\\calcroot/Si/bulk/evaluation/source-relative-band-edge/figures-v3/directional-valence-mass-sensitivity.pdf",
+      "identity": {
+        "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/directional-valence-mass-sensitivity.pdf",
+        "bytes": 36935,
+        "sha256": "c03e9de178fbe2e551367f43c86edbc51de44162b689dfb36be188c60b5c0262"
+      },
+      "status": "EXACT_INCLUDED",
+      "chapter_targets": [
+        "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G01",
+      "title": "Calibration and foundational representation",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "The source-bound PIAB/QHO calibration chapter now documents finite versus continuum accuracy, invariant spectral compression, residual interpretation, finite-box closure and common-coordinate injection. Mathieu/tutorial roles remain scope-only; no silicon evidence or new numerical result follows.",
+      "evidence_units": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P37",
+        "P44",
+        "P47",
+        "P61",
+        "P62",
+        "S03",
+        "S04"
+      ],
+      "evidence_assets": [],
+      "consequence": "The calibration narrative gap is resolved, not scientific validation, continuum error bounds or full publication readiness.",
+      "revisit_condition": "Reassess when changing retention, domain, metric, normalization or evidence scope."
+    },
+    {
+      "id": "G02",
+      "title": "Exact rank-two compatibility theory",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "The existing rank-two mathematical content now has a six-section reader chapter, including strict/closed scale boundaries and the periodic-d statement. This is documentation, not a new proof, numerical result or Formal change.",
+      "evidence_units": [
+        "P-ABSTRACT",
+        "P01",
+        "P02",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P37",
+        "P38",
+        "P47",
+        "P48",
+        "P61",
+        "P62",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S35"
+      ],
+      "evidence_assets": [],
+      "consequence": "No remaining missing-theory-chapter finding. G03 numerical benchmark, calibration and wider documentation remain open.",
+      "revisit_condition": "Reassess if family, alignment, measure, domain, Fourier normalization or proof scope changes."
+    },
+    {
+      "id": "G03",
+      "title": "Controlled dispersive rank-two calculation",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "Saved benchmark methods/results/failures and existing figures now have a six-section reader chapter. The paper/preview mesh mismatch is disclosed, not resolved; missing complete-scope evidence is not manufactured.",
+      "evidence_units": [
+        "P-ABSTRACT",
+        "P01",
+        "P02",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P37",
+        "P38",
+        "P46",
+        "P47",
+        "P49",
+        "P50",
+        "P51",
+        "P54",
+        "P60",
+        "P61",
+        "P62",
+        "P64",
+        "P65",
+        "S05",
+        "S13",
+        "S34",
+        "S36",
+        "S41"
+      ],
+      "evidence_assets": [],
+      "consequence": "The missing-chapter finding is resolved, not numerical qualification, independent complete-five-scale reconstruction, sealing or publication readiness.",
+      "revisit_condition": "Before stronger numerical or publication claims, reconcile source descriptions and obtain separately authorized complete-scope evidence."
+    },
+    {
+      "id": "G04",
+      "title": "Slide-only exact finite-rank separation",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "Resolved as a missing reader chapter, not as a newly proved theorem. The finite-rank chapter documents the generic operator result and strictly ordered N-level specialization. Rank-two geometry, realistic-mesh/runtime binding and formal promotion are separate.",
+      "evidence_units": [
+        "S19",
+        "S42"
+      ],
+      "evidence_assets": [],
+      "consequence": "No remaining missing-chapter finding for S19/S42. No scientific or Formal status is advanced.",
+      "revisit_condition": "Reassess if the source theorem or claimed runtime/continuum/application scope changes."
+    },
+    {
+      "id": "G05",
+      "title": "Detailed representation and gauge procedure",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "Explicit representation and gauge procedures now have a source-bound chapter, including conflicting controls, right-index interpretation, HR/WSvec coefficient route, metric, conversion ledger and unavailable operands.",
+      "evidence_units": [
+        "P03",
+        "P05",
+        "P06",
+        "P07",
+        "P20",
+        "P21",
+        "P22",
+        "P29",
+        "P30",
+        "P55",
+        "S05",
+        "S37"
+      ],
+      "evidence_assets": [],
+      "consequence": "Missing narrative definitions are resolved; historical control authority, numerical reconstruction and scientific acceptance are not advanced.",
+      "revisit_condition": "Before replay, source-contract reconciliation or claiming complete independent Fourier reconstruction."
+    },
+    {
+      "id": "G06",
+      "title": "Shell model and fidelity method details",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "Evaluation and native-shell/refitting chapters now supply the complete requested method inventory, including source-bound full radii, gradients, optimizer/retention controls, activity counts and saved vector precision.",
+      "evidence_units": [
+        "P23",
+        "P24",
+        "P25",
+        "P29",
+        "P30",
+        "P32",
+        "P33",
+        "P50",
+        "P52",
+        "P56",
+        "S25"
+      ],
+      "evidence_assets": [],
+      "consequence": "Missing narrative is resolved, not global optimization, independent numerical reconstruction, physical validation or scientific acceptance.",
+      "revisit_condition": "Before changing model class, numerical controls, retention policy or asserting global/physical conclusions."
+    },
+    {
+      "id": "G07",
+      "title": "Untested comparison families and causal hypotheses",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "The missing proposed-comparison and causal-hypothesis narrative is supplied with explicit evidence limits and discriminating questions.",
+      "evidence_units": [
+        "P24",
+        "P32",
+        "P40",
+        "P44",
+        "P56",
+        "P20"
+      ],
+      "evidence_assets": [],
+      "consequence": "Narrative coverage does not implement a comparison, identify a cause, select a remedy or establish scientific acceptance.",
+      "revisit_condition": "Before changing the model family or source, executing a comparison, or claiming causal attribution or improved support/parent fidelity."
+    },
+    {
+      "id": "G08",
+      "title": "Evidence-owner and publication-readiness inventory",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "The cross-owner inventory, reconstruction/availability limits and publication-readiness narrative are supplied from retained records.",
+      "evidence_units": [
+        "P46",
+        "P49",
+        "P54",
+        "P60",
+        "P64",
+        "P65",
+        "S34",
+        "S41",
+        "P01",
+        "P02",
+        "P37",
+        "P47",
+        "P61",
+        "P62"
+      ],
+      "evidence_assets": [],
+      "consequence": "Narrative coverage is not complete numerical reconstruction, current deposition authentication, scientific acceptance or submission authority.",
+      "revisit_condition": "Before changing evidence ownership, asserting completed reconstruction/availability, freezing publication claims, archiving, releasing or submitting."
+    },
+    {
+      "id": "G09",
+      "title": "Software, types and human/LLM development context",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "The software/types/human-LLM chapter supplies the missing narrative, historical inventory scope and limitations. No new count, proof build, external revision authentication or measured LLM benefit is claimed.",
+      "evidence_units": [
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S29"
+      ],
+      "evidence_assets": [],
+      "consequence": "The deck-context narrative gap is resolved, not a whole-stack implementation audit or scientific validation.",
+      "revisit_condition": "Reassess if revising source-time inventory claims, layer ownership, type contracts or the human/LLM authority boundary."
+    },
+    {
+      "id": "G10",
+      "title": "Proposed outlook beyond silicon",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "The four-direction outlook and scientific/authority dependencies are documented as proposals only.",
+      "evidence_units": [
+        "S32"
+      ],
+      "evidence_assets": [],
+      "consequence": "Narrative coverage does not select a material, physical branch, settings, source, successor or executable workflow, and supplies no numerical or material-validation evidence.",
+      "revisit_condition": "Before implementing or executing a direction, selecting a new physical system or successor, or claiming coupling/polymer/defect results."
+    },
+    {
+      "id": "G11",
+      "title": "Bibliography consolidation",
+      "finding_disposition": "MUST_FIX",
+      "required_work": "Source-scoped biblatex/Biber integration now preserves the 31-entry paper bibliography and the 63 deck-selected references from its 138-entry resource. Authentic citation and claim-to-source review remain necessary; original metadata differences are not adjudicated by rendering.",
+      "evidence_units": [
+        "P-REFS",
+        "S43"
+      ],
+      "evidence_assets": [],
+      "consequence": "Requested scientific documentation remains incomplete; an existing heading or evidence file is not a replacement for the missing narrative.",
+      "revisit_condition": "Before declaring the whole paper/presentation documented as scientific mini-papers."
+    },
+    {
+      "id": "G12",
+      "title": "First-chapter scientific narrative",
+      "finding_disposition": "NO_ACTION_REQUIRED",
+      "required_work": "The first chapter now explains the scientific aim, physical model/retained operator/matrix distinction, comparison sequence and limitations. Dated environment and location detail is separate; proposed roots remain proposals. This resolves the narrative requirement only.",
+      "evidence_units": [
+        "P03"
+      ],
+      "evidence_assets": [],
+      "consequence": "The opening narrative is supplied; no physical qualification or numerical closure follows.",
+      "revisit_condition": "If the study aim, physical conventions or evidence scope changes."
+    },
+    {
+      "id": "G13",
+      "title": "Figure parity and literal surface layout",
+      "finding_disposition": "SAFE_TO_DEFER",
+      "required_work": "Paper/deck use the literal version-5 surface while the reader retains version 3. Paper also includes support-error-frontiers.pdf, absent from the reader, which instead includes the separately named Pareto support frontier. Existing narrative covers these silicon topics, but exact figure parity is not established. Preserve original figures; revisit before claiming parity, without rerendering or relabeling numerical evidence.",
+      "evidence_units": [
+        "P31",
+        "S24"
+      ],
+      "evidence_assets": [
+        "A16",
+        "A19",
+        "A40"
+      ],
+      "consequence": "Exact paper/deck figure layout remains different; numerical equivalence is not asserted.",
+      "revisit_condition": "Before claiming exact paper/deck figure parity."
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/protocol.tex",
+      "bytes": 4257,
+      "sha256": "575f5d833cf14913f30891ef90086b35e8964051b09ce72f9a60b3ad6467e104"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/references.bib",
+      "bytes": 10649,
+      "sha256": "e839209f507c485674f870f479e1ff19ef099e5cbc6f8656f3ae2b6bd6bbde87"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/evidence-allocation.md",
+      "bytes": 2650,
+      "sha256": "ecf94606ad5edd79bccb733ca870cc96fe40a0ab451d53caea4027cece186f5a"
+    },
+    {
+      "path": "docs/publications/research-monograph/references.bib",
+      "bytes": 47990,
+      "sha256": "76cc7fd18f9998c6de7e83f6a6549f3b3f870ff41db1eed76460753a51065600"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/references.bib",
+      "bytes": 2102,
+      "sha256": "930246934f3738d965bf605f55259e4d50e41431324310b16a1de281f18f0dcc"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+      "bytes": 11701,
+      "sha256": "98c6a06034bdc32895b22705228e018d6e32da48e85b9c5069c5323c1a4848d2"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/conduction-band-gauge-sensitivity.tex",
+      "bytes": 10570,
+      "sha256": "7c6d23e6a8a9e54f709701f4a660e899a30459d0c010edb606b41a9dcdbe2917"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+      "bytes": 10375,
+      "sha256": "69013bc56323d34472de4007a9f1c77856fa042979f0f209af80c905e63846ed"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+      "bytes": 15611,
+      "sha256": "7646863aefaa208797dcc4c47f6472db1738c2257a8a71f9441dbe5638a40587"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+      "bytes": 10029,
+      "sha256": "30f772daece2d75f1e8313883e5cf20f02fac475ca7b45d6d07b732d45dcf066"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+      "bytes": 15029,
+      "sha256": "d37ab1ad63e70df6e015ff088a7f43d48b376be8859da1e714d79402a3b605a3"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+      "bytes": 12464,
+      "sha256": "f79ebd275e3480c1ad8067f13c1188e87ef6701df989bec621a47ff4848df2e6"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+      "bytes": 15628,
+      "sha256": "62dc66f055aee417f14aa0415280b1f314bb806ae4c26e29e1ab81ec3e05a387"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/study-location-and-computational-environment.tex",
+      "bytes": 11256,
+      "sha256": "fb65d559220864912cdcc7cf3ad2e292b77090dba35ff9ed86c68e08109fdae1"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+      "bytes": 13731,
+      "sha256": "17aab6db15e5c625b5b8e4192e9a97afd9e39be493f8afb50ca23b38da159372"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/valence-gauge-sensitivity.tex",
+      "bytes": 10555,
+      "sha256": "6c2d8ca1e32881488054b8140d2feb663086d3d9590c439eca70ac495e4e8dcc"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+      "bytes": 15343,
+      "sha256": "89240119e4f7d846820eb530f3c940a86ec3d5ebff122c266e96aa84249d4f4f"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/vogl-empirical-control-and-lcao.tex",
+      "bytes": 10542,
+      "sha256": "47a2d8d8c05dec5b631725443c5c4b9b098be5b1cc3565577a60d3ee0c56ada8"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/finite-rank-gauge-locality-separation.tex",
+      "bytes": 12676,
+      "sha256": "91a7bb02869e1a792ee294299bcab3a2fd66b4f42a339bbe81c090e7a13cce1f"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+      "bytes": 16335,
+      "sha256": "a21650ca2aa1043973224226a846f37180ac98eb6deb67483d8d5e36ff7ffb04"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+      "bytes": 20164,
+      "sha256": "34a4b3f75e6c35829cabdfe11956f6324bc81886a7585a7d41ac40cda51538fa"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+      "bytes": 22248,
+      "sha256": "2dc76ca68a95addf311eee64fb9d57b2e21ea372767f1afa00ceb3bfa06f161c"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex",
+      "bytes": 18294,
+      "sha256": "44d61e79ff2d16a4291962d98904d342e47bccfa8103922f858b99a67d367d50"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex",
+      "bytes": 18617,
+      "sha256": "157ce58eb45471d628c588eae797a1b573b275eec00c00b577d370fdc78c3800"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+      "bytes": 18500,
+      "sha256": "331c27dd30554721489f46ff33790a8e5d2880aa8ce4ae8b10506cdca19b6bc7"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex",
+      "bytes": 17767,
+      "sha256": "4ef216325dc4c567f5d27034fcd38d3cb27937b7522b0a699a67dcef97752876"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex",
+      "bytes": 16451,
+      "sha256": "408f56e353c0ae127b5aca550e62876cc13161dfd05e1cafed8cc98cf7612f3d"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex",
+      "bytes": 16009,
+      "sha256": "ba464da619aeeccb773290670421e067cbc2662d95f1a40fe74e64c0a9a52586"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/proposed-outlook-and-physical-branch-dependencies.tex",
+      "bytes": 12919,
+      "sha256": "6ddba4f00b95cc4492f339ff8edec4d34643e18a192b2a854cfe44d504799ad3"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/bibliography/source-reference-catalogs.tex",
+      "bytes": 4234,
+      "sha256": "ebff4672d929df27d914073f59d75852514e91e9c7177a0cd35c66473388feab"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/computational-environment-notes.md",
+      "bytes": 4228,
+      "sha256": "054d0d37d923f5d78213d9c647cbe8817106c5052c28b77cc0254a2f3f816dcf"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/citation-support-review.md",
+      "bytes": 6975,
+      "sha256": "456a78e3fd3ead30939105f5580d246b038603325c0532382e31c9ed8241b2be"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/citation-support-review.json",
+      "bytes": 16526,
+      "sha256": "e3df34cd72af7cd64f3385469b22c83e1369593f04017d5e01b8dcf21b56312e"
+    }
+  ],
+  "review_outcome": "CHANGES_REQUIRED",
+  "operator_request": "NONE",
+  "citation_support_review_followup": {
+    "report": "calculations/Si/bulk/protocol/citation-support-review.json",
+    "scope": "Six existing reader inline citation groups, not all external claims or source catalogs.",
+    "retained_record_only": 4,
+    "primary_text_review_needed": 7,
+    "fresh_primary_source_reads": false,
+    "complete_authentic_citation_review": false,
+    "coverage_status_changes": false
+  },
+  "counts": {
+    "paper_units": 70,
+    "source_frames": 43,
+    "paper_result_figures": 29,
+    "unit_statuses": {
+      "PARTIAL": 4,
+      "COVERED": 100,
+      "STRUCTURAL": 9
+    },
+    "asset_occurrences": 47,
+    "asset_statuses": {
+      "EXACT_INCLUDED": 37,
+      "MISSING": 1,
+      "ALTERNATE_VERSION": 2,
+      "STRUCTURAL": 7
+    }
+  },
+  "coverage_followups": [
+    {
+      "kind": "existing-rank-n-proof-reader-chapter",
+      "previous_inventory_sha256": "4d0204307e7a2ac48a4d3c5289c23f48fd356989b6cc9590b67dbf8a869e4e42",
+      "changed_units": [
+        "S19",
+        "S42"
+      ],
+      "resolved_documentation_gap": "G04",
+      "formal_changes": false
+    },
+    {
+      "kind": "existing-rank-two-theory-reader-chapter",
+      "previous_inventory_sha256": "1578212517d280c36c066b759140c1069ca156c4d9538d66639c7f70c080afb4",
+      "changed_units": [
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P48",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S35"
+      ],
+      "resolved_documentation_gap": "G02",
+      "formal_changes": false,
+      "numerical_replay": false
+    },
+    {
+      "kind": "saved-dispersive-rank-two-benchmark-reader-chapter",
+      "previous_inventory_sha256": "6bcc2f00daf2bedaa3320ffe5f7974d625d642f55bc4f6aa440778156395db17",
+      "changed_units": [
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P51",
+        "S13",
+        "S36"
+      ],
+      "resolved_documentation_gap": "G03",
+      "formal_changes": false,
+      "numerical_replay": false
+    },
+    {
+      "kind": "saved-piab-qho-calibration-reader-chapter",
+      "previous_inventory_sha256": "4123c1a153bd4f3707098be2a0c8ea916463eb3bffb6e55c6d892033b74ab9ac",
+      "changed_units": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P37",
+        "P44",
+        "P47",
+        "P61",
+        "P62",
+        "S03",
+        "S04"
+      ],
+      "covered_units": [
+        "P04",
+        "S03",
+        "S04"
+      ],
+      "resolved_documentation_gap": "G01",
+      "formal_changes": false,
+      "numerical_replay": false
+    },
+    {
+      "kind": "source-time-software-types-human-llm-reader-chapter",
+      "previous_inventory_sha256": "e9ae9eae07445c87f72d9ee1481dd805199ae35886cf5da109243d0f439da40b",
+      "changed_units": [
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S29"
+      ],
+      "resolved_documentation_gap": "G09",
+      "counts_remeasured": false,
+      "formal_changes": false,
+      "numerical_replay": false
+    },
+    {
+      "kind": "silicon-representation-and-gauge-reader-procedures",
+      "previous_inventory_sha256": "ac8c33318084b4662eeb8c97b978a90aacc92d30d8cf90aea6ced0acc3d948ee",
+      "changed_units": [
+        "P03",
+        "P05",
+        "P06",
+        "P07",
+        "P20",
+        "P21",
+        "P22",
+        "P29",
+        "P30",
+        "P55",
+        "S05",
+        "S37"
+      ],
+      "covered_units": [
+        "P05",
+        "P06",
+        "P07",
+        "P21",
+        "P22",
+        "P55",
+        "S05",
+        "S37"
+      ],
+      "resolved_documentation_gap": "G05",
+      "formal_changes": false,
+      "numerical_replay": false
+    },
+    {
+      "kind": "silicon-fidelity-and-band-edge-evaluation-reader-procedures",
+      "previous_inventory_sha256": "eb7226c733e3e255b07bec8e222e0e2c63c17c3f2aea6b2587a5d5d7ff5bb716",
+      "changed_units": [
+        "P25",
+        "P33",
+        "P52",
+        "S25",
+        "P26",
+        "P27",
+        "P28",
+        "P50"
+      ],
+      "covered_units": [
+        "P25",
+        "P33",
+        "P52",
+        "S25"
+      ],
+      "partially_addressed_documentation_gap": "G06",
+      "formal_changes": false,
+      "numerical_replay": false
+    },
+    {
+      "kind": "native-shell-refitting-methods-and-frozen-controls-reader-chapter",
+      "previous_inventory_sha256": "f914c73aa8991b0ff0b199a34fc4c5f76a39f62ca5016e089d429c278624c66b",
+      "changed_units": [
+        "P23",
+        "P24",
+        "P25",
+        "P29",
+        "P30",
+        "P32",
+        "P33",
+        "P50",
+        "P52",
+        "P56",
+        "S25"
+      ],
+      "covered_units": [
+        "P23",
+        "P29",
+        "P30",
+        "P50"
+      ],
+      "resolved_documentation_gap": "G06",
+      "formal_changes": false,
+      "numerical_replay": false
+    },
+    {
+      "kind": "untested-comparison-families-and-source-hypotheses-reader-chapter",
+      "previous_inventory_sha256": "dc181912050656315a0a642168fe35727c02697d8ca1ca67c132aff8a0765955",
+      "changed_units": [
+        "P20",
+        "P24",
+        "P32",
+        "P40",
+        "P44",
+        "P56"
+      ],
+      "covered_units": [
+        "P20",
+        "P24",
+        "P32",
+        "P40",
+        "P44",
+        "P56"
+      ],
+      "resolved_documentation_gap": "G07",
+      "formal_changes": false,
+      "numerical_replay": false,
+      "remedy_selected": false
+    },
+    {
+      "kind": "cross-owner-evidence-and-publication-readiness-reader-chapter",
+      "previous_inventory_sha256": "150d1582c82283154de5849e10c15e1af1535dc7a6cea091f00bd4e684f5a1a0",
+      "changed_units": [
+        "P01",
+        "P02",
+        "P37",
+        "P46",
+        "P47",
+        "P49",
+        "P54",
+        "P60",
+        "P61",
+        "P62",
+        "P64",
+        "P65",
+        "S34",
+        "S41"
+      ],
+      "covered_units": [
+        "P01",
+        "P02",
+        "P37",
+        "P46",
+        "P47",
+        "P49",
+        "P54",
+        "P60",
+        "P61",
+        "P62",
+        "P64",
+        "P65",
+        "S34",
+        "S41"
+      ],
+      "resolved_documentation_gap": "G08",
+      "formal_changes": false,
+      "numerical_replay": false,
+      "public_deposition_performed": false,
+      "publication_authorized": false
+    },
+    {
+      "kind": "proposed-outlook-and-physical-branch-dependencies-reader-chapter",
+      "previous_inventory_sha256": "0d42568b5e0b27cc030963f2ff6f854db627cc5a7de903b4805443508e56d63c",
+      "changed_units": [
+        "S32"
+      ],
+      "covered_units": [
+        "S32"
+      ],
+      "resolved_documentation_gap": "G10",
+      "formal_changes": false,
+      "numerical_replay": false,
+      "material_or_branch_selected": false,
+      "workflow_implemented": false
+    },
+    {
+      "kind": "source-scoped-biblatex-biber-bibliography-integration",
+      "previous_inventory_sha256": "f24553dbc9fa4b0efb24cb4ed5ab40db253ab5a3241d3c5f25c830dfa6f67dcc",
+      "changed_units": ["P-REFS", "S43"],
+      "covered_units": [],
+      "partially_addressed_documentation_gap": "G11",
+      "authentic_citation_review_complete": false,
+      "formal_changes": false,
+      "numerical_replay": false
+    },
+    {
+      "kind": "first-chapter-scientific-aim-and-computational-setting-rewrite",
+      "previous_inventory_sha256": "15284385ec23a0e35e328b733473fad681d76ebad5fd1d56475a434e5698819a",
+      "changed_units": ["P03"],
+      "covered_units": ["P03"],
+      "resolved_documentation_gap": "G12",
+      "formal_changes": false,
+      "numerical_replay": false,
+      "fresh_environment_inspection": false
+    }
+  ]
+}

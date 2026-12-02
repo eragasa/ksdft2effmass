@@ -1,0 +1,192 @@
+\chapter{Scientific Aim and Computational Setting}
+\label{ch:study-location}
+
+\section{Abstract}
+
+A small semiconductor Hamiltonian is useful only if it preserves the quantities
+needed for its intended physical application. This study asks how far a
+DFT-derived bulk-silicon Wannier Hamiltonian can be reduced while preserving
+its represented operator, energy bands and band-edge features. These are
+related but different requirements: matching bands does not determine a
+Hamiltonian's matrix elements or spatial range, and accurately reproducing a
+chosen Wannier source does not establish that the source accurately represents
+silicon. The chapters that follow connect controlled mathematical examples to
+a retained ten-orbital silicon case study, with its unsuccessful reductions and
+source limitations intact. Quantum ESPRESSO, Wannier90 and the Python analysis
+software have separate scientific roles. This chapter introduces those roles
+and the interpretation of the existing evidence; it reports no new calculation.
+
+\section{Introduction}
+
+First-principles electronic-structure calculations retain far more information
+than is convenient for many low-energy models. An effective description should
+reduce that complexity without losing the particular states, couplings and
+responses needed for a declared purpose. For bulk silicon, the immediate
+questions concern the indirect gap, conduction-valley locations and electron
+effective masses. The non-spin-orbit-coupled valence manifold supplies additional
+representation diagnostics, not final physical hole or acceptor parameters.
+Dopants, spin-orbit-coupled acceptors and other physical applications require
+their own compatible parent calculations and observable-specific qualification.
+
+The study separates three questions. First, is the electronic-structure parent
+adequate for the intended use? Second, does the retained Wannier space represent
+the relevant parent states? Third, how much of that represented source survives
+a chosen reduction? Success on the third question cannot compensate for failure
+on either of the first two. This distinction makes a source-relative reduction
+experiment scientifically informative even when its source is not accepted for
+quantitative material predictions.
+
+Two kinds of evidence play complementary roles. Controlled finite-representation
+and periodic examples isolate mechanisms for which the state spaces and
+reference answers can be stated explicitly. The three-dimensional silicon
+case tests representation-dependent locality and feature fidelity in a more
+complicated material-derived matrix field. The silicon observations do not
+prove a universal extension of the controlled examples, and neither kind of
+evidence replaces physical validation.
+
+\section{Theory}
+
+\subsection{A physical model, a retained operator and a matrix are distinct}
+
+The parent model is periodic Kohn--Sham DFT for diamond-structure silicon, with
+specified geometry, exchange-correlation approximation, pseudopotential and
+spin treatment. Its physical approximations are distinct from the numerical
+errors associated with finite cutoffs, sampling and solver tolerances. Once the
+self-consistent parent has been obtained, selecting an electronic subspace and
+choosing coordinates in it are further operations, not new solutions of the
+parent physical problem.
+
+At each Bloch wavevector $\mathbf{k}$, let $\mathcal E_{\mathbf{k}}$ be an
+$N$-dimensional retained space, let $\widehat H_{\mathcal E}(\mathbf{k})$ denote
+the parent operator compressed to that space, and let
+$\{e_m(\mathbf{k})\}_{m=1}^N$ be a declared orthonormal frame in its physical
+inner product. Its matrix representation is
+\begin{equation}
+ [H_W(\mathbf{k})]_{mn}
+ =\langle e_m(\mathbf{k}),
+   \widehat H_{\mathcal E}(\mathbf{k})e_n(\mathbf{k})\rangle_{\mathcal E_{\mathbf{k}}}.
+\end{equation}
+Here $H_W(\mathbf{k})$ is a finite matrix; the physical crystal is not thereby
+replaced by a finite crystal. The space, frame, gauge, geometry, metric, units
+and energy reference give those matrix entries their meaning. In particular,
+the overlap metric of the retained ultrasoft-pseudopotential evidence cannot
+be discarded by replacing a physical inner product with a Euclidean one.
+
+Selecting a space, disentangling bands, changing its basis and deleting hopping
+terms are different operations. Equal matrix dimensions or similar spectra do
+not supply a common-space identification. An operator difference is meaningful
+only after both operators have been represented on aligned spaces with
+compatible conventions; an atomic-orbital label alone does not establish that
+alignment.
+
+\subsection{Spectral fidelity does not determine locality or feature fidelity}
+
+A wavevector-dependent unitary change of retained frame preserves the complete
+spectrum at each wavevector while changing matrix entries. It can also change
+the real-space distribution of hopping blocks. Consequently, band equivalence
+alone does not determine spatial range. Literal hopping deletion and bounded
+shell refitting ask how a particular represented source can be approximated;
+they are not merely alternative plots of the same band comparison.
+
+Different diagnostics test different consequences of a reduction. Matrix losses
+measure operator mismatch in specified coordinates. Band losses measure
+spectral mismatch on a stated set of wavevectors. Valley locations, Hessians
+and effective masses probe band-edge geometry and curvature. For a degenerate
+valence cluster, a transported subspace or matrix-valued quadratic description
+is more informative than assigning physical meaning to an arbitrarily ordered
+individual band. A small sampled band error does not, by itself, bound these
+other errors or establish uniform accuracy throughout the Brillouin zone.
+
+\section{Methodology}
+
+\subsection{Scientific responsibilities and comparison sequence}
+
+Quantum ESPRESSO supplies the electronic-structure parent and its native
+outputs. Wannier90 performs disentanglement and localization under the declared
+windows and projections. Project Koios Simulations owns maintained calculator
+integration and native-format extraction; PhysKit owns reusable mathematical
+and physical primitives. \texttt{ksdft2effmass} composes the studies and owns
+their admission rules, thresholds, provenance and interpretation. These roles
+do not imply that the present Python environment has executed or qualified a
+new parent calculation.
+
+The experimental sequence distinguishes source construction from evaluation.
+The 216-point construction mesh, the revealed 408-point development inventory
+and the unobserved 402-point confirmation inventory have different roles.
+The last remains unopened. Dense interpolation and band-edge diagnostics do
+not become independent confirmation data simply because they contain more
+points. Neither a later rendering of existing results nor this editorial
+rewrite changes how those data were used.
+
+Source qualification therefore precedes interpretation of a reduced model.
+The retained historical SSSP ultrasoft calculations remain evidence of their
+own parent, not calculations with the prospective PseudoDojo production
+families. Native Wigner--Seitz analysis and finite-cyclic gauge analysis are
+kept distinct. Common-space comparisons require an admitted identification;
+failed rank-ten alignment is not repaired here by dropping a direction or
+using a pseudoinverse. Detailed settings, definitions and saved results appear
+in the corresponding chapters rather than being selected again in this overview.
+
+\subsection{Computational setting}
+
+The analysis uses a Python environment distinct from the native
+electronic-structure and Wannier execution workspaces. The retained environment inspection
+of 25 November 2026 reported Python 3.14.6, NumPy 2.5.1 and SciPy 1.18.0, together
+with development distributions of the Project Koios libraries. This is a dated
+metadata observation, not a new installation, runtime qualification or exact
+identity for every historical calculation. Declared and resolved Python
+dependencies remain in \path{python/pyproject.toml} and \path{python/uv.lock}.
+
+Expected and observed locations are deliberately separate. The proposed roots
+\path{~/qe/} and \path{~/projectkoios/ksdft2effmass/Si/bulk/} remain proposals,
+not established installations or completed migrations. The dated location
+observations, package versions and unresolved workspace naming are retained in
+\path{computational-environment-notes.md}; they do not determine the physics.
+
+\section{Data and Results}
+
+No numerical result was generated for this chapter. The retained material
+supports the following bounded account of the study:
+\begin{itemize}
+  \item Controlled examples distinguish finite representation, retained-space
+    reduction, gauge freedom and hopping locality under their stated premises.
+    Their analytic conclusions and sampled numerical evidence remain distinct.
+  \item The silicon studies evaluate gauge changes, literal shell deletion,
+    bounded shell refitting and band-edge fidelity relative to a particular
+    ten-orbital Wannier source. The empirical Vogl model is a separate control,
+    not an established atomic-basis representation of that source.
+  \item Recovering the full hopping support recovers the chosen Wannier source,
+    not its DFT parent. The source fails separate parent-adequacy targets, and
+    the rank-ten atomic alignment fails at two construction points. These are
+    retained limitations, not successful reductions hidden by a change of names.
+\end{itemize}
+
+The later chapters supply the quantitative observations and original figures,
+including conflicting controls and unsuccessful attempts. Their authentication,
+software verification, bounded numerical reconstruction and physical adequacy
+have different scopes. The document does not combine those scopes into a new
+claim of complete reconstruction or validation.
+
+\section{Discussion}
+
+The scientific objective is not the smallest Hamiltonian in isolation. It is a
+reduction whose loss of information is understood relative to a declared
+reference and intended observable. A finite matrix can represent a useful
+retained operator without being an adequate model of a material; an accurate
+band fit can likewise miss operator structure, locality or curvature. The
+study is organized around those distinctions so that an unsuccessful result
+still answers a precise question.
+
+The current evidence supports source-relative representation studies, not a
+production-qualified silicon Hamiltonian or a completed dopant model. The
+non-SOC bulk source cannot serve as the final spinor host for boron-acceptor
+claims. Separate parent qualification, common-space identification and
+observable-specific convergence remain necessary; no new source, window,
+remedy or successor model is selected here.
+
+The next chapters develop the controlled calibrations, parent and source
+qualification, operator alignment, reduction methods and feature diagnostics.
+Execution locations and receipts remain available for reproduction without
+replacing that scientific progression. This reader draft does not replace the
+four frozen methodologies, advance scientific acceptance, or authorize a new
+calculation or Formal update.

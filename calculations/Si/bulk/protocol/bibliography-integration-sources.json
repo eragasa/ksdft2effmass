@@ -1,0 +1,4817 @@
+{
+  "schema": "ksdft2effmass.protocol.bibliography-integration.v1",
+  "purpose": "Retained metadata integration, not reference authentication or claim-to-source validation.",
+  "backend": "biber",
+  "scopes": [
+    "reader",
+    "paper",
+    "presentation"
+  ],
+  "external_verification": false,
+  "fresh_claim_to_source_review": false,
+  "fresh_claim_to_source_review_scope": "Full primary-source claim verification, not the later bounded retained-record follow-up.",
+  "retained_record_citation_review_performed": true,
+  "primary_source_claim_review_complete": false,
+  "citation_support_followup": "calculations/Si/bulk/protocol/citation-support-review.json",
+  "formal_changes": false,
+  "numerical_replay": false,
+  "scientific_acceptance": false,
+  "resources": [
+    {
+      "role": "reader-report",
+      "path": "calculations/Si/bulk/technical-report/references.bib",
+      "bytes": 2102,
+      "sha256": "930246934f3738d965bf605f55259e4d50e41431324310b16a1de281f18f0dcc",
+      "entry_count": 6,
+      "entries": [
+        {
+          "key": "Harrison1980",
+          "entry_type": "book",
+          "start_line": 1,
+          "entry_sha256": "8d1285bc787625c0fe22a7973d25f4d39cc305b55f4d88edddf2f00754c03551",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Harrison, Walter A.}",
+            "title": "{Electronic Structure and the Properties of Solids: The Physics of the Chemical Bond}",
+            "publisher": "{W. H. Freeman and Company}",
+            "address": "{San Francisco}",
+            "year": "{1980}",
+            "isbn": "{978-0-7167-1000-4}"
+          }
+        },
+        {
+          "key": "ChadiCohen1975",
+          "entry_type": "article",
+          "start_line": 10,
+          "entry_sha256": "bd95e85feb870562308a3fb299658ecfd14d35240be047b4601a000ed52c309c",
+          "doi": "10.1002/pssb.2220680140",
+          "retained_fields": {
+            "author": "{Chadi, D. J. and Cohen, M. L.}",
+            "title": "{Tight-binding calculations of the valence bands of diamond and zincblende crystals}",
+            "journal": "{physica status solidi (b)}",
+            "year": "{1975}",
+            "month": "mar",
+            "volume": "{68}",
+            "number": "{1}",
+            "pages": "{405--419}",
+            "doi": "{10.1002/pssb.2220680140}",
+            "url": "{https://doi.org/10.1002/pssb.2220680140}"
+          }
+        },
+        {
+          "key": "Vogl1983",
+          "entry_type": "article",
+          "start_line": 23,
+          "entry_sha256": "ba17bc1f75513d15904b3b9bb2416c853864313aab329da0228f85db308bd524",
+          "doi": "10.1016/0022-3697(83)90064-1",
+          "retained_fields": {
+            "author": "{Vogl, P. and Hjalmarson, H. P. and Dow, J. D.}",
+            "title": "{A semi-empirical tight-binding theory of the electronic structure of semiconductors}",
+            "journal": "{Journal of Physics and Chemistry of Solids}",
+            "year": "{1983}",
+            "volume": "{44}",
+            "number": "{5}",
+            "pages": "{365--378}",
+            "doi": "{10.1016/0022-3697(83)90064-1}",
+            "url": "{https://doi.org/10.1016/0022-3697(83)90064-1}"
+          }
+        },
+        {
+          "key": "AiiDAWannier90Workflows310",
+          "entry_type": "misc",
+          "start_line": 35,
+          "entry_sha256": "c7946fe489018f26c66a257bddb50d093a59d108501972f6870c3d74dcfd0293",
+          "doi": null,
+          "retained_fields": {
+            "author": "{{AiiDA Wannier90 Workflows contributors}}",
+            "title": "{{aiida-wannier90-workflows}}",
+            "year": "{2026}",
+            "howpublished": "{Software release 3.1.0}",
+            "url": "{https://github.com/aiidateam/aiida-wannier90-workflows/tree/1c0115cb7c77541a0bd549bc05005df435d651b6}",
+            "note": "{Pinned commit 1c0115cb7c77541a0bd549bc05005df435d651b6; moderate protocol and band-estimator source inspected 31 October 2026}"
+          }
+        },
+        {
+          "key": "MahdisadjadiGist",
+          "entry_type": "misc",
+          "start_line": 44,
+          "entry_sha256": "5f0c80043e505eabeae0a02464637bd89316f5685d86667b93532bfac85eb96b",
+          "doi": null,
+          "retained_fields": {
+            "author": "{{Mahdisadjadi}}",
+            "title": "{Zinc-blende {LCAO}}",
+            "howpublished": "{Development Gist}",
+            "url": "{https://gist.github.com/Mahdisadjadi/62c960d3ccad1ee1868e9370e7567229}",
+            "note": "{Inspected 22 October 2026}"
+          }
+        },
+        {
+          "key": "Phillpot2026",
+          "entry_type": "misc",
+          "start_line": 52,
+          "entry_sha256": "a2ea86b4dddd32492b68201936c8657c1957884fee32bedf172efc426d20e02e",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Phillpot, Simon}",
+            "title": "{{SiliconLCAO\\_4sDOS-v3}}",
+            "year": "{2026}",
+            "note": "{Development notebook; modifications recorded as 29 April--11 May 2026; inspected read-only 22 October 2026}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "reader-comparison",
+      "path": "calculations/Si/bulk/protocol/comparison-hypotheses-references.bib",
+      "bytes": 1733,
+      "sha256": "759059911d450747a8500714a5224626177183a8fd606fafa8273dc88548a94b",
+      "entry_count": 5,
+      "entries": [
+        {
+          "key": "sakuma2013",
+          "entry_type": "article",
+          "start_line": 1,
+          "entry_sha256": "2c31c3766f8416251a3208b14a79cbcec91fed8845be748a51ab1e78b1d332ab",
+          "doi": "10.1103/PhysRevB.87.235109",
+          "retained_fields": {
+            "author": "{Sakuma, Ryotaro}",
+            "title": "{Symmetry-Adapted Wannier Functions in the Maximal Localization Procedure}",
+            "journal": "{Physical Review B}",
+            "volume": "{87}",
+            "pages": "{235109}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.87.235109}"
+          }
+        },
+        {
+          "key": "gresch2018",
+          "entry_type": "article",
+          "start_line": 11,
+          "entry_sha256": "13d6a7145e9d41c7bca8aa98420c8ed8e40a4b03226df6d2b0b7c6c394ca73ec",
+          "doi": "10.1103/PhysRevMaterials.2.103805",
+          "retained_fields": {
+            "author": "{Gresch, Dominik and Wu, QuanSheng and Winkler, Georg W. and H{\\\"a}uselmann, Rico and Troyer, Matthias and Soluyanov, Alexey A.}",
+            "title": "{Automated Construction of Symmetrized Wannier-like Tight-Binding Models from Ab Initio Calculations}",
+            "journal": "{Physical Review Materials}",
+            "volume": "{2}",
+            "pages": "{103805}",
+            "year": "{2018}",
+            "doi": "{10.1103/PhysRevMaterials.2.103805}"
+          }
+        },
+        {
+          "key": "zhi2022",
+          "entry_type": "article",
+          "start_line": 21,
+          "entry_sha256": "213cb9cb71d1a69a8b8003851841c3489ae94711e66e9b382c6911fef5f39718",
+          "doi": "10.1016/j.cpc.2021.108196",
+          "retained_fields": {
+            "author": "{Zhi, Guo-Xiang and Xu, Chenchao and Wu, Si-Qi and Ning, Fanlong and Cao, Chao}",
+            "title": "{{WannSymm}: A Symmetry Analysis Code for Wannier Orbitals}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{271}",
+            "pages": "{108196}",
+            "year": "{2022}",
+            "doi": "{10.1016/j.cpc.2021.108196}"
+          }
+        },
+        {
+          "key": "vitale2020",
+          "entry_type": "article",
+          "start_line": 31,
+          "entry_sha256": "1e759cf68dcacb2bf338324c8cd11741f7d0cf402ef55a5a58128f51d69e0ffd",
+          "doi": "10.1038/s41524-020-0312-y",
+          "retained_fields": {
+            "author": "{Vitale, Valerio and Pizzi, Giovanni and Marrazzo, Antimo and Yates, Jonathan R. and Marzari, Nicola and Mostofi, Arash A.}",
+            "title": "{Automated High-Throughput Wannierisation}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{6}",
+            "pages": "{66}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41524-020-0312-y}"
+          }
+        },
+        {
+          "key": "qiao2023",
+          "entry_type": "article",
+          "start_line": 41,
+          "entry_sha256": "1d35bbed887ec8cdb51a70a22bd827166219dcd23f00ef5910c3386cbae82fb5",
+          "doi": "10.1038/s41524-023-01146-w",
+          "retained_fields": {
+            "author": "{Qiao, Junfeng and Pizzi, Giovanni and Marzari, Nicola}",
+            "title": "{Projectability Disentanglement for Accurate and Automated Electronic-Structure Hamiltonians}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{9}",
+            "pages": "{208}",
+            "year": "{2023}",
+            "doi": "{10.1038/s41524-023-01146-w}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "paper",
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/references.bib",
+      "bytes": 10649,
+      "sha256": "e839209f507c485674f870f479e1ff19ef099e5cbc6f8656f3ae2b6bd6bbde87",
+      "entry_count": 31,
+      "entries": [
+        {
+          "key": "shankar1994",
+          "entry_type": "book",
+          "start_line": 1,
+          "entry_sha256": "06aba3857ba3eaf3a920bd99a56d1079dd8b65c0b3fea5d59de373339372b44b",
+          "doi": "10.1007/978-1-4757-0576-8",
+          "retained_fields": {
+            "author": "{Shankar, Ramamurti}",
+            "title": "{Principles of Quantum Mechanics}",
+            "edition": "{2}",
+            "publisher": "{Springer}",
+            "address": "{New York}",
+            "year": "{1994}",
+            "doi": "{10.1007/978-1-4757-0576-8}"
+          }
+        },
+        {
+          "key": "teschl2014",
+          "entry_type": "book",
+          "start_line": 11,
+          "entry_sha256": "0af54aafb74c62f6404c36bc54afba4238244eb6efbc9c92de69eb07fe0eaf35",
+          "doi": "10.1090/gsm/157",
+          "retained_fields": {
+            "author": "{Teschl, Gerald}",
+            "title": "{Mathematical Methods in Quantum Mechanics: With Applications to Schr\\\"odinger Operators}",
+            "edition": "{2}",
+            "series": "{Graduate Studies in Mathematics}",
+            "volume": "{157}",
+            "publisher": "{American Mathematical Society}",
+            "address": "{Providence, RI}",
+            "year": "{2014}",
+            "doi": "{10.1090/gsm/157}"
+          }
+        },
+        {
+          "key": "hornJohnson2013",
+          "entry_type": "book",
+          "start_line": 23,
+          "entry_sha256": "6f6b9508fa67cef51e3ec5d20bfec141db588f53e4aa285f2422b96a08940235",
+          "doi": "10.1017/CBO9781139020411",
+          "retained_fields": {
+            "author": "{Horn, Roger A. and Johnson, Charles R.}",
+            "title": "{Matrix Analysis}",
+            "edition": "{2}",
+            "publisher": "{Cambridge University Press}",
+            "address": "{Cambridge}",
+            "year": "{2013}",
+            "doi": "{10.1017/CBO9781139020411}"
+          }
+        },
+        {
+          "key": "strikwerda2004",
+          "entry_type": "book",
+          "start_line": 33,
+          "entry_sha256": "d6bca1c70637d3f8a73c0f3dfc9ff4b61849bb5283d802674c6f76c750e77f0e",
+          "doi": "10.1137/1.9780898717938",
+          "retained_fields": {
+            "author": "{Strikwerda, John C.}",
+            "title": "{Finite Difference Schemes and Partial Differential Equations}",
+            "edition": "{2}",
+            "publisher": "{Society for Industrial and Applied Mathematics}",
+            "address": "{Philadelphia, PA}",
+            "year": "{2004}",
+            "doi": "{10.1137/1.9780898717938}"
+          }
+        },
+        {
+          "key": "hohenberg1964",
+          "entry_type": "article",
+          "start_line": 43,
+          "entry_sha256": "36c1857b0ac49bca9e2e70533f7b92b45dfc4f18d24eb201b9132795f5ccf100",
+          "doi": "10.1103/PhysRev.136.B864",
+          "retained_fields": {
+            "author": "{Hohenberg, Pierre and Kohn, Walter}",
+            "title": "{Inhomogeneous Electron Gas}",
+            "journal": "{Physical Review}",
+            "volume": "{136}",
+            "number": "{3B}",
+            "pages": "{B864--B871}",
+            "year": "{1964}",
+            "doi": "{10.1103/PhysRev.136.B864}"
+          }
+        },
+        {
+          "key": "kohn1965",
+          "entry_type": "article",
+          "start_line": 54,
+          "entry_sha256": "3f1aead42295e5ecae22086a8bdd25997bda2433697eab94f4cc1ccb5bd04586",
+          "doi": "10.1103/PhysRev.140.A1133",
+          "retained_fields": {
+            "author": "{Kohn, Walter and Sham, Lu Jeu}",
+            "title": "{Self-Consistent Equations Including Exchange and Correlation Effects}",
+            "journal": "{Physical Review}",
+            "volume": "{140}",
+            "number": "{4A}",
+            "pages": "{A1133--A1138}",
+            "year": "{1965}",
+            "doi": "{10.1103/PhysRev.140.A1133}"
+          }
+        },
+        {
+          "key": "marzari1997",
+          "entry_type": "article",
+          "start_line": 65,
+          "entry_sha256": "5f7915453f8bf1ef81f9b94e01ee1d036d8a581583250c1574a5b10e845b34cd",
+          "doi": "10.1103/PhysRevB.56.12847",
+          "retained_fields": {
+            "author": "{Marzari, Nicola and Vanderbilt, David}",
+            "title": "{Maximally Localized Generalized Wannier Functions for Composite Energy Bands}",
+            "journal": "{Physical Review B}",
+            "volume": "{56}",
+            "pages": "{12847--12865}",
+            "year": "{1997}",
+            "doi": "{10.1103/PhysRevB.56.12847}"
+          }
+        },
+        {
+          "key": "souza2001",
+          "entry_type": "article",
+          "start_line": 75,
+          "entry_sha256": "4fb929c21813bb54a17f1576943ddda9d6815351c0ff984d863e1d11e7370dd8",
+          "doi": "10.1103/PhysRevB.65.035109",
+          "retained_fields": {
+            "author": "{Souza, Ivo and Marzari, Nicola and Vanderbilt, David}",
+            "title": "{Maximally Localized Wannier Functions for Entangled Energy Bands}",
+            "journal": "{Physical Review B}",
+            "volume": "{65}",
+            "pages": "{035109}",
+            "year": "{2001}",
+            "doi": "{10.1103/PhysRevB.65.035109}"
+          }
+        },
+        {
+          "key": "marzari2012",
+          "entry_type": "article",
+          "start_line": 85,
+          "entry_sha256": "e64bb10ed7d36e000eb1413c2fa079b0445ef808990e30d354abcf10e84f09ea",
+          "doi": "10.1103/RevModPhys.84.1419",
+          "retained_fields": {
+            "author": "{Marzari, Nicola and Mostofi, Arash A. and Yates, Jonathan R. and Souza, Ivo and Vanderbilt, David}",
+            "title": "{Maximally Localized {Wannier} Functions: Theory and Applications}",
+            "journal": "{Reviews of Modern Physics}",
+            "volume": "{84}",
+            "pages": "{1419--1475}",
+            "year": "{2012}",
+            "doi": "{10.1103/RevModPhys.84.1419}"
+          }
+        },
+        {
+          "key": "pizzi2020",
+          "entry_type": "article",
+          "start_line": 95,
+          "entry_sha256": "30f9c7917c83997cd22df10462bcefd713b3fc9a6852810a7bc857d294f3af27",
+          "doi": "10.1088/1361-648X/ab51ff",
+          "retained_fields": {
+            "author": "{Pizzi, Giovanni and Vitale, Valerio and Arita, Ryotaro and Bl{\\\"u}gel, Stefan and Freimuth, Frank and G{\\'e}ranton, Guillaume and Gibertini, Marco and Gresch, Dominik and Johnson, Charles and Koretsune, Takashi and others}",
+            "title": "{{Wannier90} as a Community Code: New Features and Applications}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{32}",
+            "number": "{16}",
+            "pages": "{165902}",
+            "year": "{2020}",
+            "doi": "{10.1088/1361-648X/ab51ff}"
+          }
+        },
+        {
+          "key": "yates2007",
+          "entry_type": "article",
+          "start_line": 106,
+          "entry_sha256": "3ead6408db936d83f3c1fe6e6b61db744ecd67c937fc6087c105cc757e4746c8",
+          "doi": "10.1103/PhysRevB.75.195121",
+          "retained_fields": {
+            "author": "{Yates, Jonathan R. and Wang, Xinjie and Vanderbilt, David and Souza, Ivo}",
+            "title": "{Spectral and {Fermi} Surface Properties from {Wannier} Interpolation}",
+            "journal": "{Physical Review B}",
+            "volume": "{75}",
+            "pages": "{195121}",
+            "year": "{2007}",
+            "doi": "{10.1103/PhysRevB.75.195121}"
+          }
+        },
+        {
+          "key": "giannozzi2009",
+          "entry_type": "article",
+          "start_line": 116,
+          "entry_sha256": "db212a7a1bd03ac43eb8c1bba7b6ce8221e386c61816bb263d197f9574c3980f",
+          "doi": "10.1088/0953-8984/21/39/395502",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and Baroni, Stefano and Bonini, Nicola and Calandra, Matteo and Car, Roberto and Cavazzoni, Carlo and Ceresoli, Davide and Chiarotti, Guido L. and Cococcioni, Matteo and Dabo, Ismaila and others}",
+            "title": "{{QUANTUM ESPRESSO}: A Modular and Open-Source Software Project for Quantum Simulations of Materials}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{21}",
+            "number": "{39}",
+            "pages": "{395502}",
+            "year": "{2009}",
+            "doi": "{10.1088/0953-8984/21/39/395502}"
+          }
+        },
+        {
+          "key": "perdew1996",
+          "entry_type": "article",
+          "start_line": 127,
+          "entry_sha256": "35fd12a131843c66f428d7e1dbfde585a6f5a8b0057244fdcb77956dd16ef080",
+          "doi": "10.1103/PhysRevLett.77.3865",
+          "retained_fields": {
+            "author": "{Perdew, John P. and Burke, Kieron and Ernzerhof, Matthias}",
+            "title": "{Generalized Gradient Approximation Made Simple}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{77}",
+            "pages": "{3865--3868}",
+            "year": "{1996}",
+            "doi": "{10.1103/PhysRevLett.77.3865}"
+          }
+        },
+        {
+          "key": "hamann2013",
+          "entry_type": "article",
+          "start_line": 137,
+          "entry_sha256": "dd2767313679b551de0056eb01e8922a8f6e0a9e20366488dbe5b82079cb50fa",
+          "doi": "10.1103/PhysRevB.88.085117",
+          "retained_fields": {
+            "author": "{Hamann, D. R.}",
+            "title": "{Optimized Norm-Conserving Vanderbilt Pseudopotentials}",
+            "journal": "{Physical Review B}",
+            "volume": "{88}",
+            "pages": "{085117}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.88.085117}"
+          }
+        },
+        {
+          "key": "vansetten2018",
+          "entry_type": "article",
+          "start_line": 147,
+          "entry_sha256": "47eb3cbc0d41ac75eef7f4814156042b14872933cb91f2068a46d77eccecc6a8",
+          "doi": "10.1016/j.cpc.2018.01.012",
+          "retained_fields": {
+            "author": "{van Setten, Michiel J. and Giantomassi, Matteo and Bousquet, Eric and Verstraete, Matthieu J. and Hamann, D. R. and Gonze, Xavier and Rignanese, Gian-Marco}",
+            "title": "{The {PseudoDojo}: Training and Grading a 85 Element Optimized Norm-Conserving Pseudopotential Table}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{226}",
+            "pages": "{39--54}",
+            "year": "{2018}",
+            "doi": "{10.1016/j.cpc.2018.01.012}"
+          }
+        },
+        {
+          "key": "higham1986",
+          "entry_type": "article",
+          "start_line": 157,
+          "entry_sha256": "e7575f21aac4b7c44e1a411e690fd2fcc9fb6d4ed5ab407d3da62efcdd049387",
+          "doi": "10.1137/0907079",
+          "retained_fields": {
+            "author": "{Higham, Nicholas J.}",
+            "title": "{Computing the Polar Decomposition---with Applications}",
+            "journal": "{SIAM Journal on Scientific and Statistical Computing}",
+            "volume": "{7}",
+            "number": "{4}",
+            "pages": "{1160--1174}",
+            "year": "{1986}",
+            "doi": "{10.1137/0907079}"
+          }
+        },
+        {
+          "key": "schonemann1966",
+          "entry_type": "article",
+          "start_line": 168,
+          "entry_sha256": "c0ae95963845e042bf10f6527bbbd981fdd920e41571ec636282134a3481f583",
+          "doi": "10.1007/BF02289451",
+          "retained_fields": {
+            "author": "{Schönemann, Peter H.}",
+            "title": "{A Generalized Solution of the Orthogonal Procrustes Problem}",
+            "journal": "{Psychometrika}",
+            "volume": "{31}",
+            "number": "{1}",
+            "pages": "{1--10}",
+            "year": "{1966}",
+            "doi": "{10.1007/BF02289451}"
+          }
+        },
+        {
+          "key": "LuttingerKohn1955",
+          "entry_type": "article",
+          "start_line": 179,
+          "entry_sha256": "e093fa4b48ef7368a2309ab24e26320032c16fb4363ba17a4590c34084c46379",
+          "doi": "10.1103/PhysRev.97.869",
+          "retained_fields": {
+            "author": "{Luttinger, J. M. and Kohn, W.}",
+            "title": "{Motion of Electrons and Holes in Perturbed Periodic Fields}",
+            "journal": "{Physical Review}",
+            "volume": "{97}",
+            "number": "{4}",
+            "pages": "{869--883}",
+            "year": "{1955}",
+            "doi": "{10.1103/PhysRev.97.869}"
+          }
+        },
+        {
+          "key": "jung2013",
+          "entry_type": "article",
+          "start_line": 190,
+          "entry_sha256": "630220a7f7b98a35af2c9474e630c674e95e52ce95d75051e332dddb44f9b7a8",
+          "doi": "10.1103/PhysRevB.87.195450",
+          "retained_fields": {
+            "author": "{Jung, Jeil and MacDonald, Allan H.}",
+            "title": "{Tight-Binding Model for Graphene $\\pi$-Bands from Maximally Localized Wannier Functions}",
+            "journal": "{Physical Review B}",
+            "volume": "{87}",
+            "pages": "{195450}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.87.195450}"
+          }
+        },
+        {
+          "key": "sakuma2013",
+          "entry_type": "article",
+          "start_line": 200,
+          "entry_sha256": "2c31c3766f8416251a3208b14a79cbcec91fed8845be748a51ab1e78b1d332ab",
+          "doi": "10.1103/PhysRevB.87.235109",
+          "retained_fields": {
+            "author": "{Sakuma, Ryotaro}",
+            "title": "{Symmetry-Adapted Wannier Functions in the Maximal Localization Procedure}",
+            "journal": "{Physical Review B}",
+            "volume": "{87}",
+            "pages": "{235109}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.87.235109}"
+          }
+        },
+        {
+          "key": "gresch2018",
+          "entry_type": "article",
+          "start_line": 210,
+          "entry_sha256": "13d6a7145e9d41c7bca8aa98420c8ed8e40a4b03226df6d2b0b7c6c394ca73ec",
+          "doi": "10.1103/PhysRevMaterials.2.103805",
+          "retained_fields": {
+            "author": "{Gresch, Dominik and Wu, QuanSheng and Winkler, Georg W. and H{\\\"a}uselmann, Rico and Troyer, Matthias and Soluyanov, Alexey A.}",
+            "title": "{Automated Construction of Symmetrized Wannier-like Tight-Binding Models from Ab Initio Calculations}",
+            "journal": "{Physical Review Materials}",
+            "volume": "{2}",
+            "pages": "{103805}",
+            "year": "{2018}",
+            "doi": "{10.1103/PhysRevMaterials.2.103805}"
+          }
+        },
+        {
+          "key": "zhi2022",
+          "entry_type": "article",
+          "start_line": 220,
+          "entry_sha256": "213cb9cb71d1a69a8b8003851841c3489ae94711e66e9b382c6911fef5f39718",
+          "doi": "10.1016/j.cpc.2021.108196",
+          "retained_fields": {
+            "author": "{Zhi, Guo-Xiang and Xu, Chenchao and Wu, Si-Qi and Ning, Fanlong and Cao, Chao}",
+            "title": "{{WannSymm}: A Symmetry Analysis Code for Wannier Orbitals}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{271}",
+            "pages": "{108196}",
+            "year": "{2022}",
+            "doi": "{10.1016/j.cpc.2021.108196}"
+          }
+        },
+        {
+          "key": "vitale2020",
+          "entry_type": "article",
+          "start_line": 230,
+          "entry_sha256": "1e759cf68dcacb2bf338324c8cd11741f7d0cf402ef55a5a58128f51d69e0ffd",
+          "doi": "10.1038/s41524-020-0312-y",
+          "retained_fields": {
+            "author": "{Vitale, Valerio and Pizzi, Giovanni and Marrazzo, Antimo and Yates, Jonathan R. and Marzari, Nicola and Mostofi, Arash A.}",
+            "title": "{Automated High-Throughput Wannierisation}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{6}",
+            "pages": "{66}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41524-020-0312-y}"
+          }
+        },
+        {
+          "key": "qiao2023",
+          "entry_type": "article",
+          "start_line": 240,
+          "entry_sha256": "1d35bbed887ec8cdb51a70a22bd827166219dcd23f00ef5910c3386cbae82fb5",
+          "doi": "10.1038/s41524-023-01146-w",
+          "retained_fields": {
+            "author": "{Qiao, Junfeng and Pizzi, Giovanni and Marzari, Nicola}",
+            "title": "{Projectability Disentanglement for Accurate and Automated Electronic-Structure Hamiltonians}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{9}",
+            "pages": "{208}",
+            "year": "{2023}",
+            "doi": "{10.1038/s41524-023-01146-w}"
+          }
+        },
+        {
+          "key": "prandini2018",
+          "entry_type": "article",
+          "start_line": 250,
+          "entry_sha256": "174cf6337cac031704d7f788d202595c1050ac3608789d0e3f16bf7b2dd155c0",
+          "doi": "10.1038/s41524-018-0127-2",
+          "retained_fields": {
+            "author": "{Prandini, Gianluca and Marrazzo, Antimo and Castelli, Ivano E. and Mounet, Nicolas and Marzari, Nicola}",
+            "title": "{Precision and Efficiency in Solid-State Pseudopotential Calculations}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{4}",
+            "pages": "{72}",
+            "year": "{2018}",
+            "doi": "{10.1038/s41524-018-0127-2}"
+          }
+        },
+        {
+          "key": "giannozzi2017",
+          "entry_type": "article",
+          "start_line": 260,
+          "entry_sha256": "c7c4d89acf53712546cdbcfe3c01347cc99e43cc856808d0c928b067f415bb20",
+          "doi": "10.1088/1361-648X/aa8f79",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and Andreussi, Oliviero and Brumme, Thomas and Bunau, Oana and Buongiorno Nardelli, Marco and Calandra, Matteo and Car, Roberto and Cavazzoni, Carlo and Ceresoli, Davide and Cococcioni, Matteo and others}",
+            "title": "{Advanced Capabilities for Materials Modelling with {Quantum ESPRESSO}}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{29}",
+            "pages": "{465901}",
+            "year": "{2017}",
+            "doi": "{10.1088/1361-648X/aa8f79}"
+          }
+        },
+        {
+          "key": "giannozzi2020",
+          "entry_type": "article",
+          "start_line": 270,
+          "entry_sha256": "64228ce3b9fd29a99f6b95e9fa0bf14a64e6711b19f24eefbae489f9e4816f2a",
+          "doi": "10.1063/5.0005082",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and Baseggio, Oscar and Bonf{\\`a}, Pietro and Brunato, Davide and Car, Roberto and Carnimeo, Ivan and Cavazzoni, Carlo and de Gironcoli, Stefano and Delugas, Pietro and Ferrari Ruffino, Fabrizio and others}",
+            "title": "{{Quantum ESPRESSO} toward the Exascale}",
+            "journal": "{Journal of Chemical Physics}",
+            "volume": "{152}",
+            "pages": "{154105}",
+            "year": "{2020}",
+            "doi": "{10.1063/5.0005082}"
+          }
+        },
+        {
+          "key": "slaterKoster1954",
+          "entry_type": "article",
+          "start_line": 280,
+          "entry_sha256": "469b606bf1227fc15d325234327ed376044e95976b75e3802cf6ec5868117520",
+          "doi": "10.1103/PhysRev.94.1498",
+          "retained_fields": {
+            "author": "{Slater, J. C. and Koster, G. F.}",
+            "title": "{Simplified {LCAO} Method for the Periodic Potential Problem}",
+            "journal": "{Physical Review}",
+            "volume": "{94}",
+            "pages": "{1498--1524}",
+            "year": "{1954}",
+            "doi": "{10.1103/PhysRev.94.1498}"
+          }
+        },
+        {
+          "key": "vogl1983",
+          "entry_type": "article",
+          "start_line": 290,
+          "entry_sha256": "fce629d59646b98a81bcce20f3ab5486b28c2a31353a0e48866d10d45241065d",
+          "doi": "10.1016/0022-3697(83)90064-1",
+          "retained_fields": {
+            "author": "{Vogl, P. and Hjalmarson, H. P. and Dow, J. D.}",
+            "title": "{A Semi-Empirical Tight-Binding Theory of the Electronic Structure of Semiconductors}",
+            "journal": "{Journal of Physics and Chemistry of Solids}",
+            "volume": "{44}",
+            "number": "{5}",
+            "pages": "{365--378}",
+            "year": "{1983}",
+            "doi": "{10.1016/0022-3697(83)90064-1}"
+          }
+        },
+        {
+          "key": "davisKahan1970",
+          "entry_type": "article",
+          "start_line": 301,
+          "entry_sha256": "1d9c0f3cb740e2e1a47280a7e2d7fd28aebb7f7566018375669f7a80b990c8d4",
+          "doi": "10.1137/0707001",
+          "retained_fields": {
+            "author": "{Davis, Chandler and Kahan, W. M.}",
+            "title": "{The Rotation of Eigenvectors by a Perturbation. III}",
+            "journal": "{SIAM Journal on Numerical Analysis}",
+            "volume": "{7}",
+            "number": "{1}",
+            "pages": "{1--46}",
+            "year": "{1970}",
+            "doi": "{10.1137/0707001}"
+          }
+        },
+        {
+          "key": "dlmf1012",
+          "entry_type": "misc",
+          "start_line": 312,
+          "entry_sha256": "05687223fab027b12bbc245e168408134c698edd2b5e29ce83a96d54ef16b310",
+          "doi": null,
+          "retained_fields": {
+            "author": "{{NIST Digital Library of Mathematical Functions}}",
+            "title": "{Bessel and Hankel Functions: Generating Function and Associated Series}",
+            "howpublished": "{Section 10.12}",
+            "url": "{https://dlmf.nist.gov/10.12}",
+            "note": "{Accessed 2026}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "presentation-resource",
+      "path": "docs/publications/research-monograph/references.bib",
+      "bytes": 47990,
+      "sha256": "76cc7fd18f9998c6de7e83f6a6549f3b3f870ff41db1eed76460753a51065600",
+      "entry_count": 138,
+      "entries": [
+        {
+          "key": "hohenberg1964",
+          "entry_type": "article",
+          "start_line": 1,
+          "entry_sha256": "ed31768dc8eee6b463c3c20f8a8a1e3db03dc937033f68f996418870b6c69eb3",
+          "doi": "10.1103/PhysRev.136.B864",
+          "retained_fields": {
+            "author": "{Hohenberg, Pierre and Kohn, Walter}",
+            "title": "{Inhomogeneous Electron Gas}",
+            "journal": "{Physical Review}",
+            "volume": "{136}",
+            "pages": "{B864--B871}",
+            "year": "{1964}",
+            "doi": "{10.1103/PhysRev.136.B864}"
+          }
+        },
+        {
+          "key": "kohn1965",
+          "entry_type": "article",
+          "start_line": 11,
+          "entry_sha256": "f165dff7777df3ef1d62ae7ff4709eea339a86a32c1ee6d7c8ad02bb5060a172",
+          "doi": "10.1103/PhysRev.140.A1133",
+          "retained_fields": {
+            "author": "{Kohn, Walter and Sham, Lu Jeu}",
+            "title": "{Self-Consistent Equations Including Exchange and Correlation Effects}",
+            "journal": "{Physical Review}",
+            "volume": "{140}",
+            "pages": "{A1133--A1138}",
+            "year": "{1965}",
+            "doi": "{10.1103/PhysRev.140.A1133}"
+          }
+        },
+        {
+          "key": "perdew1996",
+          "entry_type": "article",
+          "start_line": 21,
+          "entry_sha256": "35fd12a131843c66f428d7e1dbfde585a6f5a8b0057244fdcb77956dd16ef080",
+          "doi": "10.1103/PhysRevLett.77.3865",
+          "retained_fields": {
+            "author": "{Perdew, John P. and Burke, Kieron and Ernzerhof, Matthias}",
+            "title": "{Generalized Gradient Approximation Made Simple}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{77}",
+            "pages": "{3865--3868}",
+            "year": "{1996}",
+            "doi": "{10.1103/PhysRevLett.77.3865}"
+          }
+        },
+        {
+          "key": "giannozzi2009",
+          "entry_type": "article",
+          "start_line": 31,
+          "entry_sha256": "cf8ccef14ce2a2e6dc00f3cc674349f4cf6002311df97b0bfaa5624510adf6cd",
+          "doi": "10.1088/0953-8984/21/39/395502",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and Baroni, Stefano and Bonini, Nicola and Calandra, Matteo and Car, Roberto and Cavazzoni, Carlo and Ceresoli, Davide and Chiarotti, Guido L. and Cococcioni, Matteo and Dabo, Ismaila and others}",
+            "title": "{{QUANTUM ESPRESSO}: A Modular and Open-Source Software Project for Quantum Simulations of Materials}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{21}",
+            "number": "{39}",
+            "pages": "{395502}",
+            "year": "{2009}",
+            "doi": "{10.1088/0953-8984/21/39/395502}"
+          }
+        },
+        {
+          "key": "hamann2013",
+          "entry_type": "article",
+          "start_line": 45,
+          "entry_sha256": "dd2767313679b551de0056eb01e8922a8f6e0a9e20366488dbe5b82079cb50fa",
+          "doi": "10.1103/PhysRevB.88.085117",
+          "retained_fields": {
+            "author": "{Hamann, D. R.}",
+            "title": "{Optimized Norm-Conserving Vanderbilt Pseudopotentials}",
+            "journal": "{Physical Review B}",
+            "volume": "{88}",
+            "pages": "{085117}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.88.085117}"
+          }
+        },
+        {
+          "key": "vansetten2018",
+          "entry_type": "article",
+          "start_line": 55,
+          "entry_sha256": "1dbd818942d690a93a91e04b3bfa07a03ae62cc5ed1c7fb66179a6f9c0fe4e0e",
+          "doi": "10.1016/j.cpc.2018.01.012",
+          "retained_fields": {
+            "author": "{van Setten, M. J. and Giantomassi, M. and Bousquet, E. and Verstraete, M. J. and Hamann, D. R. and Gonze, X. and Rignanese, G.-M.}",
+            "title": "{The {PseudoDojo}: Training and Grading a 85 Element Optimized Norm-Conserving Pseudopotential Table}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{226}",
+            "pages": "{39--54}",
+            "year": "{2018}",
+            "doi": "{10.1016/j.cpc.2018.01.012}"
+          }
+        },
+        {
+          "key": "monkhorst1976",
+          "entry_type": "article",
+          "start_line": 67,
+          "entry_sha256": "1af384cb61a3f775751ab75a0c94da0a292c436613f8dc3269d005ec9abe342d",
+          "doi": "10.1103/PhysRevB.13.5188",
+          "retained_fields": {
+            "author": "{Monkhorst, Hendrik J. and Pack, James D.}",
+            "title": "{Special Points for Brillouin-Zone Integrations}",
+            "journal": "{Physical Review B}",
+            "volume": "{13}",
+            "pages": "{5188--5192}",
+            "year": "{1976}",
+            "doi": "{10.1103/PhysRevB.13.5188}"
+          }
+        },
+        {
+          "key": "wannier1937",
+          "entry_type": "article",
+          "start_line": 77,
+          "entry_sha256": "8ceea15febf43dc8645a7b32556a2c7d352fe13fff9136b4a812cadf3eaa7938",
+          "doi": "10.1103/PhysRev.52.191",
+          "retained_fields": {
+            "author": "{Wannier, Gregory H.}",
+            "title": "{The Structure of Electronic Excitation Levels in Insulating Crystals}",
+            "journal": "{Physical Review}",
+            "volume": "{52}",
+            "pages": "{191--197}",
+            "year": "{1937}",
+            "doi": "{10.1103/PhysRev.52.191}"
+          }
+        },
+        {
+          "key": "kohn1959",
+          "entry_type": "article",
+          "start_line": 87,
+          "entry_sha256": "2adb82669878b9ae1207500a4bcbeb7844c3a615e9df225045f72b9473a40b04",
+          "doi": "10.1103/PhysRev.115.809",
+          "retained_fields": {
+            "author": "{Kohn, Walter}",
+            "title": "{Analytic Properties of Bloch Waves and Wannier Functions}",
+            "journal": "{Physical Review}",
+            "volume": "{115}",
+            "pages": "{809--821}",
+            "year": "{1959}",
+            "doi": "{10.1103/PhysRev.115.809}"
+          }
+        },
+        {
+          "key": "desCloizeaux1964",
+          "entry_type": "article",
+          "start_line": 97,
+          "entry_sha256": "2fbfcff375a8b926c2977a4b445ac59fa0e9deba4d56838bbce3ad9f67f4924e",
+          "doi": "10.1103/PhysRev.135.A685",
+          "retained_fields": {
+            "author": "{des Cloizeaux, Jacques}",
+            "title": "{Energy Bands and Projection Operators in a Crystal: Analytic and Asymptotic Properties}",
+            "journal": "{Physical Review}",
+            "volume": "{135}",
+            "number": "{3A}",
+            "pages": "{A685--A697}",
+            "year": "{1964}",
+            "doi": "{10.1103/PhysRev.135.A685}"
+          }
+        },
+        {
+          "key": "kingsmith1993",
+          "entry_type": "article",
+          "start_line": 109,
+          "entry_sha256": "49e2882959f834e6a83698de67557287185e15e53e216dc157fbc1b22975a292",
+          "doi": "10.1103/PhysRevB.47.1651",
+          "retained_fields": {
+            "author": "{King-Smith, R. D. and Vanderbilt, David}",
+            "title": "{Theory of Polarization of Crystalline Solids}",
+            "journal": "{Physical Review B}",
+            "volume": "{47}",
+            "pages": "{1651--1654}",
+            "year": "{1993}",
+            "doi": "{10.1103/PhysRevB.47.1651}"
+          }
+        },
+        {
+          "key": "marzari2012",
+          "entry_type": "article",
+          "start_line": 119,
+          "entry_sha256": "f10b7a67f30b58f1c97b2df85fe3208ccef4e9cc13188cd6f99c3a01d9361f27",
+          "doi": "10.1103/RevModPhys.84.1419",
+          "retained_fields": {
+            "author": "{Marzari, Nicola and Mostofi, Arash A. and Yates, Jonathan R. and Souza, Ivo and Vanderbilt, David}",
+            "title": "{Maximally Localized Wannier Functions: Theory and Applications}",
+            "journal": "{Reviews of Modern Physics}",
+            "volume": "{84}",
+            "pages": "{1419--1475}",
+            "year": "{2012}",
+            "doi": "{10.1103/RevModPhys.84.1419}"
+          }
+        },
+        {
+          "key": "souza2001",
+          "entry_type": "article",
+          "start_line": 130,
+          "entry_sha256": "4fb929c21813bb54a17f1576943ddda9d6815351c0ff984d863e1d11e7370dd8",
+          "doi": "10.1103/PhysRevB.65.035109",
+          "retained_fields": {
+            "author": "{Souza, Ivo and Marzari, Nicola and Vanderbilt, David}",
+            "title": "{Maximally Localized Wannier Functions for Entangled Energy Bands}",
+            "journal": "{Physical Review B}",
+            "volume": "{65}",
+            "pages": "{035109}",
+            "year": "{2001}",
+            "doi": "{10.1103/PhysRevB.65.035109}"
+          }
+        },
+        {
+          "key": "pizzi2020",
+          "entry_type": "article",
+          "start_line": 140,
+          "entry_sha256": "a4feadf2907d48a4b368145a8456d76b259aea6b9b1bf4bea9198b55bd356dcb",
+          "doi": "10.1088/1361-648X/ab51ff",
+          "retained_fields": {
+            "author": "{Pizzi, Giovanni and Vitale, Valerio and Arita, Ryotaro and Bl{\\\"u}gel, Stefan and Freimuth, Frank and G{\\'e}ranton, Guillaume and Gibertini, Marco and Gresch, Dominik and Johnson, Charles and Koretsune, Takashi and others}",
+            "title": "{{Wannier90} as a Community Code: New Features and Applications}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{32}",
+            "number": "{16}",
+            "pages": "{165902}",
+            "year": "{2020}",
+            "doi": "{10.1088/1361-648X/ab51ff}"
+          }
+        },
+        {
+          "key": "mostofi2008",
+          "entry_type": "article",
+          "start_line": 154,
+          "entry_sha256": "b95cf0671c42669437eb00d28c35e08c4a01d11f94cec9b20a44ec2cd83e8838",
+          "doi": "10.1016/j.cpc.2007.11.016",
+          "retained_fields": {
+            "author": "{Mostofi, Arash A. and Yates, Jonathan R. and Lee, Young-Su and Souza, Ivo and Vanderbilt, David and Marzari, Nicola}",
+            "title": "{{wannier90}: A Tool for Obtaining Maximally-Localised Wannier Functions}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{178}",
+            "number": "{9}",
+            "pages": "{685--699}",
+            "year": "{2008}",
+            "doi": "{10.1016/j.cpc.2007.11.016}"
+          }
+        },
+        {
+          "key": "mustafa2015",
+          "entry_type": "article",
+          "start_line": 167,
+          "entry_sha256": "afc8a35fa79cf87378a32f0bccd036c4668ae93b1cef942a0785c778a6a2285a",
+          "doi": "10.1103/PhysRevB.92.165134",
+          "retained_fields": {
+            "author": "{Mustafa, Jamal I. and Coh, Sinisa and Cohen, Marvin L. and Louie, Steven G.}",
+            "title": "{Automated Construction of Maximally Localized Wannier Functions: Optimized Projection Functions Method}",
+            "journal": "{Physical Review B}",
+            "volume": "{92}",
+            "number": "{16}",
+            "pages": "{165134}",
+            "year": "{2015}",
+            "doi": "{10.1103/PhysRevB.92.165134}"
+          }
+        },
+        {
+          "key": "cances2017",
+          "entry_type": "article",
+          "start_line": 180,
+          "entry_sha256": "e13d5a0fb675297ef2b9dc6c8e31d533a6392736c992b4f7a60e6640edd8c399",
+          "doi": "10.1103/PhysRevB.95.075114",
+          "retained_fields": {
+            "author": "{Canc{\\`e}s, {\\'E}ric and Levitt, Antoine and Panati, Gianluca and Stoltz, Gabriel}",
+            "title": "{Robust Determination of Maximally Localized Wannier Functions}",
+            "journal": "{Physical Review B}",
+            "volume": "{95}",
+            "number": "{7}",
+            "pages": "{075114}",
+            "year": "{2017}",
+            "doi": "{10.1103/PhysRevB.95.075114}"
+          }
+        },
+        {
+          "key": "damle2018",
+          "entry_type": "article",
+          "start_line": 192,
+          "entry_sha256": "053a04937e4f401f77725d3b0567b0e7138ca79e3bfde2152a66f99816b13002",
+          "doi": "10.1137/17M1129696",
+          "retained_fields": {
+            "author": "{Damle, Anil and Lin, Lin}",
+            "title": "{Disentanglement via Entanglement: A Unified Method for Wannier Localization}",
+            "journal": "{Multiscale Modeling \\& Simulation}",
+            "volume": "{16}",
+            "number": "{3}",
+            "pages": "{1392--1410}",
+            "year": "{2018}",
+            "doi": "{10.1137/17M1129696}"
+          }
+        },
+        {
+          "key": "vitale2020",
+          "entry_type": "article",
+          "start_line": 204,
+          "entry_sha256": "bde23bc2994fa1ba121f6c861f3b41a66d12e053baea5d2340d013f4d36f25cf",
+          "doi": "10.1038/s41524-020-0312-y",
+          "retained_fields": {
+            "author": "{Vitale, Valerio and Pizzi, Giovanni and Marrazzo, Antimo and Yates, Jonathan R. and Marzari, Nicola and Mostofi, Arash A.}",
+            "title": "{Automated High-Throughput Wannierisation}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{6}",
+            "pages": "{66}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41524-020-0312-y}"
+          }
+        },
+        {
+          "key": "wei1992",
+          "entry_type": "article",
+          "start_line": 215,
+          "entry_sha256": "e7c35d4181b810cf36d08a32a58339aee7955370433b81cb8272cc68d5166fff",
+          "doi": "10.1002/sim.4780111409",
+          "retained_fields": {
+            "author": "{Wei, L. J.}",
+            "title": "{The Accelerated Failure Time Model: A Useful Alternative to the {Cox} Regression Model in Survival Analysis}",
+            "journal": "{Statistics in Medicine}",
+            "volume": "{11}",
+            "number": "{14--15}",
+            "pages": "{1871--1879}",
+            "year": "{1992}",
+            "doi": "{10.1002/sim.4780111409}"
+          }
+        },
+        {
+          "key": "bjork1973",
+          "entry_type": "article",
+          "start_line": 227,
+          "entry_sha256": "0e2792eacb2360a1805346839d72e06d200a2b551e4d85f3531ba73d3eea2851",
+          "doi": "10.1090/S0025-5718-1973-0348991-3",
+          "retained_fields": {
+            "author": "{Bj{\\\"o}rck, {\\AA}ke and Golub, Gene H.}",
+            "title": "{Numerical Methods for Computing Angles Between Linear Subspaces}",
+            "journal": "{Mathematics of Computation}",
+            "volume": "{27}",
+            "number": "{123}",
+            "pages": "{579--594}",
+            "year": "{1973}",
+            "doi": "{10.1090/S0025-5718-1973-0348991-3}"
+          }
+        },
+        {
+          "key": "higham1986",
+          "entry_type": "article",
+          "start_line": 238,
+          "entry_sha256": "e7575f21aac4b7c44e1a411e690fd2fcc9fb6d4ed5ab407d3da62efcdd049387",
+          "doi": "10.1137/0907079",
+          "retained_fields": {
+            "author": "{Higham, Nicholas J.}",
+            "title": "{Computing the Polar Decomposition---with Applications}",
+            "journal": "{SIAM Journal on Scientific and Statistical Computing}",
+            "volume": "{7}",
+            "number": "{4}",
+            "pages": "{1160--1174}",
+            "year": "{1986}",
+            "doi": "{10.1137/0907079}"
+          }
+        },
+        {
+          "key": "slater1954",
+          "entry_type": "article",
+          "start_line": 249,
+          "entry_sha256": "c5f8d6df40ad58bafd6ccb9a8604e751e607605359126336aba7ad84ded54790",
+          "doi": "10.1103/PhysRev.94.1498",
+          "retained_fields": {
+            "author": "{Slater, J. C. and Koster, G. F.}",
+            "title": "{Simplified {LCAO} Method for the Periodic Potential Problem}",
+            "journal": "{Physical Review}",
+            "volume": "{94}",
+            "pages": "{1498--1524}",
+            "year": "{1954}",
+            "doi": "{10.1103/PhysRev.94.1498}"
+          }
+        },
+        {
+          "key": "vogl1983",
+          "entry_type": "article",
+          "start_line": 259,
+          "entry_sha256": "a715cbc6dd3eb1d3630050d7919ecd8d16aa0879925c5f334cdedf8a7d20f7e8",
+          "doi": "10.1016/0022-3697(83)90064-1",
+          "retained_fields": {
+            "author": "{Vogl, P. and Hjalmarson, H. P. and Dow, J. D.}",
+            "title": "{A Semi-Empirical Tight-Binding Theory of the Electronic Structure of Semiconductors}",
+            "journal": "{Journal of Physics and Chemistry of Solids}",
+            "volume": "{44}",
+            "number": "{5}",
+            "pages": "{365--378}",
+            "year": "{1983}",
+            "doi": "{10.1016/0022-3697(83)90064-1}"
+          }
+        },
+        {
+          "key": "feshbach1958",
+          "entry_type": "article",
+          "start_line": 271,
+          "entry_sha256": "8336d367cf420dcfff7abc921cb51e5299781dd30e2251a6a9da14376629b717",
+          "doi": "10.1016/0003-4916(58)90007-1",
+          "retained_fields": {
+            "author": "{Feshbach, Herman}",
+            "title": "{Unified Theory of Nuclear Reactions}",
+            "journal": "{Annals of Physics}",
+            "volume": "{5}",
+            "number": "{4}",
+            "pages": "{357--390}",
+            "year": "{1958}",
+            "doi": "{10.1016/0003-4916(58)90007-1}"
+          }
+        },
+        {
+          "key": "feshbach1962",
+          "entry_type": "article",
+          "start_line": 282,
+          "entry_sha256": "dd282b6ba4fc3215f0684477d5d7a4951ac1b588df08fb666a799a8642e1a240",
+          "doi": "10.1016/0003-4916(62)90221-X",
+          "retained_fields": {
+            "author": "{Feshbach, Herman}",
+            "title": "{A Unified Theory of Nuclear Reactions. {II}}",
+            "journal": "{Annals of Physics}",
+            "volume": "{19}",
+            "number": "{2}",
+            "pages": "{287--313}",
+            "year": "{1962}",
+            "doi": "{10.1016/0003-4916(62)90221-X}"
+          }
+        },
+        {
+          "key": "davis1970",
+          "entry_type": "article",
+          "start_line": 293,
+          "entry_sha256": "06cd576edf7d57daeea24980116bbba277e40ce196c9ee933db85f6e895229d9",
+          "doi": "10.1137/0707001",
+          "retained_fields": {
+            "author": "{Davis, Chandler and Kahan, W. M.}",
+            "title": "{The Rotation of Eigenvectors by a Perturbation. {III}}",
+            "journal": "{SIAM Journal on Numerical Analysis}",
+            "volume": "{7}",
+            "number": "{1}",
+            "pages": "{1--46}",
+            "year": "{1970}",
+            "doi": "{10.1137/0707001}"
+          }
+        },
+        {
+          "key": "nielsenchuang2010",
+          "entry_type": "book",
+          "start_line": 304,
+          "entry_sha256": "5851e25d3d41174a93e7a061986b43d48c9182a5b36884968161f04727c05717",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Nielsen, Michael A. and Chuang, Isaac L.}",
+            "title": "{Quantum Computation and Quantum Information: 10th Anniversary Edition}",
+            "place": "{Cambridge}",
+            "publisher": "{Cambridge University Press}",
+            "year": "{2010}"
+          }
+        },
+        {
+          "key": "teschl2014",
+          "entry_type": "book",
+          "start_line": 312,
+          "entry_sha256": "0af54aafb74c62f6404c36bc54afba4238244eb6efbc9c92de69eb07fe0eaf35",
+          "doi": "10.1090/gsm/157",
+          "retained_fields": {
+            "author": "{Teschl, Gerald}",
+            "title": "{Mathematical Methods in Quantum Mechanics: With Applications to Schr\\\"odinger Operators}",
+            "edition": "{2}",
+            "series": "{Graduate Studies in Mathematics}",
+            "volume": "{157}",
+            "publisher": "{American Mathematical Society}",
+            "address": "{Providence, RI}",
+            "year": "{2014}",
+            "doi": "{10.1090/gsm/157}"
+          }
+        },
+        {
+          "key": "reedSimon1975",
+          "entry_type": "book",
+          "start_line": 324,
+          "entry_sha256": "5198a31d989289eacdd60530311d2eb01f7d74521954f690b2cbaf260ea7ad68",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Reed, Michael and Simon, Barry}",
+            "title": "{Methods of Modern Mathematical Physics II: Fourier Analysis, Self-Adjointness}",
+            "publisher": "{Academic Press}",
+            "address": "{New York}",
+            "year": "{1975}"
+          }
+        },
+        {
+          "key": "schmudgen2012",
+          "entry_type": "book",
+          "start_line": 332,
+          "entry_sha256": "5bf89703f3f52b244dffeb127383888e23e5264c2c4f7ad0f19744f49554e318",
+          "doi": "10.1007/978-94-007-4753-1",
+          "retained_fields": {
+            "author": "{Schm\\\"udgen, Konrad}",
+            "title": "{Unbounded Self-adjoint Operators on Hilbert Space}",
+            "series": "{Graduate Texts in Mathematics}",
+            "volume": "{265}",
+            "publisher": "{Springer}",
+            "address": "{Dordrecht}",
+            "year": "{2012}",
+            "doi": "{10.1007/978-94-007-4753-1}"
+          }
+        },
+        {
+          "key": "simon2005",
+          "entry_type": "book",
+          "start_line": 343,
+          "entry_sha256": "7f66a32d49f7732195f718ddb46f877a583a673655959f9854dacd62282e09d0",
+          "doi": "10.1090/surv/120",
+          "retained_fields": {
+            "author": "{Simon, Barry}",
+            "title": "{Trace Ideals and Their Applications}",
+            "edition": "{2}",
+            "series": "{Mathematical Surveys and Monographs}",
+            "volume": "{120}",
+            "publisher": "{American Mathematical Society}",
+            "address": "{Providence, RI}",
+            "year": "{2005}",
+            "doi": "{10.1090/surv/120}"
+          }
+        },
+        {
+          "key": "bonneau2001",
+          "entry_type": "article",
+          "start_line": 355,
+          "entry_sha256": "ba2ddc3aa8b7b1bac4121ea94b796b18d350a4b903e82477637b78c8bed7f778",
+          "doi": "10.1119/1.1328351",
+          "retained_fields": {
+            "author": "{Bonneau, Guy and Faraut, Jacques and Valent, Galliano}",
+            "title": "{Self-adjoint Extensions of Operators and the Teaching of Quantum Mechanics}",
+            "journal": "{American Journal of Physics}",
+            "volume": "{69}",
+            "number": "{3}",
+            "pages": "{322--331}",
+            "year": "{2001}",
+            "doi": "{10.1119/1.1328351}"
+          }
+        },
+        {
+          "key": "angelone2024",
+          "entry_type": "article",
+          "start_line": 366,
+          "entry_sha256": "39f24ca81312582b22820d6b39110cc0b4fc36bdbf43033a9e24c594587e52bd",
+          "doi": "10.1088/1751-8121/ad7428",
+          "retained_fields": {
+            "author": "{Angelone, Giuliano and Facchi, Paolo and Ligab\\`o, Marilena}",
+            "title": "{Classical Echoes of Quantum Boundary Conditions}",
+            "journal": "{Journal of Physics A: Mathematical and Theoretical}",
+            "volume": "{57}",
+            "pages": "{425304}",
+            "year": "{2024}",
+            "doi": "{10.1088/1751-8121/ad7428}"
+          }
+        },
+        {
+          "key": "strikwerda2004",
+          "entry_type": "book",
+          "start_line": 376,
+          "entry_sha256": "d6bca1c70637d3f8a73c0f3dfc9ff4b61849bb5283d802674c6f76c750e77f0e",
+          "doi": "10.1137/1.9780898717938",
+          "retained_fields": {
+            "author": "{Strikwerda, John C.}",
+            "title": "{Finite Difference Schemes and Partial Differential Equations}",
+            "edition": "{2}",
+            "publisher": "{Society for Industrial and Applied Mathematics}",
+            "address": "{Philadelphia, PA}",
+            "year": "{2004}",
+            "doi": "{10.1137/1.9780898717938}"
+          }
+        },
+        {
+          "key": "lowdin1962",
+          "entry_type": "article",
+          "start_line": 386,
+          "entry_sha256": "ef8859375bcfe95927eed183a013f31c538255b6f862b15ab34b9b40f90cd957",
+          "doi": "10.1063/1.1724312",
+          "retained_fields": {
+            "author": "{L\\\"owdin, Per-Olov}",
+            "title": "{Studies in Perturbation Theory. {IV}. Solution of Eigenvalue Problem by Projection Operator Formalism}",
+            "journal": "{Journal of Mathematical Physics}",
+            "volume": "{3}",
+            "number": "{5}",
+            "pages": "{969--982}",
+            "year": "{1962}",
+            "doi": "{10.1063/1.1724312}"
+          }
+        },
+        {
+          "key": "lowdin1982",
+          "entry_type": "article",
+          "start_line": 398,
+          "entry_sha256": "2b5fa329af55259fb0db6c3673191d25c0659d5a1e3c83f229d6a9226aa1a866",
+          "doi": "10.1002/qua.560210105",
+          "retained_fields": {
+            "author": "{L\\\"owdin, Per-Olov}",
+            "title": "{Partitioning Technique, Perturbation Theory, and Rational Approximations}",
+            "journal": "{International Journal of Quantum Chemistry}",
+            "volume": "{21}",
+            "number": "{1}",
+            "pages": "{69--92}",
+            "year": "{1982}",
+            "doi": "{10.1002/qua.560210105}"
+          }
+        },
+        {
+          "key": "bravyi2011",
+          "entry_type": "article",
+          "start_line": 409,
+          "entry_sha256": "c38908628ed0e40787f041d0bca156863ff877e64f35a7569bb9260d463f4691",
+          "doi": "10.1016/j.aop.2011.06.004",
+          "retained_fields": {
+            "author": "{Bravyi, Sergey and DiVincenzo, David P. and Loss, Daniel}",
+            "title": "{Schrieffer--Wolff Transformation for Quantum Many-Body Systems}",
+            "journal": "{Annals of Physics}",
+            "volume": "{326}",
+            "number": "{10}",
+            "pages": "{2793--2826}",
+            "year": "{2011}",
+            "doi": "{10.1016/j.aop.2011.06.004}"
+          }
+        },
+        {
+          "key": "benzi2013",
+          "entry_type": "article",
+          "start_line": 420,
+          "entry_sha256": "079ea5255053e13037031d066956f4c0cded461797fb24adb624d6456818c951",
+          "doi": "10.1137/100814019",
+          "retained_fields": {
+            "author": "{Benzi, Michele and Boito, Paola and Razouk, Nader}",
+            "title": "{Decay Properties of Spectral Projectors with Applications to Electronic Structure}",
+            "journal": "{SIAM Review}",
+            "volume": "{55}",
+            "number": "{1}",
+            "pages": "{3--64}",
+            "year": "{2013}",
+            "doi": "{10.1137/100814019}"
+          }
+        },
+        {
+          "key": "perdewLevy1983",
+          "entry_type": "article",
+          "start_line": 432,
+          "entry_sha256": "a3e2205383ed0f5523fb6b190cc123042435803d6a9a00c8b4aab8e8224dfec6",
+          "doi": "10.1103/PhysRevLett.51.1884",
+          "retained_fields": {
+            "author": "{Perdew, John P. and Levy, Mel}",
+            "title": "{Physical Content of the Exact {Kohn--Sham} Orbital Energies: Band Gaps and Derivative Discontinuities}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{51}",
+            "number": "{20}",
+            "pages": "{1884--1887}",
+            "year": "{1983}",
+            "doi": "{10.1103/PhysRevLett.51.1884}"
+          }
+        },
+        {
+          "key": "shamSchluter1983",
+          "entry_type": "article",
+          "start_line": 443,
+          "entry_sha256": "ff5278a1f63d55f898964386321c87a167388413daff070fa6039d1cb903dc44",
+          "doi": "10.1103/PhysRevLett.51.1888",
+          "retained_fields": {
+            "author": "{Sham, L. J. and Schl\\\"uter, M.}",
+            "title": "{Density-Functional Theory of the Energy Gap}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{51}",
+            "number": "{20}",
+            "pages": "{1888--1891}",
+            "year": "{1983}",
+            "doi": "{10.1103/PhysRevLett.51.1888}"
+          }
+        },
+        {
+          "key": "luttingerKohn1955",
+          "entry_type": "article",
+          "start_line": 454,
+          "entry_sha256": "0e9e28bf9fab0f09fc83cf53814af1481d2f5cbcb57f4f3386481257f6b83908",
+          "doi": "10.1103/PhysRev.97.869",
+          "retained_fields": {
+            "author": "{Luttinger, J. M. and Kohn, W.}",
+            "title": "{Motion of Electrons and Holes in Perturbed Periodic Fields}",
+            "journal": "{Physical Review}",
+            "volume": "{97}",
+            "number": "{4}",
+            "pages": "{869--883}",
+            "year": "{1955}",
+            "doi": "{10.1103/PhysRev.97.869}"
+          }
+        },
+        {
+          "key": "burt1992",
+          "entry_type": "article",
+          "start_line": 465,
+          "entry_sha256": "7ceae5ce585d2dc4f1428d8eba6ba0ff9e1410f3a03abe326234133d22551a67",
+          "doi": "10.1088/0953-8984/4/32/003",
+          "retained_fields": {
+            "author": "{Burt, M. G.}",
+            "title": "{The Justification for Applying the Effective-Mass Approximation to Microstructures}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{4}",
+            "number": "{32}",
+            "pages": "{6651--6690}",
+            "year": "{1992}",
+            "doi": "{10.1088/0953-8984/4/32/003}"
+          }
+        },
+        {
+          "key": "burt1999",
+          "entry_type": "article",
+          "start_line": 476,
+          "entry_sha256": "b1a6d3b8337a9111d5806c77c5cedc00b475855239cf9ea91a49be8b8a1dda5f",
+          "doi": "10.1088/0953-8984/11/9/002",
+          "retained_fields": {
+            "author": "{Burt, M. G.}",
+            "title": "{Fundamentals of Envelope Function Theory for Electronic States and Photonic Modes in Nanostructures}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{11}",
+            "number": "{9}",
+            "pages": "{R53--R83}",
+            "year": "{1999}",
+            "doi": "{10.1088/0953-8984/11/9/002}"
+          }
+        },
+        {
+          "key": "foreman1993",
+          "entry_type": "article",
+          "start_line": 487,
+          "entry_sha256": "2dd7f75c3a51bb57b05f30be70dfcc37a57449ca4da5e90e90be00db25f76eba",
+          "doi": "10.1103/PhysRevB.48.4964",
+          "retained_fields": {
+            "author": "{Foreman, Bradley A.}",
+            "title": "{Effective-Mass Hamiltonian and Boundary Conditions for the Valence Bands of Semiconductor Microstructures}",
+            "journal": "{Physical Review B}",
+            "volume": "{48}",
+            "number": "{7}",
+            "pages": "{4964--4967}",
+            "year": "{1993}",
+            "doi": "{10.1103/PhysRevB.48.4964}"
+          }
+        },
+        {
+          "key": "foreman2005",
+          "entry_type": "article",
+          "start_line": 498,
+          "entry_sha256": "41a701d18ba0846222608d083cb4198b0f7982233374f1c7f4afab2855f73e26",
+          "doi": "10.1103/PhysRevB.72.165345",
+          "retained_fields": {
+            "author": "{Foreman, Bradley A.}",
+            "title": "{First-Principles Envelope-Function Theory for Lattice-Matched Semiconductor Heterostructures}",
+            "journal": "{Physical Review B}",
+            "volume": "{72}",
+            "pages": "{165345}",
+            "year": "{2005}",
+            "doi": "{10.1103/PhysRevB.72.165345}"
+          }
+        },
+        {
+          "key": "ermoneit2026",
+          "entry_type": "article",
+          "start_line": 508,
+          "entry_sha256": "9f423139e6280f23f1e9bebbeef9616959d71bf3a962d948262f8866ba986a23",
+          "doi": "10.1103/md2x-s44y",
+          "retained_fields": {
+            "author": "{Ermoneit, Lasse and Thayil, Abel and Koprucki, Thomas and Kantner, Markus}",
+            "title": "{Exact Multivalley Envelope Function Theory of Valley Splitting in {Si/SiGe} Nanostructures}",
+            "journal": "{Physical Review B}",
+            "volume": "{113}",
+            "pages": "{245306}",
+            "year": "{2026}",
+            "doi": "{10.1103/md2x-s44y}"
+          }
+        },
+        {
+          "key": "freysoldt2009",
+          "entry_type": "article",
+          "start_line": 518,
+          "entry_sha256": "319e0e2ceb22e6b8d60de8767d6036dfa7cea13bf364364326743bda7aef1040",
+          "doi": "10.1103/PhysRevLett.102.016402",
+          "retained_fields": {
+            "author": "{Freysoldt, Christoph and Neugebauer, J\\\"org and Van de Walle, Chris G.}",
+            "title": "{Fully Ab Initio Finite-Size Corrections for Charged-Defect Supercell Calculations}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{102}",
+            "number": "{1}",
+            "pages": "{016402}",
+            "year": "{2009}",
+            "doi": "{10.1103/PhysRevLett.102.016402}"
+          }
+        },
+        {
+          "key": "freysoldt2014",
+          "entry_type": "article",
+          "start_line": 529,
+          "entry_sha256": "b821f0af4d4e8dc32a68969ca15138eb6da5aef8e99b0f915b59f2c720974d10",
+          "doi": "10.1103/RevModPhys.86.253",
+          "retained_fields": {
+            "author": "{Freysoldt, Christoph and Grabowski, Blazej and Hickel, Tilmann and Neugebauer, J\\\"org and Kresse, Georg and Janotti, Anderson and Van de Walle, Chris G.}",
+            "title": "{First-Principles Calculations for Point Defects in Solids}",
+            "journal": "{Reviews of Modern Physics}",
+            "volume": "{86}",
+            "number": "{1}",
+            "pages": "{253--305}",
+            "year": "{2014}",
+            "doi": "{10.1103/RevModPhys.86.253}"
+          }
+        },
+        {
+          "key": "shankar1994",
+          "entry_type": "book",
+          "start_line": 540,
+          "entry_sha256": "9794de83079265a18bda9ecee7c1dd20a1fc834f74c4b2dc717b1d83fc3d2af1",
+          "doi": "10.1007/978-1-4757-0576-8",
+          "retained_fields": {
+            "author": "{Shankar, Ramamurti}",
+            "title": "{Principles of Quantum Mechanics}",
+            "edition": "{2}",
+            "publisher": "{Plenum Press}",
+            "location": "{New York}",
+            "year": "{1994}",
+            "doi": "{10.1007/978-1-4757-0576-8}"
+          }
+        },
+        {
+          "key": "hornJohnson2013",
+          "entry_type": "book",
+          "start_line": 550,
+          "entry_sha256": "bd84cf9121f9c3a2086cd7cae7e721418129e50e5216f6ae6c60e94ea0e8f840",
+          "doi": "10.1017/CBO9781139020411",
+          "retained_fields": {
+            "author": "{Horn, Roger A. and Johnson, Charles R.}",
+            "title": "{Matrix Analysis}",
+            "edition": "{2}",
+            "publisher": "{Cambridge University Press}",
+            "location": "{Cambridge}",
+            "year": "{2013}",
+            "doi": "{10.1017/CBO9781139020411}"
+          }
+        },
+        {
+          "key": "kittel2004",
+          "entry_type": "book",
+          "start_line": 560,
+          "entry_sha256": "86f18fb30bc6621d19cd6447998480606e24b5f99c40afdfd29cf635276e80a3",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Kittel, Charles}",
+            "title": "{Introduction to Solid State Physics}",
+            "edition": "{8}",
+            "publisher": "{John Wiley \\& Sons}",
+            "location": "{Hoboken, New Jersey}",
+            "year": "{2004}",
+            "isbn": "{978-0-471-41526-8}"
+          }
+        },
+        {
+          "key": "kuchment2016",
+          "entry_type": "article",
+          "start_line": 570,
+          "entry_sha256": "031f40b4ea110b6ccfaeddab951fd4661ab7943a48251199268f2c280e7b35e6",
+          "doi": "10.1090/bull/1528",
+          "retained_fields": {
+            "author": "{Kuchment, Peter}",
+            "title": "{An Overview of Periodic Elliptic Operators}",
+            "journal": "{Bulletin of the American Mathematical Society}",
+            "volume": "{53}",
+            "number": "{3}",
+            "pages": "{343--414}",
+            "year": "{2016}",
+            "doi": "{10.1090/bull/1528}"
+          }
+        },
+        {
+          "key": "simon2013",
+          "entry_type": "book",
+          "start_line": 581,
+          "entry_sha256": "112f9145e3992c2d574a561a36b936ffd0f4823a75bccb71d48211988742f45e",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Simon, Steven H.}",
+            "title": "{The Oxford Solid State Basics}",
+            "publisher": "{Oxford University Press}",
+            "location": "{Oxford}",
+            "year": "{2013}",
+            "isbn": "{978-0-19-968076-4}"
+          }
+        },
+        {
+          "key": "szeLee2012",
+          "entry_type": "book",
+          "start_line": 590,
+          "entry_sha256": "4c75e06ad744fde133a8516a476a8e25121876cc22937fe5044fe18cc49d7504",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Sze, Simon M. and Lee, Ming-Kwei}",
+            "title": "{Semiconductor Devices: Physics and Technology}",
+            "edition": "{3}",
+            "publisher": "{John Wiley \\& Sons}",
+            "location": "{Hoboken, New Jersey}",
+            "year": "{2012}",
+            "isbn": "{978-0-470-53794-7}"
+          }
+        },
+        {
+          "key": "yuCardona2010",
+          "entry_type": "book",
+          "start_line": 600,
+          "entry_sha256": "cb835f90918a34c9d66b54a99ed36b772d3b12557ae8108ff10afe989fae6220",
+          "doi": "10.1007/978-3-642-00710-1",
+          "retained_fields": {
+            "author": "{Yu, Peter Y. and Cardona, Manuel}",
+            "title": "{Fundamentals of Semiconductors: Physics and Materials Properties}",
+            "edition": "{4}",
+            "publisher": "{Springer}",
+            "location": "{Berlin and Heidelberg}",
+            "year": "{2010}",
+            "doi": "{10.1007/978-3-642-00710-1}"
+          }
+        },
+        {
+          "key": "rostgaard2009",
+          "entry_type": "misc",
+          "start_line": 610,
+          "entry_sha256": "ff9fbc529771a7b81a9fb5e5751bb06bfd8f91188e7879535325278917136ec6",
+          "doi": "10.48550/arXiv.0910.1921",
+          "retained_fields": {
+            "author": "{Rostgaard, Carsten}",
+            "title": "{The Projector Augmented-Wave Method}",
+            "year": "{2009}",
+            "eprint": "{0910.1921}",
+            "archiveprefix": "{arXiv}",
+            "primaryclass": "{cond-mat.mtrl-sci}",
+            "doi": "{10.48550/arXiv.0910.1921}",
+            "url": "{https://arxiv.org/abs/0910.1921}"
+          }
+        },
+        {
+          "key": "blochl1994paw",
+          "entry_type": "article",
+          "start_line": 621,
+          "entry_sha256": "7964825362ae319dcdd383cdc05260beb590f254c05b3395c2d44942c78605f9",
+          "doi": "10.1103/PhysRevB.50.17953",
+          "retained_fields": {
+            "author": "{Bl\\\"ochl, Peter E.}",
+            "title": "{Projector Augmented-Wave Method}",
+            "journal": "{Physical Review B}",
+            "volume": "{50}",
+            "number": "{24}",
+            "pages": "{17953--17979}",
+            "year": "{1994}",
+            "doi": "{10.1103/PhysRevB.50.17953}"
+          }
+        },
+        {
+          "key": "hilbert1902",
+          "entry_type": "article",
+          "start_line": 632,
+          "entry_sha256": "5b47052446b19bc9c38bcf7f21d1e355fce42bd4fa58266b50befd426ee7896b",
+          "doi": "10.1090/S0002-9904-1902-00923-3",
+          "retained_fields": {
+            "author": "{Hilbert, David}",
+            "title": "{Mathematical Problems}",
+            "journal": "{Bulletin of the American Mathematical Society}",
+            "volume": "{8}",
+            "number": "{10}",
+            "pages": "{437--479}",
+            "year": "{1902}",
+            "doi": "{10.1090/S0002-9904-1902-00923-3}",
+            "note": "{Translated by Mary Winston Newson}"
+          }
+        },
+        {
+          "key": "nationalResearchCouncil2012",
+          "entry_type": "book",
+          "start_line": 644,
+          "entry_sha256": "752ddbaa5a6b12b8b98e38dbb88ce24b32780d83750791c51987f6394f556bee",
+          "doi": "10.17226/13395",
+          "retained_fields": {
+            "author": "{{National Research Council}}",
+            "title": "{Assessing the Reliability of Complex Models: Mathematical and Statistical Foundations of Verification, Validation, and Uncertainty Quantification}",
+            "publisher": "{The National Academies Press}",
+            "address": "{Washington, DC}",
+            "year": "{2012}",
+            "doi": "{10.17226/13395}",
+            "url": "{https://doi.org/10.17226/13395}"
+          }
+        },
+        {
+          "key": "paier2006",
+          "entry_type": "article",
+          "start_line": 656,
+          "entry_sha256": "15e211843274cdf13ebdbee01561b930768b84274c426b2fb3c1bad0689eae18",
+          "doi": "10.1063/1.2187006",
+          "retained_fields": {
+            "author": "{Paier, Jochen and Marsman, Martijn and Hummer, Kerstin and Kresse, Georg and Gerber, Iann C. and {\\'A}ngy{\\'a}n, J{\\'a}nos G.}",
+            "title": "{Screened Hybrid Density Functionals Applied to Solids}",
+            "journal": "{The Journal of Chemical Physics}",
+            "volume": "{124}",
+            "number": "{15}",
+            "pages": "{154709}",
+            "year": "{2006}",
+            "doi": "{10.1063/1.2187006}"
+          }
+        },
+        {
+          "key": "cawley2010",
+          "entry_type": "article",
+          "start_line": 669,
+          "entry_sha256": "2fbd195278dac819ffb1251edd1d901a83f121c1299130ec87b1f3255a24b30f",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Cawley, Gavin C. and Talbot, Nicola L. C.}",
+            "title": "{On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation}",
+            "journal": "{Journal of Machine Learning Research}",
+            "volume": "{11}",
+            "pages": "{2079--2107}",
+            "year": "{2010}",
+            "url": "{https://www.jmlr.org/papers/v11/cawley10a.html}"
+          }
+        },
+        {
+          "key": "sandve2013",
+          "entry_type": "article",
+          "start_line": 680,
+          "entry_sha256": "d0742d2a6513e3e391a3bf6220d14024d528374f365d8d327c34713d28d45c9a",
+          "doi": "10.1371/journal.pcbi.1003285",
+          "retained_fields": {
+            "author": "{Sandve, Geir Kjetil and Nekrutenko, Anton and Taylor, James and Hovig, Eivind}",
+            "title": "{Ten Simple Rules for Reproducible Computational Research}",
+            "journal": "{PLOS Computational Biology}",
+            "volume": "{9}",
+            "number": "{10}",
+            "pages": "{e1003285}",
+            "year": "{2013}",
+            "doi": "{10.1371/journal.pcbi.1003285}",
+            "url": "{https://doi.org/10.1371/journal.pcbi.1003285}"
+          }
+        },
+        {
+          "key": "giannozzi2017",
+          "entry_type": "article",
+          "start_line": 693,
+          "entry_sha256": "9ee1cde318f954b158209d035d565bee14931e0302d2f78c6a9daf3e87ed44ba",
+          "doi": "10.1088/1361-648X/aa8f79",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and others}",
+            "title": "{Advanced Capabilities for Materials Modelling with {Quantum ESPRESSO}}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{29}",
+            "number": "{46}",
+            "pages": "{465901}",
+            "year": "{2017}",
+            "doi": "{10.1088/1361-648X/aa8f79}"
+          }
+        },
+        {
+          "key": "quantumEspressoPwInput",
+          "entry_type": "manual",
+          "start_line": 704,
+          "entry_sha256": "9ac1036d5bbc37c871845516ebae2e4164a55d5bb2f76ebcdfa0089a2ae94031",
+          "doi": null,
+          "retained_fields": {
+            "author": "{{Quantum ESPRESSO Foundation}}",
+            "organization": "{Quantum ESPRESSO Foundation}",
+            "title": "{{pw.x}: Input Description}",
+            "url": "{https://www.quantum-espresso.org/Doc/INPUT_PW.html}",
+            "note": "{Official online input reference; record the consulted software/documentation version and access date at editorial freeze}"
+          }
+        },
+        {
+          "key": "marzari1997",
+          "entry_type": "article",
+          "start_line": 713,
+          "entry_sha256": "ea052026074e9210d907d889efd855d627de0d8bd1c6c33997e6bf8d4a7266d4",
+          "doi": "10.1103/PhysRevB.56.12847",
+          "retained_fields": {
+            "author": "{Marzari, Nicola and Vanderbilt, David}",
+            "title": "{Maximally Localized Generalized Wannier Functions for Composite Energy Bands}",
+            "journal": "{Physical Review B}",
+            "volume": "{56}",
+            "number": "{20}",
+            "pages": "{12847--12865}",
+            "year": "{1997}",
+            "doi": "{10.1103/PhysRevB.56.12847}"
+          }
+        },
+        {
+          "key": "brouder2007",
+          "entry_type": "article",
+          "start_line": 725,
+          "entry_sha256": "3203815329db0819cf1ad4c6197694f263fb8652c813c2174e2d16a1aaeb809d",
+          "doi": "10.1103/PhysRevLett.98.046402",
+          "retained_fields": {
+            "author": "{Brouder, Christian and Panati, Gianluca and Calandra, Matteo and Mourougane, Christophe and Marzari, Nicola}",
+            "title": "{Exponential Localization of Wannier Functions in Insulators}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{98}",
+            "number": "{4}",
+            "pages": "{046402}",
+            "year": "{2007}",
+            "doi": "{10.1103/PhysRevLett.98.046402}"
+          }
+        },
+        {
+          "key": "fukui2005",
+          "entry_type": "article",
+          "start_line": 737,
+          "entry_sha256": "45cbf79921927dee6c25b122caa3a9426a31e94b26a0a4e1a18b60c40c107a56",
+          "doi": "10.1143/JPSJ.74.1674",
+          "retained_fields": {
+            "author": "{Fukui, Takahiro and Hatsugai, Yasuhiro and Suzuki, Hiroshi}",
+            "title": "{Chern Numbers in Discretized Brillouin Zone: Efficient Method of Computing (Spin) Hall Conductances}",
+            "journal": "{Journal of the Physical Society of Japan}",
+            "volume": "{74}",
+            "number": "{6}",
+            "pages": "{1674--1677}",
+            "year": "{2005}",
+            "doi": "{10.1143/JPSJ.74.1674}"
+          }
+        },
+        {
+          "key": "soluyanov2011",
+          "entry_type": "article",
+          "start_line": 749,
+          "entry_sha256": "ac03e164b830bddef5c1ccb8d3cead2c84de08a8a86615549c9e73e84b7f2304",
+          "doi": "10.1103/PhysRevB.83.235401",
+          "retained_fields": {
+            "author": "{Soluyanov, Alexey A. and Vanderbilt, David}",
+            "title": "{Computing Topological Invariants without Inversion Symmetry}",
+            "journal": "{Physical Review B}",
+            "volume": "{83}",
+            "number": "{23}",
+            "pages": "{235401}",
+            "year": "{2011}",
+            "doi": "{10.1103/PhysRevB.83.235401}"
+          }
+        },
+        {
+          "key": "hofstadter1976",
+          "entry_type": "article",
+          "start_line": 760,
+          "entry_sha256": "a85cbed065a88fb8c2c409ba022d71ad62a02bbb7d1cf11b8b1f351172602b46",
+          "doi": "10.1103/PhysRevB.14.2239",
+          "retained_fields": {
+            "author": "{Hofstadter, Douglas R.}",
+            "title": "{Energy Levels and Wave Functions of {Bloch} Electrons in Rational and Irrational Magnetic Fields}",
+            "journal": "{Physical Review B}",
+            "volume": "{14}",
+            "number": "{6}",
+            "pages": "{2239--2249}",
+            "year": "{1976}",
+            "doi": "{10.1103/PhysRevB.14.2239}"
+          }
+        },
+        {
+          "key": "thoulessKohmotoNightingaleDenNijs1982",
+          "entry_type": "article",
+          "start_line": 772,
+          "entry_sha256": "69e23368f8c15dac71c797e22c5a2256bfcb26abf65dafd6936895267e8d6934",
+          "doi": "10.1103/PhysRevLett.49.405",
+          "retained_fields": {
+            "author": "{Thouless, D. J. and Kohmoto, M. and Nightingale, M. P. and den Nijs, M.}",
+            "title": "{Quantized {Hall} Conductance in a Two-Dimensional Periodic Potential}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{49}",
+            "number": "{6}",
+            "pages": "{405--408}",
+            "year": "{1982}",
+            "doi": "{10.1103/PhysRevLett.49.405}"
+          }
+        },
+        {
+          "key": "haldane1988",
+          "entry_type": "article",
+          "start_line": 785,
+          "entry_sha256": "fbb4408907aedac871069278edb1a35861311bb49bd2f8bda779679ffb805f9a",
+          "doi": "10.1103/PhysRevLett.61.2015",
+          "retained_fields": {
+            "author": "{Haldane, F. D. M.}",
+            "title": "{Model for a Quantum {Hall} Effect without {Landau} Levels: Condensed-Matter Realization of the ``Parity Anomaly''}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{61}",
+            "number": "{18}",
+            "pages": "{2015--2018}",
+            "year": "{1988}",
+            "doi": "{10.1103/PhysRevLett.61.2015}"
+          }
+        },
+        {
+          "key": "qiWuZhang2006",
+          "entry_type": "article",
+          "start_line": 797,
+          "entry_sha256": "484476b86e222074c2f0bb975261ef3cb1cc46fa0da70aebc68565b104eaf88b",
+          "doi": "10.1103/PhysRevB.74.085308",
+          "retained_fields": {
+            "author": "{Qi, Xiao-Liang and Wu, Yong-Shi and Zhang, Shou-Cheng}",
+            "title": "{Topological Quantization of the Spin {Hall} Effect in Two-Dimensional Paramagnetic Semiconductors}",
+            "journal": "{Physical Review B}",
+            "volume": "{74}",
+            "number": "{8}",
+            "pages": "{085308}",
+            "year": "{2006}",
+            "doi": "{10.1103/PhysRevB.74.085308}"
+          }
+        },
+        {
+          "key": "schonemann1966",
+          "entry_type": "article",
+          "start_line": 809,
+          "entry_sha256": "75834bea7c7fe8117b630462f149a24033c50df69ebe1c8e522680e5332a03fe",
+          "doi": "10.1007/BF02289451",
+          "retained_fields": {
+            "author": "{Sch{\\\"o}nemann, Peter H.}",
+            "title": "{A Generalized Solution of the Orthogonal Procrustes Problem}",
+            "journal": "{Psychometrika}",
+            "volume": "{31}",
+            "number": "{1}",
+            "pages": "{1--10}",
+            "year": "{1966}",
+            "doi": "{10.1007/BF02289451}"
+          }
+        },
+        {
+          "key": "baldereschiLipari1973",
+          "entry_type": "article",
+          "start_line": 820,
+          "entry_sha256": "6cc9735b259af412e653027d9c9a0087930ebb7166f437b113c6ebc8d56c69ab",
+          "doi": "10.1103/PhysRevB.8.2697",
+          "retained_fields": {
+            "author": "{Baldereschi, A. and Lipari, N. O.}",
+            "title": "{Spherical Model of Shallow Acceptor States in Semiconductors}",
+            "journal": "{Physical Review B}",
+            "volume": "{8}",
+            "pages": "{2697--2709}",
+            "year": "{1973}",
+            "doi": "{10.1103/PhysRevB.8.2697}"
+          }
+        },
+        {
+          "key": "kohnLuttinger1955donor",
+          "entry_type": "article",
+          "start_line": 830,
+          "entry_sha256": "43307f2920e6e7362fb50d1b5bf3d29a92996ba5a0edccf3f77f95cb361d50c5",
+          "doi": "10.1103/PhysRev.98.915",
+          "retained_fields": {
+            "author": "{Kohn, Walter and Luttinger, J. M.}",
+            "title": "{Theory of Donor States in Silicon}",
+            "journal": "{Physical Review}",
+            "volume": "{98}",
+            "pages": "{915--922}",
+            "year": "{1955}",
+            "doi": "{10.1103/PhysRev.98.915}"
+          }
+        },
+        {
+          "key": "kosterSlater1954impurity",
+          "entry_type": "article",
+          "start_line": 840,
+          "entry_sha256": "c790a03a8eec3dd1e8629cdd50b01d1db527f0df6ae335a282796d1cffca2e71",
+          "doi": "10.1103/PhysRev.95.1167",
+          "retained_fields": {
+            "author": "{Koster, G. F. and Slater, J. C.}",
+            "title": "{Wave Functions for Impurity Levels}",
+            "journal": "{Physical Review}",
+            "volume": "{95}",
+            "number": "{5}",
+            "pages": "{1167--1176}",
+            "year": "{1954}",
+            "doi": "{10.1103/PhysRev.95.1167}"
+          }
+        },
+        {
+          "key": "simon1976weak",
+          "entry_type": "article",
+          "start_line": 851,
+          "entry_sha256": "64c9e0ce11b152e754a4444a5b3bac2db728e143559bd6b011f2624019f6495d",
+          "doi": "10.1016/0003-4916(76)90038-5",
+          "retained_fields": {
+            "author": "{Simon, Barry}",
+            "title": "{The Bound State of Weakly Coupled {Schrödinger} Operators in One and Two Dimensions}",
+            "journal": "{Annals of Physics}",
+            "volume": "{97}",
+            "number": "{2}",
+            "pages": "{279--288}",
+            "year": "{1976}",
+            "doi": "{10.1016/0003-4916(76)90038-5}"
+          }
+        },
+        {
+          "key": "parzygnat2010",
+          "entry_type": "article",
+          "start_line": 862,
+          "entry_sha256": "c272bddb48c483ec2427c4a6a15359feaa5c415a894c5e83e8968627b566fc20",
+          "doi": "10.1103/PhysRevB.81.155324",
+          "retained_fields": {
+            "author": "{Parzygnat, Arthur and Lee, Karen K. Y. and Avniel, Yehuda and Johnson, Steven G.}",
+            "title": "{Sufficient Conditions for Two-Dimensional Localization by Arbitrarily Weak Defects in Periodic Potentials with Band Gaps}",
+            "journal": "{Physical Review B}",
+            "volume": "{81}",
+            "number": "{15}",
+            "pages": "{155324}",
+            "year": "{2010}",
+            "doi": "{10.1103/PhysRevB.81.155324}"
+          }
+        },
+        {
+          "key": "hoeferWeinstein2011",
+          "entry_type": "article",
+          "start_line": 873,
+          "entry_sha256": "c2af385378147697abcf740a6ef35d28938e07b39c22f30d01dd2c296caf867f",
+          "doi": "10.1137/100807302",
+          "retained_fields": {
+            "author": "{Hoefer, M. A. and Weinstein, M. I.}",
+            "title": "{Defect Modes and Homogenization of Periodic {Schrödinger} Operators}",
+            "journal": "{SIAM Journal on Mathematical Analysis}",
+            "volume": "{43}",
+            "number": "{2}",
+            "pages": "{971--996}",
+            "year": "{2011}",
+            "doi": "{10.1137/100807302}"
+          }
+        },
+        {
+          "key": "ducheneVukicevicWeinstein2015",
+          "entry_type": "article",
+          "start_line": 884,
+          "entry_sha256": "9430431feb7ae9fc552ce25b999e6547872a91c36e0857fd1ba0b0d12d88da8b",
+          "doi": "10.4310/CMS.2015.v13.n3.a9",
+          "retained_fields": {
+            "author": "{Duchêne, Vincent and Vukićević, Iva and Weinstein, Michael I.}",
+            "title": "{Homogenized Description of Defect Modes in Periodic Structures with Localized Defects}",
+            "journal": "{Communications in Mathematical Sciences}",
+            "volume": "{13}",
+            "number": "{3}",
+            "pages": "{777--823}",
+            "year": "{2015}",
+            "doi": "{10.4310/CMS.2015.v13.n3.a9}"
+          }
+        },
+        {
+          "key": "nakamuraTadano2021",
+          "entry_type": "article",
+          "start_line": 895,
+          "entry_sha256": "608853d332fd5cc5b34f90bb1b78d2439e86897bcdc6c595a016d10d6d112add",
+          "doi": "10.4171/JST/343",
+          "retained_fields": {
+            "author": "{Nakamura, Shu and Tadano, Yukihide}",
+            "title": "{On a Continuum Limit of Discrete {Schrödinger} Operators on Square Lattices}",
+            "journal": "{Journal of Spectral Theory}",
+            "volume": "{11}",
+            "number": "{1}",
+            "pages": "{355--367}",
+            "year": "{2021}",
+            "doi": "{10.4171/JST/343}"
+          }
+        },
+        {
+          "key": "koenigLeeHammer2011",
+          "entry_type": "article",
+          "start_line": 906,
+          "entry_sha256": "1876d9404053d07f239c4f08225df14599cf9f3cf1dcd731f7179bc657bf1019",
+          "doi": "10.1103/PhysRevLett.107.112001",
+          "retained_fields": {
+            "author": "{König, Sebastian and Lee, Dean and Hammer, H.-W.}",
+            "title": "{Volume Dependence of Bound States with Angular Momentum}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{107}",
+            "number": "{11}",
+            "pages": "{112001}",
+            "year": "{2011}",
+            "doi": "{10.1103/PhysRevLett.107.112001}"
+          }
+        },
+        {
+          "key": "gamble2015",
+          "entry_type": "article",
+          "start_line": 917,
+          "entry_sha256": "62b4dfdc1d4a8072a96a0d70d6b1920663b74bdf3f7e8a38f445bcef4a94bda9",
+          "doi": "10.1103/PhysRevB.91.235318",
+          "retained_fields": {
+            "author": "{Gamble, John King and Jacobson, N. Tobias and Nielsen, Erik and Baczewski, Andrew D. and Moussa, Jonathan E. and Montaño, Inès and Muller, Richard P.}",
+            "title": "{Multivalley Effective Mass Theory Simulation of Donors in Silicon}",
+            "journal": "{Physical Review B}",
+            "volume": "{91}",
+            "number": "{23}",
+            "pages": "{235318}",
+            "year": "{2015}",
+            "doi": "{10.1103/PhysRevB.91.235318}"
+          }
+        },
+        {
+          "key": "berlijnVoljaKu2011",
+          "entry_type": "article",
+          "start_line": 928,
+          "entry_sha256": "32f246edcd2b44b342d0cd02c813934555f09ce811b0610c0f70200103345e79",
+          "doi": "10.1103/PhysRevLett.106.077005",
+          "retained_fields": {
+            "author": "{Berlijn, Tom and Volja, Dmitri and Ku, Wei}",
+            "title": "{Can Disorder Alone Destroy the {$e_g'$} Hole Pockets of {Na$_x$CoO$_2$}? A {Wannier} Function Based First-Principles Method for Disordered Systems}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{106}",
+            "number": "{7}",
+            "pages": "{077005}",
+            "year": "{2011}",
+            "doi": "{10.1103/PhysRevLett.106.077005}"
+          }
+        },
+        {
+          "key": "corsettiMostofi2011",
+          "entry_type": "article",
+          "start_line": 941,
+          "entry_sha256": "860c629fc7c43e1d949577dda5ba2fb4c5f6f21f4dbd33e7da3efa6cc467a6af",
+          "doi": "10.1103/PhysRevB.84.035209",
+          "retained_fields": {
+            "author": "{Corsetti, Fabiano and Mostofi, Arash A.}",
+            "title": "{System-Size Convergence of Point Defect Properties: The Case of the Silicon Vacancy}",
+            "journal": "{Physical Review B}",
+            "volume": "{84}",
+            "number": "{3}",
+            "pages": "{035209}",
+            "year": "{2011}",
+            "doi": "{10.1103/PhysRevB.84.035209}"
+          }
+        },
+        {
+          "key": "lihmPark2019",
+          "entry_type": "article",
+          "start_line": 953,
+          "entry_sha256": "8c0189168db3db192ee2ae3acfdac46fda42884c3105e6b934f5e8895798c124",
+          "doi": "10.1103/PhysRevB.99.125117",
+          "retained_fields": {
+            "author": "{Lihm, Jae-Mo and Park, Cheol-Hwan}",
+            "title": "{Reliable Methods for Seamless Stitching of Tight-Binding Models Based on Maximally Localized {Wannier} Functions}",
+            "journal": "{Physical Review B}",
+            "volume": "{99}",
+            "number": "{12}",
+            "pages": "{125117}",
+            "year": "{2019}",
+            "doi": "{10.1103/PhysRevB.99.125117}"
+          }
+        },
+        {
+          "key": "luParkZhouBernardi2020",
+          "entry_type": "article",
+          "start_line": 965,
+          "entry_sha256": "cdb64bfe2686ef33c6a13889d2d0c885b1a3a673d78e787dc9ca40530567e67b",
+          "doi": "10.1038/s41524-020-0284-y",
+          "retained_fields": {
+            "author": "{Lu, I-Te and Park, Jinsoo and Zhou, Jin-Jian and Bernardi, Marco}",
+            "title": "{Ab Initio Electron-Defect Interactions Using {Wannier} Functions}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{6}",
+            "pages": "{17}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41524-020-0284-y}"
+          }
+        },
+        {
+          "key": "kangMuechler2026",
+          "entry_type": "misc",
+          "start_line": 975,
+          "entry_sha256": "1e626da05f006ce735033f8cfe03ce59961d4c3303504b8b1642ef11b7c207f4",
+          "doi": "10.48550/arXiv.2606.10139",
+          "retained_fields": {
+            "author": "{Kang, Hyosik and Muechler, Lukas}",
+            "title": "{Predicting Defect States: A Quick Screening Protocol for Substitutional Point Defect Engineering}",
+            "year": "{2026}",
+            "eprint": "{2606.10139}",
+            "archiveprefix": "{arXiv}",
+            "primaryclass": "{cond-mat.mtrl-sci}",
+            "doi": "{10.48550/arXiv.2606.10139}",
+            "note": "{Preprint, version 1, 8 June 2026}"
+          }
+        },
+        {
+          "key": "shiXieZhangChuGong2026",
+          "entry_type": "misc",
+          "start_line": 987,
+          "entry_sha256": "e2dccdcdcf0939da14b1d8005dc5194da45154c0cd786f6c7324925db2b113d3",
+          "doi": "10.48550/arXiv.2606.25862",
+          "retained_fields": {
+            "author": "{Shi, Haozhe and Xie, Yuncheng and Zhang, Tong and Chu, Weibin and Gong, Xin-Gao}",
+            "title": "{First-Principles Quantum-Spectral Framework for Elementary Vortex Pinning in Superconductors}",
+            "year": "{2026}",
+            "eprint": "{2606.25862}",
+            "archiveprefix": "{arXiv}",
+            "primaryclass": "{cond-mat.supr-con}",
+            "doi": "{10.48550/arXiv.2606.25862}",
+            "note": "{Preprint, version 2, 4 August 2026}"
+          }
+        },
+        {
+          "key": "demouraUllrich2021",
+          "entry_type": "inproceedings",
+          "start_line": 1000,
+          "entry_sha256": "64760f03a073e2e36bcf8489ca8dd91298069479a02c5e176c3ffd504ed79192",
+          "doi": "10.1007/978-3-030-79876-5_37",
+          "retained_fields": {
+            "author": "{de Moura, Leonardo and Ullrich, Sebastian}",
+            "title": "{The {Lean 4} Theorem Prover and Programming Language}",
+            "booktitle": "{Automated Deduction---CADE 28}",
+            "series": "{Lecture Notes in Computer Science}",
+            "volume": "{12699}",
+            "pages": "{625--635}",
+            "publisher": "{Springer}",
+            "address": "{Cham}",
+            "year": "{2021}",
+            "doi": "{10.1007/978-3-030-79876-5_37}"
+          }
+        },
+        {
+          "key": "mathlib2020",
+          "entry_type": "inproceedings",
+          "start_line": 1013,
+          "entry_sha256": "19a1ab4f47acf7d3e03c6d6cd05e550b9e5c0d7ed91720eb3676b7d2fa735b56",
+          "doi": "10.1145/3372885.3373824",
+          "retained_fields": {
+            "author": "{{The mathlib Community}}",
+            "title": "{The {Lean} Mathematical Library}",
+            "booktitle": "{Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs}",
+            "pages": "{367--381}",
+            "publisher": "{Association for Computing Machinery}",
+            "address": "{New York, NY, USA}",
+            "year": "{2020}",
+            "doi": "{10.1145/3372885.3373824}"
+          }
+        },
+        {
+          "key": "nipkowPaulsonWenzel2002",
+          "entry_type": "book",
+          "start_line": 1024,
+          "entry_sha256": "96ded5f1e32d49ba0d35ae7394c23916f9d8a5fe4a62db9d46a9c77f96aa15c4",
+          "doi": "10.1007/3-540-45949-9",
+          "retained_fields": {
+            "author": "{Nipkow, Tobias and Paulson, Lawrence C. and Wenzel, Markus}",
+            "title": "{{Isabelle/HOL}: A Proof Assistant for Higher-Order Logic}",
+            "series": "{Lecture Notes in Computer Science}",
+            "volume": "{2283}",
+            "publisher": "{Springer}",
+            "address": "{Berlin and Heidelberg}",
+            "year": "{2002}",
+            "doi": "{10.1007/3-540-45949-9}"
+          }
+        },
+        {
+          "key": "bertotCasteran2004",
+          "entry_type": "book",
+          "start_line": 1035,
+          "entry_sha256": "ce52b9762bb41a56977cd2ea379efd1467aba3400d82b665e5f622d33e4e57fe",
+          "doi": "10.1007/978-3-662-07964-5",
+          "retained_fields": {
+            "author": "{Bertot, Yves and Cast{\\'e}ran, Pierre}",
+            "title": "{Interactive Theorem Proving and Program Development: {Coq'Art}: The Calculus of Inductive Constructions}",
+            "series": "{Texts in Theoretical Computer Science. An EATCS Series}",
+            "publisher": "{Springer}",
+            "address": "{Berlin and Heidelberg}",
+            "year": "{2004}",
+            "doi": "{10.1007/978-3-662-07964-5}"
+          }
+        },
+        {
+          "key": "prodanKohn2005",
+          "entry_type": "article",
+          "start_line": 1046,
+          "entry_sha256": "34cb17fbcde43b669764587997c176829e1c17ef2a3c72d6399e77aaa8e16cf7",
+          "doi": "10.1073/pnas.0505436102",
+          "retained_fields": {
+            "author": "{Prodan, Emil and Kohn, Walter}",
+            "title": "{Nearsightedness of Electronic Matter}",
+            "journal": "{Proceedings of the National Academy of Sciences}",
+            "volume": "{102}",
+            "number": "{33}",
+            "pages": "{11635--11638}",
+            "year": "{2005}",
+            "doi": "{10.1073/pnas.0505436102}"
+          }
+        },
+        {
+          "key": "kato1995",
+          "entry_type": "book",
+          "start_line": 1057,
+          "entry_sha256": "d109ccbb13f8814f67d92e7e6970fbc0ee7be3e477ccfcd7c2e12e065f6fa4ee",
+          "doi": "10.1007/978-3-642-66282-9",
+          "retained_fields": {
+            "author": "{Kato, Tosio}",
+            "title": "{Perturbation Theory for Linear Operators}",
+            "edition": "{2}",
+            "series": "{Classics in Mathematics}",
+            "publisher": "{Springer}",
+            "address": "{Berlin and Heidelberg}",
+            "year": "{1995}",
+            "doi": "{10.1007/978-3-642-66282-9}"
+          }
+        },
+        {
+          "key": "starrost1996",
+          "entry_type": "article",
+          "start_line": 1068,
+          "entry_sha256": "46b1393f5ada82bb59ca1a2c985399aacfec545205439731fdc4d30914b469f7",
+          "doi": "10.1103/PhysRevB.53.12549",
+          "retained_fields": {
+            "author": "{Starrost, F. and Bornholdt, S. and Solterbeck, C. and Schattke, W.}",
+            "title": "{Band-Structure Parameters by Genetic Algorithm}",
+            "journal": "{Physical Review B}",
+            "volume": "{53}",
+            "pages": "{12549--12552}",
+            "year": "{1996}",
+            "doi": "{10.1103/PhysRevB.53.12549}",
+            "note": "{Erratum: Physical Review B 54, 17226 (1996)}"
+          }
+        },
+        {
+          "key": "stiles1997",
+          "entry_type": "article",
+          "start_line": 1079,
+          "entry_sha256": "58b2b395626fbd579d4e6960370f2759b314f7b70dc54680753ba132635d5887",
+          "doi": "10.1103/PhysRevB.55.4168",
+          "retained_fields": {
+            "author": "{Stiles, M. D.}",
+            "title": "{Generalized {Slater--Koster} Method for Fitting Band Structures}",
+            "journal": "{Physical Review B}",
+            "volume": "{55}",
+            "pages": "{4168--4173}",
+            "year": "{1997}",
+            "doi": "{10.1103/PhysRevB.55.4168}"
+          }
+        },
+        {
+          "key": "klimeck2000",
+          "entry_type": "article",
+          "start_line": 1089,
+          "entry_sha256": "d360fdbd3eac26eca6cf7a415de27f4d3032add8dceff6c8a8d418ca3af0295f",
+          "doi": "10.1006/spmi.1999.0797",
+          "retained_fields": {
+            "author": "{Klimeck, Gerhard and Bowen, R. Chris and Boykin, Timothy B. and Salazar-Lazaro, Carlos and Cwik, Thomas A. and Stoica, Adrian}",
+            "title": "{{Si} Tight-Binding Parameters from Genetic Algorithm Fitting}",
+            "journal": "{Superlattices and Microstructures}",
+            "volume": "{27}",
+            "number": "{2--3}",
+            "pages": "{77--88}",
+            "year": "{2000}",
+            "doi": "{10.1006/spmi.1999.0797}"
+          }
+        },
+        {
+          "key": "boykinKlimeckOyafuso2004",
+          "entry_type": "article",
+          "start_line": 1101,
+          "entry_sha256": "fba9a01599a2b49de684c5e696920d4dfb9ec8391df71c68ce76565c7dc7f2ea",
+          "doi": "10.1103/PhysRevB.69.115201",
+          "retained_fields": {
+            "author": "{Boykin, Timothy B. and Klimeck, Gerhard and Oyafuso, Fabiano}",
+            "title": "{Valence Band Effective-Mass Expressions in the {$sp^3d^5s^{\\ast}$} Empirical Tight-Binding Model Applied to a {Si} and {Ge} Parametrization}",
+            "journal": "{Physical Review B}",
+            "volume": "{69}",
+            "pages": "{115201}",
+            "year": "{2004}",
+            "doi": "{10.1103/PhysRevB.69.115201}"
+          }
+        },
+        {
+          "key": "wangEtAl2021",
+          "entry_type": "article",
+          "start_line": 1113,
+          "entry_sha256": "aed717b6e34b0350797cac15573cd79c6baed8407fd71823ba81f7cac2ab781d",
+          "doi": "10.1038/s41524-020-00490-5",
+          "retained_fields": {
+            "author": "{Wang, Zifeng and Ye, Shizhuo and Wang, Hao and He, Jin and Huang, Qijun and Chang, Sheng}",
+            "title": "{Machine Learning Method for Tight-Binding Hamiltonian Parameterization from Ab-Initio Band Structure}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{7}",
+            "number": "{1}",
+            "pages": "{11}",
+            "year": "{2021}",
+            "doi": "{10.1038/s41524-020-00490-5}"
+          }
+        },
+        {
+          "key": "zhangEtAl2022",
+          "entry_type": "article",
+          "start_line": 1126,
+          "entry_sha256": "aad8bdb4e0bad7a96cc695d161a7be6de4ce67adb44fabd14b1e26b1c0df29d5",
+          "doi": "10.1038/s41524-022-00843-2",
+          "retained_fields": {
+            "author": "{Zhang, Liwei and Onat, Berk and Dusson, Genevi{\\`e}ve and McSloy, Adam and Anand, Gautam and Maurer, Reinhard J. and Ortner, Christoph and Kermode, James R.}",
+            "title": "{Equivariant Analytical Mapping of First Principles Hamiltonians to Accurate and Transferable Materials Models}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{8}",
+            "number": "{1}",
+            "pages": "{158}",
+            "year": "{2022}",
+            "doi": "{10.1038/s41524-022-00843-2}"
+          }
+        },
+        {
+          "key": "schwadeEtAl2026",
+          "entry_type": "article",
+          "start_line": 1140,
+          "entry_sha256": "16692dda54d3749768e06332305e9ef6ad54d55dcc8792f3966c025b3880fbe8",
+          "doi": "10.1038/s41467-026-70865-7",
+          "retained_fields": {
+            "author": "{Schwade, Martin and Zhang, Shaoming and Vonhoff, Frederik and Delgado, Frederico P. and Egger, David A.}",
+            "title": "{Physics-Informed Hamiltonian Learning for Large-Scale Optoelectronic Property Prediction}",
+            "journal": "{Nature Communications}",
+            "volume": "{17}",
+            "number": "{1}",
+            "pages": "{2652}",
+            "year": "{2026}",
+            "doi": "{10.1038/s41467-026-70865-7}"
+          }
+        },
+        {
+          "key": "neumaier2004",
+          "entry_type": "article",
+          "start_line": 1153,
+          "entry_sha256": "57c6a69124c95151bb60ce3a1d796dac1d9fe625ef10201a3fcf88cab29cf9c0",
+          "doi": "10.1017/S0962492904000194",
+          "retained_fields": {
+            "author": "{Neumaier, Arnold}",
+            "title": "{Complete Search in Continuous Global Optimization and Constraint Satisfaction}",
+            "journal": "{Acta Numerica}",
+            "volume": "{13}",
+            "pages": "{271--369}",
+            "year": "{2004}",
+            "doi": "{10.1017/S0962492904000194}"
+          }
+        },
+        {
+          "key": "rudin1976",
+          "entry_type": "book",
+          "start_line": 1163,
+          "entry_sha256": "dec41a8d885cfecc9c5f1dd4cf6dee6a175f3fdbcfde1e29a668464fe0b1141e",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Rudin, Walter}",
+            "title": "{Principles of Mathematical Analysis}",
+            "edition": "{3}",
+            "publisher": "{McGraw-Hill}",
+            "address": "{New York}",
+            "year": "{1976}"
+          }
+        },
+        {
+          "key": "milaneseEtAl1996",
+          "entry_type": "book",
+          "start_line": 1172,
+          "entry_sha256": "5df2e71fff51c8b9b3061eb0f41c9290749b44979d82fd6ed4a82b538b9fdbd5",
+          "doi": "10.1007/978-1-4757-9545-5",
+          "retained_fields": {
+            "editor": "{Milanese, Mario and Norton, John and Piet-Lahanier, H{\\'e}l{\\`e}ne and Walter, {\\'E}ric}",
+            "title": "{Bounding Approaches to System Identification}",
+            "publisher": "{Plenum Press}",
+            "address": "{New York}",
+            "year": "{1996}",
+            "doi": "{10.1007/978-1-4757-9545-5}"
+          }
+        },
+        {
+          "key": "mooreKearfottCloud2009",
+          "entry_type": "book",
+          "start_line": 1181,
+          "entry_sha256": "a3f7eaa8cd0632e007b00948a40eff1e9917e667dc0981708b5587d96e3095a2",
+          "doi": "10.1137/1.9780898717716",
+          "retained_fields": {
+            "author": "{Moore, Ramon E. and Kearfott, R. Baker and Cloud, Michael J.}",
+            "title": "{Introduction to Interval Analysis}",
+            "publisher": "{Society for Industrial and Applied Mathematics}",
+            "address": "{Philadelphia}",
+            "year": "{2009}",
+            "doi": "{10.1137/1.9780898717716}"
+          }
+        },
+        {
+          "key": "mclachlan1947",
+          "entry_type": "book",
+          "start_line": 1190,
+          "entry_sha256": "21d0a1136b5607ce9a4eddc441e4dfcdd8f3039976e45c37e56487b6b562f794",
+          "doi": null,
+          "retained_fields": {
+            "author": "{McLachlan, N. W.}",
+            "title": "{Theory and Application of Mathieu Functions}",
+            "publisher": "{Clarendon Press}",
+            "address": "{Oxford}",
+            "year": "{1947}"
+          }
+        },
+        {
+          "key": "payne1992",
+          "entry_type": "article",
+          "start_line": 1198,
+          "entry_sha256": "c91a2cb8b01f454d7ca38213d25117a843c3a2368a4eecae866e213d423b9dca",
+          "doi": "10.1103/RevModPhys.64.1045",
+          "retained_fields": {
+            "author": "{Payne, M. C. and Teter, M. P. and Allan, D. C. and Arias, T. A. and Joannopoulos, J. D.}",
+            "title": "{Iterative Minimization Techniques for Ab Initio Total-Energy Calculations: Molecular Dynamics and Conjugate Gradients}",
+            "journal": "{Reviews of Modern Physics}",
+            "volume": "{64}",
+            "number": "{4}",
+            "pages": "{1045--1097}",
+            "year": "{1992}",
+            "doi": "{10.1103/RevModPhys.64.1045}"
+          }
+        },
+        {
+          "key": "chelikowsky1994",
+          "entry_type": "article",
+          "start_line": 1211,
+          "entry_sha256": "bf728d6c1a180b37b3649912cab28b9f799222c66b953db5cf8f790e6c5100c1",
+          "doi": "10.1103/PhysRevLett.72.1240",
+          "retained_fields": {
+            "author": "{Chelikowsky, James R. and Troullier, N. and Saad, Y.}",
+            "title": "{Finite-Difference-Pseudopotential Method: Electronic Structure Calculations without a Basis}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{72}",
+            "number": "{8}",
+            "pages": "{1240--1243}",
+            "year": "{1994}",
+            "doi": "{10.1103/PhysRevLett.72.1240}"
+          }
+        },
+        {
+          "key": "trefethen2000",
+          "entry_type": "book",
+          "start_line": 1223,
+          "entry_sha256": "6f83af3a8a8f5ec5e91bf753d76d317c329c4d306e796aa8f480a4645e04b5b1",
+          "doi": "10.1137/1.9780898719598",
+          "retained_fields": {
+            "author": "{Trefethen, Lloyd N.}",
+            "title": "{Spectral Methods in {MATLAB}}",
+            "series": "{Software, Environments, and Tools}",
+            "volume": "{10}",
+            "publisher": "{Society for Industrial and Applied Mathematics}",
+            "address": "{Philadelphia, PA}",
+            "year": "{2000}",
+            "doi": "{10.1137/1.9780898719598}"
+          }
+        },
+        {
+          "key": "golubVanLoan2013",
+          "entry_type": "book",
+          "start_line": 1234,
+          "entry_sha256": "a43c246d959846350e36a1c79ce329be43c85526f891cef136c6e0e5f2fb60e4",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Golub, Gene H. and Van Loan, Charles F.}",
+            "title": "{Matrix Computations}",
+            "edition": "{4}",
+            "series": "{Johns Hopkins Studies in the Mathematical Sciences}",
+            "publisher": "{Johns Hopkins University Press}",
+            "address": "{Baltimore, MD}",
+            "year": "{2013}",
+            "isbn": "{978-1-4214-0794-4}"
+          }
+        },
+        {
+          "key": "harris2020",
+          "entry_type": "article",
+          "start_line": 1245,
+          "entry_sha256": "41ab965b25e28cdb25ee43d861502c114e790c924e8fcb8ecd89c7eacd07a178",
+          "doi": "10.1038/s41586-020-2649-2",
+          "retained_fields": {
+            "author": "{Harris, Charles R. and Millman, K. Jarrod and van der Walt, St{\\'e}fan J. and Gommers, Ralf and Virtanen, Pauli and Cournapeau, David and Wieser, Eric and Taylor, Julian and Berg, Sebastian and Smith, Nathaniel J. and others}",
+            "title": "{Array Programming with {NumPy}}",
+            "journal": "{Nature}",
+            "volume": "{585}",
+            "pages": "{357--362}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41586-020-2649-2}"
+          }
+        },
+        {
+          "key": "virtanen2020",
+          "entry_type": "article",
+          "start_line": 1258,
+          "entry_sha256": "62ed6de6af87fc7c5051c28089f1baf67986e628e68b52b762a25ac3f9a31087",
+          "doi": "10.1038/s41592-019-0686-2",
+          "retained_fields": {
+            "author": "{Virtanen, Pauli and Gommers, Ralf and Oliphant, Travis E. and Haberland, Matt and Reddy, Tyler and Cournapeau, David and Burovski, Evgeni and Peterson, Pearu and Weckesser, Warren and Bright, Jonathan and others}",
+            "title": "{{SciPy} 1.0: Fundamental Algorithms for Scientific Computing in {Python}}",
+            "journal": "{Nature Methods}",
+            "volume": "{17}",
+            "pages": "{261--272}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41592-019-0686-2}"
+          }
+        },
+        {
+          "key": "bornOppenheimer1927",
+          "entry_type": "article",
+          "start_line": 1272,
+          "entry_sha256": "9363a035b221ab2eeeea4cc0890d13b58e4728af4a7b5124c1346e8b009637fa",
+          "doi": "10.1002/andp.19273892002",
+          "retained_fields": {
+            "author": "{Born, Max and Oppenheimer, Robert}",
+            "title": "{Zur Quantentheorie der Molekeln}",
+            "journal": "{Annalen der Physik}",
+            "volume": "{389}",
+            "number": "{20}",
+            "pages": "{457--484}",
+            "year": "{1927}",
+            "doi": "{10.1002/andp.19273892002}"
+          }
+        },
+        {
+          "key": "giannozzi2020",
+          "entry_type": "article",
+          "start_line": 1283,
+          "entry_sha256": "07dfec7a81f8a044fc594913304547c8e7e2c9668d2f1bcc2864513f75270596",
+          "doi": "10.1063/5.0005082",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and others}",
+            "title": "{{Quantum ESPRESSO} toward the Exascale}",
+            "journal": "{The Journal of Chemical Physics}",
+            "volume": "{152}",
+            "number": "{15}",
+            "pages": "{154105}",
+            "year": "{2020}",
+            "doi": "{10.1063/5.0005082}"
+          }
+        },
+        {
+          "key": "carnimeo2023",
+          "entry_type": "article",
+          "start_line": 1294,
+          "entry_sha256": "9a28448b2fe789af1e9c65884d3e3b50b53aed2810abe2d5a2f66bc2c0fb9a04",
+          "doi": "10.1021/acs.jctc.3c00249",
+          "retained_fields": {
+            "author": "{Carnimeo, Ivan and others}",
+            "title": "{{Quantum ESPRESSO}: One Further Step toward the Exascale}",
+            "journal": "{Journal of Chemical Theory and Computation}",
+            "volume": "{19}",
+            "number": "{20}",
+            "pages": "{6992--7006}",
+            "year": "{2023}",
+            "doi": "{10.1021/acs.jctc.3c00249}"
+          }
+        },
+        {
+          "key": "quantumEspressoDocumentation",
+          "entry_type": "misc",
+          "start_line": 1305,
+          "entry_sha256": "2d77e40847093258c2bf8acce782f299c2ec78687a85f7f82cc2e48c88204687",
+          "doi": null,
+          "retained_fields": {
+            "author": "{{Quantum ESPRESSO Foundation}}",
+            "title": "{Documentation for {Quantum ESPRESSO}}",
+            "url": "{https://www.quantum-espresso.org/documentation/}",
+            "urldate": "{2026-08-18}"
+          }
+        },
+        {
+          "key": "wannier90Website",
+          "entry_type": "misc",
+          "start_line": 1312,
+          "entry_sha256": "49a1c22e1155c8082b7c4b8e614f6fe1012abc3cad2228f2a0c3e2a53ffec739",
+          "doi": null,
+          "retained_fields": {
+            "author": "{{Wannier90 developers}}",
+            "title": "{{Wannier90}}",
+            "url": "{https://wannier.org/}",
+            "urldate": "{2026-08-18}"
+          }
+        },
+        {
+          "key": "tantardini2024",
+          "entry_type": "article",
+          "start_line": 1319,
+          "entry_sha256": "7148b29d44b07c638ade7a89690de22783a0155b5a57dc39225c42e14be9768c",
+          "doi": "10.1016/j.cpc.2023.109002",
+          "retained_fields": {
+            "author": "{Tantardini, Christian and others}",
+            "title": "{Generating and Grading 34 Optimised Norm-Conserving Vanderbilt Pseudopotentials for Actinides and Super-Heavy Elements in the {PseudoDojo}}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{295}",
+            "pages": "{109002}",
+            "year": "{2024}",
+            "doi": "{10.1016/j.cpc.2023.109002}"
+          }
+        },
+        {
+          "key": "pseudodojoRepository",
+          "entry_type": "misc",
+          "start_line": 1329,
+          "entry_sha256": "701f60359f4b57bae0b5166cf802a0d2ee5d3ffc23071ede6fa22cb414cba134",
+          "doi": null,
+          "retained_fields": {
+            "author": "{{PseudoDojo developers}}",
+            "title": "{{PseudoDojo}: Python Package to Generate and Validate Pseudopotentials}",
+            "url": "{https://github.com/PseudoDojo/pseudodojo}",
+            "urldate": "{2026-08-18}"
+          }
+        },
+        {
+          "key": "komsa2012",
+          "entry_type": "article",
+          "start_line": 1336,
+          "entry_sha256": "ea9e37f822b75a63ae47c7480d83220829786b0a0d77e380023c2533eb6641f5",
+          "doi": "10.1103/PhysRevB.86.045112",
+          "retained_fields": {
+            "author": "{Komsa, Hannu-Pekka and Rantala, Tapio T. and Pasquarello, Alfredo}",
+            "title": "{Finite-Size Supercell Correction Schemes for Charged Defect Calculations}",
+            "journal": "{Physical Review B}",
+            "volume": "{86}",
+            "number": "{4}",
+            "pages": "{045112}",
+            "year": "{2012}",
+            "doi": "{10.1103/PhysRevB.86.045112}"
+          }
+        },
+        {
+          "key": "li2025mlreview",
+          "entry_type": "article",
+          "start_line": 1347,
+          "entry_sha256": "20a9a8c8ac90b3bd365c16ebab23f263afb0257c4bbea562647601b67df0f45a",
+          "doi": "10.20517/jmi.2025.17",
+          "retained_fields": {
+            "author": "{Li, Yifan and Zhang, Xiuying and Liu, Mingkang and Shen, Lei}",
+            "title": "{A Critical Review of Machine Learning Interatomic Potentials and Hamiltonian}",
+            "journal": "{Journal of Materials Informatics}",
+            "volume": "{5}",
+            "number": "{4}",
+            "year": "{2025}",
+            "doi": "{10.20517/jmi.2025.17}"
+          }
+        },
+        {
+          "key": "zou2026mltbReview",
+          "entry_type": "article",
+          "start_line": 1357,
+          "entry_sha256": "1e5f945b43a39acdd41610236dc59f60a2116bcff37c2f22b6bb72e21b8b1520",
+          "doi": "10.1088/1674-1056/ae15ef",
+          "retained_fields": {
+            "author": "{Zou, Jijie and others}",
+            "title": "{Review of Machine Learning Tight-Binding Models: Route to Accurate and Scalable Electronic Simulations}",
+            "journal": "{Chinese Physics B}",
+            "volume": "{35}",
+            "number": "{1}",
+            "pages": "{017101}",
+            "year": "{2026}",
+            "doi": "{10.1088/1674-1056/ae15ef}"
+          }
+        },
+        {
+          "key": "gu2024deeptb",
+          "entry_type": "article",
+          "start_line": 1368,
+          "entry_sha256": "5b7499822be169a018b60d2587502c9c37043257b669d3a3f693d9e84ba3cb62",
+          "doi": "10.1038/s41467-024-51006-4",
+          "retained_fields": {
+            "author": "{Gu, Qiangqiang and Zhouyin, Zhanghao and Pandey, Shishir Kumar and Zhang, Peng and Zhang, Linfeng and E, Weinan}",
+            "title": "{Deep Learning Tight-Binding Approach for Large-Scale Electronic Simulations at Finite Temperatures with Ab Initio Accuracy}",
+            "journal": "{Nature Communications}",
+            "volume": "{15}",
+            "number": "{1}",
+            "pages": "{6772}",
+            "year": "{2024}",
+            "doi": "{10.1038/s41467-024-51006-4}"
+          }
+        },
+        {
+          "key": "deeptbProject2024",
+          "entry_type": "misc",
+          "start_line": 1379,
+          "entry_sha256": "e759a2dcfde2a95efdce1737fd3ea570c9000d7e9e8fbfc737a22c04894ee0c3",
+          "doi": null,
+          "retained_fields": {
+            "author": "{{DeepModeling}}",
+            "title": "{{DeePTB}: Efficient Deep Learning-Based Tight-Binding Approach}",
+            "year": "{2024}",
+            "url": "{https://blogs.deepmodeling.com/deeptb/}",
+            "urldate": "{2026-08-18}"
+          }
+        },
+        {
+          "key": "li2022deeph",
+          "entry_type": "article",
+          "start_line": 1387,
+          "entry_sha256": "d4e19aabbbeb690e93630cae18fe98830f3330f15bd342128319eea6612c51ce",
+          "doi": "10.1038/s43588-022-00265-6",
+          "retained_fields": {
+            "author": "{Li, He and Wang, Zun and Zou, Nianlong and Ye, Meng and Xu, Runzhang and Gong, Xiaoxun and Duan, Wenhui and Xu, Yong}",
+            "title": "{Deep-Learning Density Functional Theory Hamiltonian for Efficient Ab Initio Electronic-Structure Calculation}",
+            "journal": "{Nature Computational Science}",
+            "volume": "{2}",
+            "number": "{6}",
+            "pages": "{367--377}",
+            "year": "{2022}",
+            "doi": "{10.1038/s43588-022-00265-6}"
+          }
+        },
+        {
+          "key": "yuan2024deephr",
+          "entry_type": "misc",
+          "start_line": 1398,
+          "entry_sha256": "651f5401d205b3ec56d82c4825b494054323f0c098063c0e9408c573c1e41cf7",
+          "doi": "10.48550/arXiv.2407.14379",
+          "retained_fields": {
+            "author": "{Yuan, Zilong and others}",
+            "title": "{Deep Learning Density Functional Theory Hamiltonian in Real Space}",
+            "year": "{2024}",
+            "eprint": "{2407.14379}",
+            "archiveprefix": "{arXiv}",
+            "primaryclass": "{physics.comp-ph}",
+            "doi": "{10.48550/arXiv.2407.14379}"
+          }
+        },
+        {
+          "key": "yuan2026deephr",
+          "entry_type": "article",
+          "start_line": 1408,
+          "entry_sha256": "31f9c03ea613ec64f616f8a1d03dc669a7c4f9e5401b48f129a078754d1b5b8f",
+          "doi": "10.1103/mbhs-vlby",
+          "retained_fields": {
+            "author": "{Yuan, Zilong and others}",
+            "title": "{Deep-Learning Density Functional Theory Hamiltonian in Real Space}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{137}",
+            "number": "{4}",
+            "pages": "{046401}",
+            "year": "{2026}",
+            "doi": "{10.1103/mbhs-vlby}"
+          }
+        },
+        {
+          "key": "fried2025pointDefects",
+          "entry_type": "article",
+          "start_line": 1419,
+          "entry_sha256": "f282d785c59b333cf23fd850ae677e9de71b215a77915d326c5bda10b00e3124",
+          "doi": "10.1038/s41524-025-01634-1",
+          "retained_fields": {
+            "author": "{Fried, Henry Phillip and Barragan-Yani, Daniel and Libisch, Florian and Wirtz, Ludger}",
+            "title": "{A Machine Learning Approach to Predict Tight-Binding Parameters for Point Defects via the Projected Density of States}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{11}",
+            "number": "{1}",
+            "pages": "{176}",
+            "year": "{2025}",
+            "doi": "{10.1038/s41524-025-01634-1}"
+          }
+        },
+        {
+          "key": "schattauer2022defects",
+          "entry_type": "article",
+          "start_line": 1430,
+          "entry_sha256": "6caaa994034002c4367dcdfc7b9f84c4b85d4ee62a04e6b7c40928e7e880ac2b",
+          "doi": "10.1038/s41524-022-00791-x",
+          "retained_fields": {
+            "author": "{Schattauer, Christoph and Todorovi\\'c, Milica and Ghosh, Kunal and Rinke, Patrick and Libisch, Florian}",
+            "title": "{Machine Learning Sparse Tight-Binding Parameters for Defects}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{8}",
+            "number": "{1}",
+            "pages": "{116}",
+            "year": "{2022}",
+            "doi": "{10.1038/s41524-022-00791-x}"
+          }
+        },
+        {
+          "key": "zhang2024selfConsistency",
+          "entry_type": "inproceedings",
+          "start_line": 1441,
+          "entry_sha256": "1e978c5fa9b884790d46b8e003432fc0704787655ff841c7103942d561aede61",
+          "doi": null,
+          "retained_fields": {
+            "author": "{Zhang, He and Liu, Chang and Wang, Zun and Wei, Xinran and Liu, Siyuan and Zheng, Nanning and Shao, Bin and Liu, Tie-Yan}",
+            "title": "{Self-Consistency Training for Density-Functional-Theory Hamiltonian Prediction}",
+            "booktitle": "{Proceedings of the 41st International Conference on Machine Learning}",
+            "series": "{Proceedings of Machine Learning Research}",
+            "volume": "{235}",
+            "pages": "{59329--59357}",
+            "publisher": "{PMLR}",
+            "year": "{2024}",
+            "url": "{https://proceedings.mlr.press/v235/zhang24ak.html}"
+          }
+        },
+        {
+          "key": "groen2021vecmatk",
+          "entry_type": "article",
+          "start_line": 1453,
+          "entry_sha256": "fffa04e7785d93ed0580caf85259685dbabda5ad805b48af7f14b1cd8b8276a3",
+          "doi": "10.1098/rsta.2020.0221",
+          "retained_fields": {
+            "author": "{Groen, Derek and others}",
+            "title": "{{VECMAtk}: A Scalable Verification, Validation and Uncertainty Quantification Toolkit for Scientific Simulations}",
+            "journal": "{Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences}",
+            "volume": "{379}",
+            "number": "{2197}",
+            "pages": "{20200221}",
+            "year": "{2021}",
+            "doi": "{10.1098/rsta.2020.0221}"
+          }
+        },
+        {
+          "key": "coveney2021reliability",
+          "entry_type": "article",
+          "start_line": 1464,
+          "entry_sha256": "1664a40bddbedff2e92e8fb5384988e8dbf55990cc64d309a03faef33a2f4b40",
+          "doi": "10.1098/rsta.2020.0409",
+          "retained_fields": {
+            "author": "{Coveney, Peter V. and Groen, Derek and Hoekstra, Alfons G.}",
+            "title": "{Reliability and Reproducibility in Computational Science: Implementing Validation, Verification and Uncertainty Quantification In Silico}",
+            "journal": "{Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences}",
+            "volume": "{379}",
+            "number": "{2197}",
+            "pages": "{20200409}",
+            "year": "{2021}",
+            "doi": "{10.1098/rsta.2020.0409}"
+          }
+        },
+        {
+          "key": "ye2021uqPatterns",
+          "entry_type": "article",
+          "start_line": 1475,
+          "entry_sha256": "b37f5d3a4f5c46e8019b3d46a0db8d064948112e52a6b2c9e8244181853d7164",
+          "doi": "10.1098/rsta.2020.0072",
+          "retained_fields": {
+            "author": "{Ye, D. and others}",
+            "title": "{Uncertainty Quantification Patterns for Multiscale Models}",
+            "journal": "{Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences}",
+            "volume": "{379}",
+            "number": "{2197}",
+            "pages": "{20200072}",
+            "year": "{2021}",
+            "doi": "{10.1098/rsta.2020.0072}"
+          }
+        },
+        {
+          "key": "bect2021discretization",
+          "entry_type": "inproceedings",
+          "start_line": 1486,
+          "entry_sha256": "8c17a2536a44fa8ccfd45f7c51b8d6562f6e0f785253e2dfebb49d69e971c4bb",
+          "doi": "10.23967/wccm-eccomas.2020.260",
+          "retained_fields": {
+            "author": "{Bect, Julien and Zio, Souleymane and Perrin, Guillaume and Cannamela, Claire and Vazquez, Emmanuel}",
+            "title": "{On the Quantification of Discretization Uncertainty: Comparison of Two Paradigms}",
+            "booktitle": "{14th World Congress in Computational Mechanics and ECCOMAS Congress 2020}",
+            "year": "{2021}",
+            "doi": "{10.23967/wccm-eccomas.2020.260}",
+            "eprint": "{2103.14559}",
+            "archiveprefix": "{arXiv}"
+          }
+        },
+        {
+          "key": "rubel2021effectiveMass",
+          "entry_type": "article",
+          "start_line": 1496,
+          "entry_sha256": "a2ef411779cccb3d37eb61b0844913597457a7a1ae1c8aaf506984962845212b",
+          "doi": "10.1016/j.cpc.2020.107648",
+          "retained_fields": {
+            "author": "{Rubel, Oleg and Tran, Fabien and Rocquefelte, Xavier and Blaha, Peter}",
+            "title": "{Perturbation Approach to Ab Initio Effective Mass Calculations}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{261}",
+            "pages": "{107648}",
+            "year": "{2021}",
+            "doi": "{10.1016/j.cpc.2020.107648}"
+          }
+        },
+        {
+          "key": "martin2020",
+          "entry_type": "book",
+          "start_line": 1506,
+          "entry_sha256": "6aaaab9112f0649267b92225f2c4b7c29feb536a9986dec3dad0fbe84d729752",
+          "doi": "10.1017/9781108555586",
+          "retained_fields": {
+            "author": "{Martin, Richard M.}",
+            "title": "{Electronic Structure: Basic Theory and Practical Methods}",
+            "edition": "{2}",
+            "publisher": "{Cambridge University Press}",
+            "year": "{2020}",
+            "isbn": "{9781108429900}",
+            "doi": "{10.1017/9781108555586}"
+          }
+        }
+      ]
+    }
+  ],
+  "consumers": [
+    {
+      "scope": "paper",
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc",
+      "occurrences": [
+        {
+          "command": "cite",
+          "key": "marzari1997",
+          "line": 99
+        },
+        {
+          "command": "cite",
+          "key": "souza2001",
+          "line": 99
+        },
+        {
+          "command": "cite",
+          "key": "marzari2012",
+          "line": 99
+        },
+        {
+          "command": "cite",
+          "key": "pizzi2020",
+          "line": 99
+        },
+        {
+          "command": "cite",
+          "key": "yates2007",
+          "line": 99
+        },
+        {
+          "command": "cite",
+          "key": "hohenberg1964",
+          "line": 185
+        },
+        {
+          "command": "cite",
+          "key": "kohn1965",
+          "line": 185
+        },
+        {
+          "command": "cite",
+          "key": "perdew1996",
+          "line": 185
+        },
+        {
+          "command": "cite",
+          "key": "hamann2013",
+          "line": 185
+        },
+        {
+          "command": "cite",
+          "key": "shankar1994",
+          "line": 244
+        },
+        {
+          "command": "cite",
+          "key": "teschl2014",
+          "line": 244
+        },
+        {
+          "command": "cite",
+          "key": "hornJohnson2013",
+          "line": 244
+        },
+        {
+          "command": "cite",
+          "key": "souza2001",
+          "line": 254
+        },
+        {
+          "command": "cite",
+          "key": "marzari2012",
+          "line": 254
+        },
+        {
+          "command": "cite",
+          "key": "qiao2023",
+          "line": 254
+        },
+        {
+          "command": "cite",
+          "key": "strikwerda2004",
+          "line": 262
+        },
+        {
+          "command": "cite",
+          "key": "marzari1997",
+          "line": 286
+        },
+        {
+          "command": "cite",
+          "key": "souza2001",
+          "line": 286
+        },
+        {
+          "command": "cite",
+          "key": "marzari2012",
+          "line": 286
+        },
+        {
+          "command": "cite",
+          "key": "schonemann1966",
+          "line": 347
+        },
+        {
+          "command": "cite",
+          "key": "higham1986",
+          "line": 347
+        },
+        {
+          "command": "cite",
+          "key": "LuttingerKohn1955",
+          "line": 463
+        },
+        {
+          "command": "cite",
+          "key": "davisKahan1970",
+          "line": 471
+        },
+        {
+          "command": "cite",
+          "key": "dlmf1012",
+          "line": 588
+        },
+        {
+          "command": "cite",
+          "key": "giannozzi2009",
+          "line": 876
+        },
+        {
+          "command": "cite",
+          "key": "giannozzi2017",
+          "line": 876
+        },
+        {
+          "command": "cite",
+          "key": "giannozzi2020",
+          "line": 876
+        },
+        {
+          "command": "cite",
+          "key": "pizzi2020",
+          "line": 876
+        },
+        {
+          "command": "cite",
+          "key": "prandini2018",
+          "line": 910
+        },
+        {
+          "command": "cite",
+          "key": "pizzi2020",
+          "line": 1122
+        },
+        {
+          "command": "cite",
+          "key": "jung2013",
+          "line": 1122
+        },
+        {
+          "command": "cite",
+          "key": "slaterKoster1954",
+          "line": 1280
+        },
+        {
+          "command": "cite",
+          "key": "vogl1983",
+          "line": 1280
+        },
+        {
+          "command": "cite",
+          "key": "sakuma2013",
+          "line": 1288
+        },
+        {
+          "command": "cite",
+          "key": "gresch2018",
+          "line": 1288
+        },
+        {
+          "command": "cite",
+          "key": "zhi2022",
+          "line": 1288
+        },
+        {
+          "command": "cite",
+          "key": "vitale2020",
+          "line": 1998
+        },
+        {
+          "command": "cite",
+          "key": "qiao2023",
+          "line": 1998
+        }
+      ]
+    },
+    {
+      "scope": "presentation",
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2",
+      "occurrences": [
+        {
+          "command": "cite",
+          "key": "slater1954",
+          "line": 1479
+        },
+        {
+          "command": "cite",
+          "key": "vogl1983",
+          "line": 1479
+        },
+        {
+          "command": "nocite",
+          "key": "hohenberg1964",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "kohn1965",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "perdew1996",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "giannozzi2009",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "giannozzi2017",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "giannozzi2020",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "hamann2013",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "vansetten2018",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "monkhorst1976",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "wannier1937",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "kohn1959",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "desCloizeaux1964",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "marzari1997",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "souza2001",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "marzari2012",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "mostofi2008",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "pizzi2020",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "mustafa2015",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "cances2017",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "damle2018",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "vitale2020",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "brouder2007",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "bjork1973",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "schonemann1966",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "higham1986",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "davis1970",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "hornJohnson2013",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "golubVanLoan2013",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "shankar1994",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "teschl2014",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "strikwerda2004",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "slater1954",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "vogl1983",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "starrost1996",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "stiles1997",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "klimeck2000",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "boykinKlimeckOyafuso2004",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "wangEtAl2021",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "zhangEtAl2022",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "schwadeEtAl2026",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "luttingerKohn1955",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "kittel2004",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "yuCardona2010",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "rubel2021effectiveMass",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "feshbach1958",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "feshbach1962",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "lowdin1962",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "bravyi2011",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "benzi2013",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "prodanKohn2005",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "rudin1976",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "milaneseEtAl1996",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "neumaier2004",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "mooreKearfottCloud2009",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "kosterSlater1954impurity",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "kohnLuttinger1955donor",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "nakamuraTadano2021",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "freysoldt2014",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "sandve2013",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "coveney2021reliability",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "ye2021uqPatterns",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "bect2021discretization",
+          "line": 1557
+        },
+        {
+          "command": "nocite",
+          "key": "mathlib2020",
+          "line": 1557
+        }
+      ]
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+      "bytes": 11701,
+      "sha256": "98c6a06034bdc32895b22705228e018d6e32da48e85b9c5069c5323c1a4848d2",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/conduction-band-gauge-sensitivity.tex",
+      "bytes": 10570,
+      "sha256": "7c6d23e6a8a9e54f709701f4a660e899a30459d0c010edb606b41a9dcdbe2917",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex",
+      "bytes": 16009,
+      "sha256": "ba464da619aeeccb773290670421e067cbc2662d95f1a40fe74e64c0a9a52586",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+      "bytes": 20164,
+      "sha256": "34a4b3f75e6c35829cabdfe11956f6324bc81886a7585a7d41ac40cda51538fa",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/finite-rank-gauge-locality-separation.tex",
+      "bytes": 12676,
+      "sha256": "91a7bb02869e1a792ee294299bcab3a2fd66b4f42a339bbe81c090e7a13cce1f",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+      "bytes": 22248,
+      "sha256": "2dc76ca68a95addf311eee64fb9d57b2e21ea372767f1afa00ceb3bfa06f161c",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+      "bytes": 10375,
+      "sha256": "69013bc56323d34472de4007a9f1c77856fa042979f0f209af80c905e63846ed",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+      "bytes": 15611,
+      "sha256": "7646863aefaa208797dcc4c47f6472db1738c2257a8a71f9441dbe5638a40587",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+      "bytes": 10029,
+      "sha256": "30f772daece2d75f1e8313883e5cf20f02fac475ca7b45d6d07b732d45dcf066",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex",
+      "bytes": 17767,
+      "sha256": "4ef216325dc4c567f5d27034fcd38d3cb27937b7522b0a699a67dcef97752876",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+      "bytes": 15029,
+      "sha256": "d37ab1ad63e70df6e015ff088a7f43d48b376be8859da1e714d79402a3b605a3",
+      "occurrences": [
+        {
+          "command": "cite",
+          "key": "AiiDAWannier90Workflows310",
+          "line": 88
+        }
+      ]
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+      "bytes": 12464,
+      "sha256": "f79ebd275e3480c1ad8067f13c1188e87ef6701df989bec621a47ff4848df2e6",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/proposed-outlook-and-physical-branch-dependencies.tex",
+      "bytes": 12919,
+      "sha256": "6ddba4f00b95cc4492f339ff8edec4d34643e18a192b2a854cfe44d504799ad3",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+      "bytes": 16335,
+      "sha256": "a21650ca2aa1043973224226a846f37180ac98eb6deb67483d8d5e36ff7ffb04",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+      "bytes": 15628,
+      "sha256": "62dc66f055aee417f14aa0415280b1f314bb806ae4c26e29e1ab81ec3e05a387",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex",
+      "bytes": 18294,
+      "sha256": "44d61e79ff2d16a4291962d98904d342e47bccfa8103922f858b99a67d367d50",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+      "bytes": 18500,
+      "sha256": "331c27dd30554721489f46ff33790a8e5d2880aa8ce4ae8b10506cdca19b6bc7",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex",
+      "bytes": 18617,
+      "sha256": "157ce58eb45471d628c588eae797a1b573b275eec00c00b577d370fdc78c3800",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/study-location-and-computational-environment.tex",
+      "bytes": 11256,
+      "sha256": "fb65d559220864912cdcc7cf3ad2e292b77090dba35ff9ed86c68e08109fdae1",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex",
+      "bytes": 16451,
+      "sha256": "408f56e353c0ae127b5aca550e62876cc13161dfd05e1cafed8cc98cf7612f3d",
+      "occurrences": [
+        {
+          "command": "cite",
+          "key": "sakuma2013",
+          "line": 101
+        },
+        {
+          "command": "cite",
+          "key": "gresch2018",
+          "line": 101
+        },
+        {
+          "command": "cite",
+          "key": "zhi2022",
+          "line": 101
+        },
+        {
+          "command": "cite",
+          "key": "vitale2020",
+          "line": 134
+        },
+        {
+          "command": "cite",
+          "key": "qiao2023",
+          "line": 134
+        }
+      ]
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+      "bytes": 13731,
+      "sha256": "17aab6db15e5c625b5b8e4192e9a97afd9e39be493f8afb50ca23b38da159372",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/valence-gauge-sensitivity.tex",
+      "bytes": 10555,
+      "sha256": "6c2d8ca1e32881488054b8140d2feb663086d3d9590c439eca70ac495e4e8dcc",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+      "bytes": 15343,
+      "sha256": "89240119e4f7d846820eb530f3c940a86ec3d5ebff122c266e96aa84249d4f4f",
+      "occurrences": []
+    },
+    {
+      "scope": "reader",
+      "path": "calculations/Si/bulk/protocol/chapters/vogl-empirical-control-and-lcao.tex",
+      "bytes": 10542,
+      "sha256": "47a2d8d8c05dec5b631725443c5c4b9b098be5b1cc3565577a60d3ee0c56ada8",
+      "occurrences": [
+        {
+          "command": "cite",
+          "key": "Vogl1983",
+          "line": 23
+        },
+        {
+          "command": "cite",
+          "key": "Harrison1980",
+          "line": 25
+        },
+        {
+          "command": "cite",
+          "key": "ChadiCohen1975",
+          "line": 25
+        },
+        {
+          "command": "cite",
+          "key": "MahdisadjadiGist",
+          "line": 185
+        },
+        {
+          "command": "cite",
+          "key": "Phillpot2026",
+          "line": 185
+        }
+      ]
+    }
+  ],
+  "shared_doi_observations": [
+    {
+      "doi": "10.1016/0022-3697(83)90064-1",
+      "records": [
+        {
+          "resource": "reader-report",
+          "key": "Vogl1983",
+          "entry_sha256": "ba17bc1f75513d15904b3b9bb2416c853864313aab329da0228f85db308bd524",
+          "retained_fields": {
+            "author": "{Vogl, P. and Hjalmarson, H. P. and Dow, J. D.}",
+            "title": "{A semi-empirical tight-binding theory of the electronic structure of semiconductors}",
+            "journal": "{Journal of Physics and Chemistry of Solids}",
+            "year": "{1983}",
+            "volume": "{44}",
+            "number": "{5}",
+            "pages": "{365--378}",
+            "doi": "{10.1016/0022-3697(83)90064-1}",
+            "url": "{https://doi.org/10.1016/0022-3697(83)90064-1}"
+          }
+        },
+        {
+          "resource": "paper",
+          "key": "vogl1983",
+          "entry_sha256": "fce629d59646b98a81bcce20f3ab5486b28c2a31353a0e48866d10d45241065d",
+          "retained_fields": {
+            "author": "{Vogl, P. and Hjalmarson, H. P. and Dow, J. D.}",
+            "title": "{A Semi-Empirical Tight-Binding Theory of the Electronic Structure of Semiconductors}",
+            "journal": "{Journal of Physics and Chemistry of Solids}",
+            "volume": "{44}",
+            "number": "{5}",
+            "pages": "{365--378}",
+            "year": "{1983}",
+            "doi": "{10.1016/0022-3697(83)90064-1}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "vogl1983",
+          "entry_sha256": "a715cbc6dd3eb1d3630050d7919ecd8d16aa0879925c5f334cdedf8a7d20f7e8",
+          "retained_fields": {
+            "author": "{Vogl, P. and Hjalmarson, H. P. and Dow, J. D.}",
+            "title": "{A Semi-Empirical Tight-Binding Theory of the Electronic Structure of Semiconductors}",
+            "journal": "{Journal of Physics and Chemistry of Solids}",
+            "volume": "{44}",
+            "number": "{5}",
+            "pages": "{365--378}",
+            "year": "{1983}",
+            "doi": "{10.1016/0022-3697(83)90064-1}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "title",
+        "url"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRevB.87.235109",
+      "records": [
+        {
+          "resource": "reader-comparison",
+          "key": "sakuma2013",
+          "entry_sha256": "2c31c3766f8416251a3208b14a79cbcec91fed8845be748a51ab1e78b1d332ab",
+          "retained_fields": {
+            "author": "{Sakuma, Ryotaro}",
+            "title": "{Symmetry-Adapted Wannier Functions in the Maximal Localization Procedure}",
+            "journal": "{Physical Review B}",
+            "volume": "{87}",
+            "pages": "{235109}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.87.235109}"
+          }
+        },
+        {
+          "resource": "paper",
+          "key": "sakuma2013",
+          "entry_sha256": "2c31c3766f8416251a3208b14a79cbcec91fed8845be748a51ab1e78b1d332ab",
+          "retained_fields": {
+            "author": "{Sakuma, Ryotaro}",
+            "title": "{Symmetry-Adapted Wannier Functions in the Maximal Localization Procedure}",
+            "journal": "{Physical Review B}",
+            "volume": "{87}",
+            "pages": "{235109}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.87.235109}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRevMaterials.2.103805",
+      "records": [
+        {
+          "resource": "reader-comparison",
+          "key": "gresch2018",
+          "entry_sha256": "13d6a7145e9d41c7bca8aa98420c8ed8e40a4b03226df6d2b0b7c6c394ca73ec",
+          "retained_fields": {
+            "author": "{Gresch, Dominik and Wu, QuanSheng and Winkler, Georg W. and H{\\\"a}uselmann, Rico and Troyer, Matthias and Soluyanov, Alexey A.}",
+            "title": "{Automated Construction of Symmetrized Wannier-like Tight-Binding Models from Ab Initio Calculations}",
+            "journal": "{Physical Review Materials}",
+            "volume": "{2}",
+            "pages": "{103805}",
+            "year": "{2018}",
+            "doi": "{10.1103/PhysRevMaterials.2.103805}"
+          }
+        },
+        {
+          "resource": "paper",
+          "key": "gresch2018",
+          "entry_sha256": "13d6a7145e9d41c7bca8aa98420c8ed8e40a4b03226df6d2b0b7c6c394ca73ec",
+          "retained_fields": {
+            "author": "{Gresch, Dominik and Wu, QuanSheng and Winkler, Georg W. and H{\\\"a}uselmann, Rico and Troyer, Matthias and Soluyanov, Alexey A.}",
+            "title": "{Automated Construction of Symmetrized Wannier-like Tight-Binding Models from Ab Initio Calculations}",
+            "journal": "{Physical Review Materials}",
+            "volume": "{2}",
+            "pages": "{103805}",
+            "year": "{2018}",
+            "doi": "{10.1103/PhysRevMaterials.2.103805}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1016/j.cpc.2021.108196",
+      "records": [
+        {
+          "resource": "reader-comparison",
+          "key": "zhi2022",
+          "entry_sha256": "213cb9cb71d1a69a8b8003851841c3489ae94711e66e9b382c6911fef5f39718",
+          "retained_fields": {
+            "author": "{Zhi, Guo-Xiang and Xu, Chenchao and Wu, Si-Qi and Ning, Fanlong and Cao, Chao}",
+            "title": "{{WannSymm}: A Symmetry Analysis Code for Wannier Orbitals}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{271}",
+            "pages": "{108196}",
+            "year": "{2022}",
+            "doi": "{10.1016/j.cpc.2021.108196}"
+          }
+        },
+        {
+          "resource": "paper",
+          "key": "zhi2022",
+          "entry_sha256": "213cb9cb71d1a69a8b8003851841c3489ae94711e66e9b382c6911fef5f39718",
+          "retained_fields": {
+            "author": "{Zhi, Guo-Xiang and Xu, Chenchao and Wu, Si-Qi and Ning, Fanlong and Cao, Chao}",
+            "title": "{{WannSymm}: A Symmetry Analysis Code for Wannier Orbitals}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{271}",
+            "pages": "{108196}",
+            "year": "{2022}",
+            "doi": "{10.1016/j.cpc.2021.108196}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1038/s41524-020-0312-y",
+      "records": [
+        {
+          "resource": "reader-comparison",
+          "key": "vitale2020",
+          "entry_sha256": "1e759cf68dcacb2bf338324c8cd11741f7d0cf402ef55a5a58128f51d69e0ffd",
+          "retained_fields": {
+            "author": "{Vitale, Valerio and Pizzi, Giovanni and Marrazzo, Antimo and Yates, Jonathan R. and Marzari, Nicola and Mostofi, Arash A.}",
+            "title": "{Automated High-Throughput Wannierisation}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{6}",
+            "pages": "{66}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41524-020-0312-y}"
+          }
+        },
+        {
+          "resource": "paper",
+          "key": "vitale2020",
+          "entry_sha256": "1e759cf68dcacb2bf338324c8cd11741f7d0cf402ef55a5a58128f51d69e0ffd",
+          "retained_fields": {
+            "author": "{Vitale, Valerio and Pizzi, Giovanni and Marrazzo, Antimo and Yates, Jonathan R. and Marzari, Nicola and Mostofi, Arash A.}",
+            "title": "{Automated High-Throughput Wannierisation}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{6}",
+            "pages": "{66}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41524-020-0312-y}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "vitale2020",
+          "entry_sha256": "bde23bc2994fa1ba121f6c861f3b41a66d12e053baea5d2340d013f4d36f25cf",
+          "retained_fields": {
+            "author": "{Vitale, Valerio and Pizzi, Giovanni and Marrazzo, Antimo and Yates, Jonathan R. and Marzari, Nicola and Mostofi, Arash A.}",
+            "title": "{Automated High-Throughput Wannierisation}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{6}",
+            "pages": "{66}",
+            "year": "{2020}",
+            "doi": "{10.1038/s41524-020-0312-y}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1038/s41524-023-01146-w",
+      "records": [
+        {
+          "resource": "reader-comparison",
+          "key": "qiao2023",
+          "entry_sha256": "1d35bbed887ec8cdb51a70a22bd827166219dcd23f00ef5910c3386cbae82fb5",
+          "retained_fields": {
+            "author": "{Qiao, Junfeng and Pizzi, Giovanni and Marzari, Nicola}",
+            "title": "{Projectability Disentanglement for Accurate and Automated Electronic-Structure Hamiltonians}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{9}",
+            "pages": "{208}",
+            "year": "{2023}",
+            "doi": "{10.1038/s41524-023-01146-w}"
+          }
+        },
+        {
+          "resource": "paper",
+          "key": "qiao2023",
+          "entry_sha256": "1d35bbed887ec8cdb51a70a22bd827166219dcd23f00ef5910c3386cbae82fb5",
+          "retained_fields": {
+            "author": "{Qiao, Junfeng and Pizzi, Giovanni and Marzari, Nicola}",
+            "title": "{Projectability Disentanglement for Accurate and Automated Electronic-Structure Hamiltonians}",
+            "journal": "{npj Computational Materials}",
+            "volume": "{9}",
+            "pages": "{208}",
+            "year": "{2023}",
+            "doi": "{10.1038/s41524-023-01146-w}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1007/978-1-4757-0576-8",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "shankar1994",
+          "entry_sha256": "06aba3857ba3eaf3a920bd99a56d1079dd8b65c0b3fea5d59de373339372b44b",
+          "retained_fields": {
+            "author": "{Shankar, Ramamurti}",
+            "title": "{Principles of Quantum Mechanics}",
+            "edition": "{2}",
+            "publisher": "{Springer}",
+            "address": "{New York}",
+            "year": "{1994}",
+            "doi": "{10.1007/978-1-4757-0576-8}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "shankar1994",
+          "entry_sha256": "9794de83079265a18bda9ecee7c1dd20a1fc834f74c4b2dc717b1d83fc3d2af1",
+          "retained_fields": {
+            "author": "{Shankar, Ramamurti}",
+            "title": "{Principles of Quantum Mechanics}",
+            "edition": "{2}",
+            "publisher": "{Plenum Press}",
+            "location": "{New York}",
+            "year": "{1994}",
+            "doi": "{10.1007/978-1-4757-0576-8}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "address",
+        "location",
+        "publisher"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1090/gsm/157",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "teschl2014",
+          "entry_sha256": "0af54aafb74c62f6404c36bc54afba4238244eb6efbc9c92de69eb07fe0eaf35",
+          "retained_fields": {
+            "author": "{Teschl, Gerald}",
+            "title": "{Mathematical Methods in Quantum Mechanics: With Applications to Schr\\\"odinger Operators}",
+            "edition": "{2}",
+            "series": "{Graduate Studies in Mathematics}",
+            "volume": "{157}",
+            "publisher": "{American Mathematical Society}",
+            "address": "{Providence, RI}",
+            "year": "{2014}",
+            "doi": "{10.1090/gsm/157}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "teschl2014",
+          "entry_sha256": "0af54aafb74c62f6404c36bc54afba4238244eb6efbc9c92de69eb07fe0eaf35",
+          "retained_fields": {
+            "author": "{Teschl, Gerald}",
+            "title": "{Mathematical Methods in Quantum Mechanics: With Applications to Schr\\\"odinger Operators}",
+            "edition": "{2}",
+            "series": "{Graduate Studies in Mathematics}",
+            "volume": "{157}",
+            "publisher": "{American Mathematical Society}",
+            "address": "{Providence, RI}",
+            "year": "{2014}",
+            "doi": "{10.1090/gsm/157}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1017/CBO9781139020411",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "hornJohnson2013",
+          "entry_sha256": "6f6b9508fa67cef51e3ec5d20bfec141db588f53e4aa285f2422b96a08940235",
+          "retained_fields": {
+            "author": "{Horn, Roger A. and Johnson, Charles R.}",
+            "title": "{Matrix Analysis}",
+            "edition": "{2}",
+            "publisher": "{Cambridge University Press}",
+            "address": "{Cambridge}",
+            "year": "{2013}",
+            "doi": "{10.1017/CBO9781139020411}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "hornJohnson2013",
+          "entry_sha256": "bd84cf9121f9c3a2086cd7cae7e721418129e50e5216f6ae6c60e94ea0e8f840",
+          "retained_fields": {
+            "author": "{Horn, Roger A. and Johnson, Charles R.}",
+            "title": "{Matrix Analysis}",
+            "edition": "{2}",
+            "publisher": "{Cambridge University Press}",
+            "location": "{Cambridge}",
+            "year": "{2013}",
+            "doi": "{10.1017/CBO9781139020411}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "address",
+        "location"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1137/1.9780898717938",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "strikwerda2004",
+          "entry_sha256": "d6bca1c70637d3f8a73c0f3dfc9ff4b61849bb5283d802674c6f76c750e77f0e",
+          "retained_fields": {
+            "author": "{Strikwerda, John C.}",
+            "title": "{Finite Difference Schemes and Partial Differential Equations}",
+            "edition": "{2}",
+            "publisher": "{Society for Industrial and Applied Mathematics}",
+            "address": "{Philadelphia, PA}",
+            "year": "{2004}",
+            "doi": "{10.1137/1.9780898717938}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "strikwerda2004",
+          "entry_sha256": "d6bca1c70637d3f8a73c0f3dfc9ff4b61849bb5283d802674c6f76c750e77f0e",
+          "retained_fields": {
+            "author": "{Strikwerda, John C.}",
+            "title": "{Finite Difference Schemes and Partial Differential Equations}",
+            "edition": "{2}",
+            "publisher": "{Society for Industrial and Applied Mathematics}",
+            "address": "{Philadelphia, PA}",
+            "year": "{2004}",
+            "doi": "{10.1137/1.9780898717938}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRev.136.B864",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "hohenberg1964",
+          "entry_sha256": "36c1857b0ac49bca9e2e70533f7b92b45dfc4f18d24eb201b9132795f5ccf100",
+          "retained_fields": {
+            "author": "{Hohenberg, Pierre and Kohn, Walter}",
+            "title": "{Inhomogeneous Electron Gas}",
+            "journal": "{Physical Review}",
+            "volume": "{136}",
+            "number": "{3B}",
+            "pages": "{B864--B871}",
+            "year": "{1964}",
+            "doi": "{10.1103/PhysRev.136.B864}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "hohenberg1964",
+          "entry_sha256": "ed31768dc8eee6b463c3c20f8a8a1e3db03dc937033f68f996418870b6c69eb3",
+          "retained_fields": {
+            "author": "{Hohenberg, Pierre and Kohn, Walter}",
+            "title": "{Inhomogeneous Electron Gas}",
+            "journal": "{Physical Review}",
+            "volume": "{136}",
+            "pages": "{B864--B871}",
+            "year": "{1964}",
+            "doi": "{10.1103/PhysRev.136.B864}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "number"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRev.140.A1133",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "kohn1965",
+          "entry_sha256": "3f1aead42295e5ecae22086a8bdd25997bda2433697eab94f4cc1ccb5bd04586",
+          "retained_fields": {
+            "author": "{Kohn, Walter and Sham, Lu Jeu}",
+            "title": "{Self-Consistent Equations Including Exchange and Correlation Effects}",
+            "journal": "{Physical Review}",
+            "volume": "{140}",
+            "number": "{4A}",
+            "pages": "{A1133--A1138}",
+            "year": "{1965}",
+            "doi": "{10.1103/PhysRev.140.A1133}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "kohn1965",
+          "entry_sha256": "f165dff7777df3ef1d62ae7ff4709eea339a86a32c1ee6d7c8ad02bb5060a172",
+          "retained_fields": {
+            "author": "{Kohn, Walter and Sham, Lu Jeu}",
+            "title": "{Self-Consistent Equations Including Exchange and Correlation Effects}",
+            "journal": "{Physical Review}",
+            "volume": "{140}",
+            "pages": "{A1133--A1138}",
+            "year": "{1965}",
+            "doi": "{10.1103/PhysRev.140.A1133}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "number"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRevB.56.12847",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "marzari1997",
+          "entry_sha256": "5f7915453f8bf1ef81f9b94e01ee1d036d8a581583250c1574a5b10e845b34cd",
+          "retained_fields": {
+            "author": "{Marzari, Nicola and Vanderbilt, David}",
+            "title": "{Maximally Localized Generalized Wannier Functions for Composite Energy Bands}",
+            "journal": "{Physical Review B}",
+            "volume": "{56}",
+            "pages": "{12847--12865}",
+            "year": "{1997}",
+            "doi": "{10.1103/PhysRevB.56.12847}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "marzari1997",
+          "entry_sha256": "ea052026074e9210d907d889efd855d627de0d8bd1c6c33997e6bf8d4a7266d4",
+          "retained_fields": {
+            "author": "{Marzari, Nicola and Vanderbilt, David}",
+            "title": "{Maximally Localized Generalized Wannier Functions for Composite Energy Bands}",
+            "journal": "{Physical Review B}",
+            "volume": "{56}",
+            "number": "{20}",
+            "pages": "{12847--12865}",
+            "year": "{1997}",
+            "doi": "{10.1103/PhysRevB.56.12847}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "number"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRevB.65.035109",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "souza2001",
+          "entry_sha256": "4fb929c21813bb54a17f1576943ddda9d6815351c0ff984d863e1d11e7370dd8",
+          "retained_fields": {
+            "author": "{Souza, Ivo and Marzari, Nicola and Vanderbilt, David}",
+            "title": "{Maximally Localized Wannier Functions for Entangled Energy Bands}",
+            "journal": "{Physical Review B}",
+            "volume": "{65}",
+            "pages": "{035109}",
+            "year": "{2001}",
+            "doi": "{10.1103/PhysRevB.65.035109}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "souza2001",
+          "entry_sha256": "4fb929c21813bb54a17f1576943ddda9d6815351c0ff984d863e1d11e7370dd8",
+          "retained_fields": {
+            "author": "{Souza, Ivo and Marzari, Nicola and Vanderbilt, David}",
+            "title": "{Maximally Localized Wannier Functions for Entangled Energy Bands}",
+            "journal": "{Physical Review B}",
+            "volume": "{65}",
+            "pages": "{035109}",
+            "year": "{2001}",
+            "doi": "{10.1103/PhysRevB.65.035109}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/RevModPhys.84.1419",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "marzari2012",
+          "entry_sha256": "e64bb10ed7d36e000eb1413c2fa079b0445ef808990e30d354abcf10e84f09ea",
+          "retained_fields": {
+            "author": "{Marzari, Nicola and Mostofi, Arash A. and Yates, Jonathan R. and Souza, Ivo and Vanderbilt, David}",
+            "title": "{Maximally Localized {Wannier} Functions: Theory and Applications}",
+            "journal": "{Reviews of Modern Physics}",
+            "volume": "{84}",
+            "pages": "{1419--1475}",
+            "year": "{2012}",
+            "doi": "{10.1103/RevModPhys.84.1419}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "marzari2012",
+          "entry_sha256": "f10b7a67f30b58f1c97b2df85fe3208ccef4e9cc13188cd6f99c3a01d9361f27",
+          "retained_fields": {
+            "author": "{Marzari, Nicola and Mostofi, Arash A. and Yates, Jonathan R. and Souza, Ivo and Vanderbilt, David}",
+            "title": "{Maximally Localized Wannier Functions: Theory and Applications}",
+            "journal": "{Reviews of Modern Physics}",
+            "volume": "{84}",
+            "pages": "{1419--1475}",
+            "year": "{2012}",
+            "doi": "{10.1103/RevModPhys.84.1419}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "title"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1088/1361-648X/ab51ff",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "pizzi2020",
+          "entry_sha256": "30f9c7917c83997cd22df10462bcefd713b3fc9a6852810a7bc857d294f3af27",
+          "retained_fields": {
+            "author": "{Pizzi, Giovanni and Vitale, Valerio and Arita, Ryotaro and Bl{\\\"u}gel, Stefan and Freimuth, Frank and G{\\'e}ranton, Guillaume and Gibertini, Marco and Gresch, Dominik and Johnson, Charles and Koretsune, Takashi and others}",
+            "title": "{{Wannier90} as a Community Code: New Features and Applications}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{32}",
+            "number": "{16}",
+            "pages": "{165902}",
+            "year": "{2020}",
+            "doi": "{10.1088/1361-648X/ab51ff}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "pizzi2020",
+          "entry_sha256": "a4feadf2907d48a4b368145a8456d76b259aea6b9b1bf4bea9198b55bd356dcb",
+          "retained_fields": {
+            "author": "{Pizzi, Giovanni and Vitale, Valerio and Arita, Ryotaro and Bl{\\\"u}gel, Stefan and Freimuth, Frank and G{\\'e}ranton, Guillaume and Gibertini, Marco and Gresch, Dominik and Johnson, Charles and Koretsune, Takashi and others}",
+            "title": "{{Wannier90} as a Community Code: New Features and Applications}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{32}",
+            "number": "{16}",
+            "pages": "{165902}",
+            "year": "{2020}",
+            "doi": "{10.1088/1361-648X/ab51ff}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1088/0953-8984/21/39/395502",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "giannozzi2009",
+          "entry_sha256": "db212a7a1bd03ac43eb8c1bba7b6ce8221e386c61816bb263d197f9574c3980f",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and Baroni, Stefano and Bonini, Nicola and Calandra, Matteo and Car, Roberto and Cavazzoni, Carlo and Ceresoli, Davide and Chiarotti, Guido L. and Cococcioni, Matteo and Dabo, Ismaila and others}",
+            "title": "{{QUANTUM ESPRESSO}: A Modular and Open-Source Software Project for Quantum Simulations of Materials}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{21}",
+            "number": "{39}",
+            "pages": "{395502}",
+            "year": "{2009}",
+            "doi": "{10.1088/0953-8984/21/39/395502}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "giannozzi2009",
+          "entry_sha256": "cf8ccef14ce2a2e6dc00f3cc674349f4cf6002311df97b0bfaa5624510adf6cd",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and Baroni, Stefano and Bonini, Nicola and Calandra, Matteo and Car, Roberto and Cavazzoni, Carlo and Ceresoli, Davide and Chiarotti, Guido L. and Cococcioni, Matteo and Dabo, Ismaila and others}",
+            "title": "{{QUANTUM ESPRESSO}: A Modular and Open-Source Software Project for Quantum Simulations of Materials}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{21}",
+            "number": "{39}",
+            "pages": "{395502}",
+            "year": "{2009}",
+            "doi": "{10.1088/0953-8984/21/39/395502}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRevLett.77.3865",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "perdew1996",
+          "entry_sha256": "35fd12a131843c66f428d7e1dbfde585a6f5a8b0057244fdcb77956dd16ef080",
+          "retained_fields": {
+            "author": "{Perdew, John P. and Burke, Kieron and Ernzerhof, Matthias}",
+            "title": "{Generalized Gradient Approximation Made Simple}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{77}",
+            "pages": "{3865--3868}",
+            "year": "{1996}",
+            "doi": "{10.1103/PhysRevLett.77.3865}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "perdew1996",
+          "entry_sha256": "35fd12a131843c66f428d7e1dbfde585a6f5a8b0057244fdcb77956dd16ef080",
+          "retained_fields": {
+            "author": "{Perdew, John P. and Burke, Kieron and Ernzerhof, Matthias}",
+            "title": "{Generalized Gradient Approximation Made Simple}",
+            "journal": "{Physical Review Letters}",
+            "volume": "{77}",
+            "pages": "{3865--3868}",
+            "year": "{1996}",
+            "doi": "{10.1103/PhysRevLett.77.3865}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRevB.88.085117",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "hamann2013",
+          "entry_sha256": "dd2767313679b551de0056eb01e8922a8f6e0a9e20366488dbe5b82079cb50fa",
+          "retained_fields": {
+            "author": "{Hamann, D. R.}",
+            "title": "{Optimized Norm-Conserving Vanderbilt Pseudopotentials}",
+            "journal": "{Physical Review B}",
+            "volume": "{88}",
+            "pages": "{085117}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.88.085117}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "hamann2013",
+          "entry_sha256": "dd2767313679b551de0056eb01e8922a8f6e0a9e20366488dbe5b82079cb50fa",
+          "retained_fields": {
+            "author": "{Hamann, D. R.}",
+            "title": "{Optimized Norm-Conserving Vanderbilt Pseudopotentials}",
+            "journal": "{Physical Review B}",
+            "volume": "{88}",
+            "pages": "{085117}",
+            "year": "{2013}",
+            "doi": "{10.1103/PhysRevB.88.085117}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1016/j.cpc.2018.01.012",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "vansetten2018",
+          "entry_sha256": "47eb3cbc0d41ac75eef7f4814156042b14872933cb91f2068a46d77eccecc6a8",
+          "retained_fields": {
+            "author": "{van Setten, Michiel J. and Giantomassi, Matteo and Bousquet, Eric and Verstraete, Matthieu J. and Hamann, D. R. and Gonze, Xavier and Rignanese, Gian-Marco}",
+            "title": "{The {PseudoDojo}: Training and Grading a 85 Element Optimized Norm-Conserving Pseudopotential Table}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{226}",
+            "pages": "{39--54}",
+            "year": "{2018}",
+            "doi": "{10.1016/j.cpc.2018.01.012}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "vansetten2018",
+          "entry_sha256": "1dbd818942d690a93a91e04b3bfa07a03ae62cc5ed1c7fb66179a6f9c0fe4e0e",
+          "retained_fields": {
+            "author": "{van Setten, M. J. and Giantomassi, M. and Bousquet, E. and Verstraete, M. J. and Hamann, D. R. and Gonze, X. and Rignanese, G.-M.}",
+            "title": "{The {PseudoDojo}: Training and Grading a 85 Element Optimized Norm-Conserving Pseudopotential Table}",
+            "journal": "{Computer Physics Communications}",
+            "volume": "{226}",
+            "pages": "{39--54}",
+            "year": "{2018}",
+            "doi": "{10.1016/j.cpc.2018.01.012}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "author"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1137/0907079",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "higham1986",
+          "entry_sha256": "e7575f21aac4b7c44e1a411e690fd2fcc9fb6d4ed5ab407d3da62efcdd049387",
+          "retained_fields": {
+            "author": "{Higham, Nicholas J.}",
+            "title": "{Computing the Polar Decomposition---with Applications}",
+            "journal": "{SIAM Journal on Scientific and Statistical Computing}",
+            "volume": "{7}",
+            "number": "{4}",
+            "pages": "{1160--1174}",
+            "year": "{1986}",
+            "doi": "{10.1137/0907079}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "higham1986",
+          "entry_sha256": "e7575f21aac4b7c44e1a411e690fd2fcc9fb6d4ed5ab407d3da62efcdd049387",
+          "retained_fields": {
+            "author": "{Higham, Nicholas J.}",
+            "title": "{Computing the Polar Decomposition---with Applications}",
+            "journal": "{SIAM Journal on Scientific and Statistical Computing}",
+            "volume": "{7}",
+            "number": "{4}",
+            "pages": "{1160--1174}",
+            "year": "{1986}",
+            "doi": "{10.1137/0907079}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1007/BF02289451",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "schonemann1966",
+          "entry_sha256": "c0ae95963845e042bf10f6527bbbd981fdd920e41571ec636282134a3481f583",
+          "retained_fields": {
+            "author": "{Schönemann, Peter H.}",
+            "title": "{A Generalized Solution of the Orthogonal Procrustes Problem}",
+            "journal": "{Psychometrika}",
+            "volume": "{31}",
+            "number": "{1}",
+            "pages": "{1--10}",
+            "year": "{1966}",
+            "doi": "{10.1007/BF02289451}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "schonemann1966",
+          "entry_sha256": "75834bea7c7fe8117b630462f149a24033c50df69ebe1c8e522680e5332a03fe",
+          "retained_fields": {
+            "author": "{Sch{\\\"o}nemann, Peter H.}",
+            "title": "{A Generalized Solution of the Orthogonal Procrustes Problem}",
+            "journal": "{Psychometrika}",
+            "volume": "{31}",
+            "number": "{1}",
+            "pages": "{1--10}",
+            "year": "{1966}",
+            "doi": "{10.1007/BF02289451}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "author"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRev.97.869",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "LuttingerKohn1955",
+          "entry_sha256": "e093fa4b48ef7368a2309ab24e26320032c16fb4363ba17a4590c34084c46379",
+          "retained_fields": {
+            "author": "{Luttinger, J. M. and Kohn, W.}",
+            "title": "{Motion of Electrons and Holes in Perturbed Periodic Fields}",
+            "journal": "{Physical Review}",
+            "volume": "{97}",
+            "number": "{4}",
+            "pages": "{869--883}",
+            "year": "{1955}",
+            "doi": "{10.1103/PhysRev.97.869}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "luttingerKohn1955",
+          "entry_sha256": "0e9e28bf9fab0f09fc83cf53814af1481d2f5cbcb57f4f3386481257f6b83908",
+          "retained_fields": {
+            "author": "{Luttinger, J. M. and Kohn, W.}",
+            "title": "{Motion of Electrons and Holes in Perturbed Periodic Fields}",
+            "journal": "{Physical Review}",
+            "volume": "{97}",
+            "number": "{4}",
+            "pages": "{869--883}",
+            "year": "{1955}",
+            "doi": "{10.1103/PhysRev.97.869}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1088/1361-648X/aa8f79",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "giannozzi2017",
+          "entry_sha256": "c7c4d89acf53712546cdbcfe3c01347cc99e43cc856808d0c928b067f415bb20",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and Andreussi, Oliviero and Brumme, Thomas and Bunau, Oana and Buongiorno Nardelli, Marco and Calandra, Matteo and Car, Roberto and Cavazzoni, Carlo and Ceresoli, Davide and Cococcioni, Matteo and others}",
+            "title": "{Advanced Capabilities for Materials Modelling with {Quantum ESPRESSO}}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{29}",
+            "pages": "{465901}",
+            "year": "{2017}",
+            "doi": "{10.1088/1361-648X/aa8f79}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "giannozzi2017",
+          "entry_sha256": "9ee1cde318f954b158209d035d565bee14931e0302d2f78c6a9daf3e87ed44ba",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and others}",
+            "title": "{Advanced Capabilities for Materials Modelling with {Quantum ESPRESSO}}",
+            "journal": "{Journal of Physics: Condensed Matter}",
+            "volume": "{29}",
+            "number": "{46}",
+            "pages": "{465901}",
+            "year": "{2017}",
+            "doi": "{10.1088/1361-648X/aa8f79}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "author",
+        "number"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1063/5.0005082",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "giannozzi2020",
+          "entry_sha256": "64228ce3b9fd29a99f6b95e9fa0bf14a64e6711b19f24eefbae489f9e4816f2a",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and Baseggio, Oscar and Bonf{\\`a}, Pietro and Brunato, Davide and Car, Roberto and Carnimeo, Ivan and Cavazzoni, Carlo and de Gironcoli, Stefano and Delugas, Pietro and Ferrari Ruffino, Fabrizio and others}",
+            "title": "{{Quantum ESPRESSO} toward the Exascale}",
+            "journal": "{Journal of Chemical Physics}",
+            "volume": "{152}",
+            "pages": "{154105}",
+            "year": "{2020}",
+            "doi": "{10.1063/5.0005082}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "giannozzi2020",
+          "entry_sha256": "07dfec7a81f8a044fc594913304547c8e7e2c9668d2f1bcc2864513f75270596",
+          "retained_fields": {
+            "author": "{Giannozzi, Paolo and others}",
+            "title": "{{Quantum ESPRESSO} toward the Exascale}",
+            "journal": "{The Journal of Chemical Physics}",
+            "volume": "{152}",
+            "number": "{15}",
+            "pages": "{154105}",
+            "year": "{2020}",
+            "doi": "{10.1063/5.0005082}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "author",
+        "journal",
+        "number"
+      ],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1103/PhysRev.94.1498",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "slaterKoster1954",
+          "entry_sha256": "469b606bf1227fc15d325234327ed376044e95976b75e3802cf6ec5868117520",
+          "retained_fields": {
+            "author": "{Slater, J. C. and Koster, G. F.}",
+            "title": "{Simplified {LCAO} Method for the Periodic Potential Problem}",
+            "journal": "{Physical Review}",
+            "volume": "{94}",
+            "pages": "{1498--1524}",
+            "year": "{1954}",
+            "doi": "{10.1103/PhysRev.94.1498}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "slater1954",
+          "entry_sha256": "c5f8d6df40ad58bafd6ccb9a8604e751e607605359126336aba7ad84ded54790",
+          "retained_fields": {
+            "author": "{Slater, J. C. and Koster, G. F.}",
+            "title": "{Simplified {LCAO} Method for the Periodic Potential Problem}",
+            "journal": "{Physical Review}",
+            "volume": "{94}",
+            "pages": "{1498--1524}",
+            "year": "{1954}",
+            "doi": "{10.1103/PhysRev.94.1498}"
+          }
+        }
+      ],
+      "differing_retained_fields": [],
+      "adjudicated": false
+    },
+    {
+      "doi": "10.1137/0707001",
+      "records": [
+        {
+          "resource": "paper",
+          "key": "davisKahan1970",
+          "entry_sha256": "1d9c0f3cb740e2e1a47280a7e2d7fd28aebb7f7566018375669f7a80b990c8d4",
+          "retained_fields": {
+            "author": "{Davis, Chandler and Kahan, W. M.}",
+            "title": "{The Rotation of Eigenvectors by a Perturbation. III}",
+            "journal": "{SIAM Journal on Numerical Analysis}",
+            "volume": "{7}",
+            "number": "{1}",
+            "pages": "{1--46}",
+            "year": "{1970}",
+            "doi": "{10.1137/0707001}"
+          }
+        },
+        {
+          "resource": "presentation-resource",
+          "key": "davis1970",
+          "entry_sha256": "06cd576edf7d57daeea24980116bbba277e40ce196c9ee933db85f6e895229d9",
+          "retained_fields": {
+            "author": "{Davis, Chandler and Kahan, W. M.}",
+            "title": "{The Rotation of Eigenvectors by a Perturbation. {III}}",
+            "journal": "{SIAM Journal on Numerical Analysis}",
+            "volume": "{7}",
+            "number": "{1}",
+            "pages": "{1--46}",
+            "year": "{1970}",
+            "doi": "{10.1137/0707001}"
+          }
+        }
+      ],
+      "differing_retained_fields": [
+        "title"
+      ],
+      "adjudicated": false
+    }
+  ],
+  "case_sensitive_keys": true,
+  "original_sources_edited": false,
+  "original_sources_edited_scope": "Original bibliography resources and paper/deck sources; reader consumers may receive separately recorded editorial updates.",
+  "consumer_source_updates": [{
+    "path": "calculations/Si/bulk/protocol/chapters/study-location-and-computational-environment.tex",
+    "previous_sha256": "c5950dc7e224aaf8a321955ece18cb487e8eb8c19d23c2c28075de27be675cf2",
+    "reason": "Scientific first-chapter rewrite; no citations added or removed.",
+    "reference_verification": false
+  }],
+  "paper_printed_entries": 31,
+  "presentation_printed_entries": 63,
+  "presentation_resource_unprinted_entries": 75
+}

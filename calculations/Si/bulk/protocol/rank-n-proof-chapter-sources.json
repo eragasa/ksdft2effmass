@@ -1,0 +1,76 @@
+{
+  "schema": "rank-n-proof-reader-sources-v1",
+  "purpose": "Editorial exposition of an existing theorem, not a new formalization or execution.",
+  "numerical_replay": false,
+  "formal_source_changes": false,
+  "new_lean_build": false,
+  "promotion_verified": false,
+  "new_gate_acceptance": false,
+  "sources": [
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/evidence-allocation.md",
+      "bytes": 2650,
+      "sha256": "ecf94606ad5edd79bccb733ca870cc96fe40a0ab451d53caea4027cece186f5a"
+    },
+    {
+      "path": "docs/architecture/v2/ksdft2effmass/periodic/retained-spaces-and-operators.md",
+      "bytes": 5918,
+      "sha256": "ec662e6c239ab8ad8323b5cbd4dbbe0054aa61bf8e15445dfcfce861f2aea31e"
+    }
+  ],
+  "external_source_observation": {
+    "repository": "/Users/eugene/repos/projectkoios-formal",
+    "revision": "ac275efec23aa90905c0b67c02ab4361dc8f3bc5",
+    "branch": "review/conjugate-linear-coordinate-algebra",
+    "inspection_only": true,
+    "new_build": false,
+    "promotion_verified": false,
+    "sources": [
+      {
+        "repository_path": "ProjectKoios/BandGauge/Fourier/Gauge/FiniteRankLocalitySeparation.lean",
+        "bytes": 28546,
+        "sha256": "fdd04c286231a0c8efed9c373f719f27d588b1d192357713129ad6a486b3b9c3"
+      },
+      {
+        "repository_path": "ProjectKoios/BandGauge/Fourier/FiniteAbelian/Transform.lean",
+        "bytes": 3512,
+        "sha256": "b416b3304259237754f4b2bd25c1ab334b625d8e8500f32729af4d11ad197f21"
+      },
+      {
+        "repository_path": "ProjectKoios/BandGauge/Fourier/FiniteAbelian/MatrixFrobenius.lean",
+        "bytes": 6272,
+        "sha256": "4bef9950940126a30222aeae51411888cd61ddc5bb3226888331441fac1ecce7"
+      },
+      {
+        "repository_path": "ProjectKoios/BandGauge/Foundations/FiniteRankAnalyticParent.lean",
+        "bytes": 14124,
+        "sha256": "380eae448305b24ce503332e082b3bb2cfe1c877fd21e276eb0e253a6d659186"
+      },
+      {
+        "repository_path": "docs/theorem-manifest.md",
+        "bytes": 677697,
+        "sha256": "f8760441a05be1742148bda8a6a4062122c5099ed9fabd63a2c790b1d55ce9a3"
+      }
+    ]
+  },
+  "theorems": [
+    {
+      "id": "BG-FOURIER-GAUGE-THM-013",
+      "declaration": "twoPointFiniteRankUnitaryGaugeLocalitySeparation",
+      "scope": "Supplied finite operator changed by supplied unitary; common ZMod 2 witness."
+    },
+    {
+      "id": "BG-FOURIER-GAUGE-THM-014",
+      "declaration": "finiteRankAnalyticParentGaugeLocalitySeparation",
+      "scope": "N>=2, parentScale in [0,1], nonempty finite bond inventory at one exact structure-factor value."
+    }
+  ],
+  "historical_status": "Original presentation reports targeted development compilation and no-admission scan; promotion/frozen audit pending at presentation time. No later build or promotion verified here.",
+  "normalization": "Forward 1/2 with conjugated characters, inverse unnormalized. Omitted coefficient power is unnormalized over matrix entries; unaveraged momentum residual power is twice coefficient power.",
+  "unavailable_historical_locator": "Historical /tmp development worktree was absent. Inspected current owner source is not substituted as historical execution evidence."
+}

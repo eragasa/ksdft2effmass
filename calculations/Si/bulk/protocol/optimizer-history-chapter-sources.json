@@ -1,0 +1,248 @@
+{
+  "scope": "Saved localization trajectories and decisions only; no native reconstruction, optimizer rerun or source/policy adoption.",
+  "numerical_replay": false,
+  "source_changes": false,
+  "policy_changes": false,
+  "campaigns": {
+    "baseline": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-blocked/result/campaign-result.json",
+    "iter1000": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-iter1000-blocked/result/campaign-result.json",
+    "guiding": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-guiding-centres-blocked/result/campaign-result.json",
+    "trial": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-trial-step1-blocked/result/campaign-result.json",
+    "fixed": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-fixed-step1-blocked/result/campaign-result.json",
+    "reset": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg-reset1-blocked/result/campaign-result.json",
+    "long-cg": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg200-blocked/result/campaign-result.json",
+    "long-budget": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg200-iter4000-blocked/result/campaign-result.json"
+  },
+  "sources": [
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-blocked/result/campaign-result.json",
+      "bytes": 2665,
+      "sha256": "f23bb43b486a14c674a4d5ecd8d0f24f3dac2186363d1e43f30ff096299df7bb"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-iter1000-blocked/result/campaign-result.json",
+      "bytes": 2705,
+      "sha256": "3e766ff2641648b186e4f1110c962013a70e2d1a84dea2c27b5e41cff63f3cf6"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-guiding-centres-blocked/result/campaign-result.json",
+      "bytes": 2747,
+      "sha256": "e59f2ac5d0076e32dd90bdc3671df8a53016777636d54c9b515c66337cf93d40"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-trial-step1-blocked/result/campaign-result.json",
+      "bytes": 2730,
+      "sha256": "db99578a2d91eab6c567b294899544d0e24b2e9d0fd530867c2d271ba09440f1"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-fixed-step1-blocked/result/campaign-result.json",
+      "bytes": 2730,
+      "sha256": "7acfb6e1cf033d5e9ab415d4cfb01d0b29caf91c754dc0a1dd3bb9b63a619a1f"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg-reset1-blocked/result/campaign-result.json",
+      "bytes": 2720,
+      "sha256": "1ed4f81452200f222e823947586b2f4fe95fa03fa8027325aef0a3a98e83e593"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg200-blocked/result/campaign-result.json",
+      "bytes": 2705,
+      "sha256": "5f81a2ba6ed3118d4eb75fcba24059ca26af2de30cb73f559b204c56494b0255"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg200-iter4000-blocked/result/campaign-result.json",
+      "bytes": 2748,
+      "sha256": "2ff5edd02fb25fe0dc0dab8c8ebbd7b6ce15e6b7e7a519d67a14b1e04f894caa"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-blocked/README.md",
+      "bytes": 2689,
+      "sha256": "dc691d70ac9b6e6a950b140eeab69c44db79bad9aa71e30553c97dae819356cb"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-iter1000-blocked/README.md",
+      "bytes": 2034,
+      "sha256": "f098fe0a4d4c6ec85150d4bb89272ba877e090be77d60c16d7a9cf953279fa9b"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-guiding-centres-blocked/README.md",
+      "bytes": 2040,
+      "sha256": "40335b651b90e30feff960487c64ce3f91d1917b0a75d1e017e6243f22774a42"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-trial-step1-blocked/README.md",
+      "bytes": 2397,
+      "sha256": "c36d3a7405ae4e5af56e882edd96aa2493492db8f292960bf763cc1afb063e72"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-fixed-step1-blocked/README.md",
+      "bytes": 1905,
+      "sha256": "9777ad6b39e6fd6f5fc5d64031b63d6e0fa82b3372313c73b230ba88379fa080"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg-reset1-blocked/README.md",
+      "bytes": 2243,
+      "sha256": "fa25f240f4999b6c156228a0b081376812fa8338bb5c27f99fcfe802873ecb8e"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg200-blocked/README.md",
+      "bytes": 2558,
+      "sha256": "ababe9032cf25b98d1463234ae011f0045539b5f35e5bfe1e5c1ded9c19972c1"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg200-iter4000-blocked/README.md",
+      "bytes": 2897,
+      "sha256": "0f1ee6282d915eb9feff1d516920031094d9f1da4adf76403ba0cc45a2009e09"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/localization-revision-decision.md",
+      "bytes": 2485,
+      "sha256": "ea43f3158488be19da6192162efa51ef6c53f1b6b9f7f9441964c54525c7d5a1"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/conduction-frozen-window-decision.md",
+      "bytes": 2201,
+      "sha256": "ffe600aa4f152cebbd20df50526eba591979e59de779bd6d803e11f224b079e5"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/conduction-frozen-iteration-extension-decision.md",
+      "bytes": 1449,
+      "sha256": "20dea8ddab6e8af09f3cd1dcaa1bb0321ce3df223763f9a580c2df1a24b93a96"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/conduction-frozen-guiding-centres-decision.md",
+      "bytes": 1911,
+      "sha256": "7ae98d7c240f55199a94a03282f8bd0308f4cdc9889231605cd03a0260408090"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/conduction-frozen-trial-step-decision.md",
+      "bytes": 1850,
+      "sha256": "d21ccc3aaabb34059300c2660d55a662a8845d72c1df375db55c31561267b9b9"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/conduction-frozen-fixed-step-decision.md",
+      "bytes": 1932,
+      "sha256": "10dba38b02b7666ffd981e606d55a9860c55ce5675bff73f544e912451ad76fe"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/conduction-frozen-cg-reset-decision.md",
+      "bytes": 1808,
+      "sha256": "9b8af9c0600eb1b4e7d7504f5d0b535394c84ddbaf6693cc421490bde43d74e7"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/conduction-frozen-cg200-decision.md",
+      "bytes": 2394,
+      "sha256": "80585f08e84ae74819338be61b03936295e307440f7035204ff22cddaa6c7dbd"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/conduction-frozen-cg200-iter4000-decision.md",
+      "bytes": 1955,
+      "sha256": "48211b18c0ff08355adc3c24523e75fc4e72144bafb4758a2aaf95a93839c1c6"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/localization-convergence-policy-review.md",
+      "bytes": 7131,
+      "sha256": "db8a08b744e4e58ea003bc8effcde7f2020cc9c0b0fda2d779567d7f5d4688b6"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/localization-convergence-policy-decision.md",
+      "bytes": 2403,
+      "sha256": "419b3a5d449d640bba64e4e2ae8162fd5921617b2c4ed6250d119e1787ea57ca"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/lower-energy-frozen-window-decision.md",
+      "bytes": 3892,
+      "sha256": "db67032f1a0ae74ae1c14d51123f313416d3eef53022370cb1ad8a1f7a255a81"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/lower-energy-frozen-disentanglement-extension-decision.md",
+      "bytes": 2378,
+      "sha256": "7aad748fb1f2aa0056e668da5f1e86d0c26ef5b555ecceebd34a7a57ee5c5cb8"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/c6-disentanglement-budget-extension-decision.md",
+      "bytes": 3309,
+      "sha256": "c0dc41bce705c9637e88bbf607f6db8599cbae564bbc8d46182dbf8277b8c181"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/c6-t1-full-parent-band-outer-window-decision.md",
+      "bytes": 3450,
+      "sha256": "9162165b70acf163c6af8e495c1714cae0f78bee1a8d96b3571c9268c43c475e"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/c6-b20-aiida-moderate-parent-band-decision.md",
+      "bytes": 5996,
+      "sha256": "a6ec983580ef5618bd5f5ef23f1593df85001d4c8887b509ff799f273cb89cfd"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/c6-b20-w21-outer-window-decision.md",
+      "bytes": 4472,
+      "sha256": "526b0a265b306c13f9ae54ce34c57030277f15704a4a571295da43330005db59"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/aiida-precise-convergence-adaptation-decision.md",
+      "bytes": 4044,
+      "sha256": "9d2e8269d1f2351d1c3b3228c24f4b2baad6505c1c1039da8889412b3cba6238"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-sp3sstar-blocked/result/campaign-result.json",
+      "bytes": 2530,
+      "sha256": "98752ac5176f35c164c6fb84d466629f1e77f3f3263cd582e9fe1819df357732"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conditioned-damped-blocked/result/campaign-result.json",
+      "bytes": 2610,
+      "sha256": "f4205634e2f76126404ad533866aa37ead3476ef6897dea3eb26f589eb504a0a"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-lower-energy-frozen-blocked/result/campaign-result.json",
+      "bytes": 2705,
+      "sha256": "2767c9bcfd47b0ec06bd254f708dc77592eb746c2a1cec2947fdd446573c75c7"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-lower-energy-frozen-dis2000-eligible/result/campaign-result.json",
+      "bytes": 758,
+      "sha256": "510b2bf0602608dc9d6fe68c993d0987fdb5006641be40d0375a1299160efccd"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-wannier90-3.1.0-accepted-s1-localization-c6-lower-energy-frozen-dis2000-blocked/result/campaign-result.json",
+      "bytes": 1883,
+      "sha256": "afbdf5c5cdb2afa602e4235372c01d53cf03b0b4f1174ec37549a0bfe098615a"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-wannier90-3.1.0-accepted-s1-localization-c6-lower-energy-frozen-dis4000-blocked/result/campaign-result.json",
+      "bytes": 1932,
+      "sha256": "96065b18d11e7425b3ce6c9737a787d499b45d3822a4f59797df99f588290857"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-cg200-iter4000-blocked/result/trajectory-analysis.json",
+      "bytes": 2803,
+      "sha256": "deb34e2c9dc573b063e6e51213669217a7a8fe51801bcc0f622b8516cd05e629"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/wannier-localization/run-001/result/reconciled-eligibility-summary.json",
+      "bytes": 1615,
+      "sha256": "0b2a0e6bab52574c353d780f562afe11d07bb1400bf149fa1178ddb5e8504e4c"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/wannier-localization/run-001/result/campaign-result.json",
+      "bytes": 1883,
+      "sha256": "5727bb294590868e28a1fb57e0b847863c6b02b7ab669a8d71ac2a12bd5b9d3c"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/wannier-localization/run-001/result/silicon.wout",
+      "bytes": 603491,
+      "sha256": "a909141e854129380aebd42acf58570d68df0451277c2bc0675a2c26ef3dd300"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/technical-report.tex",
+      "bytes": 50327,
+      "sha256": "4b83d7ac161db0b66efc79471bba92019e32d675b563b127b94909ef5a6eb6b9"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/references.bib",
+      "bytes": 2102,
+      "sha256": "930246934f3738d965bf605f55259e4d50e41431324310b16a1de281f18f0dcc"
+    }
+  ]
+}

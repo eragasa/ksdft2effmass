@@ -1,0 +1,86 @@
+{
+  "schema": "proposed-outlook-reader-sources-v1",
+  "citation_wording_followup": "The comparison chapter's literature attributions were narrowed by the retained-record citation review. Its mathematical content, proposals, data and nonclaims are unchanged; the updated source identity is intentional, not new physical evidence.",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6408,
+      "sha256": "e0c35d096f31b922ca96c81365a83829a4558310c611ab5489da5d780b5922e1"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2"
+    },
+    {
+      "path": "specification/ksdft2Effmass.physical-specification.v1.md",
+      "bytes": 26901,
+      "sha256": "419f74a5a6b1b145f6a4ca3a276e927a551afe2d0ca448850c282573d2982708"
+    },
+    {
+      "path": "specification/ksdft2Effmass.numerical-specification.v1.md",
+      "bytes": 14845,
+      "sha256": "e8d3b8bcdf242fe5dd0a218cf35bf69d881e4956c74cca6ca0ed07dfdf87b155"
+    },
+    {
+      "path": "specification/dft-pseudopotential-library/v1/index.md",
+      "bytes": 9549,
+      "sha256": "e9acdfd0c20b4181b61ddcc2b2f4632000574f40c88341045aed72b16a284f7c"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/evidence-allocation.md",
+      "bytes": 2650,
+      "sha256": "ecf94606ad5edd79bccb733ca870cc96fe40a0ab451d53caea4027cece186f5a"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+      "bytes": 15628,
+      "sha256": "62dc66f055aee417f14aa0415280b1f314bb806ae4c26e29e1ab81ec3e05a387"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+      "bytes": 15343,
+      "sha256": "89240119e4f7d846820eb530f3c940a86ec3d5ebff122c266e96aa84249d4f4f"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/valence-gauge-sensitivity.tex",
+      "bytes": 10555,
+      "sha256": "6c2d8ca1e32881488054b8140d2feb663086d3d9590c439eca70ac495e4e8dcc"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+      "bytes": 13731,
+      "sha256": "17aab6db15e5c625b5b8e4192e9a97afd9e39be493f8afb50ca23b38da159372"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex",
+      "bytes": 16451,
+      "sha256": "408f56e353c0ae127b5aca550e62876cc13161dfd05e1cafed8cc98cf7612f3d"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex",
+      "bytes": 16009,
+      "sha256": "ba464da619aeeccb773290670421e067cbc2662d95f1a40fe74e64c0a9a52586"
+    }
+  ],
+  "directions": [
+    "Wigner-Seitz to Slater-Koster",
+    "Doping beyond effective mass",
+    "Electron-phonon coupling operators",
+    "Conjugated donor-acceptor polymers"
+  ],
+  "numerical_replay": false,
+  "refitting_performed": false,
+  "material_or_branch_selected": false,
+  "source_window_remedy_selected": false,
+  "settings_selected": false,
+  "workflow_implemented": false,
+  "confirmation_values_accessed": false,
+  "formal_repo_access": false,
+  "formal_changes": false,
+  "new_gate_acceptance": false,
+  "plot_regeneration": false,
+  "publication_authorized": false,
+  "epl_label": "Literal source-frame wording; unexpanded and operationally unspecified, not identified with a package or integration.",
+  "scope": "Planning narrative and dependencies only. Existing adopted silicon physical branches remain authoritative; no new future study or successor is selected."
+}

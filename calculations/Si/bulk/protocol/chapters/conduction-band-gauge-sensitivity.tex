@@ -1,0 +1,190 @@
+\chapter{Conduction-Band Gauge Sensitivity}
+\label{ch:conduction-band-gauge-sensitivity}
+
+\section{Abstract}
+
+Agreement at the points used to construct a Wannier representation does not by
+itself establish reliable conduction-band interpolation. This chapter presents
+the saved exploratory comparison of two conduction-frozen silicon localization
+outputs, stopped at 500 and 1000 iterations. Both operators failed the required
+localization convergence gate and remain blocked. Their conduction spectra agree
+on the 64-point construction mesh to approximately $1.43\times10^{-5}$~eV, yet
+differ over the sampled dense grid by $0.240$~eV RMS and up to $1.433$~eV.
+Diagnostic minima and curvature-derived mass ratios also differ. These existing
+producer-checked results show consequential sensitivity between the two finite
+interpolants, not validated silicon band parameters. No numerical analysis was
+rerun to prepare this chapter, and no pure-gauge identification between the two
+operators is claimed.
+
+\section{Introduction}
+
+A conduction-band model must be useful between its construction points, not
+merely reproduce the values supplied at those points. Valley locations, local
+curvatures and the effect of removing distant hopping coefficients depend on
+that interpolated structure. Close agreement on a construction mesh can
+therefore coexist with differences in precisely the observations a reduced
+semiconductor model is intended to describe.
+
+The historical conduction-frozen construction supplies a concrete example. It
+froze eight conduction states and no valence states at each source point. Its
+localization did not meet the strict convergence requirements. The saved
+500/1000-iteration comparison asked whether that failure was an innocuous
+stopping issue or whether the resulting finite operators had materially
+different behavior. The comparison was exploratory and took place after the
+failed localization outputs had been observed; it had no prospectively fixed
+scientific acceptance threshold.
+
+The chapter treats this as a conduction-band sensitivity study in its own right,
+rather than folding it into the proposed valence study. The label ``gauge
+sensitivity'' describes the historical diagnostic, but does not establish that
+the candidates differ only by a unitary change of frame within one fixed
+retained space. That distinction is essential to interpreting the observations.
+
+\section{Theory}
+
+Each candidate is a rank-ten finite Wannier representation in its own basis and
+gauge. At a fixed geometry, its Hermitian matrix is evaluated from the complete
+native Hamiltonian representatives and their Wigner--Seitz degeneracies. The
+reciprocal coordinate $\mathbf q$ is dimensionless in the primitive reciprocal
+basis; energies retain the native QE reference and are expressed in eV.
+No independent energy shift is fitted to improve agreement between candidates.
+
+Let $H_a(\mathbf q)$ and $H_b(\mathbf q)$ denote the two represented matrices.
+If they described the same operator on an identified space through a pointwise
+unitary frame change, then
+\begin{equation}
+ H_b(\mathbf q)=G(\mathbf q)^\dagger H_a(\mathbf q)G(\mathbf q),
+ \qquad G(\mathbf q)^\dagger G(\mathbf q)=I_{10},
+\end{equation}
+and their exact pointwise spectra would coincide. Equal rank or close sampled
+spectra does not establish this relation. In particular, agreement at construction
+points does not determine a unique off-mesh interpolant or identify the retained
+spaces between those points.
+
+The saved comparison does not supply such an interspace identification.
+Consequently it compares ordered eigenvalues, not the direct matrix difference
+$H_b-H_a$. Its locality diagnostics compare each candidate with its own spatial
+truncations in the same basis. Comparing the resulting scalar summaries does not
+make the two unaligned matrices subtractable or separate all effects of frame,
+retained-space construction and interpolation.
+
+For an isolated differentiable conduction branch, a Cartesian energy Hessian has
+units of eV\,\AA$^2$ when reciprocal coordinates have units of \AA$^{-1}$.
+Its principal curvatures can be converted into curvature-derived mass ratios to
+the electron mass. This mathematical conversion does not establish a physical
+silicon effective mass: the branch, minimum, parent fidelity and relevant
+convergence still require qualification. Here the curvature triplets concern
+each interpolant's own optimized diagnostic minimum, not already matched
+physical valleys or common principal axes.
+
+\section{Methodology}
+
+The existing calculation authenticated the relaxed structure, parent EIG table
+and two Hamiltonian files by fixed byte counts and SHA-256 hashes. It required
+equal representative and degeneracy inventories before comparing the two
+candidates. The parent EIG table contained 64 points and 12 bands. On the
+Gamma-origin $4\times4\times4$ construction mesh, candidate bands 3--10 were
+compared with parent bands 5--12; these are one-based band labels.
+
+Both complete finite representations were then sampled on a deterministic
+Gamma-origin $41\times41\times41$ grid. This is a finite interpolation check,
+not a second first-principles calculation or a mesh-convergence demonstration.
+An additional conduction-edge union retained points whose lowest candidate
+conduction energy lay within $0.5$~eV of that candidate's dense-grid minimum,
+for either candidate. This region was defined from the two interpolants, not
+from withheld direct-parent values.
+
+Local minimization started from the 20 lowest dense-grid points for each
+candidate. Cartesian finite-difference Hessians were evaluated at the resulting
+candidate-specific minima using steps of $0.001$, $0.002$, $0.005$ and
+$0.010$~\AA$^{-1}$. The saved primary curvature diagnostic used
+$0.002$~\AA$^{-1}$. The calculation also recorded pair-symmetric,
+translation-radius shell tails and finite-compression diagnostics separately
+within each representation. These historical settings are reported to explain
+the saved result, not selected anew as an execution plan.
+
+The diagnostic invoked neither QE nor Wannier90. That does not mean no numerical
+work was done: the original program evaluated the finite matrices, spectra,
+minima, curvatures and locality quantities. Preparing this chapter only reads
+the saved evidence; it does not repeat those computations.
+
+\section{Data and Results}
+
+The numerical source is the unchanged file
+\path{evaluation/conduction-gauge-sensitivity/gauge-sensitivity-result.json},
+relative to \path{calculations/Si/bulk/}. Its original result checksum is
+\begin{quote}\small
+\path{dbe6198640b4901be4753aa1360866b4f45f8b3667d4f2a06d000f3520c76076}.
+\end{quote}
+The original program and explanation are saved with it. The following values
+are rounded from that producer-checked record, not independently reconstructed
+or recalculated for this chapter.
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionof{table}{Saved spectral differences between the 500- and 1000-iteration
+finite representations. All entries are in eV. The edge-union row concerns its
+lowest conduction band, not every conduction band.}
+\label{tab:conduction-gauge-sensitivity}
+\small
+\begin{tabularx}{\textwidth}{@{}Xrr@{}}
+\toprule
+Comparison domain & RMS & Maximum absolute \\
+\midrule
+Construction mesh, conduction bands & $4.490\times10^{-6}$ & $1.429\times10^{-5}$ \\
+Dense grid, conduction bands & $0.240$ & $1.433$ \\
+Edge union, lowest conduction band & $0.252$ & $1.003$ \\
+\bottomrule
+\end{tabularx}
+\end{minipage}
+\end{center}
+
+Each candidate reconstructs the selected parent conduction bands on the
+construction mesh with maximum absolute error below $1.22\times10^{-5}$~eV.
+Nevertheless, their off-mesh agreement is much poorer, as the table shows.
+The edge union contains 3112 sampled points. Neither the dense-grid maximum nor
+the edge-union maximum is a certified bound over the continuous reciprocal domain.
+
+The optimized diagnostic minimum energies are $6.3104$~eV for the 500-iteration
+candidate and $6.4986$~eV for the 1000-iteration candidate, in the same native
+energy reference but at different reciprocal coordinates. At the former's
+minimum, the latter has energy $6.9677$~eV, approximately $0.6573$~eV higher.
+Thus subtracting the two minimum energies alone would obscure a significant
+location-dependent difference.
+
+At the primary Hessian step, the saved curvature-derived mass-ratio triplets
+are approximately $(0.916,0.223,0.151)$ and $(0.558,0.308,0.119)$, respectively.
+These summarize curvatures at different diagnostic minima; they are not three
+validated silicon masses or a matched-axis comparison. Their limited
+finite-difference step sensitivity does not establish localization convergence,
+physical valley identity or accuracy against a qualified parent.
+
+The complete record also contains the within-candidate locality diagnostics.
+No new inter-candidate operator norm is inferred from them. Both operators
+remain blocked, and the saved disposition explicitly rejects treating these
+curvature-derived masses as validated material results.
+
+\section{Discussion}
+
+The result answers the bounded historical question: agreement on the supplied
+construction mesh did not make the two unconverged outputs interchangeable for
+conduction-band interpolation, minimum location or curvature. The differences
+are large enough to matter for interpreting the two interpolants, but this
+exploratory comparison supplies no prospective acceptance test and selects no
+preferred operator.
+
+The observations also cannot be explained as a harmless exact basis change of
+one fixed off-mesh operator: such a change would preserve its spectrum.
+Conversely, the spectral comparison alone does not identify how much of the
+difference arises from optimization, retained-space construction or finite
+interpolation. It does not establish arithmetic instability or justify treating
+additional arithmetic precision as a remedy for failed localization.
+
+The original disposition remains in force. Neither candidate is suitable for
+observable-based acceptance, and this chapter does not support an open-ended
+iteration-only extension. Historical suggestions for revising the target space
+or projections remain distinct from adopting new settings. Any future pure-gauge
+experiment would need an identified common retained space and invariance
+controls, as distinguished in Chapter~\ref{ch:valence-gauge-sensitivity}.
+No new source choice, convergence waiver, production qualification, access to the
+402-point validation values or calculator execution follows from this chapter.

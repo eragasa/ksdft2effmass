@@ -1,0 +1,250 @@
+{
+  "schema": "piab-qho-calibration-reader-sources-v1",
+  "numerical_replay": false,
+  "plot_regeneration": false,
+  "formal_changes": false,
+  "verification_reexecuted": false,
+  "new_gate_acceptance": false,
+  "sources": [
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2"
+    },
+    {
+      "path": "calculations/piab1d/README.md",
+      "bytes": 12424,
+      "sha256": "c7ad6bd4497126c11263ca4113f550c8243263db322b6be9a999b2025c2b9d8d"
+    },
+    {
+      "path": "calculations/piab1d/protocol.md",
+      "bytes": 6685,
+      "sha256": "384f853c03fa6d25e3e14c61295f1e508755bd0d8258798b50ba854355db9c1e"
+    },
+    {
+      "path": "calculations/piab1d/technical_report/technical_report.tex",
+      "bytes": 75868,
+      "sha256": "565a917fa28e80736d28747bbba434fc639da9301ea8764ea3af077f8c43fbe6"
+    },
+    {
+      "path": "calculations/piab1d/technical_report/references.bib",
+      "bytes": 10281,
+      "sha256": "7b53386833039e99ccc995b42e3c145103c9e330f5beda55e8449b2cc6c7e691"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/development-provenance.json",
+      "bytes": 5212,
+      "sha256": "09d231017ad0f4dcf7d7c9e97ee83931107038e09adabd65a014c6e6eb99661e"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/execution.json",
+      "bytes": 549,
+      "sha256": "897de7f703f8a579b113803f21c4c20febd1dc440e7432beb666ee881b473e58"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/results/result.json",
+      "bytes": 4852267,
+      "sha256": "7941264158f6662da4d6b34236bcb300f82b41018f3398d719c936437f30d8bf"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/verification/verification.json",
+      "bytes": 5216752,
+      "sha256": "d64dfbb7910ad64ab8d3eb0ccc78b97ad9665293d71c35dcfb54e147fc3274fb"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/rendering.json",
+      "bytes": 3286,
+      "sha256": "f16bc2b7573b4f73f9ccb266b07b50b18feae864cbed2024aa309c86d273d095"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/UNSEALED.md",
+      "bytes": 1311,
+      "sha256": "591901f289b0f47b096e2330006ca90949007700d99a1a59ff511fee9df3f1d1"
+    },
+    {
+      "path": "calculations/qho1d/README.md",
+      "bytes": 4782,
+      "sha256": "68e43014647fe741c3c8d4f9020cf6ade199d9b377ae11afacd957dedcbd529a"
+    },
+    {
+      "path": "calculations/qho1d/protocol.md",
+      "bytes": 3824,
+      "sha256": "9f9f8c611916c89c4111eb5c728f85c0cad24fa63f5c8a6001b6cd8761ed14da"
+    },
+    {
+      "path": "calculations/qho1d/technical_report/technical_report.tex",
+      "bytes": 18163,
+      "sha256": "18d3a61199d4c3aac4474589ad8953f1a04c06cf4791c989b6e60bd4bdfe32e2"
+    },
+    {
+      "path": "calculations/qho1d/technical_report/references.bib",
+      "bytes": 2123,
+      "sha256": "bf2abdb9d3814ef8076abc30182bd1305a202e2b06194f71847871ef452b353a"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/development-provenance.json",
+      "bytes": 9537,
+      "sha256": "54ce2a21ca90674c028e8cd467328d97ffa18e59e05fe836d16cd5ef65c77787"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/execution.json",
+      "bytes": 1444,
+      "sha256": "2408740f731e6a622944bf09ae0b1f8bed24e74d25268b7ec15ac01600499212"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/results/result.json",
+      "bytes": 1266379,
+      "sha256": "cb5469d2c4959dd6d7a9474d12252f0a32469abfbf2b54667a03bc9ab6e62e18"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/verification/verification.json",
+      "bytes": 1583198,
+      "sha256": "521c8778e05a0a9aaee9ecae3111d3e1df1863050c21c4bf20a007bb95e0439b"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/rendering.json",
+      "bytes": 2411,
+      "sha256": "6996e0692ff3d843c3914d53bb84681ff8605a5d1e2a22ed0849f2ca57886ce0"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/inputs/configuration.json",
+      "bytes": 504,
+      "sha256": "2b766676fbad10d3dd6293c68980db66b2c83a02bd21f51b465e30c6f4dc7614"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/UNSEALED.md",
+      "bytes": 1067,
+      "sha256": "653aca9fdd66a07e61eaa68db47a05756d2bde094aceb5cb416dd10c72361806"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/spectrum-and-states.png",
+      "bytes": 131555,
+      "sha256": "c62e85d3cc61cc81f577160d05498fb01d915d6028576a25ecab088d95b3e8bc"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/figure_02_retained_dimension_selection.png",
+      "bytes": 55133,
+      "sha256": "4e3840bef156d32ba419ef3f3de48d1a27f2580e9f6bf6b564a8bfa7f8eb4a91"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/finite-algebraic-diagnostics.png",
+      "bytes": 277208,
+      "sha256": "da72786c7739219cd892d1adc5f3c25cb0b8fa5f0567b6971247e02c8ed6ae8d"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/convergence-series.png",
+      "bytes": 181560,
+      "sha256": "7cbd8f089e44bbfca0e26cb483a7307925d1218bb8ba9a8d7cae413c00726b05"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/higher-eigenpair-sweep.png",
+      "bytes": 173040,
+      "sha256": "171d2729da2a1345cb9ed5a4b17cf4542517af49af53eb14fff0a4a55ec4a3e1"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/residual-matrices.png",
+      "bytes": 64362,
+      "sha256": "00ea60e897d47728882fa526064733bca164a66f78817c30233472e82274db3a"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/operator-residual-norms.png",
+      "bytes": 195297,
+      "sha256": "01faaf2d654707330e2017c621660a8f677505905a5b4ec7d5f5684541cd0958"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/kinetic-potential-decomposition.png",
+      "bytes": 86422,
+      "sha256": "aeaa61e5f67860ca6f9102b53729abe8401c5dccffbfb2ca5d56140d548fcefb"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-eigenstates.png",
+      "bytes": 191209,
+      "sha256": "c204502198311b93afd1d608732d2d4cfae8322b6da657a17acfab3cda1eca4e"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-eigenstate-distortion.png",
+      "bytes": 141920,
+      "sha256": "85d6ee44da149d4f10f84ed89f1875899a1df770790ec139fe214646b0ff6fbf"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-diagnostics.png",
+      "bytes": 248088,
+      "sha256": "e52b4c85edad2f2c6073924afd00e68a5f07f5fe1e72b082da885b98e5aac5fb"
+    }
+  ],
+  "figures": [
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/spectrum-and-states.png",
+      "bytes": 131555,
+      "sha256": "c62e85d3cc61cc81f577160d05498fb01d915d6028576a25ecab088d95b3e8bc"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/figure_02_retained_dimension_selection.png",
+      "bytes": 55133,
+      "sha256": "4e3840bef156d32ba419ef3f3de48d1a27f2580e9f6bf6b564a8bfa7f8eb4a91"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/finite-algebraic-diagnostics.png",
+      "bytes": 277208,
+      "sha256": "da72786c7739219cd892d1adc5f3c25cb0b8fa5f0567b6971247e02c8ed6ae8d"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/convergence-series.png",
+      "bytes": 181560,
+      "sha256": "7cbd8f089e44bbfca0e26cb483a7307925d1218bb8ba9a8d7cae413c00726b05"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/higher-eigenpair-sweep.png",
+      "bytes": 173040,
+      "sha256": "171d2729da2a1345cb9ed5a4b17cf4542517af49af53eb14fff0a4a55ec4a3e1"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/residual-matrices.png",
+      "bytes": 64362,
+      "sha256": "00ea60e897d47728882fa526064733bca164a66f78817c30233472e82274db3a"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/operator-residual-norms.png",
+      "bytes": 195297,
+      "sha256": "01faaf2d654707330e2017c621660a8f677505905a5b4ec7d5f5684541cd0958"
+    },
+    {
+      "path": "calculations/piab1d/executions/direct-core-n8-m3/figures/kinetic-potential-decomposition.png",
+      "bytes": 86422,
+      "sha256": "aeaa61e5f67860ca6f9102b53729abe8401c5dccffbfb2ca5d56140d548fcefb"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-eigenstates.png",
+      "bytes": 191209,
+      "sha256": "c204502198311b93afd1d608732d2d4cfae8322b6da657a17acfab3cda1eca4e"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-eigenstate-distortion.png",
+      "bytes": 141920,
+      "sha256": "85d6ee44da149d4f10f84ed89f1875899a1df770790ec139fe214646b0ff6fbf"
+    },
+    {
+      "path": "calculations/qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-diagnostics.png",
+      "bytes": 248088,
+      "sha256": "e52b4c85edad2f2c6073924afd00e68a5f07f5fe1e72b082da885b98e5aac5fb"
+    }
+  ],
+  "executions": [
+    "piab1d/direct-core-n8-m3",
+    "qho1d/direct-spatial-truncation-3x3x3-physkit-norms"
+  ],
+  "boundaries": [
+    "PIAB d interior coordinates correspond to d+2 endpoint-inclusive nodes.",
+    "Finite invariant-subspace compression does not establish continuum accuracy.",
+    "QHO exact-isometry algebra is conditional; binary64 Gram normalization is measured, not assumed exact.",
+    "Fixed-box refinement is not the real-line limit.",
+    "Adjacent-grid post-analysis is not a retroactive retained execution stage.",
+    "Mathieu/tutorial scope is quoted from the publication, not revalidated or transferred to silicon.",
+    "Formal crosswalk is report-level context only; no Formal repository accessed or built."
+  ]
+}

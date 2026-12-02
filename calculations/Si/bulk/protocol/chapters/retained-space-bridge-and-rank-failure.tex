@@ -1,0 +1,277 @@
+\chapter{The Retained-Space Bridge and Its Rank Failure}
+\label{ch:retained-space-bridge}
+
+\section{Abstract}
+
+A ten-dimensional Wannier representation is not automatically an atomic
+$sp^3s^*$ representation. The proposed bridge projects a declared ten-column
+trial family into a retained ten-dimensional subspace of a twenty-band parent
+and tests whether all ten overlap directions are resolved. The saved producer
+and later independent verifier resolve nine directions at two of 216
+construction points and ten directions at the other 214. This reproduces a
+common-space stop, not a failed optimizer or a successful reduction fit.
+Subsequent diagnostics separate trial independence, outer-window loss and
+trial-coordinate scaling. They identify a fixed-window obstruction at Gamma
+and a sampled extension with pointwise feasibility, but do not construct or
+select a new Wannier source. This chapter reports saved evidence only; no
+native reconstruction, calculator execution or fitting is repeated.
+
+\section{Introduction}
+
+Spectral agreement does not identify the state space on which a matrix acts.
+Before subtracting a Wannier Hamiltonian and an orbital-model Hamiltonian,
+their bases must be related by a declared map, with compatible geometry,
+metric, units and energy reference. Equal matrix dimension cannot supply that
+map. The required bridge is therefore a scientific condition of the proposed
+orbital comparison, not a cosmetic relabeling of matrix rows.
+
+The historical S110 attempt stopped before a Slater--Koster fit because its
+atomic-trial overlap did not pass the frozen full-rank gate. The subsequent
+CSD1 producer reconstructed that diagnosis, and CSD1-V checked it through a
+separate numerical route. Successful verification of this negative result does
+not turn the failed bridge into an admitted operator reduction. Nor does it
+undo the distinct parent-fidelity limitations discussed in
+Chapter~\ref{ch:parent-source-qualification}.
+
+\section{Theory}
+
+\subsection{Physical spaces, coordinate matrices and metric}
+
+At a source index, let $\Phi$ denote the modeled orthonormal twenty-band native
+parent frame. Its adjoint $\Phi^\sharp$ uses the physical inner product. Let
+$E=\operatorname{diag}(E_1,\ldots,E_{20})$ contain the native parent energies in
+eV, with their unchanged native energy zero. The historical ultrasoft AMN convention already contains the overlap operator:
+$A_{mn}=\langle\psi_m|S|g_n\rangle$. Thus $A$ is a dimensionless $20\times10$
+trial-column matrix. Standard coefficient-space products below do not insert
+a second $S$ factor.
+
+The printed disentanglement and gauge matrices have dimensions $20\times10$
+and $10\times10$. With the fixed unitary trial-coordinate transform $T$, define
+\begin{equation}
+ W=U_{\mathrm{dis}}U,\qquad C=AT^\dagger,\qquad B=W^\dagger C.
+ \label{eq:bridge-overlap}
+\end{equation}
+Here $W$ and $C$ have twenty rows and ten columns; $B$ is $10\times10$ and
+dimensionless. The trial order is the declared two-center
+$(s,p_x,p_y,p_z,s^*)$ order. In this trial contract $s^*$ labels a radial
+channel, not an identified physical Si $4s$ eigenstate. Raw trial columns are
+not assumed orthonormal.
+
+The modeled embedding $J=\Phi W$ identifies the retained coordinates at the
+216 authenticated native indices. Rounded file matrices are not exact
+isometries. The complete S30 finite interpolant retains all 383 effective
+integer representatives, with positive Fourier phase, Hermitian-part evaluation,
+eV units and its unchanged energy zero. Its source-point interpretation through
+$J$ is not an asserted exact equality with $W^\dagger E W$, not the complete
+Kohn--Sham operator and not an off-mesh physical embedding. Native executed
+geometry and the nominal geometry used in earlier distance and mass diagnostics
+remain distinct; their numerical proximity does not identify them exactly.
+
+\subsection{Polar anchoring and the frozen raw gate}
+
+For an overlap decomposition $B=L\Sigma R^\dagger$, the full-rank polar factor
+$Q=LR^\dagger$ is unitary and supplies coordinates for the orthonormalized
+projected trials. Conditional on its admission, an atomic-anchored coordinate
+matrix would be $Q^\dagger H_W Q$. This construction does not prove that the
+unprojected trials and retained physical subspaces coincide. A proposed
+operator residual still requires compatible state spaces, geometry, gauge,
+energy reference and eV units before subtraction.
+
+The historical gate counts
+\begin{equation}
+ r_\delta=\#\{i:\sigma_i(B)>\delta\},\qquad
+ \delta=5.890206739032098\times10^{-7}.
+ \label{eq:bridge-rank}
+\end{equation}
+The threshold means the exact stored binary64 value, not a newly selected
+normalized tolerance. Resolved rank nine means failure of this ten-direction
+gate, not proof that the exact physical overlap has an exact zero singular
+value. No inverse, pseudoinverse, singular-value floor or discarded direction
+is used to bypass it.
+
+For principal angles within the declared parent space, the trial columns must
+first be orthonormalized. When $C$ has full column rank, the overlap with
+$C(C^\dagger C)^{-1/2}$ removes trial-coordinate scaling. This diagnostic does
+not replace the frozen raw gate or establish completeness outside the twenty-band
+parent. A retained-frame unitary $Z$ changes $B$ to $Z^\dagger B$ and preserves
+its singular values. Energy-eigenvector nonuniqueness inside a fixed degenerate
+subspace therefore cannot by itself repair this failure.
+
+\subsection{Independent Gram route and uncertainty}
+
+The independent route assembles $\widetilde B$ after the shared native-parser
+boundary and forms $G=\widetilde B^\dagger\widetilde B$. Rank classification
+compares enclosed eigenvalues with $\delta^2$, using strict $\lambda>\delta^2$
+for resolved directions. Gram formation squares the conditioning; a bare
+floating-point eigenvalue or an unconditional clamp to zero is not a certificate.
+The retained implementation uses exact rational reconstruction from parsed
+records, binary64 eigenvector candidates and exact residual/frame bounds.
+
+Native printing uncertainty and binary64 parsing uncertainty are separate from
+arithmetic bounds. The adopted nearest-decimal model uses component half-units
+of $1/(2\,10^{12})$ for AMN and $1/(2\,10^{10})$ for U and
+$U_{\mathrm{dis}}$. These assumptions concern saved computed quantities, not
+parent-solver, geometry, physical-model or reduction error. More arithmetic
+digits cannot recover missing native digits. Escalation is conditional on
+arithmetic ambiguity or independent-route disagreement, not mandatory when
+the existing bounds are decisive.
+
+\section{Methodology}
+
+The adopted source association binds the actual native occurrence, energy
+reference, trial order, parser sources and ordered index rule
+$j=36i+6l+m$, with $i,l,m\in\{0,\ldots,5\}$. The ten-decimal U/U-dis coordinate
+presentation is correlated to the native lineage by index; it is not silently
+snapped to the twelve-decimal NSCF/WIN or eight-decimal NNKP coordinates.
+CSD0 authenticates these identities before matrix products. File authentication
+alone does not establish rank or grant execution authority.
+
+The CSD1 producer reconstructs all 216 points without importing the S110
+calculation action. CSD1-V shares the declared parsers but not producer overlap,
+rank, deficient-vector, weight, comparison or serialization implementations.
+It completes its independent result before reading producer numerical output
+for correlation. This is independence after a shared file-format boundary,
+not independence of the entire software or physical calculation stack.
+
+Saved window diagnostics then ask three different questions: are the trials
+independent in the twenty-band parent, does the outer window already remove a
+necessary direction, and can a sampled extension admit a pointwise compatible
+rank-ten space containing the frozen states? They are not new localization runs.
+The source inventory \path{protocol/retained-space-chapter-sources.json} binds
+the unchanged protocol, source statement, original failure, later results,
+verification attempts and window findings. Historical statements such as
+``verifier absent'' remain true descriptions of their earlier stage, not the
+current status after CSD1-V.
+
+\section{Data and Results}
+
+\subsection{The original stop and the complete reconstruction}
+
+The S110 disposition remains
+\path{blocked-orbital-alignment-rank-deficient-no-fit}. There is no parameter
+vector or aligned operator residual from that attempt. Its values and the later
+producer values are shown separately to preserve their numerical provenance:
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Source point & S110 minimum & CSD1 producer minimum \\
+\midrule
+Gamma, index 0 & $5.362000386100462\times10^{-13}$ & $5.3610157578429355\times10^{-13}$ \\
+$(0,1/3,0)$, index 12 & $2.0186562353866025\times10^{-7}$ & $2.0186562342078259\times10^{-7}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+These dimensionless displays are not changes to the gate. Both routes identify
+the same two deficient indices. The complete producer has 214 resolved rank-ten
+points and two resolved rank-nine points. At Gamma the deficient direction has
+approximately 80.507\% combined $s^*$ and 19.493\% combined $s$ trial-coordinate
+weight. These are coordinate diagnostics, not occupations or atomic populations.
+
+The geometric inventory contains 216 points, 48 operations and 16 index orbits.
+It does not supply electronic symmetry actions. A geometric star does not imply
+equal numerical rank, a little-group irrep or physical symmetry breaking in
+these rounded retained data.
+
+\subsection{Verification attempts and preserved failure chronology}
+
+CSD1-V run 001 completed all independent point results, then failed correlation
+with \emph{producer request state space differs from reviewed source contract}.
+The adapter had compared legacy descriptive request fields with content-addressed
+declaration identifiers. The repair required explicit authenticated declaration
+links; it did not change matrix kernels, bounds, source inputs or threshold.
+Run 001 was not retrospectively marked passed.
+
+Run 002 wrote to a fresh root and correlated with zero mismatches. Its independent
+JSON is byte-identical to run 001. Both retain the original independent-record
+status \path{independent-result-complete-pending-comparison}; the separate
+correlation supplies the subsequent outcome. All 216 classifications were
+conclusive under the declared uncertainty contract, with no arithmetic escalation.
+All 216 native/parse coverage and retained-basis unitary controls passed. A later
+repeat targeting the existing root was rejected before admission or arithmetic;
+it is not a third reconstruction.
+
+The saved approximate maxima are $9.384375299741157\times10^{-9}$ for the
+native-printing contribution, $3.432720170340462\times10^{-15}$ for parsing,
+$1.0117996239201401\times10^{-13}$ for Gram spectral error and
+$2.9231467293745794\times10^{-14}$ for eigenpair residual bounds. Exact rational
+endpoints remain in the saved JSON. These dimensionless bounds are neither new
+tolerances nor estimates of material fidelity. The completed independent
+numerical reconstruction is a historical result; the present documentation
+checks do not repeat it or constitute independent human review.
+
+\subsection{Separating trial scaling from outer-window loss}
+
+The saved parent-space diagnosis resolves trial independence at every construction
+point. Its smallest nominal trial singular value is approximately 0.036249,
+with a conservative lower bound about 0.028939. Whitening gives a normalized
+minimum about $4.76865\times10^{-6}$ at index 12 but only
+$6.06\times10^{-12}$ at Gamma, where the diagnosis remains native-input-limited.
+This contrast explains why a scaling-sensitive raw gate and normalized subspace
+geometry must not be conflated.
+
+At Gamma, the full twenty-band trial minimum is approximately 0.0853637, while
+the original outer window (bands 1--14 there) gives $1.2431\times10^{-12}$,
+with uncertainty-inclusive upper bound about $1.12435\times10^{-11}$.
+For any orthonormal retained frame within that same window,
+\begin{equation}
+ \sigma_{\min}(W^\dagger C)\leq\sigma_{\min}(P_{\mathrm{window}}C).
+\end{equation}
+Thus changing localization inside the unchanged window cannot meet the raw gate
+for this trial family. This is a fixed-window obstruction, not an established
+symmetry-protected nullspace.
+
+The excluded response is concentrated in Gamma band 15 at
+21.257167314276~eV in the native S30 reference. Its lower excluded-response share
+is about 0.9999999893. Algebraically including that band restores the Gamma
+trial minimum to about 0.0853637. This is not an occupation, irrep assignment,
+tracked off-Gamma branch or new localized Hamiltonian.
+
+\subsection{Sampled feasibility without a selected remedy}
+
+The first tested cap-membership interval is
+$[21.257167314276,21.418602714893)$~eV. The representative cap
+21.3378850145845~eV, with lower outer edge $-6$~eV and frozen interval
+$[-5.85,8]$~eV unchanged, admits 49 additional states at 49 construction points.
+All 216 windowed trial matrices are independent under the declared uncertainty;
+the smallest nominal singular value is about 0.00872139, with conservative lower
+bound about 0.00870257. Frozen counts are four, five and six at 129, 84 and three
+points, respectively. All four valence bands remain frozen. This is sampled
+state availability, not band-edge fidelity or source admission.
+
+Write $C_{\mathrm{win}}=P_{\mathrm{window}}C$ for the trials projected into that
+extended outer window. For its orthonormal frozen frame $F$ with $f$ columns,
+the saved full-column-rank condition on $C_{\mathrm{win}}$ and full-row-rank
+condition on $F^\dagger C_{\mathrm{win}}$ imply pointwise existence of
+\begin{equation}
+ \mathcal W=\operatorname{ran}F\ \oplus\ C_{\mathrm{win}}\ker(F^\dagger C_{\mathrm{win}}),
+ \qquad \dim\mathcal W=10,
+\end{equation}
+with nonsingular trial overlap. No such frame was constructed. This existence
+statement does not prove passage at the frozen raw threshold, global smoothness,
+periodicity, symmetry covariance, locality or physical qualification.
+
+\section{Discussion}
+
+The established result is specific: the unchanged historical source and declared
+trial family do not support the required resolved rank-ten atomic anchoring.
+Trial dependence in the full parent is not the explanation supported by the later
+diagnostics; the Gamma obstruction is already present in the original outer
+window. Energy degeneracy alone does not diagnose the cause, and little-group
+symmetry attribution remains unestablished.
+
+The controlling progression remains CSD0, CSD1, CSD1-V, CSD2, human CSD3 and
+HF0--HF4 before an explicitly selected successor. The geometric inventory does
+not complete CSD2. Electronic actions, phase correlations, closure, isometry,
+intertwining and sector projectors still require their own evidence. No formal
+insufficient-symmetry-data disposition or new branch selection is manufactured
+by this chapter.
+
+A global-unitary model, rank-nine projected source and new atomic-semantic
+Wannier source are different research questions, not automatic retries. Dropping
+a direction would require a newly defined source map and separate target-space
+error. The sampled window extension is not adopted. The 216-point construction
+source, revealed 408-point development overlay and unobserved 402-point confirmation
+values retain their distinct roles; no confirmation values are opened here.
+No successful fit, production qualification or physical validation follows from
+an accurately verified stop condition.
+\clearpage

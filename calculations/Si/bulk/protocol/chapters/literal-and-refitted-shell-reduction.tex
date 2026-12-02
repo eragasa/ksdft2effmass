@@ -1,0 +1,194 @@
+\chapter{Literal Shell Deletion and Bounded Shell Refitting}
+\label{ch:shell-reduction}
+
+\section{Abstract}
+
+Literal removal of hopping blocks and refitting the blocks that remain answer
+different reduction questions. This chapter documents the existing native-shell
+studies summarized in technical report v2. The literal family has 17 proper
+reductions and requires 371 of 383 representatives at its tightest observed
+proper support. Bounded shell scaling produces constructive same-support
+spectral--operator tradeoffs and smaller observed supports at some moderate
+post-hoc loss pairs. It does not establish global optimality or infeasibility.
+These results concern a fixed Wannier source, not a Slater--Koster model or a
+physically validated silicon Hamiltonian. These are producer-checked development
+results without independent numerical reconstruction. Original figures,
+parameters, failed attempts and outcomes remain unchanged; no optimization was
+rerun here.
+
+\section{Introduction}
+
+A reduction may delete complete native shells without altering the remaining
+blocks, or it may compensate for deletion by changing those blocks. The first
+experiment tests a prescribed nested support hierarchy. The second introduces
+a parameterized model class on each support. Comparing their results is useful
+only if those model classes, losses, sampled domains and interpretation rules
+remain explicit.
+
+The source is the untruncated rank-ten C6-B20-W21 Wannier representation, with
+383 unique effective native Wigner--Seitz representatives. Both studies stay in
+its common orthonormal Wannier coordinates, fixed geometry and native energy
+reference. Native block degeneracies and representative pairing remain part of
+the reconstruction. This is not the finite-cyclic coefficient inventory of the
+gauge experiment, nor does rank ten supply atomic orbital labels.
+
+\section{Theory}
+
+\subsection{Two separate losses}
+
+For a candidate $H_j$ in the same represented space as $H_{\rm W}$, the saved
+uniform 408-point inventory defines
+\begin{align}
+ \tau_{1,j}&=\left[\frac{1}{4080}\sum_{\mathbf q,n}
+  \left(\frac{\epsilon_{n\mathbf q}^{(j)}-\epsilon_{n\mathbf q}^{\rm W}}
+  {1\,\mathrm{eV}}\right)^2\right]^{1/2},\\
+ \tau_{2,j}&=\left[\frac{1}{4080}\sum_{\mathbf q}
+  \frac{\|H_j(\mathbf q)-H_{\rm W}(\mathbf q)\|_F^2}
+  {(1\,\mathrm{eV})^2}\right]^{1/2}.
+\end{align}
+For unique effective ordinary Fourier coefficients, the matching convention is
+$H(\mathbf q)=\sum_{\mathbf R}h_{\mathbf R}e^{2\pi i\mathbf q\cdot\mathbf R}$,
+with $h_{-\mathbf R}=h_{\mathbf R}^\dagger$. The normalized-torus operator RMS
+per retained state satisfies
+\begin{equation}
+ E_{\rm op}=\left[\frac{1}{10}\int_{[0,1)^3}
+ \|H_{\rm r}(\mathbf q)-H_{\rm W}(\mathbf q)\|_F^2\,d\mathbf q\right]^{1/2}
+ =\left[\frac{1}{10}\sum_{\mathbf R}
+ \|h^{\rm r}_{\mathbf R}-h^{\rm W}_{\mathbf R}\|_F^2\right]^{1/2}.
+\end{equation}
+This Parseval identity concerns the declared represented fields and unique
+coefficients, not an arbitrary substitution of raw cyclic or WS records. It is
+not an integrated ordered-spectrum error formula.
+
+The sampled losses are dimensionless reporting coordinates; the 1~eV normalization is not an
+acceptance threshold. Identity alignment is intentional because the shell
+models use the same basis and gauge. Introducing a fitted pointwise alignment
+would change the approximation question. Standard spectral perturbation
+relations do not make these two losses interchangeable.
+
+\subsection{Proper supports and witness surfaces}
+
+The native representatives form 18 complete translation-radius shells.
+H-shell-00 is onsite only; H-shell-17 is the exact full source. A threshold pair
+admits a literal witness when a proper reduced candidate satisfies both loss
+inequalities. The displayed witness has minimum representative count among
+those candidates. Full support remains a zero-loss control but is excluded
+from reduced-family feasibility; otherwise every nonnegative pair would be
+trivially admitted. The threshold coordinates are post-hoc descriptions of the
+completed family, not prospective scientific acceptance limits.
+
+\subsection{Bounded shell-scale models}
+
+The follow-on family assigns a real parameter to each retained shell:
+\begin{equation}
+ H_{\boldsymbol\alpha}(\mathbf R)=\alpha_s H_{\rm W}(\mathbf R),
+ \qquad 0\leq\alpha_s\leq2, \quad \mathbf R\text{ in shell }s.
+\end{equation}
+The same scale acts on every representative and Hermitian partner in that
+shell; excluded blocks stay zero. This preserves the within-shell block pattern
+and fixed Wannier basis. It introduces no Slater--Koster parameterization.
+A converged parameter vector is a constructive witness, not proof that the
+entire attainable set or global Pareto frontier has been found.
+
+\section{Methodology}
+
+The literal study evaluates every proper support, H-shell-00 through H-shell-16,
+without refitting. Its exact requirement coordinates define threshold cells
+without smoothing or interpolating between supports. The common 408-point
+geometry is used for source-relative losses; revealed DFT-parent values are
+not fitting targets, and the separate 402-point confirmation values remain
+unobserved.
+
+For every proper support, the refitting study searches 17 spectral--operator
+scalarization weights from three deterministic starts, using bounded L-BFGS-B
+and analytic binary64 gradients. Ordered spectral objectives can be nonsmooth
+at crossings or degeneracies. Optimizer records therefore matter: the final
+headline surface includes only 444 retained records with optimizer success,
+not nonconverged terminal iterates. Failure to find a converged witness is not
+an infeasibility certificate.
+
+The first fitted-surface rendering remains a superseded attempt. The retained
+version-2 rendering removes cell-edge overplotting without changing witness
+selection. Scientific changes, optimization attempts and layout-only changes
+are not merged into one fictitious execution. A later fidelity ladder freezes
+three witnesses before independent dense and band-edge evaluations, rather
+than retuning them after observing those results.
+
+\section{Data and Results}
+
+The calculation owners are
+\path{analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/} and
+\path{analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/}, relative to
+\path{calculations/Si/bulk/}. Original requests, results, parameter vectors,
+optimizer statuses, surface records and figure manifests remain authoritative.
+The following table quotes the saved report; it does not constitute new model
+selection.
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionof{table}{Observed minimum representative counts at illustrative
+post-hoc pairs. Refitted counts refer to converged witnesses found by the
+bounded search, not globally certified minima.}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+$(\tau_1,\tau_2)$ & Literal & Refitted \\
+\midrule
+$(1.0,1.0)$ & 19 & 13 \\
+$(0.1,0.15)$ & 135 & 79 \\
+$(0.05,0.1)$ & 177 & 135 \\
+$(0.02,0.04)$ & 225 & 201 \\
+$(0.01,0.02)$ & 313 & 313 \\
+$(0.001,0.002)$ & 371 & 371 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+
+Among proper literal reductions, H-shell-16 minimizes both primary losses at
+approximately $(4.4636\times10^{-4},1.5173\times10^{-3})$ while retaining
+371 representatives. Thus the literal family has no global two-loss conflict
+at that endpoint, although smaller supports show local nonmonotonicity. The
+pair $(0.0004,0.001)$ has no proper literal witness. The fitted search found
+none at that pair either, but only the literal statement is exhaustive over
+its finite declared family.
+
+Within H-shell-16, a converged operator-oriented fit attains approximately
+$(4.04\times10^{-4},1.394\times10^{-3})$, while a spectral-oriented fit attains
+$(2.98\times10^{-4},1.745\times10^{-3})$. This is a same-support tradeoff,
+not a change of represented space. The two original surface plots retain their
+different meanings for gray cells.
+
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v3/single-witness-surface.pdf}
+\caption{Existing literal minimum-support surface. Gray cells have no proper
+literal witness among the exhaustively evaluated supports; the exact full
+source is excluded. Coordinates are post hoc, not acceptance thresholds.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/figures-v2/single-refitted-witness-surface.pdf}
+\caption{Existing refitted minimum-support surface. Gray means no converged
+witness was found by this bounded search, not certified infeasibility. Literal
+truncations and active fitted witnesses remain distinguishable.}
+\end{figure}
+
+\section{Discussion}
+
+A nested deletion family has only one support coordinate, so both losses are
+driven by the same omitted field. Its nearly one-dimensional requirement curve
+does not prove that spectral and operator errors always agree. Adding bounded
+scales exposes genuine tradeoff arcs and can compensate for some deletion
+error, but tight observed fidelity still requires nearly full native support.
+
+The fitted inventory alone cannot establish interpolation behavior. For the
+three frozen follow-on witnesses, broader spectral and integrated operator
+errors exceed fitted-inventory losses; conduction and valence consequences are
+documented separately in Chapters~\ref{ch:conduction-band-fidelity} and
+\ref{ch:valence-band-fidelity}. No numerical fit residual or favorable surface
+cell removes the source's separate DFT-parent inadequacy.
+
+The protocol therefore preserves two conclusions without exaggerating either:
+literal deletion is exhaustive only within its declared finite hierarchy, and
+refitting supplies only the converged constructive witnesses actually found.
+Neither study selects an accepted reduction, establishes global optimizer
+performance, validates silicon, or authorizes another computation.
+\clearpage

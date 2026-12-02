@@ -1,0 +1,333 @@
+\chapter{Native-Shell Refitting Methods and Frozen Controls}
+\label{ch:shell-refitting-methods}
+
+\section{Abstract}
+
+Literal deletion and bounded refitting share a native translation-radius
+inventory but define different candidate families. This chapter supplies the
+complete 18-shell inventory, squared-loss derivatives, frozen optimizer
+controls, record-filter semantics and scale vectors used by the later fidelity
+ladder. The 444 records used by the final surface are not the same inventory
+as the 581 records retained in the producer result. Local gradient checks,
+bound activity and post-hoc witness selection remain distinct from global
+optimality, infeasibility and scientific acceptance. The chapter transcribes
+existing results only: no support is selected, no vector is refitted and no
+numerical producer, scientific plot renderer or Formal build is run.
+
+\section{Introduction}
+
+Deleting a coefficient and changing a retained coefficient answer different
+questions. Literal shell reduction asks how much of one represented source
+can be removed unchanged. A shell-scale family permits compensating changes
+inside the support while preserving the matrix pattern within each shell.
+It does not explore arbitrary matrix entries, atomic orbitals or a
+Slater--Koster parameterization.
+
+The reference is the same authenticated rank-ten C6--B20--W21 Wannier operator
+used in the shell and fidelity chapters. Its 383 effective ordinary
+representatives, common native energy reference, eV unit, geometry and
+orthonormal Wannier coordinate metric remain fixed. This coordinate convention
+does not identify the Wannier space with a separate atomic space or replace the
+ultrasoft parent overlap by the identity. The 408-point development geometry
+supplies source-relative labels; its DFT-parent values do not fit the scales.
+Confirmation402 values remain unopened.
+
+The earlier shell chapter retains the original literal and refitted plots.
+Here the missing method and parameter tables are supplied without regenerating
+those figures. Source adequacy remains a separate question: reproducing the
+full Wannier operator cannot repair its failures against the DFT parent.
+
+\clearpage
+\section{Theory}
+
+\subsection{Shell grouping and the complete native inventory}
+
+The design groups the finite effective native translations by Cartesian
+radius rounded to nine decimal places. The inspected refitting script computes
+$\mathbf R=A\mathbf m$, rounds $\|\mathbf R\|$ to nine decimals, and assigns
+successive radius intervals $(r_{s-1},r_s]$, starting below zero for the onsite
+shell. It checks each interval's population against the design before forming
+its shell field. The grouping precision is a declared inventory convention,
+not an uncertainty estimate or a higher-precision calculation.
+
+The table is the complete attained-radius hierarchy within the 383 represented
+translations. Its multiplicities are not a claim about every translation of
+the infinite FCC lattice. These native shells are also not the 125-block
+ordinary inventory obtained by cyclic conversion in the gauge experiment.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Shell & Radius (\AA) & New blocks & Cumulative blocks\\\midrule
+H-shell-00 & 0.000000000 & 1 & 1\\
+H-shell-01 & 3.867295746 & 12 & 13\\
+H-shell-02 & 5.469182094 & 6 & 19\\
+H-shell-03 & 6.698352720 & 24 & 43\\
+H-shell-04 & 7.734591492 & 12 & 55\\
+H-shell-05 & 8.647536177 & 24 & 79\\
+H-shell-06 & 9.472901262 & 8 & 87\\
+H-shell-07 & 10.231902790 & 48 & 135\\
+H-shell-08 & 10.938364187 & 6 & 141\\
+H-shell-09 & 11.601887238 & 36 & 177\\
+H-shell-10 & 12.229462943 & 24 & 201\\
+H-shell-11 & 12.826368943 & 24 & 225\\
+H-shell-12 & 13.396705440 & 24 & 249\\
+H-shell-13 & 13.943733109 & 64 & 313\\
+H-shell-14 & 14.977972019 & 40 & 353\\
+H-shell-15 & 15.945268846 & 12 & 365\\
+H-shell-16 & 16.407546281 & 6 & 371\\
+H-shell-17 & 16.857151341 & 12 & 383\\\bottomrule
+\end{tabular}
+\normalsize
+\end{center}
+H-shell-00 is the onsite control. H-shell-00 through H-shell-16 are the 17
+proper support boundaries; H-shell-17 is the complete source and excluded
+zero-loss control. In exact arithmetic, full support would trivially satisfy
+every nonnegative loss pair and obscure the proper-reduction question.
+
+\subsection{Literal and scaled candidates}
+
+Let $T_W(\mathbf m)$ denote the effective coefficients in the represented
+Hermitian convention. In dimensionless primitive reciprocal coordinates,
+\begin{equation}
+ H_s(\boldsymbol\kappa)=\sum_{\mathbf m\in s}
+ e^{2\pi i\boldsymbol\kappa\cdot\mathbf m}T_W(\mathbf m),\qquad
+ H_{\boldsymbol\alpha}^{(p)}=\sum_{s=0}^{p}\alpha_sH_s,
+ \quad 0\leq\alpha_s\leq2.
+\end{equation}
+Shell fields are evaluated through the native adapter's Hermitian matrix
+route. The same real scale multiplies every complete block and its ordinary
+Hermitian partner in a shell; excluded blocks stay zero. Literal reduction is
+$\boldsymbol\alpha=\mathbf1$. Nonnegative bounds exclude sign reversal and
+more-than-doubling, not every possible same-basis reduced Hamiltonian.
+
+The onsite parameter scales the entire $10\times10$ onsite block, including
+its trace and internal structure. It is not an independently fitted scalar
+energy shift. Neither identity basis alignment nor equal retained rank supplies
+atomic-orbital identities. Radius-only block scaling does not automatically
+impose the full crystal space-group action: orbital pairs related by an
+operation can be represented at different Bravais translations. No symmetry
+repair or alternative family is implemented or selected here.
+
+\subsection{Squared losses and analytic derivatives}
+
+At the fixed ordered $N_k=408$ points, let $N=10$, $E_0=1$~eV,
+$D_j=H_{\boldsymbol\alpha}(\boldsymbol\kappa_j)-H_W(\boldsymbol\kappa_j)$,
+and $\delta\epsilon_{jn}=\epsilon_n(H_{\boldsymbol\alpha,j})-\epsilon_n(H_{W,j})$
+with ascending eigenvalue order. The dimensionless squared coordinates are
+\begin{equation}
+ \tau_2^2=\frac{\sum_j\|D_j\|_F^2}{N_kNE_0^2},\qquad
+ \tau_1^2=\frac{\sum_{j,n}(\delta\epsilon_{jn})^2}{N_kNE_0^2}.
+\end{equation}
+The eV reporting scale is not a scientific acceptance limit. The optimized
+quantities are squared losses, not gradients of their square roots.
+For real shell parameters,
+\begin{align}
+ \frac{\partial\tau_2^2}{\partial\alpha_s}
+ &=\frac{2}{N_kNE_0^2}\sum_j
+ \operatorname{Re}\operatorname{tr}(D_j^\dagger H_{s,j}),\\
+ \frac{\partial\tau_1^2}{\partial\alpha_s}
+ &=\frac{2}{N_kNE_0^2}\sum_{j,n}\delta\epsilon_{jn}
+ v_{jn}^\dagger H_{s,j}v_{jn}.
+\end{align}
+The operator derivative follows directly by differentiating the squared
+Frobenius norm. The spectral expression is the local Hellmann--Feynman
+formula for the computed eigensystem where a simple ordered branch is
+differentiable. At a degenerate eigenvalue the diagonal expectations depend
+on the chosen eigensolver basis; directional first-order splittings instead
+come from the projected perturbation block. The formula alone does not certify
+a globally differentiable ordered objective or a valid generalized derivative
+at every crossing. Degeneracy need not make every possible squared objective
+nonsmooth, for example when equal residual weights remove basis dependence.
+The retained code does not supply a global regularity certificate.
+
+For fixed fields the operator-only squared loss is a convex quadratic in the
+real scales, with a positive-semidefinite Gram Hessian. That algebra does not
+turn the recorded local stopping messages into certified optimality. Adding
+the ordered spectral term supplies no general convexity or global-infeasibility
+certificate for the bounded family.
+
+\subsection{Scalarization, starts and continuation}
+
+The retained objective is
+$F_w=w\tau_1^2+(1-w)\tau_2^2$. Its weights are swept in ascending order:
+\begin{gather*}
+ 0,\ 0.001,\ 0.003,\ 0.01,\ 0.03,\ 0.1,\ 0.2,\ 0.35,\ 0.5,\\
+ 0.65,\ 0.8,\ 0.9,\ 0.97,\ 0.99,\ 0.997,\ 0.999,\ 1.
+\end{gather*}
+For each proper support and weight, bounded L-BFGS-B receives the analytic
+objective/gradient with \texttt{jac=True}, bounds $[0,2]$ for each scale,
+\texttt{maxiter=300}, \texttt{maxls=40}, \texttt{gtol}$=10^{-10}$ and
+\texttt{ftol}$=10^{-14}$. These are stored numerical controls, not guaranteed
+error bounds or proof of a global optimum.
+
+The three starts are the literal all-one vector, the alternating vector
+$(0.75,1.25,0.75,\ldots)$ beginning at the onsite scale, and continuation.
+Continuation is reset to the literal vector for each support, so its first
+weight duplicates that start. At each later weight, the inspected script
+continues from the lowest evaluated terminal scalar objective among the
+preceding weight's starts, without requiring optimizer success for that choice.
+The paper's shorthand ``preceding scalarization optimum'' must not therefore
+be interpreted as a certified or necessarily converged optimum.
+A finite set of weights and local starts cannot establish the entire Pareto
+boundary or globally rule out an unobserved feasible candidate.
+
+\subsection{Deduplication, retention and the surface filter}
+
+The script first retains an unoptimized literal control with weight sentinel
+$-1$, success flag true, zero optimizer iterations and an explicit control
+message. The sentinel is not an additional scalarization weight. Terminal
+optimizer records include vector, loss pair, iterations, function evaluations,
+message, success flag and bound activity. Lower activity is counted at
+$\alpha_s\leq10^{-10}$ and upper activity at $\alpha_s\geq2-10^{-10}$.
+
+Within a support, vectors are keyed after rounding every scale to 11 decimal
+places. The first record for a key remains unless a later successful record
+replaces an unsuccessful one; this is not selection by smaller objective
+within the rounded key. The original unrounded vector is kept in the record.
+This is a retention policy, not numerical equality of all vectors sharing a key.
+
+The producer's final list admits records whose success flag is true \emph{or}
+whose start identifier is \texttt{literal-alpha-one}. The latter identifier
+also labels optimized runs initialized at the literal vector, so unsuccessful
+terminal iterates can survive that filter. The final renderer instead requires
+\texttt{optimizer\_success is true}. Even that filter includes the unoptimized
+literal controls, whose flags are deliberately true; it is not a count solely
+of converged L-BFGS-B invocations. Nonconverged records remain historical
+observations, not erased failures or headline surface witnesses.
+
+\subsection{Post-hoc cells and two tie-breaking procedures}
+
+For positive displayed thresholds $(t_1,t_2)$, feasibility means that one
+eligible record satisfies both $\tau_1\leq t_1$ and $\tau_2\leq t_2$.
+The primary cost is retained representative count. The score among equal-cost
+records is $\max(\tau_1/t_1,\tau_2/t_2)$.
+
+The final raster selector evaluates that score at geometric cell centers and
+uses a strict improvement test; exact score ties retain earlier input order.
+Its saved metadata states that rule. The illustrative-example helper instead
+breaks remaining score ties by smaller $\tau_1$, then smaller $\tau_2$.
+The paper describes the latter lexicographic refinement generally; it must not
+be silently imposed on the raster's retained ordering. This chapter reports
+the distinct code paths and does not recalculate whether their final ties
+affect any plotted cell. Missing cells mean no eligible retained witness was
+found, not certified infeasibility of the continuous parameter box.
+
+\section{Methodology}
+
+The inspected inputs are the original design, literal baseline, refitting
+request, producer/result, original and final surface records/renderers, and
+frozen fidelity-ladder request. They retain their own statuses and historical
+paths. The design's planned S100 domains do not become completed evaluations
+merely because its shell list was later reused; the refit here uses the ordered
+408-point geometry with uniform weights, no DFT-parent labels and no
+confirmation402 values.
+
+The reported gradient check is one local comparison: H-shell-08, nine scales
+linearly spaced from 0.85 to 1.15, weight $w=0.5$, and centered parameter step
+$10^{-6}$. The scaled discrepancy divides the maximum absolute difference by
+$\max(1,\|g_{\rm analytic}\|_\infty,\|g_{\rm finite}\|_\infty)$.
+It is not a derivative test at every support, optimizer iterate or degeneracy.
+The native shell-field reconstruction check is likewise a producer observation,
+not independent reauthentication of native files by this chapter.
+
+The source inventory
+\path{protocol/shell-refitting-methods-chapter-sources.json} binds the inspected
+records. No numerical producer, gradient check, optimizer, witness selector or
+scientific plot renderer was imported or run. Tables transcribe saved data only. Original
+figures and superseded rendering attempts remain in their existing owners.
+
+\section{Data and Results}
+
+\subsection{Reported checks, record populations and bound activity}
+
+The saved shell-field reconstruction maximum is
+$3.16358576302189\times10^{-14}$~eV. The local gradient check reports maximum
+absolute difference $9.73606972820562\times10^{-10}$ and maximum scaled
+difference $4.0729494779893724\times10^{-11}$. These checks establish only their
+stated finite producer comparisons; they do not validate the physical source
+or certify gradients at unresolved degeneracies.
+
+The producer's success-or-literal-start inventory contains 581 retained records.
+The final surface reports 444 flag-eligible records and 414 records active in
+its sampled raster. These are different populations, not contradictory totals
+or independent repetitions. The paper reports 50 eligible records with one
+lower-active scale and 35 with one upper-active scale, with no record having
+more than one active lower or upper scale. Activity occurs on H-shell-02
+(17 upper-active records), H-shell-06 (50 lower-active records) and H-shell-08
+(18 upper-active records). These activity counts are quoted, not recomputed
+here. Bounds shape the observed family; they are not removable plotting details.
+
+The reported H-shell-16 loss pairs are approximately
+\begin{align*}
+ (\tau_1,\tau_2)_{\rm operator\text{-}oriented}&=(0.000404,0.001394),\\
+ (\tau_1,\tau_2)_{\rm spectral\text{-}oriented}&=(0.000298,0.001745).
+\end{align*}
+Neither reported vector has an active coefficient bound. They demonstrate a
+same-support tradeoff, not a certified optimal arc or a change of physical
+reference.
+
+\subsection{Frozen ladder vectors at their retained precision}
+
+The later ladder freezes H-shell-05 from threshold pair $(0.1,0.15)$,
+H-shell-10 from $(0.02,0.04)$ and H-shell-16 from $(0.001,0.002)$.
+The paper displays eight-decimal versions of these vectors; those printed
+values are not the complete machine-readable parameters. The table below
+transcribes the full saved decimal values in \path{request-v2.json}, in onsite-
+to-outer-shell order. These decimals round-trip the retained binary64 values;
+no precision escalation, refit or reevaluation has been performed. A dash means
+that the shell is outside that witness support, not an additional fitted scale.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrr@{}}\toprule
+Shell index & H-shell-05 & H-shell-10 & H-shell-16\\\midrule
+0 & 0.9993946274537227 & 0.999310678731298 & 1.0000271813717718\\
+1 & 1.0271789397488775 & 1.0010865437217387 & 1.0000049004009173\\
+2 & 1.1546460240829035 & 1.0198759475705625 & 1.0019567118537513\\
+3 & 0.9638947751255168 & 1.0450271952632515 & 1.0001821820712191\\
+4 & 0.8702547705611199 & 0.98170702565186 & 0.998430248202826\\
+5 & 0.8434078599171708 & 0.9290257877919375 & 0.9984040091068299\\
+6 & -- & 0.7041967293026217 & 0.9989649802263774\\
+7 & -- & 1.0475072724534633 & 0.9995081048101981\\
+8 & -- & 0.5774439751170791 & 0.9976826652179794\\
+9 & -- & 0.9905586824204745 & 1.0006553210820004\\
+10 & -- & 1.153022123131018 & 0.9973896895099903\\
+11 & -- & -- & 0.9985475373607611\\
+12 & -- & -- & 1.0001381002562681\\
+13 & -- & -- & 1.000048645124701\\
+14 & -- & -- & 1.0169998252453953\\
+15 & -- & -- & 1.0433800618905034\\
+16 & -- & -- & 1.0087162533071483\\
+\bottomrule\end{tabular}
+\normalsize
+\end{center}
+
+The same vectors are used in the later dense and band-edge evaluations.
+Their post-hoc selection does not adopt the threshold pairs as prospective
+acceptance limits. The fidelity/evaluation chapter supplies the
+408/dense/Parseval comparison table and local-observable limitations.
+
+\section{Discussion}
+
+The experiment expands the literal family to bounded shell renormalization,
+not to arbitrary orbital, entrywise or symmetry-constrained tight binding.
+Its analytic derivatives, finite-difference check and optimizer-success flags
+support constructive finite observations without proving global optimality,
+global infeasibility or physical adequacy. Equal support does not mean equal
+candidate, and equal loss bounds require one common vector satisfying both.
+
+The continuation filter, rounded-vector deduplication and distinct raster/example
+tie rules are part of a faithful procedural account. None is silently replaced
+by a cleaner algorithm. The 581-record result, 444-record surface and local
+bound-activity reports retain their original evidence scopes. Alternative
+symmetry/entrywise families and causal source-remedy hypotheses remain proposed
+comparisons, not established repairs or selected inputs.
+
+This chapter supplies the remaining G06 method inventory, not an independent
+scientific review or a new acceptance decision. Original code, result arrays,
+requests, manifests, plots and failed/superseded attempts are unchanged, as are
+the twenty prior chapters and four frozen protocols. No Formal source was
+accessed, no numerical calculation was replayed, and no commit or scientific
+gate advancement follows.
+\clearpage

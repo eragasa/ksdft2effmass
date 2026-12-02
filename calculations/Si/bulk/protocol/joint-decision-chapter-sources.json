@@ -1,0 +1,148 @@
+{
+  "scope": "Saved joint-decision, parent-oracle and spatial-error records plus two unchanged post-hoc figures; no numerical replay or confirmation-value access.",
+  "numerical_replay": false,
+  "source_changes": false,
+  "confirmation_values_accessed": false,
+  "sources": [
+    {
+      "path": "calculations/Si/bulk/technical-report/technical-report.tex",
+      "bytes": 50327,
+      "sha256": "4b83d7ac161db0b66efc79471bba92019e32d675b563b127b94909ef5a6eb6b9"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/v2/technical-report-v2.tex",
+      "bytes": 31959,
+      "sha256": "a7acee63cb7673f4f593d1dcaca9c14202b6a526b97390e7af7dee981275005d"
+    },
+    {
+      "path": "calculations/Si/bulk/research-protocol/controlled-reduction-protocol-hopping-first.tex",
+      "bytes": 68518,
+      "sha256": "2cfc03bbd4edce4387c7dad3e0cf75129b35b61a45594a33c036d6217e605ec4"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/development-parent-comparison/development-result.json",
+      "bytes": 121156,
+      "sha256": "bb1a6d0fab5d08fecaa0d86cbfe00e8670e7f089e289c6fabc59c32c6f76991d"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/development-parent-comparison/development-result-initial-linear-gate-disposition.json",
+      "bytes": 120879,
+      "sha256": "fbd9ab474328323f43d03754d01a0a9be115ea30739c1a4ac65ca47767d99459"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/development-parent-comparison/hidden-oracle-role-correction.md",
+      "bytes": 1341,
+      "sha256": "29e58f90c40ec428e12d087b4d6b6b70bfcd18d9c539bdcd9f17aa3dd36f333d"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/development-parent-comparison/preserved-source/README.md.txt",
+      "bytes": 4122,
+      "sha256": "263086860c2056a4b00219ca3684589c49c10c8dd62b2ffebf0a8393d016ecc5"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/validation-criteria.json",
+      "bytes": 4856,
+      "sha256": "ab2a9f18876f773e8c6535e00a6ce65be5c65b32117b258d503423007389c5cb"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/withheld-kpoint-manifest.json",
+      "bytes": 208847,
+      "sha256": "754bce5030ef0e34eb092406b27d9094287b4f749e358ef36404040f44b8d2b4"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-design/truncation-design.json",
+      "bytes": 15981,
+      "sha256": "6b9863271ba8241881d62435a7c8307d3431ffe59bfdcce5d96525fe86fcb531"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-evaluation/truncation-evaluation.json",
+      "bytes": 1322506,
+      "sha256": "1ac8bb59137e8dc7217df52f89c18a84e8599bcf82ec59f40a361929d4322a52"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-evaluation/truncation-evaluation-initial-incomplete-diagnostics.json",
+      "bytes": 1282403,
+      "sha256": "4a2e18d889ffc682acc2dc04cf37760aa1d662ac945d0ea8452eae814eb186de"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-evaluation/initial-analysis-failure.md",
+      "bytes": 963,
+      "sha256": "ba85289c91f189a3d1ebd6982029f1a951c70d410d3bbeea28cea896d8c5d65c"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-evaluation/diagnostic-completeness-correction.md",
+      "bytes": 1120,
+      "sha256": "ba371d967dcc623002657709f75280a46e86c51305fe3ecb8c7df00185c1c4dc"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-disposition/spatial-truncation-disposition.json",
+      "bytes": 6187,
+      "sha256": "519adfcf1101f7caa7916e04f3bf37879f4ad82b0f30e4ef38adc39770224f68"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/README.md",
+      "bytes": 18269,
+      "sha256": "9d2f9cb89b8ac563d901d18c113d02e63496b9c15db74f43e6a5c60e54aa2a27"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/README.md",
+      "bytes": 4357,
+      "sha256": "019fbcd542aa74cbf978b33eb7487dec61eed6b88fa44fe18bce4c827ea22c76"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/request.json",
+      "bytes": 3524,
+      "sha256": "cefda6d7d53987abdd4f919218253a2c722dc40ecec1d28d2d2b01f99bfec050"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/result.json",
+      "bytes": 12773,
+      "sha256": "2933765cb26d4aee05dca69fd73ec45f2ab26a32a145ebf9e8af80db0fdaa503"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v3/figure-manifest.json",
+      "bytes": 1319,
+      "sha256": "c25ad7cd9f8daa9f2999642e563a536793562ce4a87afb94b82ef8c17a6f31f2"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/executions/identity-gap-v1/hopping-pareto-synthesis-result.json",
+      "bytes": 230900,
+      "sha256": "4dd7ae9842a2b33784f6c9ec19b0353e8959c8d25fa3682603f509852146ad3c"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/executions/identity-gap-v1/manifest.json",
+      "bytes": 2129,
+      "sha256": "49d723bbcbe45ecbdf1d3a9bc39fbfcc04884e271dea074acaf894e0b0791076"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/executions/identity-gap-v1/producer-source.py.txt",
+      "bytes": 42107,
+      "sha256": "d745b753d9d608cbcbf9dacb12b5a9159727d66ba97fc9c13840eb07d00962cf"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/executions/identity-gap-v2/hopping-pareto-synthesis-result.json",
+      "bytes": 230821,
+      "sha256": "1af973546b6e1a9687a51433b0ba61227b9f2d13b711d89e789a3ba7c29e6b50"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/executions/identity-gap-v2/manifest.json",
+      "bytes": 2166,
+      "sha256": "84b3170a59f24d730f8f5a41d37042c820917b711471f1b92c19be831b243284"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/executions/identity-gap-v2/producer-source.py.txt",
+      "bytes": 42062,
+      "sha256": "c156d413ef11cc37aae5b93f2f239b9d23344d8f6ad194f2bef781188065aeb1"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v3/tau1-tau2-rms-map.pdf",
+      "bytes": 1818436,
+      "sha256": "7f85012d050c85a96c9a70992ecde0d6431e9291a8f4e184e873c09fc22af151"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/figures-v3/tau1-tau2-maximum-map.pdf",
+      "bytes": 1836665,
+      "sha256": "32925d32edbadbc74a006792fcf762f7afad7dd14c3fee7dfe511fec533fd76a"
+    }
+  ]
+}

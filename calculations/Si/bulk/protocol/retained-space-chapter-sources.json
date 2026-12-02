@@ -1,0 +1,133 @@
+{
+  "scope": "Saved source-space interpretation, rank failure, completed historical verification and unselected window diagnostics. No numerical replay or remedy adoption.",
+  "numerical_replay": false,
+  "source_changes": false,
+  "remedy_selected": false,
+  "sources": [
+    {
+      "path": "calculations/Si/bulk/protocol/decisions/s30-state-identification.md",
+      "bytes": 12492,
+      "sha256": "3c74b8bbd684b0aac6d47d44fdc52920c6435ad1f21292b8983c4f91f64ecf51"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/input-records/s30-state-space-identification.md",
+      "bytes": 14877,
+      "sha256": "06da1f2590c2700380efce4b90b2d25e2e4abcc828bc7701bda99f800c7c3610"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/input-records/source-state-assertions.json",
+      "bytes": 17424,
+      "sha256": "c01997f800728dfb7ac1925e8719af22033d4437949c72a3294850dd87a3add3"
+    },
+    {
+      "path": "calculations/Si/bulk/research-protocol/controlled-reduction-protocol-hopping-first.tex",
+      "bytes": 68518,
+      "sha256": "2cfc03bbd4edce4387c7dad3e0cf75129b35b61a45594a33c036d6217e605ec4"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-slater-koster-definition-fit/slater-koster-definition-fit-result.json",
+      "bytes": 119010,
+      "sha256": "b9b8403dfc8b24df01e1671f582697440e1a211d60e0e70c9b0f621dfa086e98"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-slater-koster-definition-fit/common-space-rank-deficiency-diagnosis-and-successor.md",
+      "bytes": 14360,
+      "sha256": "0ef9b8a93bd18aaafe2057b180dddcf8b6aae0b6720203426e61e2c0ac0b0904"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/README.md",
+      "bytes": 10293,
+      "sha256": "d385537d72917381616b9f0668c36b52afb5a6de68787ad18ef6d845dfdecb82"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/findings.md",
+      "bytes": 5452,
+      "sha256": "332ee982cab9a2fc17d83d08c03e908e45a11bc25f8faf8547290d57e59bf54b"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/result.json",
+      "bytes": 189612,
+      "sha256": "761d58b83a43a9544ad2aae1872ef91cd4ef5387dbae9a6db169a32ee5498dd8"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/point-inventory.json",
+      "bytes": 202169,
+      "sha256": "fd23080496ee077e967631a1cf4258301f4efc41d045557a03365d8bcaed19c7"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/human-readable-summary.txt",
+      "bytes": 5677,
+      "sha256": "a1f339ae9a6170e9dfb0150d24413a1dba8da5122f9f5a4db2ea0febf6606b81"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/producer-completion.json",
+      "bytes": 810,
+      "sha256": "0d03312dea85e6881fa432ee15f402ab9d0011e9312bfff749dcf2dc9d28c452"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/independent-verification.json",
+      "bytes": 3700679,
+      "sha256": "3ed6f7bb54086ac8005acea8c34a9a47c475b14878618da4b5c6eaa01ac532ee"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/manifest.json",
+      "bytes": 1898,
+      "sha256": "c1e3900a531e53c275938448bd4c5db29e864f8a00060edd38056f9c882e1f93"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/execution.log",
+      "bytes": 1670,
+      "sha256": "d1a5d82342116c89859b6986c7b1fe14f77be617d890049534ed9e053ffa09b5"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/independent-verification.json",
+      "bytes": 3700679,
+      "sha256": "3ed6f7bb54086ac8005acea8c34a9a47c475b14878618da4b5c6eaa01ac532ee"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/manifest.json",
+      "bytes": 1898,
+      "sha256": "9db48ea644da434c60205542837a103669193fb23020067e5024fff3b61da3de"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/execution.log",
+      "bytes": 375,
+      "sha256": "9b5081b173d0f791a2c9a2c0bca9dade35c3c14953da4b1384cd20bab673c4d8"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/producer-correlation.json",
+      "bytes": 717,
+      "sha256": "c1979a548d41ddb3de81e398d5317972029d47fab1c6d30dae1d2405295b5d72"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/rejected-repeat.log",
+      "bytes": 564,
+      "sha256": "e861837563ac5c697b2d0c4e7c5d86b56cd54db2559fc330fd71fc96b644bbce"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/trial-subspace-diagnostic.json",
+      "bytes": 185587,
+      "sha256": "7e8df9f678c5c77e997be492dad0bc68a0c7f1a214e0bc889e02a16d26954a28"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/trial-whitening.json",
+      "bytes": 296042,
+      "sha256": "fea454ee5687d75f09e0cec102dadd101622745f478513dacdaf5e89fb3ee75c"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/gamma-window.json",
+      "bytes": 4027,
+      "sha256": "d224115991a4f65bdf6cf542b20c168dc86d99bb7abf287dc6075a30f1ffcf49"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/gamma-excluded-bands.json",
+      "bytes": 8499,
+      "sha256": "029f8909204f1d9cb4884be0d13dfa7efeef8858fffbbc4aa90803477911a0f3"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/window-feasibility.json",
+      "bytes": 195056,
+      "sha256": "515794a998ee09d5c27104667d13e0ede0cc5b87c1c518e5d360cc12b1c8bf45"
+    }
+  ]
+}

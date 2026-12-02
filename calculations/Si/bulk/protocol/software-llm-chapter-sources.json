@@ -1,0 +1,92 @@
+{
+  "schema": "software-llm-reader-sources-v1",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6408,
+      "sha256": "e0c35d096f31b922ca96c81365a83829a4558310c611ab5489da5d780b5922e1"
+    },
+    {
+      "path": "python/pyproject.toml",
+      "bytes": 4219,
+      "sha256": "cce1c0a64872cd67bc33bdd4366de6ec23d73fba54e5bcd1aa51539837822cbe"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/README.md",
+      "bytes": 3589,
+      "sha256": "70e44d24c07ffd5772898b0c04f400c824ee60359f540482ab59d0048f528f5e"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "docs/architecture/v3/ksdft2effmass/scientific-operation-taxonomy.md",
+      "bytes": 29750,
+      "sha256": "2b675ff1ffd8653f813bfc2493d06533eae9dccfe39f7bbb9ec7d9557d924688"
+    },
+    {
+      "path": "docs/architecture/v3/ksdft2effmass/periodic/index.md",
+      "bytes": 1607,
+      "sha256": "df237d8fa520f088cc867eaadeade056ed55e74d17d118e2058e4ce69934462d"
+    },
+    {
+      "path": "docs/architecture/v2/ksdft2effmass/periodic/retained-spaces-and-operators.md",
+      "bytes": 5918,
+      "sha256": "ec662e6c239ab8ad8323b5cbd4dbbe0054aa61bf8e15445dfcfce861f2aea31e"
+    },
+    {
+      "path": "python/src/ksdft2effmass/periodic/operators/basis.py",
+      "bytes": 16567,
+      "sha256": "da4d265d031b3f1119ee77dddbc8ba20699ed54f6c4c1526b1642e6f497d27af"
+    },
+    {
+      "path": "python/src/ksdft2effmass/operators/compatibility.py",
+      "bytes": 25188,
+      "sha256": "02d14689f2fde6eca96e2c52e0e325c2c59d3611af1f5db15d7170da9c6ed4ff"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+      "bytes": 15343,
+      "sha256": "89240119e4f7d846820eb530f3c940a86ec3d5ebff122c266e96aa84249d4f4f"
+    }
+  ],
+  "counts_remeasured": false,
+  "external_revisions_authenticated": false,
+  "formal_repo_access": false,
+  "formal_changes": false,
+  "new_lean_build": false,
+  "numerical_replay": false,
+  "plot_regeneration": false,
+  "new_gate_acceptance": false,
+  "historical_inventory": {
+    "python_physical_lines": {
+      "ksd": 216261,
+      "physkit": 46469,
+      "simulations": 36971,
+      "optimization_numerics": 20842,
+      "reported_total": 320543
+    },
+    "scope": "Four selected Python src trees; excludes tests, docs, calculations and generated artifacts. No full four-repository revision ledger supplied.",
+    "simulations_source_time_revision": "ec670681466f3ce0cc58db589d45c13a011f9b10",
+    "formal_source_time_revision": "80145602d4d84e26a4c5ccd7bbd362618598e39b",
+    "lean_physical_lines": 24870,
+    "proved_manifest_rows": 956,
+    "theorem_rows": 858,
+    "lemma_rows": 98
+  },
+  "limitations": [
+    "Historical source-time values are transcribed, not independently recounted or authenticated against external revisions.",
+    "Biographical statements are source-reported, not credential verification or model validation.",
+    "No measured LLM productivity, attribution, reliability or scientific-discovery result follows.",
+    "A basis-coordinate identity is not a state-space, gauge or metric identity.",
+    "Selected formal statements do not certify arbitrary runtime arrays or floating-point implementations.",
+    "Capability diagrams do not establish complete implementations or evidence for all rank/dimension combinations."
+  ]
+}

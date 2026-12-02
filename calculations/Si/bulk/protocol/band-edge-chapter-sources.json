@@ -1,0 +1,116 @@
+{
+  "scope": "Existing source-relative conduction and valence studies; unchanged data/figures, not new calculations or physical silicon validation.",
+  "numerical_analysis_rerun": false,
+  "figures_regenerated": false,
+  "validation_402_values_opened": false,
+  "sources": [
+    {
+      "role": "existing-figure",
+      "chapter": "conduction-band-fidelity",
+      "tex_path": "../analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/wannier-fidelity-ladder.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/wannier-fidelity-ladder.pdf",
+      "bytes": 22935,
+      "sha256": "55551ae572b1f6dc4f24971e758aed1b9a720c67ae967e328d54f71e23793b09"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "conduction-band-fidelity",
+      "tex_path": "../analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/source-relative-feature-fidelity.pdf",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/figures/source-relative-feature-fidelity.pdf",
+      "bytes": 23199,
+      "sha256": "0520aaf5170a640880a220ab9f28eed45e579774502fa63e4f41fec16b2a153e"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "conduction-band-fidelity",
+      "tex_path": "../evaluation/source-relative-band-edge/figures-v3/derived-electron-mass-fidelity.pdf",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/derived-electron-mass-fidelity.pdf",
+      "bytes": 19963,
+      "sha256": "8d11be667a144e96815d65cebff909f366c76e000906c096625fdb356b4f27c4"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "valence-band-fidelity",
+      "tex_path": "../evaluation/source-relative-band-edge/figures-v3/gamma-valence-cluster-fidelity.pdf",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/gamma-valence-cluster-fidelity.pdf",
+      "bytes": 17294,
+      "sha256": "96c0ccfdbb1b371589321a099a324342a4c3dd06d2b26e8d82f81c23e889c7cd"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "valence-band-fidelity",
+      "tex_path": "../evaluation/source-relative-band-edge/figures-v3/directional-valence-cluster-dispersions.pdf",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/directional-valence-cluster-dispersions.pdf",
+      "bytes": 30746,
+      "sha256": "bbaeb4e1119150a8a5e63bc5058326be245d62b307754ec9b40715809fbcffcc"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "valence-band-fidelity",
+      "tex_path": "../evaluation/source-relative-band-edge/figures-v3/directional-valence-mass-sensitivity.pdf",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/directional-valence-mass-sensitivity.pdf",
+      "bytes": 36935,
+      "sha256": "c03e9de178fbe2e551367f43c86edbc51de44162b689dfb36be188c60b5c0262"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "valence-band-fidelity",
+      "tex_path": "../evaluation/source-relative-band-edge/figures-v3/multiband-valence-curvature-channels.pdf",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/multiband-valence-curvature-channels.pdf",
+      "bytes": 23240,
+      "sha256": "d96c1781b5e25724757be7094b63c1e9a4cb787630973c91e3efe8a1d918a2f3"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "valence-band-fidelity",
+      "tex_path": "../evaluation/source-relative-band-edge/figures-v3/multiband-valence-fidelity-summary.pdf",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/multiband-valence-fidelity-summary.pdf",
+      "bytes": 20663,
+      "sha256": "f89912dcb2d9ee5c47c9eb64f296901680d6c0291b80d0f4f1cac0fe92ad04ee"
+    },
+    {
+      "role": "existing-figure",
+      "chapter": "valence-band-fidelity",
+      "tex_path": "../evaluation/source-relative-band-edge/figures-v3/high-symmetry-edge-fidelity.pdf",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/figures-v3/high-symmetry-edge-fidelity.pdf",
+      "bytes": 17854,
+      "sha256": "01aa0f39151246f451c8ee71cee973da3c8c396d5e240c28774448bbf947c7c4"
+    },
+    {
+      "role": "existing-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/request-v2.json",
+      "bytes": 5662,
+      "sha256": "3d4b513bd2b5149fa533e6a059989b7f013a9692c5945fb7b34e65a8565e9627"
+    },
+    {
+      "role": "existing-request-or-result",
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/result-v2.json",
+      "bytes": 100898,
+      "sha256": "781c29c9512c643bbf6e23a6d524a2466caaba501dc9c7323954ba7782296fdc"
+    },
+    {
+      "role": "existing-request-or-result",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/request.json",
+      "bytes": 4029,
+      "sha256": "81401e96a4c5ad7d99f5895ed0850974fec3307f6def112f796b8e5e53fe8e0f"
+    },
+    {
+      "role": "existing-request-or-result",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/result.json",
+      "bytes": 309960,
+      "sha256": "533dfcbed4883793bb84d1a13d1a8f62f7bb7f99b02d3ab07bb3ea99f78b0764"
+    },
+    {
+      "role": "existing-request-or-result",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/plot-data.json",
+      "bytes": 240339,
+      "sha256": "6a17837bc70cb8e370f7fe4e33e7a0eba3bfb14fe8ab05149161864aaa8f29f0"
+    },
+    {
+      "role": "existing-request-or-result",
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/multiband-result.json",
+      "bytes": 104385,
+      "sha256": "bb7be7af470c521a69897fd910fe476dce40eee1382ff8e46e6040b851718ea6"
+    }
+  ]
+}

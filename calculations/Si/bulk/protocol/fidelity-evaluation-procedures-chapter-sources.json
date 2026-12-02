@@ -1,0 +1,147 @@
+{
+  "schema": "silicon-fidelity-evaluation-reader-sources-v1",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6408,
+      "sha256": "e0c35d096f31b922ca96c81365a83829a4558310c611ab5489da5d780b5922e1"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/README.md",
+      "bytes": 4531,
+      "sha256": "704c3c6eb17d61734118936cb6e3fecbe05c486084c1e54d427cd7814e0ebe5f"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/request.json",
+      "bytes": 5443,
+      "sha256": "9cdf0dc769d99d416b9389fb5d9c7b41f477695f842885e37d61dc0dec6c41cd"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/run_analysis.py",
+      "bytes": 34456,
+      "sha256": "160c24545b8f4302f5cd315eb925e0ef9b79c3c6532a32edf7a6d4cbc4e46858"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/result.json",
+      "bytes": 99899,
+      "sha256": "97e1eac7468f4602bae66b984797a98414dba2b424425749938498e9a889d246"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/request-v2.json",
+      "bytes": 5662,
+      "sha256": "3d4b513bd2b5149fa533e6a059989b7f013a9692c5945fb7b34e65a8565e9627"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/run_analysis_v2.py",
+      "bytes": 36306,
+      "sha256": "feab0315a901f323d458229645186ce59025c558c1f3ce8bb2d8a513bc7f8935"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder/result-v2.json",
+      "bytes": 100898,
+      "sha256": "781c29c9512c643bbf6e23a6d524a2466caaba501dc9c7323954ba7782296fdc"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/README.md",
+      "bytes": 1915,
+      "sha256": "1c5bd529eea4ca7ac45950019c9a2c0691ef2b2b46538ac3b6bf17ada5b24942"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/preserved-source/README.md.txt",
+      "bytes": 10408,
+      "sha256": "dc272ba7f85619e0c82345a5ba3dbd47bab657679defef6ee6a695b500f32e0a"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/request.json",
+      "bytes": 4029,
+      "sha256": "81401e96a4c5ad7d99f5895ed0850974fec3307f6def112f796b8e5e53fe8e0f"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/run_analysis.py",
+      "bytes": 30276,
+      "sha256": "14c584298ad6e1d355b28920b4e5cae3fdb0312594dad753f344f8cc7fa027a4"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/result.json",
+      "bytes": 309960,
+      "sha256": "533dfcbed4883793bb84d1a13d1a8f62f7bb7f99b02d3ab07bb3ea99f78b0764"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/run_multiband_analysis.py",
+      "bytes": 13186,
+      "sha256": "92fa2bfa87d5f80ec444fe229bab3141573a52a5604b6afd5fef6fa9b4dbff6b"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/source-relative-band-edge/multiband-result.json",
+      "bytes": 104385,
+      "sha256": "bb7be7af470c521a69897fd910fe476dce40eee1382ff8e46e6040b851718ea6"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/independent-convention-verification/result.json",
+      "bytes": 19957,
+      "sha256": "56c15bd597056cb1a607f2cd88100bb10da94af55d29f6606d868fb353d513cc"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+      "bytes": 11701,
+      "sha256": "98c6a06034bdc32895b22705228e018d6e32da48e85b9c5069c5323c1a4848d2"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+      "bytes": 13731,
+      "sha256": "17aab6db15e5c625b5b8e4192e9a97afd9e39be493f8afb50ca23b38da159372"
+    }
+  ],
+  "numerical_replay": false,
+  "plot_regeneration": false,
+  "formal_repo_access": false,
+  "formal_changes": false,
+  "confirmation_values_accessed": false,
+  "refitting_performed": false,
+  "new_gate_acceptance": false,
+  "observed_implementation_limits": [
+    "Valley selector uses successful matching outcomes when present, otherwise can retain an unsuccessful matching outcome with its success flag.",
+    "Closest-Gamma image selection enumerates 27 shifts; no new universal nearest-lattice proof is supplied.",
+    "Polar helper forms full SVD factor without an explicit singular-value rejection gate; angle clipping is not a rank certificate.",
+    "Least squares uses rcond=None without admitting on its returned rank/singular values; its response residual is evaluated before final Hermitian coefficient projection, without asserting post-projection equality."
+  ],
+  "retained_controls": {
+    "dense_meshes": [
+      12,
+      20,
+      32
+    ],
+    "valley_band_index_zero_based": 4,
+    "valley_start_count_per_sector": 9,
+    "search_box_half_width_inverse_angstrom": 0.12,
+    "maxiter": 240,
+    "ftol": 1e-14,
+    "gtol": 1e-10,
+    "curvature_steps_inverse_angstrom": [
+      0.001,
+      0.002,
+      0.005,
+      0.01
+    ],
+    "primary_step_inverse_angstrom": 0.002,
+    "cluster_band_indices_zero_based": [
+      1,
+      2,
+      3
+    ],
+    "fit_windows_inverse_angstrom": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "multiband_ray_count": 13,
+    "multiband_positive_radii": 4,
+    "even_matrix_observations_per_window": 52
+  },
+  "scope_boundary": "Evaluation procedures only; full shell-radius/refitting-gradient/optimizer-start/scale-vector documentation remains open under G06."
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "comparison-families-and-source-hypotheses-reader-sources-v1",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6408,
+      "sha256": "e0c35d096f31b922ca96c81365a83829a4558310c611ab5489da5d780b5922e1"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/references.bib",
+      "bytes": 10649,
+      "sha256": "e839209f507c485674f870f479e1ff19ef099e5cbc6f8656f3ae2b6bd6bbde87"
+    },
+    {
+      "path": "specification/ksdft2Effmass.physical-specification.v1.md",
+      "bytes": 26901,
+      "sha256": "419f74a5a6b1b145f6a4ca3a276e927a551afe2d0ca448850c282573d2982708"
+    },
+    {
+      "path": "specification/ksdft2Effmass.numerical-specification.v1.md",
+      "bytes": 14845,
+      "sha256": "e8d3b8bcdf242fe5dd0a218cf35bf69d881e4956c74cca6ca0ed07dfdf87b155"
+    },
+    {
+      "path": "specification/dft-pseudopotential-library/v1/index.md",
+      "bytes": 9549,
+      "sha256": "e9acdfd0c20b4181b61ddcc2b2f4632000574f40c88341045aed72b16a284f7c"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/findings.md",
+      "bytes": 5452,
+      "sha256": "332ee982cab9a2fc17d83d08c03e908e45a11bc25f8faf8547290d57e59bf54b"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+      "bytes": 10029,
+      "sha256": "30f772daece2d75f1e8313883e5cf20f02fac475ca7b45d6d07b732d45dcf066"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex",
+      "bytes": 17767,
+      "sha256": "4ef216325dc4c567f5d27034fcd38d3cb27937b7522b0a699a67dcef97752876"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+      "bytes": 10375,
+      "sha256": "69013bc56323d34472de4007a9f1c77856fa042979f0f209af80c905e63846ed"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+      "bytes": 12464,
+      "sha256": "f79ebd275e3480c1ad8067f13c1188e87ef6701df989bec621a47ff4848df2e6"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+      "bytes": 15628,
+      "sha256": "62dc66f055aee417f14aa0415280b1f314bb806ae4c26e29e1ab81ec3e05a387"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+      "bytes": 18500,
+      "sha256": "331c27dd30554721489f46ff33790a8e5d2880aa8ce4ae8b10506cdca19b6bc7"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/comparison-hypotheses-references.bib",
+      "bytes": 1733,
+      "sha256": "759059911d450747a8500714a5224626177183a8fd606fafa8273dc88548a94b"
+    }
+  ],
+  "bibliography_keys_copied_verbatim": [
+    "sakuma2013",
+    "gresch2018",
+    "zhi2022",
+    "vitale2020",
+    "qiao2023"
+  ],
+  "bibliography_external_verification": false,
+  "numerical_replay": false,
+  "refitting_performed": false,
+  "source_window_remedy_selected": false,
+  "symmetry_actions_constructed": false,
+  "confirmation_values_accessed": false,
+  "formal_repo_access": false,
+  "formal_changes": false,
+  "new_gate_acceptance": false,
+  "plot_regeneration": false,
+  "comparison_families": [
+    "entrywise",
+    "orbital-pair-distance",
+    "orbital-channel",
+    "symmetry-adapted Wannier construction",
+    "post-hoc hopping symmetrization",
+    "symmetry-constrained fitting"
+  ],
+  "source_hypotheses": [
+    "outer-window availability",
+    "frozen-window constraints",
+    "trial content including 3d augmentation",
+    "projectability disentanglement",
+    "construction sampling and gauge/optimizer alternatives"
+  ],
+  "scope": "Hypotheses and discriminating questions only, not implemented baselines or ready-to-execute protocols. Window algebra does not construct a replacement source or attribute band-edge error and Fourier tails."
+}

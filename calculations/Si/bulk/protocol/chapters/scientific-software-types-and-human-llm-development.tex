@@ -1,0 +1,316 @@
+\chapter{Scientific Software, Types and Human--LLM Development}
+\label{ch:software-types-llm}
+
+\section{Abstract}
+
+Reduced-Hamiltonian calculations combine physical assumptions, coordinate
+conventions, numerical algorithms and decisions about evidence. The ICMSEP
+presentation explains how a layered software stack, explicit types, selected
+formal checks and operator-guided language-model development make those
+choices inspectable. This chapter supplies that explanation without treating
+a software diagram as an implementation certificate. The presentation's source
+line and theorem-manifest counts are quoted as historical observations, not
+remeasured or promoted to current totals. Types express distinctions such as
+lattice dimension versus retained rank, while runtime checks must establish
+the associated values and compatibility. Human review retains scientific and
+protected-action authority. No benchmark of LLM productivity, reliability or
+scientific discovery is inferred, and no Formal repository was accessed or
+updated for this chapter.
+
+\section{Introduction}
+
+The reduction problem crosses several kinds of expertise. Physics selects the
+parent and intended observables; mathematics states which operators and spaces
+can be compared; numerics determines what a finite calculation actually
+approximates. Software engineering preserves these distinctions through
+objects, dependencies and interfaces. Provenance connects outputs to inputs,
+while scientific judgment determines which conclusions are warranted.
+
+The presentation's implementation section makes the practical claim that these
+capabilities must remain connected even in a one-person program. It does not
+show that one person can independently validate every layer. An LLM may assist
+with implementation, documentation and bounded inspection, but it neither
+supplies scientific authority nor removes the need for specialist review.
+This is development context for the studies, not evidence that the material
+model is adequate.
+
+The neighboring verification chapter describes retained executions and gate
+history. Here the emphasis is the design of the software and human decision
+loop: what is represented, which layer owns behavior, what a check can establish,
+and why historical implementation scale is not a quality metric.
+
+\section{Theory}
+
+\subsection{The layer diagram separates responsibilities, not scientific claims}
+
+The presentation places Project Koios contracts, workflow and provenance
+foundations below typed numerics/Fourier optimization, reusable PhysKit physics
+primitives and KSD scientific studies, campaigns and evidence policy. A separate
+Simulations layer supplies outward calculator integration and extraction.
+The diagram is an allocation of responsibilities, not evidence that every
+edge is an independently tested or complete integration.
+
+Quantum ESPRESSO owns electronic-structure calculations and Wannier90 owns
+localization. Simulations owns their calculator interfaces; PhysKit owns
+reusable physical and lattice primitives; KSD owns study composition, admission,
+thresholds, route reconciliation and retained-result policy. KSD must not
+reimplement those external solvers, and PhysKit must not depend on KSD.
+An adapter's successful return is an interface observation, not qualification
+of the supplied physical approximation or convergence settings.
+
+Nontrivial behavior belongs with its domain owner, while serializers own wire
+mechanics. An immutable record must preserve an operational snapshot, not
+merely forbid assignment to one Python attribute while exposing mutable array
+storage. These are design requirements, not a claim that every historical
+object has already been migrated or audited. The diagram's optional SNAKES
+workflow topology likewise does not imply that every execution used it.
+
+\subsection{A numerical shape is not a state-space identity}
+
+Lattice dimension $d$ and retained internal rank $M$ are independent axes.
+A three-dimensional lattice can have two retained states, and a one-dimensional
+control can have many. An array of shape $M\times M$ identifies neither axis,
+nor its orbital order, metric, gauge, spin content, units or energy zero.
+The slide's Periodic1D/2D/3D and Rank1/Rank2/RankN chart expresses that separation.
+
+The chart further distinguishes four analysis roles:
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}lX@{}}\toprule
+Role & Scientific content that must remain explicit\\\midrule
+Spectral & Ordered bands, eigenvalue fields, losses, valleys and curvatures.\\
+Spatial/operator & Bloch and hopping representations, locality, support and aligned losses.\\
+Gauge/alignment & Frames, sewing, action side, metric and declared transformation family.\\
+Retained model & Parent relationship, projector or basis, retained rank, support and model class.\\
+\bottomrule\end{tabularx}
+\end{center}
+These are not interchangeable views merely because their arrays have compatible
+shapes. Selecting a spectral subspace, projecting, compressing an operator,
+changing its retained basis and deleting translations are different actions.
+A nominal capability class does not supply an algorithm, tolerance or evidence
+identity unless its concrete contract actually does so.
+
+The source chart's sibling warning concerns dimensional and scientific study
+roles and the transfer of evidence. It is not a universal prohibition on class
+refinement. The maintained periodic-model documentation separately states that
+a rank-two model refines a finite-rank owner. Such model subtyping does not
+substitute a rank-two analytic result for a rank-$N$ calculation or make a 2D
+request a 3D experiment. The broad architecture's existence does not establish
+complete coverage of every dimension/rank combination.
+
+\clearpage
+\subsection{Compatibility, transport and subtraction are separate operations}
+
+Suppose two represented operators act on identified orthonormal coordinate
+spaces and an admitted isometry $J$ maps candidate coordinates to reference
+coordinates. With $\dagger$ denoting conjugate transpose, a comparison may use
+\begin{equation}
+ \Delta=H_{\rm candidate}-J^\dagger H_{\rm reference}J.
+\end{equation}
+The domains, codomains, metric, action direction, units and energy reference
+must be specified before that expression has the intended meaning. A non-Euclidean metric needs
+its own admitted adjoint contract, not automatic conjugate transpose. Equal
+rank alone is insufficient. With column frames, a retained gauge acts from the
+right, $F\mapsto FU$; an ambient left action is not silently the same contract.
+
+The existing ordered periodic-basis identity explicitly identifies matrix
+coordinates only. It does not itself identify a state space, frame, gauge,
+geometry, embedding, energy reference, sewing map or artifact provenance.
+Likewise the operator-record compatibility module checks exact metadata before
+direct subtraction but does not align bases, convert units, calculate residuals
+or establish physical equivalence. Its checks include matrix dimensions,
+state-space and operator kinds, ordered basis labels, lattice vectors, boundary
+conditions, coordinate convention, length/energy units and energy zero.
+A passing metadata comparison establishes the stated rules on supplied
+metadata, not the truth of every physical identification behind it.
+
+Types can expose missing information to static checking. Runtime constructors
+and admission rules must still check values, shapes, finiteness and applicable
+scientific prerequisites. Project policy requires explicit numeric scalar
+contracts, rejection of booleans and numeric strings unless accepted by the
+contract, and declared units and overflow behavior. No new API or implementation
+of those checks is introduced here.
+
+\subsection{The common-fit-basis diagram is conditional research composition}
+
+The deck contrasts a spectral plane-wave reference with a spatial/orbital
+reference for the same complete Kohn--Sham operator. Its infinite spectral
+extent and complete spatial support are conceptual limits, not completed
+calculations. Bloch states feed the Wannier90 crossover: choose $M\leq N$,
+construct a retained frame and represent its operator in reciprocal and hopping
+coordinates. Localization or disentanglement is not automatically equivalence
+to an independent orbital reference; the diagram marks qualification of the
+cross-reference alignment $Q_\star$ as ongoing research.
+
+The illustrated reduced family uses the same shell coefficients on both sides,
+\begin{equation}
+ H_{\boldsymbol\alpha}(R)=\alpha_sH_W(R)\quad(R\in\mathcal S_s),
+ \qquad 0\leq\alpha_s\leq2,
+ \qquad H_{\boldsymbol\alpha}(\mathbf k)
+ =\sum_R H_{\boldsymbol\alpha}(R)e^{i\mathbf k\cdot R},
+\end{equation}
+with coefficients outside the selected support removed. Spectral and spatial
+objectives must evaluate one candidate, not independently optimized witnesses.
+The fixed coefficient-frame comparison uses $Q=I$; a qualified interspace
+$Q_\star$ is a different question. Diagonalization gives bands, support analysis
+gives retained translations, and band-feature comparison includes
+$m^{-1}_{ij}=\hbar^{-2}\partial_{k_i}\partial_{k_j}E$ in declared physical
+coordinates. The diagram does not show an accepted joint silicon fit or an
+admitted common-space Slater--Koster bridge. The saved rank failure remains a
+failure, not a missing type annotation to bypass.
+
+\subsection{Checks constrain a workflow without making an LLM deterministic}
+
+The presentation's loop is
+\begin{center}
+operator intent $\longrightarrow$ Pi harness and LLM $\longrightarrow$ scoped tools\\
+$\longrightarrow$ repositories $\longrightarrow$ checks and artifacts\\
+$\longrightarrow$ operator review $\longrightarrow$ revised intent or authorization.
+\end{center}
+Specifications, architecture, scientific conventions and protected-action
+boundaries constrain task interpretation. The arrows describe a control loop,
+not a guarantee that a stochastic suggestion is correct. Repeating the prompt
+does not replace a reproducible method or evidence of numerical agreement.
+
+Static types, runtime checks, software tests, independent numerical
+reconstruction, mathematical proof and physical validation have different
+references and failure modes. A selected Lean theorem concerns its exact
+statement and hypotheses; it does not certify arbitrary runtime arrays,
+serialized inputs, floating-point arithmetic or all application code.
+An immutable manifest authenticates bytes and associations, not a physical
+interpretation. Human approval authorizes its stated action; it is neither a
+mathematical proof nor a substitute for missing acceptance evidence.
+
+\section{Methodology}
+
+This is a source-bound editorial reconstruction of the presentation's
+implementation frames, their README inventory and relevant KSD architecture
+and boundary documentation. The original slide diagrams remain in their
+source; their scientific roles are explained here without regenerating plots
+or claiming exact figure parity. The source inventory
+\path{protocol/software-llm-chapter-sources.json} binds the inspected files.
+It is not a new repository census or a runtime qualification campaign.
+
+Historical line and proof-row values are transcribed from those source-time
+records. No source-tree line counter, theorem counter, Lean build or
+repository-wide declaration audit was run. The README supplies explicit
+revisions for Simulations and Formal, but not a complete four-repository
+revision ledger for the Python total. No missing revision or measurement date
+is invented, and no current worktree is substituted for that missing ledger.
+
+The development procedure implied by the loop is to establish the allowed
+scope, identify authoritative conventions, inspect the smallest affected
+boundary, propose a bounded change, run appropriate checks, preserve outputs
+and failures, and report remaining limitations for human decision. For this
+chapter those checks concern documentation and source identity only. No
+experiment, dependency, software architecture migration or gate advancement
+has been authorized by the editorial step.
+
+\section{Data and Results}
+
+\subsection{Historical implementation scale, not a new measurement}
+
+The deck and its README report the following physical-line inventory:
+\begin{center}
+\begin{tabular}{@{}lr@{}}\toprule
+Selected Python source tree & Reported physical lines\\\midrule
+KSD & 216,261\\
+PhysKit & 46,469\\
+Simulations & 36,971\\
+Optimization/numerics & 20,842\\\midrule
+Reported total & 320,543\\\bottomrule
+\end{tabular}
+\end{center}
+The stated scope is Python files beneath four selected \path{src/} trees,
+excluding tests, documentation, calculations and generated artifacts.
+Project Koios foundations appear in the diagram, but no separate foundation
+line count is supplied in that total. Simulations is shown twice as an
+integration role and a component count; that is not a second contribution to
+the total. Its README associates the count with commit
+\path{ec670681466f3ce0cc58db589d45c13a011f9b10} of the clean
+PW-DFT/Wannierization tranche. This chapter does not authenticate that external
+checkout or claim that the same interfaces are installed now.
+
+For Formal, the README identifies the source-time main revision
+\path{80145602d4d84e26a4c5ccd7bbd362618598e39b}, reports 24,870 physical Lean
+source lines and 956 proved theorem/lemma rows in the theorem manifest,
+classified there as 858 theorems and 98 lemmas. The slide's shorter label
+``tracked proofs'' is read with that manifest-row meaning, not as a count of
+all declarations, independently reviewed results or proofs about runtime
+software. These values are not substituted for later inventories with other
+scopes. Neither the external revision nor all its proofs was rechecked here.
+
+Source size motivates structured review and automation; it does not measure
+correctness, novelty, test adequacy or physical accuracy. The inventory supplies
+no controlled comparison of assisted versus unassisted development, elapsed
+human effort, LLM attribution by line, defect rates, reproducibility across
+models or independence of reviewers. No numerical productivity or reliability
+claim follows from it.
+
+\subsection{Reported background and the capability argument}
+
+The background frame reports BS Mathematics and BS Economics at the
+U.S. Military Academy, West Point; MA Mathematics with Mathematical Finance
+specialization at Columbia; ``MSES Mechanical Engineer, U. Pacific''; and a
+PhD in Materials Science and Engineering at the University of Florida.
+It also reports network-design, optimization and deployment consulting,
+quantitative analysis, master's research on viscoelastic stress--strain
+prediction, and PhD research involving DFT, molecular dynamics, potential
+development and lattice dynamics. These are source-reported biographical
+statements, not independently verified credentials in this chapter.
+
+The frame maps mathematics to compatibility geometry and proofs, quantitative
+analysis to optimization/model selection/diagnostics, computing systems to
+architecture/tools/provenance, mechanics to constitutive and reduced models,
+and materials science to DFT/Wannier/MD/potentials/phonons. The scientific point
+is the breadth of responsibilities required to interpret the program. A
+biography does not validate a Hamiltonian, replace independent review or
+establish that an LLM can supply missing domain expertise.
+
+\subsection{Concrete boundaries illustrated by the silicon study}
+
+The stack can retain an informative failure without qualifying a material
+model. The full rank-ten source fails separate DFT-parent gap and most
+mass targets, while frozen gauge attacks and complete-shell reductions can
+still reveal source-relative alignment, Fourier power and feature sensitivity.
+Restoring or accurately reproducing that source does not repair its upstream
+adequacy failure. The historical parent SCF uses a Gamma-centered K10 mesh;
+the active Wannier construction uses $6^3$. The $12^3$, $20^3$ and $32^3$
+post-fit meshes test interpolation, not a larger parent DFT calculation.
+
+The calculations remain non-SOC and do not establish physical heavy-hole,
+light-hole, split-off, acceptor, spin-dependent or transport predictions.
+Bounded multistart shell-scale fitting supplies constructive witnesses; a
+valley identification or ``no witness found'' is not global infeasibility.
+The presentation states that Lean-based certificate checking for the silicon
+admissible sets is not implemented. This chapter adds no such checker and
+imports no certificate authority from an analytic rank-two theorem.
+
+\section{Discussion}
+
+The useful role of explicit types is to make scientifically different objects
+harder to confuse and to require that omitted contracts be confronted. A type
+name alone cannot prove compatibility, and an exact metadata equality cannot
+establish that the metadata correctly describes a physical source. Runtime
+checks and provenance are necessary companions, with independent numerical
+and scientific evidence required for stronger conclusions.
+
+The human--LLM loop similarly produces inspectable proposals, checks and
+artifacts rather than deterministic scientific authority. An LLM-assisted
+change can be wrong while passing tests with an incomplete oracle. A formal
+lemma can be correct while its application omits a hypothesis. An independently
+reconstructed finite result can expose an inadequate physical parent. These
+are distinct risks, not a single success score.
+
+The presentation's scale and background statements explain the motivation for
+layering and bounded automation. They are neither measured evidence of LLM
+benefit nor a completed audit of the repository stack. Dependency ownership,
+selected proof statements, runtime implementation, publication readiness and
+physical validation require separate evidence. The original counts, source-time
+limitations and earlier failure records remain unchanged.
+
+This chapter advances narrative coverage only. It authorizes no calculator
+execution, branch or remedy selection, installation, commit or publication.
+No numerical or plotting program was rerun, no Formal repository was accessed
+or built, and the 402-point confirmation values remain unopened. The four
+frozen protocols and all seventeen preceding chapter sources are preserved.
+\clearpage
