@@ -249,6 +249,36 @@ Acceptance of a bulk Wannier operator requires reproducible subspace and gauge
 construction, a declared interpolation domain, and explicit truncation status.
 No such accepted operator is asserted in this chapter.
 
+\section{A common state space for the synthetic Bain path}
+\label{sec:synthetic-bain-common-space}
+
+Use the synthetic geometry, coordinate bridge $U$, primitive matrix $A_B(s)$
+and admissible finite quotients defined in
+Section~\ref{sec:synthetic-bain-geometry}. A cell relabeling must now be
+extended to states without confusing cell indices and internal components.
+
+For an admitted positive internal retained rank $r$, the selected common fiber is
+$\mathbb C^r_{\mathrm{ret}}\oplus\mathbb C^r_{\mathrm{ext}}=\mathbb C^{2r}$,
+with reference frame $F_0=[I_r\;0]^{\mathsf T}$. The infinite common space
+is $\ell^2(\mathbb Z^3)\otimes\mathbb C^{2r}$, where $\ell^2(\mathbb Z^3)$
+is the space of square-summable complex cell sequences. At an admitted finite
+quotient its cell factor is replaced by that quotient's state space. The
+endpoint map sends $|n_B,\nu\rangle$ to $|Un_B,\nu\rangle$, leaving
+the internal index $\nu=0,\ldots,2r-1$ unchanged. It is a unitary
+permutation, not a new physical strain response. Geometry basis offsets
+classify physical support and do not add an unselected sublattice tensor
+factor. For geometry endpoint labels $a,b$, let $\tau^a,\tau^b$ be the
+specified dimensionless Bain-coordinate offsets; these labels are not the
+internal index $\nu$. A bond with cell displacement $R\in\mathbb Z^3$
+has physical vector $A_B(s)(R+\tau^b-\tau^a)$, not length determined by
+its integer translation label alone.
+
+The remaining lattice/rank-specific strain program choices stay with their
+calculation-owned protocols. Geometry selection alone does not select
+Hamiltonian controls, meshes, tolerances, retained evidence or execution.
+This exposition neither reports those calculations as completed nor supplies
+elasticity, phase-transition or material-transferability results.
+
 \section{Alignment and comparison}
 
 \subsection{Why independent constructions require alignment}

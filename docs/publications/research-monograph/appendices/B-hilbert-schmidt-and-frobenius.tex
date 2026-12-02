@@ -256,6 +256,55 @@ the chosen reference kinetic operator; it must not be identified automatically
 with a local physical potential. This distinction separates a mathematically
 valid represented subtraction from its physical interpretation.
 
+\section{Kernel truncation versus displacement-shell truncation}
+\label{sec:bessel-truncation-bounds}
+
+This supplementary scalar Parseval calculation uses the continuous phase field,
+coefficients $c_p$, real argument $x$ and oriented triangular/FCC bond lists of
+Section~\ref{sec:gauge-constrained-bessel}. It does not identify a scalar
+coefficient norm with a matrix operator norm or a finite-mesh diagnostic.
+
+Let $h=|x|/2$. The series in \eqref{eq:auxiliary-bessel-series} gives
+$|J_n(x)|\leq e^{h^2}h^{|n|}/|n|!$, while the integral gives $|J_n(x)|\leq1$.
+Thus an absolute bilateral sum bound is
+$C(h)=e^{h^2}(2e^h-1)$. If $K\geq0$ is an integer kernel-index cap and
+$h/(K+2)<1$, its omitted bilateral tail is bounded by
+\begin{equation}
+ T_K(h)=\frac{2e^{h^2}h^{K+1}}{(K+1)!\,[1-h/(K+2)]}.
+ \label{eq:auxiliary-bessel-index-tail}
+\end{equation}
+Indeed the factorial-series terms after $K$ have successive ratios at most
+$h/(K+2)$, so their sum is bounded by a geometric series. At $h=0$ the
+omitted tail is zero. Truncating the triangular kernel to $|k|\leq K$
+has coefficient remainder at most $T_K$, because its other two factors have
+modulus at most one. Truncating the FCC kernel to $|a|,|b|,|c|\leq K$
+has remainder at most $3T_K C(h)^2$, by a union bound on the three omitted
+index directions. These are uniform coefficient bounds, not yet shell-tail
+powers.
+
+For a displacement $p$, define the dimensionless shell index
+$Q(p)=p_1^2+p_2^2+p_1p_2$ in the triangular case, and
+$Q(p)=p_1^2+p_2^2+p_3^2+p_1p_2+p_1p_3+p_2p_3$ in the FCC case.
+Both obey $Q(p)\geq\|p\|_2^2/2$, so the shell $Q(p)\leq S$, with
+$S\geq0$, is fully enumerated in the coordinate box
+$|p_j|\leq\lceil\sqrt{2S}\rceil$. The shell cap $S$ and kernel cap $K$
+are different truncations.
+
+Normalized Parseval gives $\sum_p|c_p|^2=1$ because $|f|=1$.
+If an approximate coefficient $\widehat c_p$ has a justified total error
+bound $R_K+\eta_p$, where $R_K$ is the appropriate kernel remainder and
+$\eta_p$ bounds the remaining numerical error, then
+\begin{equation}
+ \sum_{Q(p)>S}|c_p|^2
+ \leq1-\sum_{Q(p)\leq S}
+       \bigl[\max(0,|\widehat c_p|-R_K-\eta_p)\bigr]^2.
+ \label{eq:auxiliary-bessel-shell-tail}
+\end{equation}
+The right-hand side is an exact-real conditional bound. To turn its numerical
+evaluation into a rigorous enclosure, bounds must cover special-function
+values, input error and the accumulation arithmetic as well as kernel
+truncation. Clipping a binary64 result to $[0,1]$ does not supply that proof.
+
 \section{Infinite-dimensional qualification}
 \index{infinite-dimensional qualification}
 

@@ -838,6 +838,58 @@ even if the third direction is physically long or contains vacuum. This
 language test prevents a data-shape observation from silently becoming a
 physical claim.
 
+\section{Synthetic Bain geometry and integer coordinate bridges}
+\label{sec:synthetic-bain-geometry}
+\index{Bain path}
+
+A declared synthetic metric path illustrates why fixed reduced coordinates
+and fixed Cartesian vectors are different data. The corresponding internal
+state-space identification is developed separately in
+Section~\ref{sec:synthetic-bain-common-space}.
+
+The selected geometry subprotocol at
+\path{calculations/periodic3d_rankN_strain/geometry-common-state-space.md}
+defines a synthetic homogeneous metric path, not material strain or phase
+stability. Let $s\in[0,1]$ be its dimensionless path fraction and $\ell_0$
+its declared synthetic direct-length unit. Set
+\begin{equation}
+ \begin{gathered}
+ \gamma(s)=\sqrt2+s(1-\sqrt2),\quad
+ t(s)=[2/\gamma(s)]^{1/3},\quad l(s)=2/t(s)^2,\\
+ A_B(s)=\frac{\ell_0}{2}
+ \begin{pmatrix}t&-t&t\\t&t&-t\\l&l&l\end{pmatrix}.
+ \end{gathered}
+ \label{eq:auxiliary-bain-metric-path}
+\end{equation}
+The columns of $A_B$ are primitive direct vectors in fixed Cartesian axes;
+$t,l$ are dimensionless scales and $\gamma=l/t$. Direct multiplication
+shows $\det A_B=\ell_0^3t^2l/2=\ell_0^3$.
+The metric $G_B=A_B^{\mathsf T}A_B$ has units $\ell_0^2$, while the
+reciprocal matrix $K_B=2\pi A_B^{-\mathsf T}$ has units $\ell_0^{-1}$.
+A fixed reduced coordinate $q_B$ labels the same abstract torus point, but
+not a fixed Cartesian wavevector $K_B(s)q_B$ along the path. The endpoints
+are FCC and BCC primitive geometries, not identified phases of silicon.
+
+Let $U$ be the exact integer coordinate bridge
+\begin{equation}
+ U=\begin{pmatrix}1&1&0\\0&0&1\\0&-1&0\end{pmatrix},\quad
+ U^{-1}=\begin{pmatrix}1&0&1\\0&0&-1\\0&1&0\end{pmatrix},\quad \det U=1.
+ \label{eq:auxiliary-bain-integer-bridge}
+\end{equation}
+With the endpoint orientation fixed by $A_F=A_B(0)U^{-1}$, cell coordinates
+obey $n_F=Un_B$ and reciprocal coordinates obey $q_B=U^{\mathsf T}q_F$.
+The integer vectors $n_B,n_F$ label cells, not internal state components.
+The inverse integer matrix proves bijection on the infinite cell lattice.
+For a finite quotient with positive period triple $(N_1,N_2,N_3)$,
+let $D_N=\operatorname{diag}(N_1,N_2,N_3)$. A well-defined two-sided bridge
+also requires preservation of $D_N\mathbb Z^3$ by $U$ and $U^{-1}$.
+Integrality of $D_N^{-1}UD_N$ requires
+$N_1\mid N_2$, $N_2\mid N_3$ and $N_3\mid N_2$; positivity makes this
+exactly $N_2=N_3$ and $N_1\mid N_2$. Under those conditions the inverse
+also preserves the period lattice. Every positive cubic quotient qualifies;
+an arbitrary mixed-period quotient does not. This is applicability, not a
+mesh selection or runtime-execution certificate.
+
 \section{Maintained computational representation}
 \index{PhysKit!embedded lattice}
 \index{serialization!embedded lattice}

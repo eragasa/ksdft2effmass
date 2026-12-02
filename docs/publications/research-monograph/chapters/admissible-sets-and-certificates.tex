@@ -19,9 +19,10 @@ time.
 The central objects are \emph{admissible sets}. Each criterion selects the
 parameters that satisfy its threshold. A common acceptable candidate exists
 when the corresponding sets intersect. An explicit point in the intersection
-is a \emph{common witness}. If the sets do not intersect, a valid positive
-lower bound on their distance is a \emph{separation certificate}. A failed
-numerical search is neither one of these.
+is a \emph{common witness}. A valid positive lower bound on their distance
+proves nonintersection and is a \emph{separation certificate}. Nonintersection
+alone need not imply positive distance. A failed numerical search is neither
+one of these.
 
 After this chapter, the reader should be able to
 \begin{itemize}
@@ -34,6 +35,8 @@ After this chapter, the reader should be able to
   \item distinguish a witness, a failed search, and a separation certificate;
   \item recognize ellipsoidal sublevel sets of positive-definite quadratic
         losses;
+  \item distinguish finite Pareto feasibility from independent least-cost
+        selection;
   \item keep training, withheld evaluation, and locality diagnostics in their
         proper roles; and
   \item state exactly what a bounded synthetic compatibility result does and
@@ -61,6 +64,11 @@ whether there is one parameter value for which
 The word ``and'' is the essential point. Reporting one spectrally successful
 model and a different operator-successful model does not exhibit a single
 adequate model.
+
+After simultaneous admissibility is established, a different question remains:
+how should several admitted candidates be compared? Section~\ref{sec:admissible-finite-decisions}
+introduces Pareto comparison and explains why feasibility and least-cost
+selection must not be conflated.
 
 \subsection{Example 1: intervals on a line}
 
@@ -129,6 +137,111 @@ and Oyafuso derived exact relations among selected band gaps and effective
 masses~\cite{boykinKlimeckOyafuso2004}. Those relations are intrinsic
 restrictions of that model class. This is stronger than observing that one
 optimization run failed to locate a satisfactory parameter set.
+
+\subsection{General rank-two coordinates and ordered bands}
+\label{sec:admissible-rank-two-pauli}
+
+Fix a two-dimensional retained state space and an ordered orthonormal basis,
+with coefficient space \(\mathcal E=\mathbb C^2\). All matrix comparisons
+here use this same identified space, basis and energy reference. The
+dimensionless Pauli matrices are
+\begin{equation}
+ \sigma_x=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ \sigma_y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad
+ \sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\end{equation}
+For real coefficients \(t,x,y,z\), in one common energy unit, define
+\(\mathbf h=(x,y,z)\) and the coefficient-action matrix
+\begin{equation}
+ H=tI_2+P(\mathbf h),\qquad
+ P(\mathbf h)=x\sigma_x+y\sigma_y+z\sigma_z
+ =\begin{pmatrix}z&x-iy\\x+iy&-z\end{pmatrix}.
+ \label{eq:admissible-pauli-convention}
+\end{equation}
+This is a linear-algebra basis for a two-level matrix, not an identification
+of the retained states with physical spin or particular material orbitals.
+
+Every Hermitian \(H\in\mathbb C^{2\times2}\) has this unique form, with
+one-based matrix indices:
+\begin{equation}
+ t=\frac{H_{11}+H_{22}}2,\quad
+ z=\frac{H_{11}-H_{22}}2,\quad
+ x=\operatorname{Re}H_{12},\quad y=-\operatorname{Im}H_{12}.
+\end{equation}
+Hermiticity makes the diagonal entries real and fixes the lower off-diagonal
+entry as the conjugate of the upper one, proving the reconstruction entrywise.
+If \(H\) is also traceless, \(t=0\) and \(z=H_{11}\). This last extractor
+is only the traceless specialization; applying it directly to a general
+Hermitian matrix would mix its scalar and traceless parts. Formal uses
+zero-based indices, so its entry \((0,1)\) is the upper off-diagonal entry
+\((1,2)\) in this display, with the same negative sign for \(y\).
+
+Let \(r=\lVert\mathbf h\rVert_{\mathbb R^3}=\sqrt{x^2+y^2+z^2}\).
+Expanding the two-by-two determinant gives
+\begin{equation}
+ \operatorname{tr}H=2t,\quad \det H=t^2-r^2,\quad
+ \det(\lambda I_2-H)=(\lambda-t)^2-r^2.
+\end{equation}
+Here the spectral parameter \(\lambda\) has the same energy unit as \(H\).
+Thus the complete ordered pair of eigenvalues, including multiplicity, is
+\begin{equation}
+ E_-(H)=t-r\leq t+r=E_+(H).
+ \label{eq:admissible-general-rank-two-bands}
+\end{equation}
+When \(r=0\), both values coincide; the formula supplies no distinguished
+eigenvectors inside that degenerate space.
+
+For another real Pauli vector \(\mathbf g=(X,Y,Z)\), expanding four entries
+proves the real Frobenius pairing identity
+\begin{equation}
+ \operatorname{Re}\operatorname{tr}
+   [P(\mathbf h)^\dagger P(\mathbf g)]=2\mathbf h\cdot\mathbf g.
+\end{equation}
+Consequently, for \(K=sI_2+P(\mathbf g)\), with real energy-valued \(s\),
+\begin{equation}
+ \lVert H-K\rVert_{\mathrm F}^2
+ =2\bigl[(t-s)^2+\lVert\mathbf h-\mathbf g\rVert^2\bigr].
+ \label{eq:admissible-pauli-frobenius-distance}
+\end{equation}
+The norm on matrices is unnormalized entrywise Frobenius; the vector norm and
+dot product are Euclidean on \(\mathbb R^3\). The factor two is not a
+probability or a statistical weight.
+
+To see the spectral normalization explicitly, put \(a=t-s\) and
+\(b=\lVert\mathbf h\rVert-\lVert\mathbf g\rVert\). The two signed ordered
+band differences are \(a-b\) and \(a+b\). Their maximum absolute value is
+\(\varepsilon_{\max}=|a|+|b|\), since the maximum of their squares is
+\((|a|+|b|)^2\). Their band RMS is
+\(\varepsilon_{\mathrm{rms}}=\sqrt{a^2+b^2}\), by expanding both squares.
+The reverse triangle inequality gives
+\(|b|\leq\lVert\mathbf h-\mathbf g\rVert\); together with
+\((u+v)^2\leq2(u^2+v^2)\) for nonnegative \(u,v\), this proves
+\begin{equation}
+ \varepsilon_{\max}\leq\lVert H-K\rVert_{\mathrm F},\qquad
+ \varepsilon_{\mathrm{rms}}\leq
+     \frac{\lVert H-K\rVert_{\mathrm F}}{\sqrt2}.
+ \label{eq:admissible-rank-two-perturbation}
+\end{equation}
+The RMS identity and its direct bound here are hand consequences, consistent
+with Section~\ref{sec:training-spectral-order-bridge}. The rank-two Formal
+maximum theorem uses the unnormalized norm. For the synthetic matrices
+\(H=\operatorname{diag}(2e,0)\), \(K=0\), with \(e>0\) in the chosen
+energy unit, the maximum error and Frobenius distance are both \(2e\).
+Dividing that maximum bound by \(\sqrt2\) would be false. If the scalar
+coordinates match, \(t=s\), the stronger maximum bound by
+\(\lVert H-K\rVert_{\mathrm F}/\sqrt2\) follows instead from \(a=0\);
+this is an additional hypothesis, not a general normalization rule.
+
+For an exact supplied unitary \(U\in U(2)\), let \(H'=U^\dagger HU\).
+Trace cyclicity and determinant multiplicativity preserve \(2t\) and
+\(t^2-r^2\). Therefore real Pauli witnesses for \(H'\) have the same
+scalar coefficient and nonnegative radius, hence the same canonical lower
+and upper bands. This also holds pointwise for supplied matrix fields and
+unitaries on any fixed finite sample inventory. Formal's coordinate-band
+corollaries require the exact post-conjugation coordinate equality as a
+premise; they do not parse or authenticate runtime witnesses. Neither ordered
+band equality nor the Pauli description proves a band tracker, a physical
+alignment, smooth eigenvectors, or adequacy of a reduced model.
 
 \subsection{A rank-two shift-and-splitting family}
 \index{rank-two model}
@@ -328,6 +441,120 @@ Equation~\eqref{eq:admissible-spectral-rms} therefore cannot replace
 Equation~\eqref{eq:admissible-operator-rms}. The two losses ask different
 questions.
 
+\subsection{Weighted correlation and the reduced rank-two losses}
+\label{sec:admissible-weighted-loss-bridge}
+
+For the rank-two specialization, keep the common orthonormal retained
+coordinates and fixed sample identities required above. Let \(N_k\geq1\),
+\(w_j>0\), \(W=\sum_jw_j\), and \(E_0>0\) be the declared finite
+sample count, weights, weight sum and energy scale. Define normalized weights
+\(p_j=w_j/W\), so \(\sum_jp_j=1\). For energy-valued complex matrix
+fields \(X,Y:\{1,\ldots,N_k\}\to\mathbb C^{2\times2}\), define
+\begin{align}
+ \mathcal P(X)&=\frac{1}{2E_0^2}\sum_jp_j\lVert X_j\rVert_{\mathrm F}^2,\\
+ \mathcal C(X,Y)&=\frac{1}{2E_0^2}\sum_jp_j
+          \operatorname{Re}\operatorname{tr}(X_j^\dagger Y_j).
+ \label{eq:admissible-weighted-correlation}
+\end{align}
+Both are dimensionless; \(\mathcal P\) is a squared norm and
+\(\mathcal C\) is its real bilinear correlation, not an unnormalized trace
+or the full complex inner product. The factor two is the retained rank, not
+the sample count. Substituting \(p_j=w_j/W\) recovers the operator-loss
+normalization already defined, with no change in relative sample weights.
+
+Flattening the matrix entries after multiplying sample \(j\) by
+\(\sqrt{p_j/(2E_0^2)}\) gives a finite complex Euclidean vector. Its squared
+norm is \(\mathcal P(X)\), and the real part of its inner product with
+the corresponding vector for \(Y\) is \(\mathcal C(X,Y)\). Thus
+\begin{equation}
+ \mathcal P(X)\geq0,\qquad
+ |\mathcal C(X,Y)|\leq\sqrt{\mathcal P(X)\mathcal P(Y)}.
+\end{equation}
+Expansion of each entry also proves, for real scalars \(a,b\),
+\begin{equation}
+ \mathcal P(aX+bY)
+ =a^2\mathcal P(X)+2ab\mathcal C(X,Y)+b^2\mathcal P(Y).
+ \label{eq:admissible-weighted-polarization}
+\end{equation}
+Unitary conjugation of each sample preserves \(\mathcal P\), by Frobenius
+invariance. The same coefficient formula can be applied to a dimensionless
+identity field, whose power then has inverse-squared-energy units rather than
+being dimensionless. If a field \(X_j\) is pointwise traceless, then
+\(\mathcal C(I_2,X)=0\), because the identity-field correlation is the
+weighted real trace. These algebraic identities do not require Hermiticity.
+
+The mathematical Cauchy--Schwarz statement also holds for nonnegative weights,
+but a zero weight makes discrepancies at that sample invisible. On the full
+field space, \(\sqrt{\mathcal P}\) is then only a seminorm, and
+\(\mathcal P\) is its square. Strictly positive weights and a positive
+scale make \(\sqrt{\mathcal P}\) a genuine norm. Allowing zero weights in
+an algebraic theorem does not waive the campaign's positive-weight contract.
+An all-zero weight sum or zero energy scale cannot define the normalized loss;
+Lean's totalized division must not supply an interpretation for those inputs.
+
+Now let \(D_j,B_j\) be traceless Hermitian splitting matrices in the same
+coordinates, and suppose the scalar reference parts already cancel. Otherwise
+their mismatch is another residual term, not an implicit alignment adjustment.
+For the dimensionless shift \(s\) and positive splitting scale \(q\) of the
+frozen family, the operator residual is
+\begin{equation}
+ X_j(s,q)=E_0sI_2+qD_j-B_j.
+\end{equation}
+Since \(\mathcal P(I_2)=1/E_0^2\), the zero-trace correlation removes the
+shift--splitting cross terms. Equation~\eqref{eq:admissible-weighted-polarization}
+then gives
+\begin{equation}
+ L_H^2(s,q)=s^2+q^2\mathcal P(D)-2q\mathcal C(D,B)+\mathcal P(B).
+ \label{eq:admissible-matrix-loss-expansion}
+\end{equation}
+A common-power hypothesis is needed to reduce this further: assume
+\(\mathcal P(D)=\mathcal P(B)=\kappa>0\), put
+\(\beta=\mathcal C(D,B)\), and define \(\mu=\beta/\kappa\).
+Pointwise exact unitary conjugation of one splitting field is sufficient for
+equal powers, but equal powers alone do not establish physical correspondence.
+Cauchy--Schwarz gives \(|\beta|\leq\kappa\), hence \(|\mu|\leq1\).
+Completing the square yields
+\begin{equation}
+ L_H^2(s,q)=s^2+\kappa(q-\mu)^2+\kappa(1-\mu^2).
+ \label{eq:admissible-reduced-operator-loss}
+\end{equation}
+The last term is nonnegative under the stated correlation bound. It is not a
+numerical residual floor inferred from a failed fit.
+
+For the spectral channel, let \(d_{j,-}\leq d_{j,+}\) be the real
+centered reference splitting energies, with \(d_{j,-}+d_{j,+}=0\).
+To identify the following reduction with the candidate-versus-target loss
+\(L_E\) defined above, additionally require that these are the ordered
+centered eigenvalues of both \(D_j\) and the target \(B_j\) at each
+sample, with matching scalar reference parts. An exact pointwise unitary
+conjugation witness suffices for this spectral premise; equal aggregate
+powers alone do not. Without this premise, retain the separate target band
+field in the original loss instead of using this reduction. Define
+\(\mathcal P_E(d)=\sum_jp_j(d_{j,-}^2+d_{j,+}^2)/(2E_0^2)\).
+Under this pointwise premise and the frozen positive-scale ordering condition,
+the residuals are \(E_0s+(q-1)d_{j,\pm}\). Expanding their weighted squares, centering
+removes the cross term and gives
+\begin{equation}
+ L_E^2(s,q)=s^2+(q-1)^2\mathcal P_E(d).
+\end{equation}
+For this common ordered eigenvalue field, the Pauli radius and Frobenius
+identities give \(\mathcal P_E(d)=\mathcal P(D)=\kappa\). Thus
+\begin{equation}
+ L_E^2(s,q)=s^2+\kappa(q-1)^2.
+ \label{eq:admissible-reduced-spectral-loss}
+\end{equation}
+Formal's spectral bridge proves the algebra for supplied centered fields;
+its identification with an ordered-band residual additionally needs the
+family's ordering premise. No negative \(q\) is admitted here by the
+algebraic absence of a sign condition in that bridge.
+
+If \(\kappa=0\) and both powers are zero with nonnegative weights,
+Cauchy--Schwarz forces \(\beta=0\). The matrix loss reduces to \(s^2\)
+and the splitting scale is invisible on the weighted inventory. One must not
+compute \(\mu=\beta/\kappa\) or claim a proper ellipse in this case.
+All statements above are conditional finite-field identities, not runtime
+normalization, trace-centering, isospectrality or input-uncertainty certificates.
+
 \section{Alignment variables are not model parameters}
 \index{alignment!constrained family}
 \index{nuisance parameter}
@@ -335,8 +562,8 @@ questions.
 A composite retained space permits unitary changes of frame. The alignment
 matrix $C$ is consequently an additional comparison variable, not necessarily
 a physical model parameter. Let $\mathcal U$ be the declared family of allowed
-alignments. Assume that $\mathcal U$ is finite, or that it is compact and the
-loss depends continuously on $C$, so that the best permitted value is attained.
+alignments. Assume that $\mathcal U$ is nonempty and either finite, or compact
+with the loss continuous in $C$, so that the best permitted value is attained.
 Define
 \begin{equation}
   L_H^{\min}(\boldsymbol\theta)
@@ -362,6 +589,255 @@ If $\mathcal U=\{C_{\alpha}:\alpha\in\mathcal F\}$ is a finite family, then
 Equation~\eqref{eq:admissible-minimized-operator-loss} is evaluated by explicit
 enumeration. Such enumeration is deterministic and complete for
 $\mathcal F$; it is not a continuous alignment optimizer.
+
+\subsection{Declared alignment fields, family inclusion, and strictness}
+\label{sec:admissible-alignment-family-hierarchy}
+
+The general declarations distinguish exact maps, families of maps, and
+acceptance predicates. Let \(K\) be a point index type and let
+\(\mathcal E_{\rm ref},\mathcal E_{\rm cand}\) be fixed normed complex
+inner-product spaces used as identified fiber representatives. Write
+\(\operatorname{Iso}_{\mathbb C}(\mathcal E_{\rm ref},\mathcal E_{\rm cand})\)
+for the surjective complex-linear norm-preserving maps from reference to
+candidate space. These are exact linear isometric equivalences; finite
+orthonormal coordinates represent them by unitary matrices. Define
+\begin{equation}
+ \mathfrak A=\{F:K\to
+ \operatorname{Iso}_{\mathbb C}(\mathcal E_{\rm ref},\mathcal E_{\rm cand})\}.
+\end{equation}
+An alignment field \(F\) assigns one such map to each point; an alignment
+family is a declared subset \(\mathfrak U\subseteq\mathfrak A\).
+This bare function type imposes no finite-index, continuity, periodicity,
+sewing or symmetry-covariance conditions. Such conditions, if applicable,
+must constrain the selected family. Antiunitary maps are outside this field
+type, not supplied by enlarging a subfamily. Exact isometry is not inferred
+from a numerical Gram-matrix tolerance.
+
+The map direction matters. With \(U=F(k)\), a reference operator \(A\)
+is represented on candidate space by \(UAU^{-1}\); a candidate operator
+\(B\) pulls back to reference space as \(U^{-1}BU\). In orthonormal
+coordinates \(U^{-1}=U^\dagger\). A right-acting basis-change matrix in a
+loss formula must be reconciled with these directions rather than silently
+identified with \(F(k)\). The family declarations themselves do not choose
+an operator-conjugation convention. Likewise, ``constant across points'' is
+relative to the chosen fixed fiber representatives, not an assertion that a
+physical bundle comes with a canonical global trivialization.
+
+For \(U\) in the displayed isometry space, define the constant field
+\(F_U(k)=U\). The main families are
+\begin{align}
+ \mathfrak U_{F_0}&=\{F_0\}\quad(F_0\in\mathfrak A),\\
+ \mathfrak U_{\rm global}&=\{F_U:U\in
+   \operatorname{Iso}_{\mathbb C}(\mathcal E_{\rm ref},\mathcal E_{\rm cand})\},\\
+ \mathfrak U_{\rm all}&=\mathfrak A.
+\end{align}
+Only on one already identified space \(\mathcal E_{\rm ref}=
+\mathcal E_{\rm cand}=\mathcal E\) is the identity field \(F_I(k)=I\)
+and its singleton family \(\mathfrak U_I=\{F_I\}\) defined without an
+additional identification. A singleton containing a nonconstant field is not
+therefore a global family. For common spaces the unconditional inclusions are
+\begin{equation}
+ \mathfrak U_I\subseteq\mathfrak U_{\rm global}\subseteq\mathfrak U_{\rm all}.
+\end{equation}
+The first inclusion follows because the identity is one permitted constant
+isometry, the second because any constant field is a field. Neither inclusion
+is asserted to be proper without more premises. ``Complete'' pointwise
+alignment means all fields of this exact linear-isometry type, not all
+physically admissible transformations. These sets need not be finite.
+
+\paragraph{Acceptance and monotonicity.}
+Let \(P:\mathfrak A\to\mathrm{Prop}\) be a proposition about a complete
+alignment field, not necessarily a computable Boolean. Define
+\begin{equation}
+ \operatorname{Feasible}(\mathfrak U,P)
+ \quad\Longleftrightarrow\quad \exists F\in\mathfrak U:\ P(F).
+\end{equation}
+For a singleton this is precisely \(P(F_0)\); for the identity family it
+is \(P(F_I)\). Global feasibility means that \(P(F_U)\) holds for
+some one constant \(U\), whereas complete-family feasibility means
+\(P(F)\) for some arbitrary field. No theorem here exchanges acceptance
+of a whole field with separate pointwise acceptance statements.
+
+If \(\mathfrak U_s\subseteq\mathfrak U_l\), the same accepted field
+proves
+\begin{equation}
+ \operatorname{Feasible}(\mathfrak U_s,P)
+ \ \Longrightarrow\ \operatorname{Feasible}(\mathfrak U_l,P).
+ \label{eq:admissible-alignment-feasibility-monotone}
+\end{equation}
+By contraposition, infeasibility in the larger family implies infeasibility in
+the smaller. The reverse directions do not follow. The predicate must remain
+the same: changing losses, state identifications, thresholds or metrics while
+enlarging a family is not an application of this theorem.
+
+For example, at fixed model parameter \(\theta\in\Theta\), one may
+supply \(P_\theta(F)\) asserting
+\(L_E(\theta)\leq\tau_E\) and \(L_H(\theta,F)\leq\tau_H\),
+with the field-based loss convention explicitly declared. This gives
+nested model-admissible sets as the family grows. As a \emph{hand corollary},
+for a declared nonnegative loss
+\(\ell:\Theta\times\mathfrak A\to[0,\infty)\),
+\begin{equation}
+ \inf_{F\in\mathfrak U_l}\ell(\theta,F)
+ \leq\inf_{F\in\mathfrak U_s}\ell(\theta,F).
+\end{equation}
+Here infima are extended nonnegative values, with
+\(\inf\varnothing=+\infty\). Every lower bound for the larger collection
+is a lower bound for its subset, proving the inequality. This does not prove
+attainment. An infimum equal to a budget need not give an accepted field;
+finite or compact-continuous minimization still requires a nonempty family.
+These loss-infimum consequences are not extra declarations in the two family
+modules.
+
+For a nonempty spectral-admissible set and nonempty operator-admissible sets,
+using one fixed parameter metric, the same subset argument gives another
+hand corollary: their infimum separation cannot increase when the operator
+alignment family is enlarged. More feasible pairs can only lower that
+infimum. A positive separation result for a smaller alignment list cannot
+therefore be transferred to all pointwise unitaries; conversely, a complete-
+family witness does not by itself belong to a smaller physical family.
+
+\paragraph{When the inclusions really are strict.}
+On a nonempty \(K\), a supplied \(U\ne I\) gives
+\(F_U\notin\mathfrak U_I\): evaluating equality with \(F_I\) at any
+point would contradict \(U\ne I\). Since \(F_U\) is global, this proves
+\(\mathfrak U_I\subsetneq\mathfrak U_{\rm global}\).
+For the other inclusion, assume two distinct points \(k_0,k_1\in K\),
+two distinct isometries \(U,V\), and decidable equality on \(K\), as in
+the source's explicit piecewise construction. Set
+\begin{equation}
+ F_*(k)=\begin{cases}U,&k=k_0,\\V,&k\ne k_0.\end{cases}
+\end{equation}
+This field takes \(U\) at \(k_0\) and \(V\) at \(k_1\). It belongs
+to \(\mathfrak U_{\rm all}\), but no constant field can have both distinct
+values, proving \(\mathfrak U_{\rm global}\subsetneq\mathfrak U_{\rm all}\).
+These are conditional strictness statements. With common spaces and empty
+\(K\), all three families contain just the empty field. With one point,
+global and complete families coincide, although identity may still be a proper
+subfamily. No nonidentity isometry is assumed to exist for every fiber space.
+These logical degenerate cases do not waive a campaign's nonempty sample
+inventory.
+
+More generally, a strict inclusion supplies some
+\(F_*\in\mathfrak U_l\setminus\mathfrak U_s\). The exact predicate
+\(P_*(F)\) defined by \(F=F_*\) is feasible in the larger family and
+infeasible in the smaller. This proves the existence of counterexamples to
+converse feasibility transfer. It does not prove different outcomes for every
+predicate or for any particular frozen physical loss.
+
+For a dimensionless hand example take \(K=\{0,1\}\),
+\(\mathcal E=\mathbb C^2\), \(U=I_2\), \(V=-I_2\). These are distinct
+exact unitaries. The constant \(-I_2\) field separates identity from global
+alignment, and the selected-point field separates global from complete alignment.
+Nevertheless \((-I_2)A(-I_2)^\dagger=A\) for every operator matrix \(A\).
+Thus these distinct fields can have identical conjugation-based operator
+losses. Strict family inclusion alone does not imply strict improvement of a
+specified optimum; no quotient by phases or stabilizers is silently introduced.
+The equality predicate above remains a logical example, not a material
+adequacy result or an optimizer output.
+
+The exact definitions and feasibility/strictness statements correspond to
+\path{Alignment/Family.lean} and \path{Alignment/FamilySeparation.lean},
+under \path{ProjectKoios/BandGauge/}. They select no alignment, provide no
+runtime optimizer or attainment theorem, and do not authorize enlarging a
+campaign family. A pointwise recovery, a global fit and a finite permitted
+list remain different comparison problems even when they use the same matrices.
+
+\subsection{One continuous real-rotation family}
+\label{sec:admissible-rank-two-harmonic}
+
+A restricted continuous family admits an explicit optimum, but it must not be
+confused with a finite alignment list or full \(U(2)\). On the same
+orthonormal coefficient space \(\mathbb C^2\), define the dimensionless
+right-acting rotation, with dimensionless angle \(\phi\) in radians, by
+\begin{equation}
+ U(\phi)=\begin{pmatrix}\cos\phi&-\sin\phi\\
+                         \sin\phi&\cos\phi\end{pmatrix}.
+\end{equation}
+Multiplication gives \(U(\phi)^\dagger U(\phi)=I_2\). For
+\(\mathbf h=(x,y,z)\in\mathbb R^3\), direct multiplication in the Pauli
+convention of Equation~\eqref{eq:admissible-pauli-convention} gives
+\begin{equation}
+ U(\phi)^\dagger P(\mathbf h)U(\phi)
+ =P\bigl(x\cos2\phi-z\sin2\phi,\ y,
+          x\sin2\phi+z\cos2\phi\bigr).
+ \label{eq:admissible-pauli-double-angle}
+\end{equation}
+This fixes the \(y\) coordinate and rotates the \((x,z)\) coefficients
+through the doubled angle with the displayed signs. It is an internal
+coordinate action, not an extra physical-spin rotation assumption.
+
+Let \(I\) be a fixed nonempty finite sample inventory, with fixed
+nonnegative dimensionless weights \(w_j\) for \(j\in I\). In common
+retained coordinates, let \(A_j=t_jI_2+P(\mathbf a_j)\) and
+\(B_j=s_jI_2+P(\mathbf b_j)\) be Hermitian energy-valued matrices.
+Here \(\mathbf a_j=(a_{jx},a_{jy},a_{jz})\),
+\(\mathbf b_j=(b_{jx},b_{jy},b_{jz})\), and all scalar/Pauli coefficients
+are real. The one global angle \(\phi\) is the same at every sample.
+Define their weighted correlation by
+\begin{equation}
+ F(\phi)=\sum_{j\in I}w_j\operatorname{Re}\operatorname{tr}
+ [A_j^\dagger U(\phi)^\dagger B_jU(\phi)].
+\end{equation}
+The Pauli pairing and doubled-angle formula give
+\begin{equation}
+ F(\phi)=b_0+c\cos2\phi+d\sin2\phi,
+ \label{eq:admissible-second-harmonic}
+\end{equation}
+with real squared-energy coefficients
+\begin{align}
+ b_0&=2\sum_jw_j(t_js_j+a_{jy}b_{jy}),\\
+ c&=2\sum_jw_j(a_{jx}b_{jx}+a_{jz}b_{jz}),\\
+ d&=2\sum_jw_j(a_{jz}b_{jx}-a_{jx}b_{jz}).
+\end{align}
+This weighted matrix-to-harmonic reduction is a hand derivation from the
+source Pauli identities, not a new mechanized campaign optimizer.
+
+For the squared Frobenius objective
+\(J(\phi)=\sum_jw_j\lVert A_j-U(\phi)^\dagger B_jU(\phi)\rVert_{\mathrm F}^2\),
+expanding each square and using unitary Frobenius invariance gives
+\begin{equation}
+ J(\phi)=\sum_jw_j
+  \bigl(\lVert A_j\rVert_{\mathrm F}^2+\lVert B_j\rVert_{\mathrm F}^2\bigr)
+  -2F(\phi).
+\end{equation}
+Thus maximizing \(F\) minimizes this \(J\). Dividing the entire objective
+by the same positive rank/energy normalization does not change its optimizer;
+changing relative sample weights or the allowed family can do so.
+
+Put \(\rho=\sqrt{c^2+d^2}\). Cauchy--Schwarz applied to
+\((c,d)\) and \((\cos2\phi,\sin2\phi)\) proves
+\begin{equation}
+ F(\phi)\leq b_0+\rho.
+\end{equation}
+For \(\rho>0\), let \(\theta=\operatorname{Arg}(c+id)\), taking the
+complex argument in \((-\pi,\pi]\). Express \(c,d\) in one common unit
+before taking the argument; any common positive rescaling leaves it unchanged.
+Since \(\cos\theta=c/\rho\) and \(\sin\theta=d/\rho\),
+\(\phi_*=\theta/2\) attains \(b_0+\rho\). If \(c=d=0\), every angle
+is optimal; the mathematical convention \(\operatorname{Arg}(0)=0\)
+selects \(\phi_*=0\), not a unique physical or numerical optimizer.
+
+The raw half-angle lies in \((-\pi/2,\pi/2]\). For a canonical report in
+\([-\pi/2,\pi/2)\), replace \(+\pi/2\) by \(-\pi/2\) and leave
+other values unchanged. The doubled angles differ by \(2\pi\), so this
+endpoint replacement preserves the harmonic value. It is an exact reporting
+convention, not a floating-point tolerance rule near a branch cut. Flat
+objectives and endpoint handling must be stated independently of numerical
+\texttt{atan2} behavior.
+
+The optimum is complete for this continuous real-rotation family only. A
+finite list, a smaller allowed angle interval, a pointwise angle family or
+full complex \(U(2)\) is a different admissibility problem. In particular,
+a continuous maximizing angle need not belong to a previously frozen finite
+list. No such list or scientific gate is enlarged by this derivation. Formal's
+\path{HarmonicOptimization.lean} proves the scalar maximum and its canonical
+attaining angle; \path{RankTwoRotation.lean}, \path{RankTwoPauli.lean},
+\path{RankTwoSpectralPerturbation.lean} and \path{RankTwoConjugation.lean}
+provide the other source statements (all under
+\path{ProjectKoios/BandGauge/Foundations/}). Exact correspondences are in the
+source crosswalk. These are finite mathematical contracts, not runtime
+roundoff enclosures, a calculation, scientific validation or PRF-05 admission.
 
 \section{Admissible sets and their intersection}
 \index{admissible set!spectral}
@@ -411,8 +887,10 @@ The family is compatible at the declared thresholds when
 \end{equation}
 Any retained $\boldsymbol\theta_{\mathrm w}$ satisfying both inequalities is a
 common witness. A complete operator witness also records an alignment
-$C_{\mathrm w}\in\mathcal U$ that attains the accepted operator loss.
-Substitution into independently evaluated losses proves membership directly.
+$C_{\mathrm w}\in\mathcal U$ whose evaluated loss passes the operator budget
+and which passes every mandatory channel under the declared contract. It need
+not minimize the scalar loss. Substitution into independently evaluated losses
+and channel predicates proves membership directly.
 
 A witness proves existence but does not establish uniqueness, parameter
 identifiability, robustness, or physical validity. It also says nothing about
@@ -427,12 +905,627 @@ common witness or, when the sets do not intersect, by a valid positive
 separation certificate under the declared family, alignment, losses, metric,
 and thresholds.
 
+\subsection{Finite inventories: central and witness compatibility}
+\label{sec:admissible-finite-compatibility}
+
+A finite inventory supports exact logical decisions about its own members,
+not exhaustive coverage of a continuous model class. The source schema has
+four abstract carriers: model identifiers \(m\in M\), candidate objects
+\(c\in X\), alignment-data objects \(z\in Z\), and channel identifiers
+\(j\in J\). It supplies finite inventories
+\(\mathcal M\subseteq M\), \(\mathcal C_m\subseteq X\),
+\(\mathcal J_m\subseteq J\), but the alignment family
+\(\mathcal U_m(c)\subseteq Z\) is an arbitrary set, not necessarily finite.
+The carrier \(Z\) is not automatically the unitary-field type above; an
+application may bundle support, intermediate fields, sign conventions and
+evaluation-inventory data into it, provided that the required correspondences
+are established separately.
+
+For all carrier values, the supplied losses and budgets are functions
+\begin{equation}
+ e:M\times X\to[0,+\infty],\quad
+ h:M\times X\times Z\to[0,+\infty],\quad
+ b_E,b_H:M\to[0,+\infty].
+\end{equation}
+The codomain is extended nonnegative, including \(+\infty\), not the claim
+that each number is a finite measured error. A separate proposition
+\(P(m,c,z,j)\) expresses passage of channel \(j\) for that same model,
+candidate and alignment data. Define
+\begin{align}
+ \operatorname{Ch}_m(c,z)&\Longleftrightarrow
+       \forall j\in\mathcal J_m:\ P(m,c,z,j),\\
+ I_m(c)&=\inf_{z\in\mathcal U_m(c)}h(m,c,z),\qquad
+       \inf\varnothing=+\infty,\\
+ S_m(c)&\Longleftrightarrow c\in\mathcal C_m\ \land\ e(m,c)\leq b_E(m),\\
+ O_m(c)&\Longleftrightarrow c\in\mathcal C_m\ \land\
+       \mathcal U_m(c)\ne\varnothing\ \land\ I_m(c)\leq b_H(m),\\
+ W_m(c,z)&\Longleftrightarrow z\in\mathcal U_m(c)\ \land\
+       h(m,c,z)\leq b_H(m)\ \land\ \operatorname{Ch}_m(c,z),\\
+ O_m^{\rm w}(c)&\Longleftrightarrow c\in\mathcal C_m\ \land\
+       \exists z\in Z:\ W_m(c,z).
+\end{align}
+The raw infimum test alone does not prove alignment-family nonemptiness: an
+empty family and infinite budget would satisfy
+\(+\infty\leq+\infty\). The central operator predicate \(O_m\) therefore
+retains nonemptiness explicitly. Conversely a finite family can have minimum
+\(+\infty\) if all its losses are infinite. Finiteness of the inventory
+is not finiteness of its loss values. Finite-valued scientific loss/budget
+requirements, if applicable, must be enforced separately; this mathematical
+generality does not waive them.
+
+Put \(A_E^m=\{c:S_m(c)\}\), \(A_H^m=\{c:O_m(c)\}\). The two model
+predicates are
+\begin{align}
+ \operatorname{Comp}(m)&\Longleftrightarrow
+       A_E^m\cap A_H^m\ne\varnothing,\\
+ \operatorname{WComp}(m)&\Longleftrightarrow
+       \exists c\in X:\ S_m(c)\ \land\ O_m^{\rm w}(c).
+ \label{eq:admissible-finite-central-witness}
+\end{align}
+Central compatibility uses one common candidate, not different spectral and
+operator successes. Witness compatibility additionally uses one \(z\) for
+the operator budget and \emph{all} mandatory channels. In particular
+\(\forall j\,\exists z\) does not imply \(\exists z\,\forall j\).
+An empty channel inventory makes its universal predicate vacuous; it does
+not prove that every scientifically mandatory channel has been inventoried.
+No residual additivity or interpretation of a channel is inferred from the
+schema's generic proposition.
+
+\paragraph{Attainment and the missing channel bridge.}
+An attaining alignment \(z_*\) belongs to \(\mathcal U_m(c)\) and has
+\(h(m,c,z_*)\leq h(m,c,z)\) for every \(z\) in that family.
+Any family member bounds \(I_m(c)\) from above. If \(z_*\) attains the
+loss, its least-value property also gives the reverse bound, hence
+\(I_m(c)=h(m,c,z_*)\). Thus under explicit attainment,
+\begin{equation}
+ I_m(c)\leq b_H(m)
+ \quad\Longleftrightarrow\quad
+ \exists z\in\mathcal U_m(c):h(m,c,z)\leq b_H(m).
+\end{equation}
+This says nothing about mandatory channels. A conformant witness always
+implies central operator acceptance, and therefore
+\(\operatorname{WComp}(m)\Rightarrow\operatorname{Comp}(m)\), without
+finiteness or minimization. The converse follows for a supplied attaining
+alignment only when that alignment separately passes \(\operatorname{Ch}_m\).
+For a hand nonattainment example, one spectral-passing candidate can have
+alignment family \((0,1)\), scalar loss \(h(z)=z\) and zero operator
+budget. Its infimum is zero, but no alignment meets the budget, even with
+no mandatory channels. A finite candidate inventory does not repair this.
+
+For a nonempty finite alignment family, its image under \(h\) is a nonempty
+finite subset of the totally ordered extended nonnegative numbers. It has a
+least member and an alignment realizing it, so the displayed budget-witness
+equivalence holds. This is exact finite-order existence, not a runtime
+optimizer, floating comparison or continuous-family attainment result.
+Central operator acceptance already supplies the required nonemptiness; a
+finite candidate inventory does not make its alignment families finite.
+
+The finite-attainment module uses the separate sufficient hypothesis
+\begin{equation}
+ \forall z:\ z\text{ attains }I_m(c)\ \Longrightarrow\
+       \operatorname{Ch}_m(c,z).
+ \label{eq:admissible-attaining-channels}
+\end{equation}
+It is not a consequence of minimization. Under finiteness and this hypothesis,
+an attaining alignment gives a conformant witness. At model level the source
+assumes finiteness and this channel condition for every
+\(c\in\mathcal C_m\), obtaining
+\(\operatorname{Comp}(m)\Longleftrightarrow\operatorname{WComp}(m)\).
+Only the common candidate obtained from central compatibility needs a
+nonempty family; empty families at other candidates do not create witnesses.
+One conforming minimizer suffices for the earlier explicit-attainment bridge;
+the finite module's ``every minimizer'' condition is stronger and sufficient,
+not asserted necessary.
+
+For an exact synthetic counterexample, let one spectral-passing candidate
+have two alignments with losses \(h(a)=0\), \(h(b)=1\), budget \(1\),
+and one mandatory channel passed only by \(b\). The minimum fails the
+channel, yet \(b\) is a conformant nonminimizing witness. If neither
+alignment passes the channel, central compatibility still holds while witness
+compatibility fails. Alternatively, with two channels passed respectively
+only by \(a\) and \(b\), separate channel witnesses do not give a common
+alignment. These are hand logical examples, not retained scientific results.
+They explain why neither the channel predicate nor common witness data can be
+manufactured from a small scalar loss.
+
+\paragraph{Finite candidate geometry is still central geometry.}
+If \(X\) has a declared metric \(d_X\), define
+\begin{equation}
+ D_m=\inf\{d_X(c_E,c_H):c_E\in A_E^m,\ c_H\in A_H^m\}
+       \in[0,+\infty],\quad\inf\varnothing=+\infty.
+\end{equation}
+Both accepted sets are finite, being subsets of \(\mathcal C_m\).
+For nonempty inputs their finite product has a distance-minimizing pair;
+zero distance means that pair is one common candidate, while disjoint sets
+have a strictly positive attained distance. Consequently
+\(D_m=0\) iff \(\operatorname{Comp}(m)\), and \(D_m>0\) iff
+\(\neg\operatorname{Comp}(m)\), under these nonempty-input premises.
+A positive lower bound excludes central compatibility without requiring
+nonempty inputs, but empty-set status must not be hidden as a finite distance.
+These are statements about \(O_m\), not automatically about the stronger
+channel-conformant set: the channel counterexample can have \(D_m=0\)
+without witness compatibility. A positive application resolution still does
+not mean literal equality or intersection.
+
+\paragraph{Conformant model transfer and first-compatible selection.}
+To transfer either compatibility notion between two model identifiers, the
+source supplies a \emph{conformant model embedding}, not just the adjective
+``nested.'' Its candidate map \(T:X\to X\) is injective, sends the smaller
+candidate inventory into the larger one, preserves spectral passage, transfers
+alignment-family nonemptiness and raw infimum passage, and maps every
+conformant smaller witness to some conformant larger alignment at \(T(c)\).
+The larger alignment need not be the identical \(z\). Applying these
+conditions to the same candidate proves forward transfer of central and of
+witness compatibility separately. They establish no reverse implication,
+metric isometry, physical model embedding or inventory completeness by name.
+
+For a linear order on \(M\), first-compatible selection means
+\begin{equation}
+ m_*\in\mathcal M,\quad\operatorname{Comp}(m_*),\quad
+ \forall m\in\mathcal M:\ m<m_*\Rightarrow\neg\operatorname{Comp}(m).
+\end{equation}
+If some inventory member is compatible, the nonempty finite subset of passing
+members has a least element. Two different first members would contradict the
+failure condition of the later one, proving uniqueness. No monotonicity of
+pass/fail is assumed, so testing only an immediate predecessor is insufficient.
+This selection is relative to the supplied ordered inventory, not all possible
+model classes; the underlying predicates are defined even at model identifiers
+outside that inventory. It selects by central compatibility, not automatically
+witness compatibility unless the extra bridge applies. Finite logical
+existence does not authenticate an executable decision procedure for arbitrary
+supplied losses and propositions.
+
+The exact schema and implications correspond to
+\path{Decision/FiniteCompatibility.lean} and
+\path{Decision/FiniteAlignmentAttainment.lean}, under
+\path{ProjectKoios/BandGauge/}. They do not supply numerical losses, mandatory
+channel coverage, a runtime search, source-input authentication or scientific
+acceptance. The model inventory, alignment families, physical thresholds and
+scientific gates remain frozen unless separately authorized to change.
+
+\subsection{Mandatory operator channels and four-stage budget headroom}
+\label{sec:admissible-channel-budgets}
+
+A scalar operator loss does not encode every condition on its witness.
+Retain the model, candidate and alignment-data carriers \(M,X,Z\) of
+Section~\ref{sec:admissible-finite-compatibility}. Let \(E\) be an
+error-identifier carrier and \(R\) a structural-requirement carrier.
+For each model \(m\), supply finite inventories
+\(\mathcal E_m\subseteq E\), \(\mathcal R_m\subseteq R\), and functions
+\begin{align}
+ v &:M\times X\times Z\times E\longrightarrow[0,+\infty],\\
+ \beta &:M\times E\longrightarrow[0,+\infty],\\
+ Q &:M\times X\times Z\times R\longrightarrow\mathrm{Prop}.
+\end{align}
+Here \(\mathrm{Prop}\) denotes propositions: \(Q(m,c,z,r)\) is a supplied
+logical condition, not an executable Boolean test. Error values may depend on candidate and alignment; budgets
+and inventories depend only on the model. Define
+\begin{align}
+ \operatorname{Err}_m(c,z)&\Longleftrightarrow
+   \forall e\in\mathcal E_m:\ v(m,c,z,e)\leq\beta(m,e),\\
+ \operatorname{Str}_m(c,z)&\Longleftrightarrow
+   \forall r\in\mathcal R_m:\ Q(m,c,z,r),\\
+ \operatorname{Mand}_m(c,z)&\Longleftrightarrow
+   \operatorname{Err}_m(c,z)\land\operatorname{Str}_m(c,z).
+ \label{eq:admissible-mandatory-channels}
+\end{align}
+All inequalities and propositions refer to the \emph{same} \((m,c,z)\).
+A structural requirement is not a numeric penalty inferred from a small
+error. Empty inventories make their own conditions vacuous; neither
+emptiness nor a finite list establishes scientific coverage.
+
+\paragraph{Tagged replacement is not channel composition.}
+The disjoint union \(E\mathbin{\sqcup}R\) tags error identifiers on the
+left and structural identifiers on the right. Its finite inventory is
+\(\mathcal E_m\mathbin{\sqcup}\mathcal R_m\); identical printed names in
+the two branches remain distinct. Left passage means exactly \(v\leq\beta\),
+right passage means exactly \(Q\). Thus generic universal channel passage is
+equivalent to \eqref{eq:admissible-mandatory-channels}. The adapter
+\path{withMandatoryOperatorChannels} replaces only the channel inventory
+and predicate, preserving model/candidate inventories, alignment families,
+losses and central budgets. It does \emph{not} append old channels by
+conjunction; a consumer must separately establish preservation of every
+required condition. Channel composition is treated in
+Section~\ref{sec:admissible-channel-composition}.
+
+\paragraph{Four fields, three increments, four error channels.}
+Let \(I\) be a finite evaluation-index type and \(V\) a normed additive
+commutative group. No inner product or completeness is needed here.
+For every \((m,c,z)\), supply four fields \(F^0,F^1,F^2,F^3:I\to V\),
+respectively reference, interpolated, converted and deliberately truncated.
+Let \(K=\{\mathrm{int},\mathrm{conv},\mathrm{tr},\mathrm{tot}\}\) be the
+four channel identifiers, and define
+\begin{align}
+ r_{\mathrm{int}}&=F^0-F^1,& r_{\mathrm{conv}}&=F^1-F^2,\\
+ r_{\mathrm{tr}}&=F^2-F^3,& r_{\mathrm{tot}}&=F^0-F^3.
+\end{align}
+Their summaries, embedded into the extended nonnegative values, are
+\begin{equation}
+ a_k(m,c,z)=\max_{i\in I}\|r_k(i)\|\in[0,+\infty],\qquad k\in K.
+ \label{eq:admissible-four-channel-values}
+\end{equation}
+The empty-index maximum is zero, consistently with the finite function-space
+norm. These particular \(a_k\) are finite, although generic error values
+may be infinite. Empty evaluation is not scientific coverage by this
+convention. Basis, gauge, state-space, energy-reference, units and geometry
+correspondence must already be established before subtracting these fields.
+Telescoping and the finite-maximum triangle inequality give
+\begin{align}
+ r_{\mathrm{tot}}&=r_{\mathrm{int}}+r_{\mathrm{conv}}+r_{\mathrm{tr}},\\
+ a_{\mathrm{tot}}&\leq a_{\mathrm{int}}+a_{\mathrm{conv}}+a_{\mathrm{tr}}.
+ \label{eq:admissible-four-channel-triangle}
+\end{align}
+The first is a field identity, the second only a bound: no scalar additivity,
+statistical independence, root-sum-square combination or squared-loss budget
+is asserted. These summaries use the chosen \(V\)-norm, not automatically
+Frobenius norms, matrix operator norms or RMS losses.
+
+The narrow adapter \path{maximumFourStageResidualChannelData} declares all
+four error channels and an \emph{empty} structural inventory, using the
+empty requirement carrier. It authenticates no stage implementation and
+does not exhaust an external error ledger. For arbitrary channel budgets,
+its acceptance is exactly \(a_k\leq\beta(m,k)\) for \emph{all four}
+\(k\). Increasing every budget preserves acceptance for unchanged fields
+and \((m,c,z)\); this mathematical monotonicity does not authorize relaxing
+a frozen campaign threshold.
+
+\paragraph{Budget records and explicit total headroom.}
+For each model supply a record
+\(B(m)=(\beta_{\mathrm{int}},\beta_{\mathrm{conv}},
+\beta_{\mathrm{tr}},\beta_{\mathrm{tot}})\in[0,+\infty]^4\).
+Its component sum and total-headroom predicate are
+\begin{equation}
+ s_B=\beta_{\mathrm{int}}+\beta_{\mathrm{conv}}+\beta_{\mathrm{tr}},
+ \qquad \operatorname{Head}(B)\Longleftrightarrow s_B\leq\beta_{\mathrm{tot}}.
+ \label{eq:admissible-budget-headroom}
+\end{equation}
+The selector \path{channelBudget} chooses one record field, and
+\path{fourStageResidualBudgetFunction} makes this selection model-indexed.
+A record alone asserts neither passage nor headroom. Under explicit headroom
+and the three component inequalities,
+\begin{equation}
+ a_{\mathrm{tot}}\leq a_{\mathrm{int}}+a_{\mathrm{conv}}+a_{\mathrm{tr}}
+       \leq s_B\leq\beta_{\mathrm{tot}}.
+\end{equation}
+Narrow acceptance is therefore equivalent to the three component inequalities
+\emph{under this premise}. Otherwise retain the total inequality.
+Headroom is sufficient, not necessary for an individual accepted tuple:
+cancellation or conservative component budgets can make total passage hold
+without headroom. Conversely total passage alone does not bound components.
+
+For exact synthetic hand controls, use one sample and \(V=\mathbb R\).
+Take the field values
+\begin{equation}
+ (F^0,F^1,F^2,F^3)=(3,2,1,0).
+\end{equation}
+The component errors are \((1,1,1)\) and the total is \(3\).
+Budgets \((1,1,1,3)\) have headroom and pass. Budgets
+\((1,1,1,2)\) pass all components but fail total, so headroom cannot be
+omitted from the implication. Fields \((0,-1,0,0)\) instead give
+\((1,1,0)\) and total \(0\): budgets \((1,1,0,0)\) accept despite
+absent headroom, while budgets \((0,0,0,0)\) pass total but fail two
+components. On two samples, interpolation residual \((1,0)\), conversion
+residual \((0,1)\) and truncation residual \((0,0)\) have component
+maxima summing to \(2\) but total maximum \(1\), even without pointwise
+cancellation. These are synthetic controls, not executed source checkers
+or retained material results.
+
+\paragraph{Adapted witnesses retain their central obligations.}
+The adapter \path{withFourStageMaximumResidualChannels} replaces generic
+channels by the narrow data, leaving \(\mathcal C_m,\mathcal U_m(c)\),
+\(e,h,b_E,b_H\) unchanged. Neither \(\beta_{\mathrm{tot}}=b_H\) nor
+\(a_{\mathrm{tot}}=h\) is supplied. Physical budget interpretations require
+compatible units and normalizations or an explicitly justified conversion.
+Under \(\operatorname{Head}(B(m))\), let \(P_B(m,c,z)\) denote passage of
+all three component budgets. Adapted channel acceptance means exactly
+\(P_B\), and its conformant-witness predicate is exactly
+\begin{equation}
+ z\in\mathcal U_m(c)\ \land\ h(m,c,z)\leq b_H(m)
+       \ \land\ P_B(m,c,z).
+\end{equation}
+Operator-witness acceptance additionally requires \(c\in\mathcal C_m\)
+and one such \(z\); witness compatibility requires one such candidate also
+satisfying unchanged \(S_m(c)\). These equivalences retain their complete
+quantifiers, not a selection algorithm. No witness minimization is required;
+central infimum acceptance does not infer channel conformance, and separate
+alignments for separate components do not give a common witness.
+Because channels are replaced, none of these narrow equivalences establishes
+structural or old-channel conditions absent from the replacement.
+
+Zero and infinite budgets are mathematically allowed: zero demands exactly
+zero error, while infinity admits every finite value. If a component budget
+is infinite, headroom forces total budget infinity as well. These order facts
+do not waive campaign positivity, finite-value or nonempty-inventory
+requirements. Mathematical redundancy of the total inequality does not
+authorize removing a retained runtime check or changing scientific gates.
+
+Statement correspondence is with \path{Decision/OperatorChannels.lean},
+\path{Decision/FourStageResidualChannels.lean}, and
+\path{Decision/FourStageResidualBudgetSynthesis.lean}, under
+\path{ProjectKoios/BandGauge/}. The finite-maximum triangle bound comes
+from the previously treated Hilbert residual-field module. The explicit
+four-constructor channel type, finite enumeration and derived decidable
+equality do not decide arbitrary structural propositions. This is not new
+Lean compilation, a proof-body/trusted-base audit, runtime/data authentication,
+error-ledger completeness or scientific validation. Channel composition is treated next; concrete aligned-operator budgets are
+introduced in Section~\ref{sec:admissible-aligned-operator-budget}.
+
+\subsection{Composing mandatory channels at one common witness}
+\label{sec:admissible-channel-composition}
+
+Two precise channel datasets can describe different parts of one contract.
+They must use the same model, candidate and alignment-data carriers \(M,X,Z\).
+For each side \(s\in\{L,R\}\), let \(E_s\) and \(R_s\) be its error and
+structural identifier carriers, with model-indexed finite inventories
+\(\mathcal E_m^s\), \(\mathcal R_m^s\), error values \(v_s\), budgets
+\(\beta_s\) and structural propositions \(Q_s\), typed as in
+Section~\ref{sec:admissible-channel-budgets}. Write
+\(A_s(m,c,z)\) for its joint mandatory acceptance, including every declared
+error inequality and structural proposition at that tuple.
+
+The composition uses separate disjoint unions for the two kinds of identifier:
+\begin{equation}
+ E_{LR}=E_L\mathbin{\sqcup}E_R,\qquad
+ R_{LR}=R_L\mathbin{\sqcup}R_R.
+\end{equation}
+Its inventories are exactly
+\(\mathcal E_m^L\mathbin{\sqcup}\mathcal E_m^R\) and
+\(\mathcal R_m^L\mathbin{\sqcup}\mathcal R_m^R\).
+A left-tagged error keeps its original \(v_L\) and \(\beta_L\), a
+right-tagged error keeps \(v_R\) and \(\beta_R\); structural propositions
+are copied by their own side tags. There is no addition of error values,
+budget pooling, deduplication or conversion between structural and numeric
+conditions. Even identical printed identifiers on opposite sides stay
+separate, with their original, potentially different budgets. When adapted
+to generic channels there are two levels of tagging: outer error versus
+structural kind, and inner left versus right origin.
+
+Separating the universal predicates over each disjoint union proves both
+error-only and structural-only conjunction equivalences, and hence
+\begin{equation}
+ A_{LR}(m,c,z)\quad\Longleftrightarrow\quad
+       A_L(m,c,z)\land A_R(m,c,z).
+ \label{eq:admissible-channel-composition}
+\end{equation}
+This is conjunction at \emph{one common tuple}, not permission to identify
+different candidate spaces, alignment families, units or conventions. Empty
+input inventories remain vacuous. Combining inventories does not establish
+that either one, or their union, covers every scientifically mandatory check.
+Any generic extended-valued allowance remains subject to the application's
+finite-value and admission contracts.
+
+\paragraph{Composition before replacement, not repeated replacement.}
+For an original schema, apply \path{withMandatoryOperatorChannels} once to
+the combined precise data. Adapted alignment-channel acceptance is exactly
+\eqref{eq:admissible-channel-composition}. The model/candidate inventories,
+alignment families, losses and central budgets remain unchanged, but old
+generic channels are still \emph{replaced}. They survive only if their
+conditions are explicitly represented and justified in the supplied data.
+Calling the replacement adapter first with \(L\) and then with \(R\)
+would keep only \(R\), not implement this conjunction.
+
+The combined conformant-witness predicate is exactly
+\begin{equation}
+ z\in\mathcal U_m(c)\ \land\ h(m,c,z)\leq b_H(m)
+       \ \land\ A_L(m,c,z)\ \land\ A_R(m,c,z).
+\end{equation}
+Operator-witness acceptance adds \(c\in\mathcal C_m\) and existence of
+one such \(z\); witness compatibility adds unchanged spectral passage
+\(S_m(c)\) at the same candidate. No minimization or attainment premise is
+needed. Central scalar acceptance remains distinct from channel conformance.
+In general
+\begin{equation}
+ \begin{gathered}
+ (\exists z\in\mathcal U_m(c):A_L(m,c,z))\ \land\
+ (\exists z\in\mathcal U_m(c):A_R(m,c,z))\\
+ \not\Longrightarrow\\
+ \exists z\in\mathcal U_m(c):A_{LR}(m,c,z).
+ \end{gathered}
+\end{equation}
+For an exact synthetic example, let one declared candidate have two family alignments
+\(a,b\), both passing its central operator budget. Let \(L\) accept only
+\(a\) and \(R\) only \(b\). Each adapted operator-witness predicate holds
+separately, but the combined predicate fails. Likewise two different
+spectral-passing candidates, one satisfying only \(L\), the other only
+\(R\), do not establish combined witness compatibility. These are logical
+counterexamples, not optimizer failure or physical impossibility results.
+
+\paragraph{Extending the four-stage residual data.}
+Take \(L\) to be the narrow four-stage finite-maximum dataset, with error
+carrier \(K\) and empty structural carrier from the preceding subsection.
+Let \(R\) be a consumer-supplied precise extra dataset, with error carrier
+\(E_+\), structural carrier \(R_+\), and acceptance \(A_+(m,c,z)\).
+The extended data have error carrier \(K\mathbin{\sqcup}E_+\) and
+structural carrier \(\varnothing\mathbin{\sqcup}R_+\), where
+\(\varnothing\) here denotes the empty type, not a missing requirement list.
+Every extra structural identifier lies on the right; the empty left side
+cannot erase it. Acceptance is always equivalent to all four residual-budget
+inequalities \emph{and} \(A_+\) at the same tuple.
+
+For the selected model \(m\), assume explicitly
+\(\operatorname{Head}(B(m))\). Only then may the total residual inequality
+be derived from the three component inequalities. With \(P_B\) denoting
+those three inequalities, extended channel acceptance becomes
+\begin{equation}
+ P_B(m,c,z)\land A_+(m,c,z).
+\end{equation}
+The extended conformant witness also retains family membership and the
+original central operator budget; extended witness compatibility additionally
+retains candidate membership and the same candidate's spectral passage.
+The source supplies these channel, conformant-witness and witness-compatibility
+equivalences; no separate extended operator-witness theorem is claimed here.
+Headroom is needed at the selected model, not uniformly at unused models.
+It neither changes extra budgets nor implies any extra requirement. Without
+headroom, retain the total check even if every extra condition passes.
+
+For a hand synthetic control, the preceding fields \((3,2,1,0)\) and budgets
+\((1,1,1,3)\) pass the four-stage checks with headroom. Adding a false
+structural proposition makes extended acceptance fail; changing only that
+proposition to true restores passage if all other extra checks pass. An extra
+numeric channel with value \(2\) and budget \(1\) also fails, even if it
+has the same printed name as a passing residual channel. The tag prevents
+that failure from being overwritten. With total budget \(2\) instead of
+\(3\), a true extra proposition cannot repair the failed residual total.
+
+These definitions and equivalences correspond to
+\path{Decision/MandatoryChannelComposition.lean}, under
+\path{ProjectKoios/BandGauge/}. The reusable operation \path{combine}
+composes precise data; \path{extendedFourStageMaximumResidualChannelData}
+specializes it; \path{withExtendedFourStageMaximumResidualChannels}
+replaces a schema's channel fields. The source proves logical composition,
+not channel acquisition, serialization, runtime checking, source authentication,
+physical coverage, or mathematical additivity of scalar errors. Synthetic
+controls are not maintained-checker execution. No frozen scientific budget,
+inventory, alignment family, PRF-05 status or campaign gate is changed.
+
+\subsection{Concrete finite aligned-operator losses and perturbation budgets}
+\label{sec:admissible-aligned-operator-budget}
+
+A generic scalar loss becomes an operator comparison only after its spaces,
+map direction and norm are supplied. Let \(K\) be a finite evaluation-index
+type, and let \(E_{\rm r},E_{\rm c}\) be complex inner-product spaces with
+their induced norms. Write \(\mathcal B(E)\) for bounded complex-linear
+maps \(E\to E\), equipped with the induced operator norm. Neither finite
+dimensionality nor completeness nor self-adjointness is required for the
+bounds below. Supply fields
+\(A:K\to\mathcal B(E_{\rm r})\),
+\(B:K\to\mathcal B(E_{\rm c})\), and exact complex-linear isometric
+bijections \(U_k:E_{\rm r}\to E_{\rm c}\) for every \(k\in K\).
+The alignment goes from reference to candidate, so the candidate pullback
+and reference-space difference are
+\begin{equation}
+ \widetilde B_U(k)=U_k^{-1}B(k)U_k,
+ \qquad D_U(A,B)(k)=A(k)-\widetilde B_U(k).
+\end{equation}
+An arbitrary projection, partial isometry or approximately unitary matrix
+cannot silently replace this supplied equivalence. Common physical geometry,
+basis/gauge, metric, energy reference and units require separate identification.
+These data alone assert no sewing covariance or material validity.
+
+For a field \(T\) on \(K\), define
+\(\|T\|_{\infty,\mathrm{op}}=\max_{k\in K}\|T(k)\|_{\mathrm{op}}\),
+with empty maximum zero. The concrete loss is the extended-nonnegative
+embedding of this finite norm:
+\begin{equation}
+ H_U(A,B)=\|D_U(A,B)\|_{\infty,\mathrm{op}}\in[0,+\infty].
+ \label{eq:admissible-finite-aligned-loss}
+\end{equation}
+Its values are finite despite the codomain permitting infinity. Empty
+sampling yields zero mathematically, not scientific coverage or a waiver of
+a nonempty campaign inventory. The operator norm here is not Frobenius or
+RMS loss; a Euclidean matrix spectral norm represents it only after the
+corresponding orthonormal coordinate/metric contract is established.
+For energy-valued operators, \(H_U\) has energy units unless explicitly
+normalized; it is not automatically the dimensionless loss used elsewhere.
+
+Pointwise isometric bijectivity gives
+\(\|\widetilde B_U\|_{\infty,\mathrm{op}}=\|B\|_{\infty,\mathrm{op}}\),
+and therefore
+\begin{align}
+ H_U(A,B)=0&\Longleftrightarrow A=\widetilde B_U,\\
+ H_U(A,B)&\leq\|A\|_{\infty,\mathrm{op}}+\|B\|_{\infty,\mathrm{op}}.
+\end{align}
+Zero loss is equality at this supplied alignment and finite evaluation
+inventory, not off-inventory or continuum operator equality, uniqueness,
+physical equivalence or a proof that an alignment search found an optimizer.
+For empty \(K\), the field equality is vacuous as well.
+
+\paragraph{Stability uses one unchanged alignment.}
+Take two pairs \((A_L,B_L)\), \((A_R,B_R)\) in the same respective
+operator spaces, on the same \(K\), and retain exactly the same \(U\).
+Define the finite perturbation radius
+\begin{equation}
+ \rho=\|A_L-A_R\|_{\infty,\mathrm{op}}
+       +\|B_L-B_R\|_{\infty,\mathrm{op}}\in[0,+\infty].
+\end{equation}
+Subtraction commutes with the fixed pullback. Applying the triangle
+inequality, isometric norm preservation and then the finite supremum gives
+\begin{align}
+ \|D_U(A_L,B_L)-D_U(A_R,B_R)\|_{\infty,\mathrm{op}}&\leq\rho,\\
+ H_U(A_L,B_L)&\leq H_U(A_R,B_R)+\rho.
+ \label{eq:admissible-aligned-budget-stability}
+\end{align}
+Thus, for a supplied upper budget \(b\in[0,+\infty]\),
+\begin{equation}
+ H_U(A_R,B_R)+\rho\leq b
+ \quad\Longrightarrow\quad H_U(A_L,B_L)\leq b.
+\end{equation}
+This is a sufficient stability condition, not a necessary test of passage.
+Swapping the two pairs gives the reverse one-sided bound as a hand corollary;
+no subtraction of infinite extended values is needed. Input perturbations
+and \(b\) must share the loss's units and normalization. The radius is not
+an automatically acquired uncertainty enclosure or proof that parent-model,
+source-build or physical errors have been bounded. An infinite budget is
+mathematically permissive, not admissible finite scientific resolution.
+
+For an exact synthetic one-dimensional control with identity alignment, take
+\(A_R=0\), \(B_R=1\), \(A_L=1/4\), \(B_L=1\).
+The losses are \(1\) and \(3/4\), while \(\rho=1/4\).
+Budget \(5/4\) satisfies the sufficient headroom condition; budget \(1\)
+does not, although the perturbed pair still passes. This is ordinary
+cancellation, not a failed theorem or evidence that headroom is necessary.
+To see why the alignment must remain unchanged, use one sample in
+\(\mathbb C^2\), \(A=B=\operatorname{diag}(0,1)\). Identity alignment
+has loss zero; exchanging the two coordinates gives loss one. The input
+fields are unchanged, so their \(\rho\) is zero: a claim comparing these
+two different alignments with no alignment-change term would be false.
+These are hand synthetic examples, not material or source-checker execution.
+
+\paragraph{An explicit projection from alignment data defines the schema loss.}
+Retain the model/candidate/alignment/channel carriers \(M,X,Z,J\) of the
+finite schema. Supply model-indexed reference fields \(A_m\), candidate
+fields \(B_{m,c}\), and a projection \(\pi\) sending each \(z\in Z\) to
+an exact field \(\pi(z):K\to\operatorname{Iso}_{\mathbb C}
+(E_{\rm r},E_{\rm c})\), where \(\operatorname{Iso}_{\mathbb C}\) denotes
+complex-linear isometric bijections. This projection is a function of
+\(z\), not an additional independent model/candidate argument. The carrier
+\(Z\) may bundle other witness data; different \(z\) with the same
+\(\pi(z)\) need not agree on structural or other mandatory channels.
+
+The concrete data record also supplies finite model/candidate/channel
+inventories, alignment families, spectral loss and budget, central operator
+budget, and arbitrary channel propositions. Its adapter preserves all these
+fields and defines exactly
+\begin{equation}
+ h(m,c,z)=H_{\pi(z)}(A_m,B_{m,c}).
+\end{equation}
+It supplies no optimizer, array parser, tolerance policy or implicit
+unit/basis conversion. All generic membership and witness obligations remain.
+In particular the concrete conformant witness requires
+\begin{equation}
+ z\in\mathcal U_m(c),\qquad
+ H_{\pi(z)}(A_m,B_{m,c})\leq b_H(m),\qquad
+ \operatorname{Ch}_m(c,z).
+\end{equation}
+Candidate-inventory membership additionally gives operator-witness acceptance
+and hence central infimum acceptance. The selected source's central-acceptance
+bridge uses this conformant witness and therefore retains its channel premise;
+central acceptance in general remains the weaker predicate defined earlier.
+Adding the same candidate's supplied spectral-budget passage gives witness
+compatibility. Neither a small concrete norm nor sufficient perturbation
+headroom establishes channel, spectral, family or candidate membership.
+No membership in the model inventory is silently added to predicates defined
+at an arbitrary model identifier. No minimizing alignment is required by
+these witness-construction theorems, and no attainment is manufactured.
+
+These statements correspond to
+\path{Decision/AlignedOperatorBudget.lean}, under
+\path{ProjectKoios/BandGauge/}. The pointwise pullback and norm bounds in
+\path{Bloch/AlignedDifference.lean} and
+\path{Bloch/AlignedDifferenceBounds.lean} are dependencies, not new whole-module
+or proof-body audits here. Fixed-alignment stability is distinct from channel
+composition, finite-family optimization and runtime admission. No Lean build,
+scientific setting, frozen PRF-05 status or campaign contract changes.
+
 \section{Why quadratic losses produce ellipses}
 \index{quadratic loss}
 \index{ellipse!admissible set}
 
 The geometry becomes especially transparent when a residual depends linearly
-on two parameters. Suppose
+on two parameters. Take \(M\geq1\) real dimensionless residuals in a
+dimensionless parameter plane \(\boldsymbol\theta\in\mathbb R^2\), with
+coefficient vectors \(\mathbf a_\ell\in\mathbb R^2\) and real offsets
+\(b_\ell\). Suppose
 \begin{equation}
   r_{\ell}(\boldsymbol\theta)
   =
@@ -483,7 +1576,10 @@ with
 \begin{equation}
   L_{\min}^{2}=d-\mathbf g^{\mathsf T}Q^{-1}\mathbf g.
 \end{equation}
-Consequently, the unconstrained threshold set $L\leq\tau$ is empty if
+Here $L=\sqrt{L^2}$ is the nonnegative real loss. A negative budget
+$\tau<0$ makes $L\leq\tau$ empty regardless of $\tau^2$; squaring that
+inequality would lose its sign condition. For $\tau\geq0$, the unconstrained
+threshold set $L\leq\tau$ is empty if
 $\tau^2<L_{\min}^2$, is the single point $\mathbf c$ if
 $\tau^2=L_{\min}^2$, and is a filled ellipse if
 $\tau^2>L_{\min}^2$. Intersecting that ellipse with a rectangular parameter
@@ -494,6 +1590,223 @@ be used without checking their premise.
 For a finite alignment family, each fixed-alignment operator loss may generate
 one ellipse. Equation~\eqref{eq:admissible-operator-union} then becomes a union
 of clipped ellipses.
+
+\subsection{Curvature, radius, and domain qualifications}
+\label{sec:admissible-quadratic-premises}
+
+For the exact least-squares construction above,
+\(v^{\mathsf T}Qv=M^{-1}\sum_{\ell}(\mathbf a_\ell^{\mathsf T}v)^2\)
+for every real parameter displacement \(v\in\mathbb R^2\). Thus \(Q\)
+is positive semidefinite, and is positive definite exactly when the residual
+coefficient vectors span the parameter plane. Positive sample weights alone
+cannot supply that span. In the singular case the same least-squares structure
+ensures that \(Q\mathbf c=-\mathbf g\) has a solution: each null vector
+is orthogonal to every \(\mathbf a_\ell\) and hence to \(\mathbf g\),
+while the range of a symmetric matrix is the orthogonal complement of its
+kernel. Completing the square about any such solution gives the earlier
+centered identity, but the centers differ by null vectors and need not be
+unique. There is no need to introduce a numerical pseudoinverse or repair a
+rank gate to state this algebra.
+
+A singular quadratic can have a line of minimizers and unbounded strip
+sublevels; if \(Q=0\), an exact constant loss gives either the whole plane
+or the empty set. These are not proper ellipses. The argument relies on the
+least-squares origin of \(Q,\mathbf g\), not just an arbitrary quadratic
+with a semidefinite matrix. For \(Q>0\), the unique center minimizes the
+loss on the whole plane. On a declared domain \(\Theta\), it is a feasible
+minimizer only if it lies in \(\Theta\); a boundary or excluded center
+requires a constrained analysis, and an open domain may not attain its infimum.
+
+For the reduced formulas above with \(\kappa>0\) and \(|\mu|\leq1\),
+put \(f=\kappa(1-\mu^2)\). The full-plane spectral center is \((0,1)\),
+and the full-plane operator center is \((0,\mu)\), with squared minimum
+\(f\). For nonnegative real budgets \(\tau_E,\tau_H\), their full
+sublevel inequalities are respectively
+\begin{equation}
+ s^2+\kappa(q-1)^2\leq\tau_E^2,\qquad
+ s^2+\kappa(q-\mu)^2\leq\tau_H^2-f.
+ \label{eq:admissible-reduced-ellipses}
+\end{equation}
+If \(\tau_H^2<f\), the operator set is empty. Only when
+\(\tau_H^2-f\geq0\) may its radius be written
+\(\rho_H=\sqrt{\tau_H^2-f}\) and squared back to that radicand. A
+square-root convention that returns zero for a negative radicand cannot turn
+this empty set into an accepted center point. At equality the full-plane set
+is the center alone; above it the set is a filled ellipse before intersection
+with \(\Theta\).
+
+In particular the frozen condition \(q>0\) can exclude the operator center
+when \(\mu\leq0\). On the otherwise unrestricted half-plane \(q>0\),
+\(\mu\leq0\) makes the infimum of the operator squared loss \(\kappa\),
+approached at \(s=0,q\downarrow0\), but not attained. This follows directly
+from \(L_H^2=s^2+\kappa q^2-2\kappa\mu q+\kappa\). Additional
+rectangle bounds may change the constrained optimum again. Full-plane floor,
+infimum, attained minimum, and membership of a common witness are therefore
+separate statements. No threshold or allowed family is changed by drawing an
+unconstrained ellipse.
+
+The weighted identities and reduced formulas correspond to Formal's
+\path{Hilbert/WeightedFrobenius.lean}, \path{Hilbert/OperatorLossBridge.lean},
+\path{Hilbert/SpectralLossBridge.lean} and the scalar/sublevel statements in
+\path{Geometry/RankTwoLoss.lean}, under \path{ProjectKoios/BandGauge/}.
+The general least-squares curvature and constrained-domain explanations here
+are hand analysis, not newly mechanized generic quadratic solvers. The source
+crosswalk separates this scalar/sublevel slice from the ellipse/rectangle
+refinement below. Executable certificate contracts, runtime bindings and
+PRF-05 admission remain separate.
+
+\subsection{Full rank-two ellipses, distance, and rectangle restriction}
+\label{sec:admissible-rank-two-ellipse-box}
+
+Retain the reduced-loss premises above when applying the following geometry
+to matrix and spectral comparisons, including the common pointwise target
+spectrum needed by the spectral bridge. For the geometric statements alone,
+fix dimensionless \(\kappa>0\), \(\mu\in\mathbb R\), and nonnegative
+radii \(a,b\). On the dimensionless parameter plane \((s,q)\in\mathbb R^2\),
+define the closed full sets
+\begin{equation}
+ F_E=\{(s,q):s^2+\kappa(q-1)^2\leq a^2\},\qquad
+ F_H=\{(s,q):s^2+\kappa(q-\mu)^2\leq b^2\}.
+ \label{eq:admissible-full-rank-two-ellipses}
+\end{equation}
+For the loss-derived sets, \(a=\tau_E\) and
+\(b=\rho_H=\sqrt{\tau_H^2-\kappa(1-\mu^2)}\), with the earlier budget,
+correlation and nonnegative-radicand hypotheses. Pure ellipse geometry does not
+supply those physical-comparison premises. Both full sets are nonempty,
+including zero-radius point cases, because each contains its own center.
+
+\paragraph{Overlap and contact.}
+Put \(\alpha=a/\sqrt\kappa\), \(\beta=b/\sqrt\kappa\).
+Any common point must satisfy
+\(|q-1|\leq\alpha\) and \(|q-\mu|\leq\beta\); the scalar triangle
+inequality therefore requires \(|1-\mu|\leq\alpha+\beta\).
+Conversely, that inequality makes the closed intervals
+\([1-\alpha,1+\alpha]\) and \([\mu-\beta,\mu+\beta]\) overlap.
+Set
+\begin{equation}
+ q_* =\max(1-\alpha,\mu-\beta).
+\end{equation}
+The overlap condition ensures that \(q_*\) is no larger than either upper
+endpoint, so \((0,q_*)\) belongs to both ellipses. Hence
+\begin{equation}
+ F_E\cap F_H\ne\varnothing
+ \quad\Longleftrightarrow\quad
+ \sqrt\kappa\,|1-\mu|\leq a+b.
+ \label{eq:admissible-full-ellipse-overlap}
+\end{equation}
+Equality is contact, not strictly positive separation; for distinct centers
+it is tangency. This is a full-plane witness only: its membership in the
+actual declared candidate domain must still be established.
+
+\paragraph{The metric matters.}
+Use the ordinary Euclidean parameter metric
+\(d((s,q),(s',q'))=\sqrt{(s-s')^2+(q-q')^2}\).
+The map \((s,q)\mapsto(s,\sqrt\kappa\,q)\) turns these ellipses into
+disks but is not generally an isometry for that metric. The exact full-set
+distance in the original coordinates is
+\begin{equation}
+ \delta_{\mathrm{full}}
+ =\max\!\left(0,\ |1-\mu|-\frac{a+b}{\sqrt\kappa}\right).
+ \label{eq:admissible-full-ellipse-distance}
+\end{equation}
+Indeed, for any \((s_E,q_E)\in F_E\) and \((s_H,q_H)\in F_H\),
+\begin{equation}
+ |1-\mu|\leq|1-q_E|+|q_E-q_H|+|q_H-\mu|
+ \leq\alpha+|q_E-q_H|+\beta,
+\end{equation}
+while \(d\geq|q_E-q_H|\). This proves the lower bound. In the overlap
+case the common point above attains zero distance. Otherwise \(\mu\ne1\);
+let \(\sigma=\operatorname{sign}(\mu-1)\in\{-1,1\}\). The two points
+\begin{equation}
+ (0,1+\sigma\alpha)\in F_E,\qquad
+ (0,\mu-\sigma\beta)\in F_H
+\end{equation}
+lie on the facing boundaries and attain
+\(|1-\mu|-\alpha-\beta\). This proves both the infimum formula and
+attainment. It depends on this shared-curvature, aligned-center family; it is
+not a general distance formula for arbitrary ellipses. The scaled center gap
+\(\sqrt\kappa|1-\mu|\) in the overlap test must not be reported as an
+original-coordinate Euclidean distance.
+
+\paragraph{Closed boxes and individual constrained minima.}
+Let the recorded rectangle be
+\(\Theta=[s_-,s_+]\times[q_-,q_+]\), with finite ordered endpoints
+\(s_-\leq s_+\), \(q_-\leq q_+\). A closed box enforcing the frozen
+positive-scale family additionally needs \(q_->0\); a zero lower endpoint
+cannot silently replace the strict condition \(q>0\).
+Write \(A_E=F_E\cap\Theta\), \(A_H=F_H\cap\Theta\) for this one
+fixed alignment branch. For a real number \(z\) and ordered interval
+\([u,v]\), define the nearest interval point
+\(\operatorname{clip}_{[u,v]}z=\min(v,\max(u,z))\). Separability of the
+two squared coordinate terms gives the individual box minimizers
+\begin{align}
+ \theta_E^*&=(\operatorname{clip}_{[s_-,s_+]}0,
+                    \operatorname{clip}_{[q_-,q_+]}1),\\
+ \theta_H^*&=(\operatorname{clip}_{[s_-,s_+]}0,
+                    \operatorname{clip}_{[q_-,q_+]}\mu).
+\end{align}
+Each coordinate independently minimizes its squared distance to the center;
+positive \(\kappa\) preserves that minimizer in the \(q\) term. Testing
+\(\theta_E^*\in F_E\) decides nonemptiness of \(A_E\), and similarly
+for \(A_H\). Two successful individual tests need not supply a common
+witness. Reversed box endpoints mean an empty domain, not a reason to apply
+this clipping formula. These minimizer observations are hand arguments, not
+newly implemented solvers or certificate checkers.
+
+Full-plane disjointness survives restriction. Full-plane intersection need not:
+clipping can remove every common point. If both clipped sets are nonempty,
+restriction can only increase their infimum distance, so
+\(\operatorname{dist}(A_E,A_H)\geq\delta_{\mathrm{full}}\).
+A minimizing pair of the full ellipses proves equality for the clipped sets
+only when both points remain feasible. An empty clipped set must instead be
+reported as empty; no arbitrary finite distance is assigned to it.
+
+For an exact dimensionless synthetic example, choose
+\(\kappa=1\), \(\mu=0\), \(a=b=3/4\), and
+\(\Theta=[3/5,7/10]\times[1/10,2]\). The full sets overlap, since
+\(1<3/2\). On this box, \(s^2\geq9/25\), so the spectral set has
+\(q\geq11/20\) and the operator set has \(q\leq9/20\):
+\(\sqrt{9/16-9/25}=9/20\). Both clipped sets are nonempty, and the
+points \((3/5,11/20)\), \((3/5,9/20)\) attain distance \(1/10\).
+Thus a zero full-plane distance can coexist with a strictly positive clipped
+distance. For the corresponding reduced loss, \(b=3/4\) is a radius,
+not the operator budget: the latter is \(\tau_H=5/4\). These numbers are
+an algebraic illustration, not an executed material calculation or a selected
+campaign domain.
+
+\paragraph{The source containment premise.}
+The named Formal rectangle-intersection and distance theorems assume
+\(F_E\subseteq\Theta\) and \(F_H\subseteq\Theta\). Under these
+premises \(A_E=F_E\) and \(A_H=F_H\), so the full-plane formulas apply
+unchanged. Exact coordinate extrema give sufficient and necessary containment
+conditions for these particular full ellipses:
+\begin{align}
+ &[ -a,a ]\subseteq[s_-,s_+],\qquad
+ [1-\alpha,1+\alpha]\subseteq[q_-,q_+]\quad &(F_E),\\
+ &[ -b,b ]\subseteq[s_-,s_+],\qquad
+ [\mu-\beta,\mu+\beta]\subseteq[q_-,q_+]\quad &(F_H).
+\end{align}
+Each endpoint is achieved on an axis through its ellipse center, and a box
+imposes only the coordinate inequalities. This supplies a hand proof of those
+containment premises, not an assertion that a runtime box checker has been
+verified. The premises are stronger than mere nonemptiness of the clipped
+sets, or containment of their centers. Without them or another proof retaining
+the closest/common points, the source theorem does not authorize reuse of the
+full-plane answer after clipping.
+
+Nonempty closed clipped sets here are compact, so they attain their distance;
+if disjoint, that attained distance is positive. For general open restrictions,
+disjointness alone need not give positive separation: even the real sets
+\((0,1)\) and \(\{1\}\) have zero infimum distance. Thus an open
+positive-scale condition or other open filter requires its own attainment and
+separation argument, not an automatic appeal to a compact-box theorem.
+The Formal results just discussed are the remaining statements of
+\path{Geometry/RankTwoLoss.lean}, under \path{ProjectKoios/BandGauge/}.
+They do not implement rectangle-aware optimization, serializers or checkers,
+authenticate runtime inputs, or promote a numerical plot into a separation
+certificate. Multiple alignment branches use the full union of allowed
+branches: a common witness in one allowed branch suffices for compatibility,
+whereas a separation claim for the union must control every branch.
 
 \subsection{Example 2: a witness and a separation distance in two dimensions}
 
@@ -605,8 +1918,10 @@ upper bound
              \boldsymbol\theta_H^{\mathrm b})
   =\delta_{\mathrm{upper}}.
 \end{equation}
-Equal lower and upper bounds identify the distance exactly, up to the declared
-numerical tolerance. If the protocol declares a separation resolution
+Equal exact lower and upper bounds identify the distance exactly. Merely
+numerically close estimates do not establish exact equality or literal
+intersection; any validated interval must retain its declared enclosure and
+resolution meaning. If the protocol declares a separation resolution
 $\rho>0$, the disposition is certified separated only when the valid lower
 bound exceeds $\rho$. A positive bound no larger than $\rho$ remains unresolved
 at that declared resolution.
@@ -654,6 +1969,161 @@ that the admissible set is empty. Validated global-search methods can sometimes
 provide such bounds, but their applicability and assumptions must be stated
 explicitly~\cite{neumaier2004,mooreKearfottCloud2009}.
 
+\subsection{Metric admissible sets: empty inputs and attained distances}
+\label{sec:admissible-metric-foundations}
+
+Let \((X,d_X)\) be a metric space, with finite pointwise distances, and let
+\(A,B\subseteq X\). These may be subsets of the declared parameter domain
+with its chosen metric; they are not automatically sets of physical states.
+The units of a set distance are those of \(d_X\). To keep empty inputs
+explicit, define the extended nonnegative set distance
+\begin{equation}
+ \Delta(A,B)=\inf\{d_X(a,b):a\in A,\ b\in B\}
+ \in[0,+\infty],\qquad \inf\varnothing=+\infty.
+ \label{eq:admissible-extended-distance}
+\end{equation}
+Thus an empty input gives \(\Delta=+\infty\), not a finite reported model
+separation. If both inputs are nonempty, any feasible pair \((a_0,b_0)\)
+gives \(0\leq\Delta\leq d_X(a_0,b_0)<\infty\), so its finite real
+value is defined. Formal's \path{admissibleSetDist} requires both nonemptiness
+witnesses before its extended-to-real conversion; that interface is not a
+runtime emptiness test or a license to convert an unchecked empty input.
+
+If \(x\in A\cap B\), the feasible pair \((x,x)\) proves
+\(\Delta=0\). Conversely a bound \(0<\ell\leq\Delta\) excludes
+such a point: otherwise \(\ell\leq0\). Neither argument needs
+compactness. Given functions \(L_E,L_H:X\to\mathbb R\) and budgets
+\(\tau_E,\tau_H\in\mathbb R\), apply this to the two sublevels
+\(A=\{x:L_E(x)\leq\tau_E\}\) and
+\(B=\{x:L_H(x)\leq\tau_H\}\), this proves the common-witness and
+no-jointly-admissible-candidate implications. The same \(x\) must satisfy
+both bounds. Generic source sublevels accept real-valued functions;
+nonnegativity comes from the selected loss contract, not from the sublevel
+notation alone.
+
+\paragraph{Where the converse becomes valid.}
+Assume now that \(A\) and \(B\) are nonempty and compact. Their product
+is nonempty compact and \((a,b)\mapsto d_X(a,b)\) is continuous. It
+therefore attains a minimum \(d_X(a_*,b_*)=\Delta\). If \(\Delta=0\),
+the metric identity of indiscernibles gives \(a_*=b_*\), a common point.
+If the sets are disjoint, the minimizing points differ, so their distance is
+strictly positive. Combined with the preceding implications, this proves
+\begin{equation}
+ \Delta=0\ \Longleftrightarrow\ A\cap B\ne\varnothing,
+ \qquad
+ \Delta>0\ \Longleftrightarrow\ A\cap B=\varnothing
+ \quad\text{(nonempty compact inputs).}
+ \label{eq:admissible-compact-dichotomy}
+\end{equation}
+Attainment itself does not require disjointness. These are exact statements;
+a positive application resolution does not turn a small distance into literal
+intersection. Nor does compactness promise an executable method for finding
+the minimizing pair.
+
+Closedness alone does not suffice. For a dimensionless geometric example in
+\(\mathbb R^2\) with its ordinary Euclidean metric, take
+\begin{equation}
+ A=\{(x,0):x\geq1\},\qquad
+ B=\{(x,1/x):x\geq1\}.
+\end{equation}
+Both sets are closed and disjoint but not compact. For integers \(n\geq1\),
+the pair \((n,0)\), \((n,1/n)\) has distance \(1/n\), hence
+\(\Delta=0\) with no attaining pair and no common witness. This hand
+counterexample is not material evidence. The module
+\path{Geometry/AdmissibleSets.lean}, under \path{ProjectKoios/BandGauge/},
+provides the metric bookkeeping and compact-input statements above; it does
+not assert these converses for arbitrary closed or open inputs.
+
+\subsection{Ambient inner-product balls and their model-domain limits}
+\label{sec:admissible-hilbert-balls}
+
+Let \(\mathcal H\) be a real inner-product space with norm
+\(\lVert x\rVert=\sqrt{\langle x,x\rangle_{\mathcal H}}\) and metric
+\(d(x,y)=\lVert x-y\rVert\). No finite-dimensionality or completeness
+assumption is needed for the following construction. In particular it applies
+to a real Hilbert space, but does not claim that all its closed bounded sets
+are compact. For centers \(c_1,c_2\in\mathcal H\) and real radii
+\(r_1,r_2\) in the units of this norm, define the closed balls
+\begin{equation}
+ B_i=\{x\in\mathcal H:\lVert x-c_i\rVert\leq r_i\},\quad i=1,2,
+ \qquad D=\lVert c_1-c_2\rVert.
+\end{equation}
+A negative radius gives an empty ball; zero radius gives the center alone.
+In the rest of this construction assume \(r_1,r_2\geq0\), so both
+balls are nonempty. For a common point the triangle inequality gives
+\(D\leq r_1+r_2\). For the converse, if \(D\leq r_1\), choose
+\(x=c_2\). Otherwise \(D>r_1\geq0\), and the affine point
+\begin{equation}
+ x=c_1+\frac{r_1}{D}(c_2-c_1)
+\end{equation}
+has distances \(r_1\) and \(D-r_1\leq r_2\) from the centers.
+There is no division by zero: coincident centers fall in the first case.
+Thus
+\begin{equation}
+ B_1\cap B_2\ne\varnothing
+ \quad\Longleftrightarrow\quad D\leq r_1+r_2.
+ \label{eq:admissible-ball-overlap}
+\end{equation}
+The affine structure matters for this converse. In the two-point metric
+space \(\{0,1\}\) with distance inherited from \(\mathbb R\), balls
+of radius \(3/5\) about the two points are disjoint singletons even though
+\(1<6/5\). An interpolated point is not available in that space.
+
+For any \(x\in B_1\), \(y\in B_2\), the metric triangle inequality
+through \(x,y\) gives
+\(D\leq r_1+d(x,y)+r_2\). Hence
+\begin{equation}
+ d(x,y)\geq\max(0,D-r_1-r_2).
+\end{equation}
+This lower-bound argument is metric geometry alone; it does not use an inner
+product. To attain it, use a common point when the balls intersect. Otherwise
+\(D>r_1+r_2\) and, with the unit vector \(u=(c_2-c_1)/D\), choose
+\begin{equation}
+ x=c_1+r_1u\in B_1,\qquad y=c_2-r_2u\in B_2.
+\end{equation}
+Then \(y-x=(D-r_1-r_2)u\). Writing
+\(\operatorname{dist}(B_1,B_2)\) for their finite real infimum distance proves
+\begin{equation}
+ \operatorname{dist}(B_1,B_2)=\max(0,D-r_1-r_2)
+ \quad\text{with an attaining pair}.
+ \label{eq:admissible-ball-distance}
+\end{equation}
+The explicit affine construction proves attainment without assuming compact
+balls. Contact \(D=r_1+r_2\) gives zero distance
+and intersection, not positive separation. Negative-radius inputs must be
+reported separately: the same algebraic center-gap expression is still a
+finite number but is not then a real nonempty-set distance.
+The two ball definitions and four theorems in
+\path{Hilbert/AdmissibleBalls.lean} formalize this special geometry under a
+real inner-product-space signature; they do not supply a theorem about
+arbitrary metric balls or unrestricted model images.
+
+\paragraph{Residual geometry is not parameter geometry.}
+An intended finite-matrix-field instantiation must first declare its real
+vector space, common coefficient spaces, weights and energy normalization.
+For the finite fields of the earlier weighted Frobenius construction, strictly
+positive weights and the fixed positive energy scale make
+\(\langle X,Y\rangle_{\mathbb R}=\mathcal C(X,Y)\) a real inner
+product and \(\lVert X\rVert=\sqrt{\mathcal P(X)}\) its norm. This
+is not an operator-norm identification. Zero-weight seminorms do not provide
+a metric on raw fields; no quotient or discarded direction is silently
+introduced, and the frozen positive-weight contract is unchanged. The ball
+module itself does not construct or authenticate this field instantiation.
+
+To relate two such ambient balls to actual model admissibility one would need,
+for example, a declared map \(F:\Theta\to\mathcal H\) with both losses
+represented as \(L_E(\theta)=\lVert F(\theta)-c_1\rVert\) and
+\(L_H(\theta)=\lVert F(\theta)-c_2\rVert\), using this same norm.
+The admissible sets would then be the preimages \(F^{-1}(B_1)\) and
+\(F^{-1}(B_2)\). Ambient disjointness rules out a common candidate, but
+ambient overlap supplies a model witness only if a common point is attained
+by some \(F(\theta)\). Separate spectral and matrix losses do not
+automatically admit this one common map and norm. Even when such a map exists,
+the ball distance in residual space is not the parameter-set distance unless
+an appropriate metric-preservation or bounding argument is supplied.
+No new campaign norm, candidate domain, runtime constructor or certificate
+checker is selected by this abstract construction.
+
 \subsection{The parameter metric is part of the claim}
 
 Euclidean distance is not invariant under arbitrary reparameterization. If one
@@ -667,6 +2137,400 @@ unless the metric changes too. A separation result must therefore state
 \end{itemize}
 A positive distance in a synthetic parameter metric is not automatically a
 physical energy, probability, or uncertainty interval.
+
+\subsection{Exact rational separation checks and supplied enclosures}
+\label{sec:admissible-rational-separation-checks}
+
+The three source modules \path{Certificates/RankTwoSeparation.lean},
+\path{Certificates/RankTwoSeparationEnclosure.lean} and
+\path{Certificates/RankTwoSeparationBox.lean}, under
+\path{ProjectKoios/BandGauge/}, give narrow exact rational checks for the
+reduced scalar geometry. They do not parse runtime records, produce numerical
+enclosures, bind scalars to matrix fields or establish scientific acceptance.
+The earlier matrix/sorted-target correspondence premises remain independent
+obligations. Their Boolean functions decide finite conjunctions of rational
+inequalities; successful checking recovers a structured validity proposition.
+Exact coercion \(\mathbb Q\hookrightarrow\mathbb R\) preserves the
+arithmetic and order used to derive the real geometric conclusions. No new
+checker execution, compilation or runtime authentication is claimed here.
+
+\paragraph{The point-valued rational certificate.}
+Use dimensionless shift/scale coordinates \((s,q)\in\mathbb R^2\).
+The point certificate stores rational \(\kappa,\mu,\tau_E,\tau_H\),
+an operator-radius upper bound \(R\), scale half-width upper bounds
+\(v_E,v_H\), rectangle endpoints \(s_-,q_-,s_+,q_+\), and one
+encoded spectral point \(\widehat\theta=(\widehat s,\widehat q)\).
+All are scalars in the earlier normalized convention. The legacy field names
+\path{spectralLambdaRadiusUpper} and \path{operatorLambdaRadiusUpper}
+refer to the \(q\)-coordinate half-width bounds, not to energy eigenvalues.
+The encoded real rectangle is
+\(\Theta=[s_-,s_+]\times[q_-,q_+]\). With
+\begin{equation}
+ r(\kappa,\mu)=\tau_H^2-\kappa(1-\mu^2),
+ \qquad \rho_H=\sqrt{r(\kappa,\mu)},
+\end{equation}
+the checked conjunction can be grouped, without dropping conditions, as
+\begin{align}
+ &\kappa>0,\quad |\mu|\leq1,\quad
+   \tau_E,\tau_H,R,v_E,v_H\geq0,\\
+ &0\leq r(\kappa,\mu)\leq R^2,\quad
+   \tau_E^2\leq\kappa v_E^2,\quad r(\kappa,\mu)\leq\kappa v_H^2,\\
+ &s_-\leq-\max(\tau_E,R),\quad \max(\tau_E,R)\leq s_+,\\
+ &q_->0,\quad q_-\leq\min(1-v_E,\mu-v_H),\quad
+   \max(1+v_E,\mu+v_H)\leq q_+,\\
+ &\widehat\theta\in\Theta,\quad
+   \widehat s^2+\kappa(\widehat q-1)^2\leq\tau_E^2,\\
+ &(\tau_E+R)^2<\kappa(1-\mu)^2.
+ \label{eq:admissible-rational-point-conditions}
+\end{align}
+The endpoint and membership conditions retain the whole rectangle's strict
+positive-scale requirement, not just positivity of a chosen witness.
+Nonnegative \(R,v_E,v_H\) and positive \(\kappa\) are essential when
+recovering unsquared bounds. No floating square-root approximation is trusted.
+
+To see the soundness directly, the radius conditions give
+\(0\leq\rho_H\leq R\),
+\(\tau_E/\sqrt\kappa\leq v_E\) and
+\(\rho_H/\sqrt\kappa\leq v_H\). The axis-extents argument above
+therefore places both full ellipses in \(\Theta\). The encoded point lies
+in the spectral ellipse and has \(\widehat q\geq q_->0\).
+It is a \emph{spectral witness}, not a common witness: strict separation
+excludes its operator admissibility. The nonnegative sides of the last squared
+inequality give
+\begin{equation}
+ \tau_E+\rho_H\leq\tau_E+R
+ <\sqrt\kappa\,|1-\mu|,
+\end{equation}
+which proves full-ellipse disjointness and hence disjointness after rectangle
+restriction. Both full sets are nonempty, and containment retains them in the
+rectangle. These are sufficient certificate conditions, not a complete test
+for every possible clipped configuration.
+
+\paragraph{Correlation intervals and joint curvature/correlation boxes.}
+Distinguish the candidate rectangle \(\Theta\) in \((s,q)\) from an
+uncertainty box \(K\) in \((\kappa,\mu)\). For the joint checker,
+store rational bounds
+\begin{equation}
+ 0<\kappa_-\leq\kappa_+,\qquad
+ 0\leq\mu_-\leq\mu_+\leq1,\qquad
+ K=[\kappa_-,\kappa_+]\times[\mu_-,\mu_+].
+\end{equation}
+Conclusions about an independently supplied real pair require the separate
+premise \((\kappa,\mu)\in K\). This is a deterministic enclosure, not a
+probability or independence model. The fixed-curvature correlation-enclosure
+checker uses one exact rational \(\kappa\); the same argument specializes
+by setting \(\kappa_-=\kappa_+=\kappa\). These enclosure checkers do not
+cover arbitrary signed correlation intervals, although the earlier abstract
+geometry permits signed \(\mu\). Their nonnegative-center restriction must
+not be silently removed or replaced by squaring unsigned endpoints.
+
+Keep nonnegative budgets and upper bounds, \(q_->0\), spectral rectangle
+extents, shift extents and witness membership as above. Define the rational worst-case
+radicand upper bound
+\begin{equation}
+ r_{\max}=\tau_H^2-\kappa_-(1-\mu_+^2).
+\end{equation}
+Replace the remaining point conditions by
+\begin{align}
+ &\kappa_+(1-\mu_-^2)\leq\tau_H^2,\quad r_{\max}\leq R^2,\\
+ &\tau_E^2\leq\kappa_-v_E^2,\quad r_{\max}\leq\kappa_-v_H^2,\\
+ &q_-\leq\mu_- -v_H,\quad \mu_++v_H\leq q_+,\\
+ &\widehat s^2+\kappa_+(\widehat q-1)^2\leq\tau_E^2,\\
+ &(\tau_E+R)^2<\kappa_-(1-\mu_+)^2.
+ \label{eq:admissible-rational-box-conditions}
+\end{align}
+The first condition ensures a real operator radius for \emph{every} pair in
+\(K\). Indeed, \(1-\mu^2\) is nonnegative and decreasing on the checked
+center interval, so
+\begin{equation}
+ \kappa_-(1-\mu_+^2)\leq\kappa(1-\mu^2)
+ \leq\kappa_+(1-\mu_-^2).
+\end{equation}
+Consequently \(0\leq r(\kappa,\mu)\leq r_{\max}\), proving the uniform
+radius and scale-width bounds. The largest curvature tests the spectral
+witness, while the smallest curvature and largest center give the smallest
+scaled center gap. Thus the same encoded spectral point works for every
+checked curvature, both full ellipses stay in the candidate rectangle, and the
+strict disjointness conclusion holds for every independently enclosed real
+pair, not merely for sampled endpoints. The source does not prove that a
+calculated \(\kappa\) or \(\mu\) actually belongs to the supplied box.
+
+One source lemma separately proves the exact algebraic enclosure
+\begin{equation}
+ \frac7{10}<\frac1{\sqrt2}<\frac{71}{100}.
+\end{equation}
+All terms are positive, so this follows by squaring and checking
+\(49/100<1/2<5041/10000\). It is an exact algebraic-center example, not a
+material value or authentication of a calculated correlation.
+For a dimensionless synthetic sufficient-inequality example, take
+\begin{gather}
+ [\kappa_-,\kappa_+]=[1,101/100],\quad
+ [\mu_-,\mu_+]=[7/10,71/100],\\
+ \tau_E=1/100,\quad\tau_H=3/4,\quad
+ R=v_H=13/50,\quad v_E=1/100,\\
+ \Theta=[-13/50,13/50]\times[2/5,51/50],\quad
+ \widehat\theta=(0,1).
+\end{gather}
+Here the maximum floor is \(5151/10000\),
+\(r_{\max}=666/10000\leq R^2=676/10000\), and the strict squared test
+is \(729/10000<841/10000\). The same displayed endpoint and witness
+conditions also hold. These rational hand inputs illustrate the sufficient
+conditions; they do not report an executed Lean checker or retained campaign
+result.
+
+\paragraph{Rejection, quantitative distance and application resolution.}
+Each source checker returns a Boolean. A false result means that this
+certificate has not established the conjunction, not that the ellipses
+intersect or a common candidate exists. Loose radius bounds, a wide uncertainty
+box, failed containment, an unsuitable encoded spectral point or contact can
+all prevent this route from certifying separation. The source does not return
+a complete scientific disposition or an authenticated error explanation.
+
+The squared slack is not itself a Euclidean distance. Using the earlier
+full-ellipse distance formula gives the following \emph{hand corollary} of
+accepted joint-box conditions, uniform on \(K\):
+\begin{equation}
+ \delta_{\mathrm{full}}(\kappa,\mu)\geq
+ g_K:=1-\mu_+-\frac{\tau_E+R}{\sqrt{\kappa_-}}>0.
+\end{equation}
+This uses \(\rho_H\leq R\), \(\mu\leq\mu_+\) and
+\(\kappa\geq\kappa_->0\); the named checker theorem itself states
+disjointness, not a returned distance or resolution test. To certify separation
+above a declared parameter-metric resolution \(\rho_{\mathrm{res}}>0\)
+requires a valid distance lower bound exceeding \(\rho_{\mathrm{res}}\).
+A positive bound no larger than that resolution does not decide separation at
+that resolution. No tolerance slack is added to a strict rational comparison.
+Across alignment branches, global separation still requires control of every
+allowed branch. Input provenance, exact decoding, interval containment for
+actual outputs, matrix/spectral correspondence, source/build identity and
+runtime execution remain separate from these scalar soundness statements.
+
+\section{Finite candidate comparison: Pareto feasibility and cost}
+\label{sec:admissible-finite-decisions}
+\index{Pareto order}
+
+Once simultaneous admissibility is specified, comparing the surviving finite
+candidates need not collapse all requirements into one scalar score. Pareto
+comparison and least-cost selection answer different questions.
+
+Let $D$ be a nonempty finite family of candidates already admitted to the
+same structural comparison problem: same spaces, source, observations,
+units, gauge constraints and required channels. For each candidate $d\in D$,
+let $E_i(d)\geq0$ be its error in channel $i=1,\ldots,m$, where $m\geq1$.
+Channel errors may have different units; each is compared only with its own
+budget $\tau_i$ in the same units. The upper-budget predicate is
+$E_i(d)\leq\tau_i$ for every channel. This is not the strict lower-bound
+rank gate used in silicon common-space admission.
+
+\begin{definition}[Strict Pareto dominance]
+Candidate $a$ dominates $b$ when $E_i(a)\leq E_i(b)$ for every channel and
+the inequality is strict in at least one channel. A candidate is efficient
+when no admitted candidate dominates it; the efficient subset is the Pareto
+front. This order compares an error vector, not physical state vectors.
+\end{definition}
+If a dominated candidate meets all upper budgets, its dominator also meets
+them. Repeating strict dominance in a finite set terminates, so any feasible
+candidate has an efficient feasible weak improver. Hence a finite admitted
+family is feasible exactly when its Pareto front contains a feasible member.
+This does not supply a unique optimum or combine incompatible structural
+gates into one numerical score. A minimizer of a weighted error sum is
+efficient when every weight is strictly positive and the weighted terms have
+compatible declared units: a dominator would strictly lower that sum.
+
+\subsection{Generic finite Pareto, threshold and cost contracts}
+\label{sec:admissible-finite-pareto}
+\label{sec:auxiliary-finite-pareto}
+
+The preceding nonnegative-real errors are an application specialization.
+The source-level decision theory is more general: let \(D\) be a finite,
+possibly empty decision type, \(O\) an objective type, \(V\) a preordered
+value type, and \(C\) a cost type. The objective type need not be finite.
+Supply a total table \(f:D\times O\to V\), thresholds \(\tau:O\to V\)
+and, when needed, a cost function \(c:D\to C\). Smaller values are better
+in every objective. Structural admission and the interpretation/units of
+individual coordinates must already be declared; these mathematical carriers
+do not authenticate a campaign inventory or put heterogeneous units in one sum.
+For \(a,b\in D\), define
+\begin{align}
+ a\preceq_f b&\Longleftrightarrow\forall i\in O:\ f(a,i)\leq f(b,i),\\
+ a\prec_f b&\Longleftrightarrow a\preceq_f b\ \land\
+          \exists i\in O:\ f(a,i)<f(b,i),\\
+ \operatorname{Eff}(b)&\Longleftrightarrow\forall a\in D:\neg(a\prec_f b),\\
+ \operatorname{Feas}_{\tau}(d)&\Longleftrightarrow
+          \forall i\in O:\ f(d,i)\leq\tau(i).
+\end{align}
+In a preorder, strict comparison means weak comparison without its reverse,
+not merely distinct labels. Weak improvement is reflexive and transitive;
+dominance is irreflexive and transitive. Identical objective vectors never
+dominate each other, so tied decisions may all remain efficient; no unique
+representative or preferred physical model is selected.
+
+\paragraph{What finite efficiency does and does not preserve.}
+For any supplied \(d\in D\), some efficient \(e\) weakly improves \(d\).
+Indeed the finite set of weak improvers contains \(d\); a strict-dominance
+minimal member of that set cannot itself have a dominator, since that
+would still weakly improve \(d\). Thus
+\begin{equation}
+ (\exists d\in D:\operatorname{Feas}_{\tau}(d))
+ \quad\Longleftrightarrow\quad
+ (\exists e\in D:\operatorname{Eff}(e)\land\operatorname{Feas}_{\tau}(e)).
+ \label{eq:auxiliary-pareto-feasibility}
+\end{equation}
+Weak improvement preserves upper-threshold feasibility by transitivity.
+These existence statements require no convexity, interpolation, numerical
+separation tolerance or finite objective inventory. They are not an
+executable search over an infinite objective type.
+
+If \(D\) is empty, neither side has a witness; the statement starting from
+a supplied \(d\) cannot be invoked. If \(O\) is empty, weak improvement
+and threshold passage are vacuous, strict dominance is impossible, and every
+declared decision is efficient. A nonempty decision inventory is then
+feasible without any objective having been tested. Neither boundary waives
+scientific nonempty-inventory/channel requirements or proves external coverage.
+
+For thresholds \(\tau,\tau':O\to V\), write
+\(\tau\preceq\tau'\) when \(\tau(i)\leq\tau'(i)\) for all \(i\).
+This relaxation preserves feasibility of each fixed decision. It changes no
+table, state space or admitted inventory, and is not authority to relax a
+frozen campaign threshold. It does not imply a strictly better error vector.
+
+\paragraph{Minimum feasible cost is a separate order problem.}
+For a supplied predicate \(F:D\to\mathrm{Prop}\), where
+\(\mathrm{Prop}\) denotes logical propositions, a minimum-cost decision
+\(d_*\) satisfies
+\begin{equation}
+ F(d_*)\ \land\ \forall d\in D:\ F(d)\Rightarrow c(d_*)\leq c(d).
+\end{equation}
+A nonempty feasible subset of finite \(D\) attains such a cost when \(C\)
+is linearly ordered. The cost need not be nonnegative or a physical scalar;
+its interpretation is separately supplied. There is no cost value assigned
+to an empty feasible class, no unique minimizing decision in the presence
+of ties, and no least-cost guarantee for arbitrary incomparable costs.
+
+When \(\tau\preceq\tau'\) and minimizing decisions for both threshold
+queries are supplied, the relaxed minimum cost is no larger than the strict
+minimum cost: the strict minimizer is still relaxed-feasible. This comparison
+requires only preorder-valued costs and the two actual minimizing witnesses;
+unlike the existence theorem, it needs neither finite \(D\) nor a linear
+cost order once those witnesses are supplied. An empty strict feasible class
+does not provide a missing minimizer or a finite reference cost.
+
+Pareto filtering preserves threshold \emph{existence}, not arbitrary
+minimum cost. In an exact hand counterexample, let two decisions have
+\(f(a)=(2,2)\), \(c(a)=0\), \(f(b)=(1,1)\), \(c(b)=10\), and thresholds
+\((2,2)\). Both are feasible; only \(b\) is efficient, but \(a\) is
+cheapest. Restricting cost minimization to this error-only front changes the
+answer. A separate cost-preservation premise would be needed; it is not
+supplied by \eqref{eq:auxiliary-pareto-feasibility}. The positive-weight
+scalarization observation above is a hand argument for the real-error
+specialization, not a mapped theorem that arbitrary scalarizations recover
+every efficient decision.
+
+\paragraph{Five logical outcomes, with explicit empty-channel priority.}
+For arbitrary predicates \(P,Q:D\to\mathrm{Prop}\), the source supplies a
+classification with the following meanings:
+\begin{enumerate}
+ \item the decision type is empty;
+ \item the decision type is nonempty and no decision passes \(P\);
+ \item some decision passes \(P\), but none passes \(Q\);
+ \item both predicates have witnesses, but no \emph{common} decision passes both;
+ \item one common decision passes \(P\) and \(Q\).
+\end{enumerate}
+The second outcome includes the case where both channels are empty; the third
+requires first-channel nonemptiness and is not a symmetric alternative for
+that same case. The third outcome also entails decision-type nonemptiness.
+The theorem supplies existence of a classification, using classical case
+splits; it requires neither finite \(D\), numerical objectives nor decidable
+runtime predicates. It is not an implemented classifier for raw campaign
+results. A source theorem of unique classification is not asserted here.
+Neither disjointness on this inventory nor a plotted finite front establishes
+impossibility or a frontier over an unexamined continuous model family.
+
+\subsection{Exact finite Boolean Pareto checks}
+\label{sec:admissible-finite-pareto-checks}
+\label{sec:auxiliary-finite-pareto-checks}
+
+The certificate module requires stronger computational interfaces. For its
+individual dominance and threshold checks, \(O\) has an explicit finite
+enumeration and decidable equality, and \(V\) has a linear order with the
+source's decidable comparison instances. For exact table entries it defines
+\begin{align}
+ \operatorname{checkDom}(a,b)&=
+   \left(\bigwedge_{i\in O}[f(a,i)\leq f(b,i)]\right)
+   \land\left(\bigvee_{i\in O}[f(a,i)<f(b,i)]\right),\\
+ \operatorname{checkFeas}_{\tau}(d)&=
+   \bigwedge_{i\in O}[f(d,i)\leq\tau(i)].
+\end{align}
+The brackets denote exact Boolean comparisons, and the displayed connectives
+combine Booleans. Each check returns true exactly when its corresponding
+proposition holds. These two checks need not enumerate \(D\), since their
+decisions are supplied as arguments. The nondominated mask additionally
+requires a finite enumeration and decidable equality for \(D\):
+\begin{equation}
+ \operatorname{mask}(d)=\bigwedge_{a\in D}\neg\operatorname{checkDom}(a,d).
+\end{equation}
+Its true entries are exactly the Pareto-efficient decisions in the supplied
+table, both soundly and completely. Empty objectives make dominance false
+and threshold passage true; empty decisions give a mask with no entries.
+These are exact finite-table facts, not external table completeness.
+
+The table is total at its declared types, but no parser, provenance binding,
+floating-point tolerance, uncertain-value comparison or omitted decision is
+authenticated. An overlapping uncertainty enclosure must not be silently
+collapsed into this exact two-valued relation; the interval treatment in
+Section~\ref{sec:admissible-interval-cutoff} has its own unresolved boundary.
+The definitions and theorem bridges are
+in \path{Decision/FinitePareto.lean} and
+\path{Certificates/FinitePareto.lean}, under \path{ProjectKoios/BandGauge/}.
+No fresh compilation, proof-body/trusted-base audit or maintained-checker
+execution is claimed by this statement correspondence. Logical generality
+does not alter admission, thresholds, source bindings or PRF-05 status.
+
+\section{Interval decisions and first-passing boundaries}
+\label{sec:admissible-interval-cutoff}
+\label{sec:auxiliary-interval-cutoff}
+
+Pareto comparison, finite feasibility and cost selection are developed in
+Section~\ref{sec:admissible-finite-decisions}. Here retain the enclosure and
+cutoff qualifications for a nonempty finite admitted family \(D\), with
+channel errors \(E_i(d)\geq0\) and upper budgets \(\tau_i\) in their
+corresponding units, for \(i=1,\ldots,m\) and \(m\geq1\).
+These are error upper budgets, not the strict lower-bound silicon rank gate.
+
+Suppose instead that a channel has a justified enclosure
+$\ell_i(d)\leq E_i(d)\leq u_i(d)$. The symbols $\ell_i,u_i$ denote lower
+and upper endpoints, not additional tolerances. For an upper budget,
+\begin{equation}
+  u_i(d)\leq\tau_i\ \Longrightarrow\ \text{accepted},\qquad
+  \ell_i(d)>\tau_i\ \Longrightarrow\ \text{rejected}.
+  \label{eq:auxiliary-interval-decisions}
+\end{equation}
+If neither implication applies, that channel is unresolved. Joint acceptance
+requires acceptance in every mandatory channel; one rejected channel rules
+out that candidate. An unresolved candidate is not a failed candidate.
+These conclusions require actual enclosures, not merely repeated binary64
+agreement, and say nothing about omitted candidates or missing observations.
+
+Let $C\subseteq\mathbb N$ be a finite ordered set of allowed cutoffs and
+let $P(c)$ state that all declared gates pass at cutoff $c$. If the passing
+subset is nonempty, its least member
+\begin{equation}
+  c_* = \min\{c\in C:P(c)\}
+  \label{eq:auxiliary-first-passing-cutoff}
+\end{equation}
+is the unique first passing cutoff value. Its certificate must establish
+$P(c_*)$ and failure at every earlier allowed cutoff. No monotonic error
+law is needed for this finite statement. With interval evidence, every earlier
+cutoff must be decisively rejected before the first-passing conclusion is
+certified. Existence of several candidates at one cutoff does not imply a
+unique candidate. Failure on a finite family is not a global impossibility
+result over an unexamined continuous domain.
+
+These constructions correspond to the source-neutral Formal families
+\path{BandGauge/Certificates/IntervalDecision.lean} and
+\path{BandGauge/Decision/FiniteCutoff.lean}, beneath \path{ProjectKoios/}.
+They provide decision mathematics, not campaign authority or automatic
+promotion of a software diagnostic to a scientific certificate.
 
 \section{Training, withheld evaluation, and locality}
 \index{training data!admissible set}
@@ -809,3 +2673,7 @@ data evaluate selected candidates, and locality remains a diagnostic unless it
 is explicitly promoted to a thresholded criterion. These distinctions allow
 later bulk and impurity chapters to use the language of adequacy without
 turning a bounded synthetic calculation into a material claim.
+For finite admitted candidates, Pareto filtering preserves threshold-feasibility
+existence, but does not necessarily preserve an independently ranked minimum
+cost. Candidate comparison therefore follows, rather than replaces, the
+common-witness and admission requirements.

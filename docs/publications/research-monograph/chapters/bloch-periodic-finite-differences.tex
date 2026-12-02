@@ -477,6 +477,78 @@ Chapter~\ref{ch:training-isolated-band-fourier-reduction} continues from these
 fiber eigensystems to an isolated scalar band and its finite hopping
 representation.
 
+\section{A different boundary problem: finite lattice barrier matching}
+\label{sec:lattice-barrier-matching}
+\index{finite barrier!lattice matching}
+
+The centered recurrence also admits a transfer-coordinate description on an
+infinite lattice with two leads. This is a different boundary problem from the
+Bloch-periodic seams above: the following algebra does not impose a periodic
+cell identification or select physical scattering boundary conditions.
+
+Let $j\in\mathbb Z$ label lattice sites and let $\psi_j\in\mathbb C$ be a
+scalar lattice amplitude. In the source-neutral convention the negative
+centered difference has coefficient one. The energy $\varepsilon$ and onsite
+potential $v_j$ are dimensionless; a physical interpretation requires a
+separately chosen positive energy scale $\kappa$, with physical energy
+$\kappa\varepsilon$ and onsite energy $\kappa v_j$. No particular mass,
+lattice spacing or semiconductor parent is selected by this normalization.
+The zero-residual equation is
+\begin{equation}
+  2\psi_j-\psi_{j-1}-\psi_{j+1}+(v_j-\varepsilon)\psi_j=0.
+  \label{eq:auxiliary-lattice-barrier-recurrence}
+\end{equation}
+For a constant region with potential $v$, define the two-coordinate transfer
+state $s_j=(\psi_j,\psi_{j-1})^{\mathsf T}$ and transfer matrix $T(v,\varepsilon)$:
+\begin{equation}
+  s_{j+1}=T(v,\varepsilon)s_j,\qquad
+  T(v,\varepsilon)=\begin{pmatrix}2+v-\varepsilon&-1\\1&0\end{pmatrix},
+  \qquad \det T=1.
+  \label{eq:auxiliary-one-site-transfer}
+\end{equation}
+The first row is the recurrence solved for $\psi_{j+1}$; the second row
+retains $\psi_j$. A nonzero character root $z\in\mathbb C$ solves this
+recurrence through $\psi_j=z^j$ exactly when
+$z+z^{-1}=2+v-\varepsilon$. Its reciprocal is another root. A superposition
+$\psi_j=a z^{j-o}+b z^{-(j-o)}$, with interface origin $o\in\mathbb Z$
+and amplitudes $a,b\in\mathbb C$, has interface state
+\begin{equation}
+  s_o=S(z)\begin{pmatrix}a\\b\end{pmatrix},\qquad
+  S(z)=\begin{pmatrix}1&1\\z^{-1}&z\end{pmatrix},\qquad
+  \det S(z)=z-z^{-1}.
+  \label{eq:auxiliary-lead-interface}
+\end{equation}
+Thus amplitude coordinates are nonsingular away from coincident reciprocal
+roots $z=z^{-1}$, that is $z=\pm1$ for nonzero $z$.
+
+Take a barrier of width $L\in\mathbb N$, with $v_j=v_{\mathrm L}$ for
+$j<0$, $v_j=v_{\mathrm B}$ for $0\leq j<L$, and $v_j=v_{\mathrm R}$ for
+$j\geq L$. Propagation over its sites gives $s_L=T(v_{\mathrm B},\varepsilon)^L s_0$.
+If $z_{\mathrm L},z_{\mathrm R}$ are the respective nonzero lead roots,
+matching amplitude columns $a_{\mathrm L}$ and $a_{\mathrm R}$ means
+\begin{equation}
+  S(z_{\mathrm R})a_{\mathrm R}
+    =T(v_{\mathrm B},\varepsilon)^L S(z_{\mathrm L})a_{\mathrm L}.
+  \label{eq:auxiliary-barrier-amplitude-matching}
+\end{equation}
+Each column contains its forward and backward amplitudes in that order;
+the right origin is $L$, not zero. A fixed left interface state has unique
+right amplitude coordinates if $z_{\mathrm R}\ne z_{\mathrm R}^{-1}$,
+because $S(z_{\mathrm R})$ is then invertible. This does not solve the
+different boundary-value problem of fixing an incident amplitude on one side
+and a vanishing incoming amplitude on the other. For $L=0$ and equal lead
+roots, unchanged amplitudes satisfy matching since $T^0=I_2$.
+
+The corresponding source families are
+\path{ProjectKoios/QuantumMechanics/FiniteDifference/ConstantPotential1D.lean},
+\path{FiniteBarrier1D.lean} and \path{BarrierMatching1D.lean} in
+\texttt{projectkoios-formal}; the last two paths use the same directory.
+Their exact algebra allows complex potentials and energies. Physical
+self-adjoint scattering, incoming/outgoing classification, current
+normalization, transmission/reflection probabilities, continuum limits and
+numerical conditioning need additional assumptions and analysis. No silicon
+barrier result or probability-conservation claim follows here.
+
 \section{What the maintained implementation owns}
 \index{PhysKit!Bloch-periodic Laplacian}
 

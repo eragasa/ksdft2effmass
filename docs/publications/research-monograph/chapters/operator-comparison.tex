@@ -174,6 +174,202 @@ when that scale vanishes. Numerical implementations must also handle nonfinite
 values and overflow explicitly rather than silently reporting an infinite or
 undefined metric.
 
+\section{Finite residual channels and their summaries}
+\label{sec:operator-finite-residual-channels}
+\index{residual!channel decomposition}
+
+\subsection{Common fields and exact telescoping}
+
+Let \(I\) be a fixed nonempty finite sample inventory of cardinality \(Q\),
+and let \(V\) be a real or complex normed vector space. For matrix-valued
+comparisons, \(V\) is one fixed matrix space with an explicitly selected norm;
+its rows and columns refer to the same declared state coordinates at each
+stage. All fields below have domain \(I\), codomain \(V\), common units,
+and common reference conventions. A representation conversion must first be
+expressed in these common coordinates, using justified maps. Merely naming a
+stage ``converted'' does not make differently shaped arrays subtractable.
+
+First consider three fields \(R,B,T:I\to V\), called reference,
+interpolated, and deliberately truncated. Define signed residual fields
+\begin{equation}
+ r_{\mathrm{int}}(i)=R(i)-B(i),\qquad
+ r_{\mathrm{tr}}(i)=B(i)-T(i),\qquad
+ r_{\mathrm{tot}}(i)=R(i)-T(i).
+\end{equation}
+The two increments telescope exactly:
+\begin{equation}
+ r_{\mathrm{tot}}=r_{\mathrm{int}}+r_{\mathrm{tr}}.
+ \label{eq:operator-two-increment-residual}
+\end{equation}
+This is three fields and two incremental channels, not an assertion about
+three equal scalar errors. The operand order is reference minus approximation;
+a campaign using the reverse order must reverse every channel consistently.
+
+To expose a distinct conversion stage, introduce a fourth field \(C:I\to V\)
+between \(B\) and \(T\). Define
+\(r_{\mathrm{conv}}(i)=B(i)-C(i)\) and now
+\(r_{\mathrm{tr}}(i)=C(i)-T(i)\), keeping
+\(r_{\mathrm{int}}=R-B\) and \(r_{\mathrm{tot}}=R-T\). Then
+\begin{equation}
+ r_{\mathrm{tot}}
+ =r_{\mathrm{int}}+r_{\mathrm{conv}}+r_{\mathrm{tr}}.
+ \label{eq:operator-four-stage-residual}
+\end{equation}
+For each \(i\in I\), expand the right side: the intermediate terms
+\(-B(i)+B(i)\) and \(-C(i)+C(i)\) cancel. This proves the field identity
+without assuming any interpolation or conversion algorithm. Setting \(C=B\)
+recovers the two-increment construction. Other error sources are not added to
+this chain unless their endpoints are defined in the same comparison space.
+
+\subsection{Pointwise, maximum, and RMS bounds}
+
+For any residual field \(r:I\to V\), define the unweighted summaries
+\begin{equation}
+ \mathcal M(r)=\max_{i\in I}\lVert r(i)\rVert,\qquad
+ \mathcal R(r)=\left(\frac1Q\sum_{i\in I}\lVert r(i)\rVert^2\right)^{1/2}.
+\end{equation}
+They have the units of the field, whereas their squares have squared units.
+The fixed nonempty inventory ensures \(Q>0\); an empty inventory is not a
+zero-error observation. Formal's totalized division can assign zero to an
+empty RMS expression, but that algebraic convention is not campaign evidence.
+
+\begin{proposition}[Finite residual triangle bounds]
+For the four-stage fields above,
+\begin{align}
+ \lVert r_{\mathrm{tot}}(i)\rVert
+ &\leq\lVert r_{\mathrm{int}}(i)\rVert+
+       \lVert r_{\mathrm{conv}}(i)\rVert+\lVert r_{\mathrm{tr}}(i)\rVert,\\
+ \mathcal M(r_{\mathrm{tot}})
+ &\leq\mathcal M(r_{\mathrm{int}})+\mathcal M(r_{\mathrm{conv}})
+       +\mathcal M(r_{\mathrm{tr}}),\\
+ \mathcal R(r_{\mathrm{tot}})
+ &\leq\mathcal R(r_{\mathrm{int}})+\mathcal R(r_{\mathrm{conv}})
+       +\mathcal R(r_{\mathrm{tr}}).
+ \label{eq:operator-residual-summary-bounds}
+\end{align}
+The corresponding two-increment bounds omit the conversion term.
+\end{proposition}
+\begin{proof}
+The pointwise inequality follows by applying the norm triangle inequality to
+Equation~\eqref{eq:operator-four-stage-residual}. Each pointwise component norm
+is at most its finite maximum, proving the maximum bound. For two arbitrary
+fields \(x,y:I\to V\), put \(a_i=\lVert x(i)\rVert\) and
+\(b_i=\lVert y(i)\rVert\). The pointwise triangle inequality and scalar
+Cauchy--Schwarz give
+\begin{align}
+ \sum_i\lVert x(i)+y(i)\rVert^2
+ &\leq\sum_i(a_i+b_i)^2\\
+ &\leq\left[\left(\sum_i a_i^2\right)^{1/2}
+          +\left(\sum_i b_i^2\right)^{1/2}\right]^2.
+\end{align}
+Take nonnegative square roots and divide by \(\sqrt Q>0\), obtaining
+\(\mathcal R(x+y)\leq\mathcal R(x)+\mathcal R(y)\). Apply it twice to
+the three incremental fields. No inner product on \(V\) was needed.
+\end{proof}
+
+The field equalities do not imply equality of scalar summaries or addition of
+squared losses. For a one-sample synthetic real-valued example, let
+\(R=0\), \(B=1\), and \(T=0\), in one common unit. The two increments
+are \(-1\) and \(+1\), so the total is zero although both component norms
+are one. Adding their squared errors would give two, not zero. Combining
+components in quadrature needs additional hypotheses that eliminate their
+cross terms; it is not supplied by telescoping or triangle inequalities.
+
+For declared weights \(w_i\geq0\) with \(\sum_iw_i=1\), define
+\(\mathcal R_w(r)=(\sum_iw_i\lVert r(i)\rVert^2)^{1/2}\).
+Repeating the proof with \(\sqrt{w_i}a_i\) and \(\sqrt{w_i}b_i\)
+gives the same weighted triangle bound, provided every channel uses the same
+weights and sample inventory. Zero-weight samples supply no control there.
+This weighted observation is a hand extension of the unweighted residual
+results, not a claim that their Formal declarations implement arbitrary
+quadrature or runtime weighting policies.
+
+\subsection{What finite Fourier tails measure}
+
+For this specialization let the sample inventory be a finite abelian group
+\(\mathcal K\), of cardinality \(Q\), with its full character set
+\(\widehat{\mathcal K}\). A character \(\chi\) is a map from
+\(\mathcal K\) to unit-modulus complex numbers satisfying
+\(\chi(k+\ell)=\chi(k)\chi(\ell)\). Take
+\(V=\mathbb C^{n\times n}\), with positive retained rank \(n\), in one
+fixed orthonormal retained basis, and use the unnormalized entrywise Frobenius
+norm \(\lVert X\rVert_{\mathrm F}^2=\sum_{a,b=1}^{n}|X_{ab}|^2\).
+Let \(B:\mathcal K\to V\) be the untruncated finite interpolant. Its
+normalized negative-sign coefficients \(b_\chi\in V\) and positive-sign
+reconstruction are
+\begin{equation}
+ b_\chi=\frac1Q\sum_{k\in\mathcal K}\overline{\chi(k)}B(k),\qquad
+ B(k)=\sum_{\chi\in\widehat{\mathcal K}}\chi(k)b_\chi.
+\end{equation}
+For an explicitly selected support \(S\subseteq\widehat{\mathcal K}\),
+define \(T(k)=\sum_{\chi\in S}\chi(k)b_\chi\). The omitted coefficient
+power \(P_{\mathrm{omit}}=\sum_{\chi\notin S}\lVert b_\chi\rVert_{\mathrm F}^2\)
+has squared energy units when the matrix field has energy units. Character
+orthogonality, applied entrywise as in
+Equation~\eqref{eq:training-isolated-parseval}, gives
+\begin{align}
+ \sum_{k\in\mathcal K}\lVert B(k)-T(k)\rVert_{\mathrm F}^2
+ &=Q P_{\mathrm{omit}},\\
+ \mathcal R(B-T)^2&=P_{\mathrm{omit}},\qquad
+ \mathcal R(B-T)=\sqrt{P_{\mathrm{omit}}}.
+ \label{eq:operator-residual-fourier-tail}
+\end{align}
+For characters \(\chi,\psi\), the sum
+\(\sum_{k\in\mathcal K}\chi(k)\overline{\psi(k)}\) is \(Q\) when
+\(\chi=\psi\). Otherwise choose a group element \(a\) with
+\(\chi(a)\overline{\psi(a)}\ne1\). Shifting the finite sum by \(a\)
+leaves it unchanged but multiplies it by that unequal factor, so the sum is
+zero. This kills each off-diagonal pair in the squared reconstruction and
+leaves precisely the omitted coefficient power. Separately, unit modulus and the norm
+triangle inequality give, at every \(k\),
+\begin{equation}
+ \lVert B(k)-T(k)\rVert_{\mathrm F}
+ \leq\sum_{\chi\notin S}\lVert b_\chi\rVert_{\mathrm F},\qquad
+ \mathcal M(B-T)\leq\sum_{\chi\notin S}\lVert b_\chi\rVert_{\mathrm F}.
+\end{equation}
+The latter proof also works for a complex normed value space using its stated
+norm; it is not restricted to Frobenius matrices.
+
+These identities concern the deliberate truncation channel, not automatically
+\(R-T\). In the four-stage construction they apply directly when \(C=B\),
+or to \(C-T\) if \(C\) itself is the specified complete reconstruction and
+\(T\) truncates its coefficients. Otherwise conversion needs its own channel.
+Withheld points, incomplete transforms, nonuniform evaluation weights, or a
+changed Fourier representation do not inherit the uniform finite Parseval
+identity without a new argument.
+
+For a common positive energy scale \(E_{\mathrm{ref}}\), define the squared
+rank- and energy-normalized matrix loss on this complete inventory by
+\begin{equation}
+ \mathcal L_{n,E}(B-T)
+ =\frac{1}{nQ E_{\mathrm{ref}}^2}
+   \sum_{k\in\mathcal K}\lVert B(k)-T(k)\rVert_{\mathrm F}^2
+ =\frac{P_{\mathrm{omit}}}{nE_{\mathrm{ref}}^2}.
+ \label{eq:operator-residual-normalized-tail}
+\end{equation}
+This is a dimensionless squared loss, not its square root. Sample averaging
+\(1/Q\), retained-rank normalization \(1/n\), and energy normalization
+\(1/E_{\mathrm{ref}}^2\) have different roles. For \(n=2\), a constant
+sample weight \(w\) gives the unaveraged weighted loss
+\(w\sum_k\lVert B(k)-T(k)\rVert_{\mathrm F}^2/(2E_{\mathrm{ref}}^2)
+=QwP_{\mathrm{omit}}/(2E_{\mathrm{ref}}^2)\).
+Only the uniform choice \(w=1/Q\) cancels that cardinality in this formula.
+The rank-two constant/uniform-weight bridge is mechanized in Formal; the
+general-rank normalization here is the displayed hand substitution into
+Parseval, consistent with the earlier matrix-error discussion.
+
+Formal's \path{BandGauge/Hilbert/ResidualChannels.lean} and
+\path{FourStageResidualChannels.lean} own the unweighted finite channel
+algebra; \path{BandGauge/Fourier/Residual/Channels.lean} and
+\path{RankTwoWeightedBridge.lean} own the finite Fourier specializations
+(paths relative to \path{ProjectKoios/}, with abbreviated filenames in the
+same preceding directory). The source crosswalk specifies exact declarations.
+These results do not authenticate a mesh, conversion, interpolation algorithm,
+runtime matrix norm, uncertainty enclosure, or numerical decision. Nor do they
+justify adding physically different parent-model and numerical errors without
+an explicit common-space comparison chain. Proof-library correspondence is
+not PRF-05 admission or scientific validation; no new Lean build is claimed.
+
 \section{Approximation and evidence boundaries}
 \index{approximation!evidence boundary}
 
