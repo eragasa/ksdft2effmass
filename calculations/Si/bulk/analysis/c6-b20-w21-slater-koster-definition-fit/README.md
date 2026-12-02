@@ -70,7 +70,7 @@ cd python
 .venv/bin/python \
   ../calculations/Si/bulk/analysis/c6-b20-w21-slater-koster-definition-fit/\
 run_common_space_diagnosis.py \
-  --source-declaration ../calculations/Si/bulk/analysis/wannier-window-remedy/source-state-assertions.json \
+  --source-declaration ../calculations/Si/bulk/protocol/input-records/source-state-assertions.json \
   --output-root /tmp/c6-b20-w21-common-space-diagnosis
 ```
 
@@ -79,7 +79,7 @@ The entrypoint requires a nonexistent output root, then creates `result.json`,
 `producer-completion.json` without overwriting existing paths.
 This producer does not share S110's calculation implementation; it is not the
 separately implemented CSD1 verifier required by the successor protocol.
-The separately authorized [retained producer run](../common-space-producer/) now
+The separately authorized [retained producer run](../../reduction/common-space/rank-diagnosis/) now
 contains actual CSD1 deliverables and preserves the blocked rank gate. Software tests
 alone do not constitute retained execution, and that producer run is not independent
 verification, CSD2 symmetry attribution, CSD3, or scientific authorization for a fit or

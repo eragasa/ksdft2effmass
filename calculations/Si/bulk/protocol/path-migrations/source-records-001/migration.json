@@ -1,0 +1,81 @@
+{
+  "record_type": "silicon-shared-input-record-location-move",
+  "scope": "Six existing shared input descriptions and reviews move to protocol/source without changing their contents, scientific owner, meaning or original approval scope.",
+  "owner_reason": "KSD owns source descriptions, review records and input-admission policy; both producer and independent checker use this data. Grouping it with the study protocol does not transfer it to a mathematics or calculator library.",
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/s30-state-identification-review.md",
+      "new_path": "calculations/Si/bulk/protocol/source/s30-state-identification-review.md",
+      "byte_size": 6723,
+      "sha256": "f13b8d96e8295f48c031662800bcb5a8d88e45bf62733f8e69212d7de4e48d5b"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/s30-state-space-identification.md",
+      "new_path": "calculations/Si/bulk/protocol/source/s30-state-space-identification.md",
+      "byte_size": 14877,
+      "sha256": "06da1f2590c2700380efce4b90b2d25e2e4abcc828bc7701bda99f800c7c3610"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/source-admission-preflight.md",
+      "new_path": "calculations/Si/bulk/protocol/source/source-admission-preflight.md",
+      "byte_size": 4424,
+      "sha256": "c981f0fb843fb89cebf8fb931a386af733ca05de9757b8507258b18ba2f442db"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/source-association-review.md",
+      "new_path": "calculations/Si/bulk/protocol/source/source-association-review.md",
+      "byte_size": 7005,
+      "sha256": "cf278aedacac3ef6587d6f75f154b5b0166146e09a054dbeb19e6f57b8cf4fb1"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/source-associations.md",
+      "new_path": "calculations/Si/bulk/protocol/source/source-associations.md",
+      "byte_size": 14220,
+      "sha256": "e25c91f03f733ab52254213b629310e8688b9358c139229b435f417b2a71e2d0"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/source-state-assertions.json",
+      "new_path": "calculations/Si/bulk/protocol/source/source-state-assertions.json",
+      "byte_size": 17424,
+      "sha256": "c01997f800728dfb7ac1925e8719af22033d4437949c72a3294850dd87a3add3"
+    }
+  ],
+  "code_change": "The independent checker reads protocol/source/source-state-assertions.json instead of the old analysis path. No expected hash, size, source identifier, threshold or arithmetic changes. Producer code already takes an explicit declaration path; maintained commands now supply its new location.",
+  "historical_locator_dispositions": [
+    "All six moved records keep their original text and relative-locator context; the exact per-file map supplies current storage.",
+    "protocol/decisions/s30-state-identification.md is an unchanged, hash-bound original decision. Its old source-record links are historical; protocol/source/README.md provides current navigation.",
+    "protocol/decisions/geometry-identification-draft.md remains the unchanged earlier reviewed draft; its old source-record links retain historical meaning.",
+    "Reviewed monograph Appendix M, retained results, earlier move records and preserved source snapshots keep their original locators. They are not live fallback paths."
+  ],
+  "snapshots": [
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/source-records-001/preserved-source/README.md.txt",
+      "byte_size": 8106,
+      "sha256": "b34acb3394a39004aa91fce1e1f251d595a9b16781f204862ee64003421bbb1d"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/source-records-001/preserved-source/run_verification.py.txt",
+      "byte_size": 16994,
+      "sha256": "b0020687ed8a6affe200fd4ac774321fe7ebe14ce42da2eb6e2c1dee07557b56"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/source-records-001/preserved-source/test__SiliconNativeStorageMigration.py.txt",
+      "byte_size": 7226,
+      "sha256": "ba63dce1db76547ef241ea19312bb1f35b9ff30c0d2ce93996e464725748da2d"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/source-records-001/preserved-source/test__WindowRemedyCheckpoint.py.txt",
+      "byte_size": 5872,
+      "sha256": "434f8dca0464d8f3e2271a562ae58a2935fe4232808c9504563930ef22e9609e"
+    }
+  ],
+  "boundaries": {
+    "file_contents_changed": false,
+    "scientific_decisions_changed": false,
+    "arithmetic_changed": false,
+    "old_folder_or_fallback_kept": false,
+    "native_data_or_software_moved": false,
+    "new_numerical_run": false,
+    "commit_or_push": false
+  }
+}

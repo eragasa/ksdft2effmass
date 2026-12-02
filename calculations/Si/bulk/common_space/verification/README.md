@@ -3,11 +3,11 @@
 This calculation-owned incubation package implements independent overlap reconstruction,
 Gram-rank enclosures, conditional input-error bounds, deficient-direction controls,
 complete 216-point composition, separate result artifacts, and subsequent producer
-comparison. **The separately authorized [retained CSD1-V checkpoint](../../analysis/common-space-verification/)
+comparison. **The separately authorized [retained CSD1-V checkpoint](../../reduction/common-space/independent-verification/)
 now authenticates the complete real evidence bundle and passes independent all-point
 verification and original-producer correlation under the adopted source/finite-input
 contract.** This does not establish material validation or production qualification.
-The separate [window-remedy diagnostic checkpoint](../../analysis/wannier-window-remedy/)
+The separate [window-diagnostic checkpoint](../../reduction/common-space/window-diagnostics/)
 remains exploratory development evidence, not a substitute for that verification. Numerical records report bounds and findings, not workflow permissions or
 scientific approval.
 
@@ -406,7 +406,7 @@ untampered running process.
 
 ## Remaining scientific and integration work
 
-The [retained producer checkpoint](../../analysis/common-space-producer/) now binds the
+The [retained producer checkpoint](../../reduction/common-space/rank-diagnosis/) now binds the
 reviewed/adopted full-S30 source identification and supplies the original-schema 216-point
 producer result, exhaustive geometric construction-index inventory and actual completion
 receipt. Its index relations are not electronic symmetry actions or exact native physical-k

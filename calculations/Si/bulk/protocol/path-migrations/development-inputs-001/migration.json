@@ -1,0 +1,90 @@
+{
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/README.md",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/preserved-source/README.md.txt",
+      "byte_size": 7190,
+      "sha256": "61d9bf678102706c323d059ddb3179d8a9af991df168ab1a08cb410facf3ea2b"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/analyze_validation.py",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/preserved-source/analyze_validation.py.txt",
+      "byte_size": 36124,
+      "sha256": "f34b773517bd8d06a487e9ffe10c36ab59ce9c64a6e8bd020148e2993d47917b"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/authorization-request.json",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/authorization-request.json",
+      "byte_size": 2935,
+      "sha256": "9721b01ca70834a9ff6ae98da39442aba0fe7e207b7ed19b447ea641256c4c3a"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/prepare_validation.py",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/preserved-source/prepare_validation.py.txt",
+      "byte_size": 32270,
+      "sha256": "c7236e049d8ba4ba090726f1b10aa22efb2ad433f8908ea1138163c814f8bbbb"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/pw.in",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/pw.in",
+      "byte_size": 29727,
+      "sha256": "3b13803d8ec296d02140f1e9c2521e2eb4d8620b380dd26ede880ae5230ac3f6"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/tolerance-authority-review.md",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/tolerance-authority-review.md",
+      "byte_size": 4336,
+      "sha256": "96901ab768ac940287a05a12db331735273c26b4263a628d9c6bfea8337abc09"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/validation-criteria.json",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/validation-criteria.json",
+      "byte_size": 4856,
+      "sha256": "ab2a9f18876f773e8c6535e00a6ce65be5c65b32117b258d503423007389c5cb"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/withheld-kpoint-manifest.json",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/withheld-kpoint-manifest.json",
+      "byte_size": 208847,
+      "sha256": "754bce5030ef0e34eb092406b27d9094287b4f749e358ef36404040f44b8d2b4"
+    }
+  ],
+  "code_changes": [
+    {
+      "path": "calculations/Si/bulk/analysis/construction-mesh-adequacy-recommendation/prepare_recommendation.py",
+      "before_source": "calculations/Si/bulk/protocol/path-migrations/development-inputs-001/preserved-source/analysis__construction-mesh-adequacy-recommendation__prepare_recommendation.py.txt",
+      "before_sha256": "a1f5737b6c38b1192e60ad2633b8b6ae44ad55bdd78e6281564f0ad2c40e6f77",
+      "kind": "constant",
+      "after_sha256": "8982a309c3e25b7bb7e3d494be6d9d8e4c0b745904567ef96191825eea3e1dd6"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/run_analysis.py",
+      "before_source": "calculations/Si/bulk/protocol/path-migrations/development-inputs-001/preserved-source/analysis__c6-b20-w21-hopping-pareto-synthesis__run_analysis.py.txt",
+      "before_sha256": "691afe41d8458dd1777df25c3da1a90b6c56e5c6d3d24c4627ef996d8209e665",
+      "kind": "constant",
+      "after_sha256": "3adefcf9c23fc6e03f9f84c390a50098879132c37e57e7c479e2e29c5f2229ed"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration/run_analysis.py",
+      "before_source": "calculations/Si/bulk/protocol/path-migrations/development-inputs-001/preserved-source/analysis__c6-b20-w21-tau1-tau2-posthoc-exploration__run_analysis.py.txt",
+      "before_sha256": "df2f15b87a02f8c5e35c3ec2130da5660d7d5d1c420bf586df85993275bae5f9",
+      "kind": "explicit-source-path",
+      "after_sha256": "c51a670f10c926fd7ee25614c3e6e0ffbb493528107a107f17fdf61246e8ada5"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc/run_analysis.py",
+      "before_source": "calculations/Si/bulk/protocol/path-migrations/development-inputs-001/preserved-source/analysis__c6-b20-w21-refitted-ws-shell-witness-posthoc__run_analysis.py.txt",
+      "before_sha256": "bdb5f78b625720ec0471e5aec4c0c2c1e6ac48abde004b73a5a367297b557b8f",
+      "kind": "explicit-source-path",
+      "after_sha256": "70b44536686ef157d624fdfee4db706c8442be6426a18c8c17dd0fc945536448"
+    }
+  ],
+  "old_literal": "analysis/withheld-parent-validation-preflight/withheld-kpoint-manifest.json",
+  "new_literal": "evaluation/development-parent-comparison/inputs/withheld-kpoint-manifest.json",
+  "route_statement": "if path == Path(\"calculations/Si/bulk/analysis/withheld-parent-validation-preflight/withheld-kpoint-manifest.json\"):\n    return REPOSITORY / (\"calculations/Si/bulk/evaluation/development-parent-comparison/inputs/withheld-kpoint-manifest.json\")",
+  "scope": "Move the original revealed-408 input package unchanged. Preparation/analysis scripts and original README are retained as historical source, not runnable commands at their archive paths.",
+  "history": "Saved requests and results retain their original literal input locations. Two active historical-request readers explicitly map only this known recorded relative path to the new file before opening it; neither probes the old location nor accepts a different hash.",
+  "validation_402_values_opened": false,
+  "numerical_replay": false,
+  "commit_or_push": false
+}

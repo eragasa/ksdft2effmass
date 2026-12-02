@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/conduction-frozen-gauge-sensitivity/README.md",
+      "new_path": "calculations/Si/bulk/evaluation/conduction-gauge-sensitivity/preserved-source/README.md.txt",
+      "bytes": 4384,
+      "sha256": "74e6cc564419a3ad9834bfd30a9cfaf0126d1a3dcaafb9ff30ff90c708af8906"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/conduction-frozen-gauge-sensitivity/gauge-sensitivity-result.json",
+      "new_path": "calculations/Si/bulk/evaluation/conduction-gauge-sensitivity/gauge-sensitivity-result.json",
+      "bytes": 13233,
+      "sha256": "dbe6198640b4901be4753aa1360866b4f45f8b3667d4f2a06d000f3520c76076"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/conduction-frozen-gauge-sensitivity/run_analysis.py",
+      "new_path": "calculations/Si/bulk/evaluation/conduction-gauge-sensitivity/run_analysis.py",
+      "bytes": 16233,
+      "sha256": "631852ddc9ad54dcb248dac8d37a880c7c80246a77d384cb083724842f59e7d9"
+    }
+  ],
+  "old_directory": "calculations/Si/bulk/analysis/conduction-frozen-gauge-sensitivity",
+  "new_directory": "calculations/Si/bulk/evaluation/conduction-gauge-sensitivity",
+  "script_changes": false,
+  "planned_destination_change": "Use the evaluation folder for this saved diagnostic comparison rather than nesting it among Wannier localization execution records. No localization execution files move.",
+  "scientific_status": "Both 500- and 1000-iteration inputs remain blocked diagnostic operators; exploratory comparison, not source admission or validated silicon masses. Historical successor suggestions remain unadopted.",
+  "numerical_replay": false,
+  "calculator_execution": false,
+  "validation_402_values_opened": false,
+  "input_authentication": "One compact structure authenticated in software tests. Three native inputs authenticated separately against exact original sizes/hashes using the retained storage policy; no matrix parsing.",
+  "legacy_program_run_ready": false,
+  "legacy_program_limitation": "The unchanged program names old compact EIG/HR paths; no automatic fallback or replay-readiness claim.",
+  "input_bindings": "input-bindings.json"
+}

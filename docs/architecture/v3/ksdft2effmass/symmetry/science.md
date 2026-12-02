@@ -42,7 +42,7 @@ native coordinate presentations and physical wavevectors remain distinguishable.
 ## Connection to the silicon diagnosis
 
 The current motivating consumer is the [common-space CSD2 protocol](../../../../../calculations/Si/bulk/research-protocol/controlled-reduction-protocol-hopping-first.tex).
-The [CSD1-V checkpoint](../../../../../calculations/Si/bulk/analysis/common-space-verification/README.md)
+The [CSD1-V checkpoint](../../../../../calculations/Si/bulk/reduction/common-space/independent-verification/README.md)
 verifies the rank diagnosis under its declared source/finite-input contract; it does not
 identify a symmetry-sector cause. The geometric construction-index stars do not supply
 parent, trial or Wannier representation matrices.

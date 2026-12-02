@@ -1,0 +1,303 @@
+{
+  "schema": "silicon-native-storage-path-migration-v1",
+  "status": "planned-not-yet-applied",
+  "historical_root": "/Users/eugene/projects/ksdft2effmass",
+  "canonical_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk",
+  "scope": "Existing si-* occurrence directories only; prefix insertion, no occurrence renaming or internal restructure.",
+  "excluded": [
+    "/Users/eugene/projects/ksdft2effmass/structures"
+  ],
+  "source_inventory_sha256": "6d683da9aa112e7a534f0d8d2ee100502f063c3f8bfc771949d284ce0414c283",
+  "file_count": 7870,
+  "total_bytes": 4345841066,
+  "occurrences": [
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-parent-bands-l-gamma-x-gamma-b20-20261102T202436Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-parent-bands-l-gamma-x-gamma-b20-20261102T202436Z",
+      "file_count": 55,
+      "total_bytes": 8238707,
+      "inventory_sha256": "984c8bddf5ebc84d0edde39053f694dd2396b770d5936dd94651f6ca19b44d2f"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-parent-scf-gamma-k10-c42-20261031T070321Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-parent-scf-gamma-k10-c42-20261031T070321Z",
+      "file_count": 71,
+      "total_bytes": 8220835,
+      "inventory_sha256": "bc33810ef2297e348f00046b0e6527821d63fdbf01ff98e197d99497db1a3a3d"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-pw2wannier90-c12-b20-w21-aiida-precise-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-pw2wannier90-c12-b20-w21-aiida-precise-v1",
+      "file_count": 1751,
+      "total_bytes": 964065432,
+      "inventory_sha256": "a81cd2a8db79b199222646c3bda28df4aeaed2273c4d1e8b492525a87c0472b4"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-pw2wannier90-c6-b20-w21-aiida-precise-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-pw2wannier90-c6-b20-w21-aiida-precise-v1",
+      "file_count": 238,
+      "total_bytes": 122528868,
+      "inventory_sha256": "d5a40a8d32e4d507f37f4fa3ca1a05408e2f82179e1f7673e1afb789fe2ae443"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-pw2wannier90-c6-lower-energy-frozen-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-pw2wannier90-c6-lower-energy-frozen-v1",
+      "file_count": 238,
+      "total_bytes": 69709679,
+      "inventory_sha256": "02700e5fb4e5f59441c147a39212b3849533cdfb26f2132e730df637dccfd0c7"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-pw2wannier90-sp3sstar-20261031T074802Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-pw2wannier90-sp3sstar-20261031T074802Z",
+      "file_count": 87,
+      "total_bytes": 22173836,
+      "inventory_sha256": "e98c025369472b5690c24a1747d5f9bc87caf70aa4e88ff4042d08c1e179eff0"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier-nscf-12x12x12-b20-david-c12-b20-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier-nscf-12x12x12-b20-david-c12-b20-v1",
+      "file_count": 1752,
+      "total_bytes": 1459777545,
+      "inventory_sha256": "ccc52f3ad05aad91e84eb1a2ffd680b08285f530af8c0915d425fae4df17de84"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier-nscf-4x4x4-b12-20261031T071339Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier-nscf-4x4x4-b12-20261031T071339Z",
+      "file_count": 90,
+      "total_bytes": 36100867,
+      "inventory_sha256": "56ede0311ab6179c9fac9c1a015b80c8a4a79d83993626a0afb16731555b8918"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier-nscf-4x4x4-b12-david-20261031T072258Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier-nscf-4x4x4-b12-david-20261031T072258Z",
+      "file_count": 90,
+      "total_bytes": 36102836,
+      "inventory_sha256": "6eb5e9ae0fd682327540da8d22e271fc408a251ab4f192179f8bec911741b6cb"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier-nscf-6x6x6-b12-david-c6-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier-nscf-6x6x6-b12-david-c6-v1",
+      "file_count": 240,
+      "total_bytes": 114309723,
+      "inventory_sha256": "1710aa2436534b4b63d4f41bfb9293a99991ade431f05acafe351cd635957466"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier-nscf-6x6x6-b20-david-c6-b20-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier-nscf-6x6x6-b20-david-c6-b20-v1",
+      "file_count": 242,
+      "total_bytes": 185692471,
+      "inventory_sha256": "b5fabfcc280a26a0fe539038177049d5fd84264fbb7d454f9bd9c9358715bef1"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-c12-b20-w21-aiida-precise-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-c12-b20-w21-aiida-precise-v1",
+      "file_count": 32,
+      "total_bytes": 528406174,
+      "inventory_sha256": "ab1102e8eb5746bb4fd9577781c29d283d431950c3ff72c7d3b14431369d2ff9"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-c6-b20-w21-aiida-precise-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-c6-b20-w21-aiida-precise-v1",
+      "file_count": 34,
+      "total_bytes": 66862500,
+      "inventory_sha256": "ec550270d16c68c6f8f3a81d8be07994f4e84e2b786ef5574e4d20d8fd432a07"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-c6-lower-energy-frozen-dis2000-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-c6-lower-energy-frozen-dis2000-v1",
+      "file_count": 30,
+      "total_bytes": 30801194,
+      "inventory_sha256": "d12fb3b441e0df0a28efac4718447a373c4352e635354cb6552a6fecf97d0fdd"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-c6-lower-energy-frozen-dis4000-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-c6-lower-energy-frozen-dis4000-v1",
+      "file_count": 30,
+      "total_bytes": 35370534,
+      "inventory_sha256": "31cbd9612011a9c8cba944d94a20a930557043f17d7de92ecc47d86df6272d8e"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conditioned-damped-20261031T083023Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conditioned-damped-20261031T083023Z",
+      "file_count": 35,
+      "total_bytes": 12621701,
+      "inventory_sha256": "a2a547e5eba4792e743adbe83b8f3e475412fe2fc58c9bc23e90deb2c48f6d4b"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conduction-frozen-20261031T084540Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conduction-frozen-20261031T084540Z",
+      "file_count": 36,
+      "total_bytes": 13091354,
+      "inventory_sha256": "2b17ba1aa5298e7dfc7d20b02a41b5c6ad12582744f16ad86927460617748c00"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conduction-frozen-cg-reset1-20261031T092409Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conduction-frozen-cg-reset1-20261031T092409Z",
+      "file_count": 37,
+      "total_bytes": 13703397,
+      "inventory_sha256": "8c629a318d8b75107b7dd6c35a8df751fd3ae00de2b9bde3eab6b1213a1c8702"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conduction-frozen-cg200-20261031T093233Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conduction-frozen-cg200-20261031T093233Z",
+      "file_count": 38,
+      "total_bytes": 13706134,
+      "inventory_sha256": "2942aa6782c11bfc891fea869ad4e5a85e3b095edbf105e9113c28d7edd08b67"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conduction-frozen-cg200-iter4000-20261031T093641Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conduction-frozen-cg200-iter4000-20261031T093641Z",
+      "file_count": 40,
+      "total_bytes": 17362179,
+      "inventory_sha256": "0af67b81053175c30aaadca5db634217ce9ccd8dcddf86b75c6d5aced5be4432"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conduction-frozen-fixed-step1-20261031T091916Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conduction-frozen-fixed-step1-20261031T091916Z",
+      "file_count": 36,
+      "total_bytes": 13700066,
+      "inventory_sha256": "6ccedf14388256a6d3ccec97655e44b62e77406db1b07bbe9afdf0babcbe97fd"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conduction-frozen-guiding-centres-20261031T090944Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conduction-frozen-guiding-centres-20261031T090944Z",
+      "file_count": 36,
+      "total_bytes": 13700087,
+      "inventory_sha256": "6920299c6ba12554a9c1b1081551c1f0a9139ad95095a82d5dc3ca892138ff6a"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conduction-frozen-iter1000-20261031T085113Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conduction-frozen-iter1000-20261031T085113Z",
+      "file_count": 36,
+      "total_bytes": 13699461,
+      "inventory_sha256": "39cc16e99f0cabebeb896029909698a6eede3987f29c483555fb06abedc57482"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-conduction-frozen-trial-step1-20261031T091249Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-conduction-frozen-trial-step1-20261031T091249Z",
+      "file_count": 37,
+      "total_bytes": 13700863,
+      "inventory_sha256": "44c2b37de211e9864747c0011b455c2b6d5cdae29696a0a27a20b3be1cacd676"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-lower-energy-frozen-20261031T094734Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-lower-energy-frozen-20261031T094734Z",
+      "file_count": 39,
+      "total_bytes": 12856663,
+      "inventory_sha256": "911daf2dd6298d500f3a57ed283a75e3c399ed4db1db894b258ad34cefa60a74"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-lower-energy-frozen-dis2000-20261031T100534Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-lower-energy-frozen-dis2000-20261031T100534Z",
+      "file_count": 39,
+      "total_bytes": 12779316,
+      "inventory_sha256": "4dae099033e7dde3bd5c9117d026db8f307d0cb04beb57fdc83c3593981ce357"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-sp3sstar-20261031T075500Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-sp3sstar-20261031T075500Z",
+      "file_count": 9,
+      "total_bytes": 3340064,
+      "inventory_sha256": "f34c89b257d79bc1dcf7f60b55c47fc9d70c05e3ca1d2e6e5c9db30b7702ab5b"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-sp3sstar-20261031T081246Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-sp3sstar-20261031T081246Z",
+      "file_count": 34,
+      "total_bytes": 12575213,
+      "inventory_sha256": "af08f2046698f4f694470721b4a6ddf54f40241397181b71c3486653481e0fec"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-preprocess-c12-b20-w21-aiida-precise-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-preprocess-c12-b20-w21-aiida-precise-v1",
+      "file_count": 17,
+      "total_bytes": 672156,
+      "inventory_sha256": "bc05a24fc3da49bdbda0e7efb766a27e9515af9b6bb0da658c6950a8e2f448ef"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-preprocess-c6-b20-w21-aiida-precise-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-preprocess-c6-b20-w21-aiida-precise-v1",
+      "file_count": 18,
+      "total_bytes": 154290,
+      "inventory_sha256": "f4bff843dad06eb179415d06b6973a75666e148bd802d182a8a06fb9c56e211c"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-preprocess-c6-lower-energy-frozen-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-preprocess-c6-lower-energy-frozen-v1",
+      "file_count": 16,
+      "total_bytes": 127751,
+      "inventory_sha256": "52a7a97fd2b82017d73750e3d777d653d38173d65d7b59824756c1ed3c936ffc"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-wannier90-preprocess-sp3sstar-20261031T073157Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-preprocess-sp3sstar-20261031T073157Z",
+      "file_count": 22,
+      "total_bytes": 92868,
+      "inventory_sha256": "ad4c5c09c7fe7a56e6c7060d553dbe85101409f4747075f03e4f46f561f0be0d"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-accepted-s1-withheld-parent-nscf-v1",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-accepted-s1-withheld-parent-nscf-v1",
+      "file_count": 435,
+      "total_bytes": 210171760,
+      "inventory_sha256": "e723eb70b958cafae65651a46cc773ddce2afc12d32d4e9a953a6c3755fb5bfe"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-bulk-vc-relax-gamma-k10-c42-20261031T055443Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-bulk-vc-relax-gamma-k10-c42-20261031T055443Z",
+      "file_count": 15,
+      "total_bytes": 1322454,
+      "inventory_sha256": "3a6d52d6d2e85e33d6e27d1d88cce4962b96e115fedb7f052481da3e49856622"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-bulk-vc-relax-ibrav2-gamma-k10-c42-20261031T061128Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-bulk-vc-relax-ibrav2-gamma-k10-c42-20261031T061128Z",
+      "file_count": 72,
+      "total_bytes": 8286011,
+      "inventory_sha256": "4c6911d58c46f66287099377f0016eb144b5a5421339b8fe6956653e4d3ed475"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-encut-gamma-k10-sssp-qe75-right-handed-20261031T054930Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-encut-gamma-k10-sssp-qe75-right-handed-20261031T054930Z",
+      "file_count": 287,
+      "total_bytes": 43006534,
+      "inventory_sha256": "5b204f065fd6b0f925830433dbe6e951360f0119ea638c1992162e7c1383b1f9"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-kpoint-gamma-sssp-qe75-right-handed-20261031T054832Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-kpoint-gamma-sssp-qe75-right-handed-20261031T054832Z",
+      "file_count": 207,
+      "total_bytes": 33863636,
+      "inventory_sha256": "6f76b9cebbbdc1310b040d07b35b825691123e8324ed71574d364d865f151f60"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-kpoint-sssp-qe75-20261031T052200Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-kpoint-sssp-qe75-20261031T052200Z",
+      "file_count": 421,
+      "total_bytes": 58945525,
+      "inventory_sha256": "51297f3eb6f2321902884652e8b31c7f73f12b255007b6cceac556388f6f17d3"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-kpoint-sssp-qe75-right-handed-20261031T052927Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-kpoint-sssp-qe75-right-handed-20261031T052927Z",
+      "file_count": 421,
+      "total_bytes": 58951631,
+      "inventory_sha256": "307ddc4aa006a310d169fce7668a7ee0df620ed239fb2f04bbc9f8f653a14fb6"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-s1-cutoff-confirmation-k10-gamma-20261031T065302Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-s1-cutoff-confirmation-k10-gamma-20261031T065302Z",
+      "file_count": 295,
+      "total_bytes": 44867793,
+      "inventory_sha256": "d8a6aff1fbabcb12210e0a4e0eb90a222984f56a63a508f2c1f2ef32a6eb3446"
+    },
+    {
+      "old_root": "/Users/eugene/projects/ksdft2effmass/si-s1-kpoint-confirmation-c42-gamma-20261031T064459Z",
+      "new_root": "/Users/eugene/projects/ksdft2effmass/Si/bulk/si-s1-kpoint-confirmation-c42-gamma-20261031T064459Z",
+      "file_count": 212,
+      "total_bytes": 30180958,
+      "inventory_sha256": "efdfa1e1ebfcf0fe9c5bbf6c6df9c67d41bca7ddd13e616102e38d4a9654c96b"
+    }
+  ],
+  "preservation": "All native payload bytes remain unchanged. Historical absolute paths in retained records remain historical identities; current readers use the explicit migration policy, never an old-path fallback or compatibility symlink."
+}

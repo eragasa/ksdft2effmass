@@ -31,7 +31,10 @@ S30_ROOT = BULK / "analysis/c6-b20-w21-untruncated-characterization"
 S30_IMPLEMENTATION = S30_ROOT / "run_analysis.py"
 S30_RESULT = S30_ROOT / "characterization-result.json"
 S90_ROOT = BULK / "analysis/c6-b20-w21-spatial-truncation-design"
-S90_IMPLEMENTATION = S90_ROOT / "prepare_design.py"
+S90_IMPLEMENTATION = (
+    BULK / "protocol/path-migrations/parent-comparison-001/preserved-source/"
+    "analysis__c6-b20-w21-spatial-truncation-design__prepare_design.py.txt"
+)
 S90_DESIGN = S90_ROOT / "truncation-design.json"
 PROJECTKOIOS_PACKAGE = Path(
     "/Users/eugene/worktrees/"

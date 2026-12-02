@@ -2,22 +2,62 @@
 
 ## Status
 
-This document is a proposed pre-move inventory for retiring the current mixed
-`analysis/`, `simulations/`, `common_space/`, `research-protocol/`, and
-`technical-report/` layout.
+This document records the proposed scientific-family layout and the first applied
+bounded rehome from the mixed `analysis/`, `simulations/`, `common_space/`,
+`research-protocol/`, and `technical-report/` layout.
 
-It proposes destinations and migration gates; implementation remains separately
-authorized after the path and checksum contracts are reconciled. It does not itself move or delete retained
-calculation data, rewrite a retained execution, authorize Quantum ESPRESSO or Wannier90,
-or establish scientific acceptance.
+The first tranche was applied under the operator's migration authorization after
+its path and checksum bindings were reconciled. Remaining destinations and gates
+are planning records: they do not themselves authorize additional protected actions,
+rewrite a retained execution, authorize Quantum ESPRESSO or Wannier90, or establish
+scientific acceptance.
 
-The current inventory contains:
+**Repository organization comes first.** Reconcile these calculation-family owners
+and their file-level source/evidence bindings before any further external-store
+reorganization. The completed prefix-only native-store move is recorded separately
+under [native storage migration 001](protocol/path-migrations/native-storage-001/README.md).
+It did not organize this repository owner. Any later native layout must follow the
+agreed repository family/execution map rather than introduce a competing hierarchy.
+The first [CSD1 checkpoint rehome](protocol/path-migrations/csd1-checkpoint-001/README.md)
+is now applied: the retained producer package lives under
+`reduction/common-space/rank-diagnosis/`. Its five output files are unchanged;
+existing numerical implementation and authored inputs remain in place. The
+[second tranche](protocol/path-migrations/csd1v-checkpoint-001/README.md) rehomed
+the independent-verification family, preserving both attempts and all nine retained
+files. Only its adapter's repository-root depth changes. Remaining families are
+still pending; this is not a claim of completed migration.
 
-- 18 immediate analysis families;
+The pre-move inventory recorded:
+
+- 21 immediate analysis groups, including the retained producer, independent verifier,
+  and window-diagnostic checkpoint;
 - 32 simulation-preflight directories;
 - 35 simulation-evidence directories;
-- four overlapping protocol documents; and
+- four retained protocol documents, with one current controlling protocol; and
 - two generations of root technical report.
+
+Twelve immediate groups now remain under `analysis/`. The three original
+conduction-gauge sensitivity files are now in `evaluation/conduction-gauge-sensitivity/`,
+unchanged. This saved diagnostic belongs with the comparisons, rather than inside
+localization execution records; both input operators remain blocked. The 60 original band-edge
+files, including all three figure versions and the multiband amendment, are now
+in `evaluation/source-relative-band-edge/`, unchanged. The checker and four TeX
+documents now use those locations; no plots or numerical results were regenerated. The eight original
+408-point input files are now under `evaluation/development-parent-comparison/inputs/`,
+unchanged; their old preparation and analysis scripts are preserved as historical
+source, not current run commands. The saved comparison
+with the 408 revealed DFT points is now in `evaluation/development-parent-comparison/`;
+its original files and correction history are unchanged. The independent
+convention checks have moved to `evaluation/independent-convention-verification/`
+without changing the saved results or calculation code. The Vogl reference
+model has moved unchanged to `controls/vogl-sp3s-star/`; the empty
+`analysis/controls/` directory is gone. After the window-test
+files moved, the six shared input descriptions and reviews moved unchanged to
+[`protocol/input-records/`](protocol/input-records/). The old `wannier-window-remedy/`
+directory is now gone. The code reads the input description from the new location;
+no shortcut or old-path fallback was added.
+The source paths in the tables below describe that pre-move inventory; consult the
+applied per-file record before interpreting them as current storage locations.
 
 The legacy names often encode campaign shorthand, software versions, numerical settings,
 and outcomes in one path. The target layout instead names the scientific owner. Meshes,
@@ -70,7 +110,7 @@ calculations/Si/bulk/
 │   ├── common-space/
 │   │   ├── rank-diagnosis/
 │   │   ├── independent-verification/
-│   │   └── symmetry-diagnosis/
+│   │   └── window-diagnostics/
 │   ├── hopping/
 │   │   ├── full-source-characterization/
 │   │   ├── support-analysis/
@@ -78,14 +118,11 @@ calculations/Si/bulk/
 │   │   ├── gauge-locality/
 │   │   └── locality-comparison/
 │   └── slater-koster/
-│       ├── model-definition/
-│       ├── spectral-only/
-│       ├── global-unitary/
-│       ├── rank-nine/
-│       └── new-source/
+│       └── model-definition/
 ├── evaluation/
 │   ├── development-parent-comparison/
 │   ├── source-relative-band-edge/
+│   ├── conduction-gauge-sensitivity/
 │   ├── independent-convention-verification/
 │   └── confirmation/
 ├── controls/
@@ -149,7 +186,7 @@ absent and are reported as absent; empty scripts are not installed.
 | `research-protocol/research-protocol.tex` | `archive/legacy-layout/protocols/parent-construction.tex` | Preserve the current exact bytes and path now; any future move requires every bound identity to be closed explicitly. |
 | `research-protocol/controlled-reduction-protocol.tex` | `archive/legacy-layout/protocols/controlled-reduction.tex` | Preserve the current exact bytes and path now; any future move requires every bound identity to be closed explicitly. |
 | `research-protocol/controlled-reduction-protocol-post-s110.tex` | `archive/legacy-layout/protocols/post-s110.tex` | Preserve the current exact bytes and path now; any future move requires every bound identity to be closed explicitly. |
-| `research-protocol/README.md` | `protocol/README.md` | Replace the four-document authority discussion with one current authority and an exact revision ledger. |
+| `research-protocol/README.md` | `protocol/README.md` | Preserve the four-document historical lineage and one current authority; moving navigation does not select or rewrite a protocol. |
 | `technical-report/` | `reports/program-synthesis/` | Select one maintained report source; retain superseded report bytes under the legacy archive. |
 
 ## Analysis-family migration
@@ -158,7 +195,7 @@ absent and are reported as absent; empty scripts are not installed.
 |---|---|---|
 | `construction-mesh-adequacy-recommendation/` | `wannier-source/construction-grid/decisions/mesh-adequacy/` | Construction-grid decision and reserved confirmation geometry. |
 | `provider-eligible-operator-qualification/` | `wannier-source/qualification/` | Structural and provider eligibility of the fixed Wannier source. |
-| `conduction-frozen-gauge-sensitivity/` | `wannier-source/localization/executions/conduction-frozen-gauge-sensitivity/` | Blocked-source localization sensitivity study. |
+| `conduction-frozen-gauge-sensitivity/` | `evaluation/conduction-gauge-sensitivity/` | Moved all three original files unchanged. Saved comparison of two blocked diagnostic operators; no localization execution records moved and no source admitted. |
 | `c6-b20-w21-untruncated-characterization/` | `reduction/hopping/full-source-characterization/` | Full retained hopping source, reconstruction, and locality characterization. |
 | `c6-b20-w21-spatial-truncation-design/` | `reduction/hopping/support-analysis/inputs/` | Authored complete-shell support family and gates. |
 | `c6-b20-w21-spatial-truncation-evaluation/` | `reduction/hopping/support-analysis/executions/complete-shell-evaluation/` | Complete-shell source-relative evaluation. |
@@ -169,17 +206,24 @@ absent and are reported as absent; empty scripts are not installed.
 | `c6-b20-w21-wannier-only-fidelity-ladder/` | `reduction/hopping/support-analysis/executions/source-relative-refinement/` | Independent-mesh source-relative support transfer. |
 | `c6-b20-w21-gauge-alignment-locality/` | `reduction/hopping/gauge-locality/` | Gauge attack, alignment, and locality development study. |
 | `c6-b20-w21-slater-koster-definition-fit/` | `reduction/common-space/rank-diagnosis/` | Rename according to the actual stopped result: common-space rank diagnosis, not a completed fit. |
-| `c6-b20-w21-revealed-408-development/` | `evaluation/development-parent-comparison/` | Direct-parent development overlay. |
-| `withheld-parent-validation-preflight/` | `evaluation/development-parent-comparison/inputs/` | Frozen parent-comparison geometry and criteria; the historical name no longer describes its revealed status. |
-| `c6-b20-w21-wannier-only-comprehensive-band-edge/` | `evaluation/source-relative-band-edge/` | Source-relative non-SOC band-edge diagnostics. |
-| `c6-b20-w21-independent-convention-audit/` | `evaluation/independent-convention-verification/` | Independent mass-convention and cyclic-to-ordinary checks. |
-| `controls/` | `controls/` | Keep the owner; move `vogl-sp3s-star/` directly to the canonical control path. |
+| `c6-b20-w21-revealed-408-development/` | `evaluation/development-parent-comparison/` | Moved: comparison with 408 revealed DFT points, original results, code and correction history unchanged. The 402-point data remain separate and unobserved. |
+| `withheld-parent-validation-preflight/` | `evaluation/development-parent-comparison/inputs/` | Moved all eight original files unchanged. These are the revealed 408-point development inputs, not the separate 402-point validation values. |
+| `c6-b20-w21-wannier-only-comprehensive-band-edge/` | `evaluation/source-relative-band-edge/` | Moved all 60 original files unchanged, including figures and the multiband amendment; source-relative non-SOC diagnostics, not silicon validation. |
+| `c6-b20-w21-independent-convention-audit/` | `evaluation/independent-convention-verification/` | Moved unchanged: saved checks of mass conventions and cyclic-to-ordinary inventory. Original manifest-bound README is preserved separately from current navigation. |
+| `common-space-producer/` | `reduction/common-space/rank-diagnosis/` | First bounded rehome applied; exact run bytes now occupy `executions/csd1-run-001/`. The original S110 stop and existing implementation remain distinct. |
+| `common-space-verification/` | `reduction/common-space/independent-verification/` | Second tranche applied; both attempts, original snapshots and later receipts retain their bytes under `executions/csd1v-run-001/` and `executions/csd1v-run-002/`. |
+| `wannier-window-remedy/` | `reduction/common-space/window-diagnostics/` and `protocol/input-records/` | All 28 original files have moved: 22 diagnostic files and six shared input records. The old directory is gone; file contents and scientific decisions are unchanged. |
+| `controls/` | `controls/` | Vogl reference model moved to `controls/vogl-sp3s-star/`; all eight files are unchanged and the old directory is gone. |
 
-The calculation-incubated `common_space/diagnostics/` implementation moves into
-`reduction/common-space/rank-diagnosis/` only as calculation composition. Reusable
-matrix behavior must first have a reviewed source owner. The future independent verifier
-belongs to `reduction/common-space/independent-verification/` and must not import the
-producer calculation implementation.
+The calculation-incubated `common_space/` code requires a file-level ownership map
+before movement: producer arithmetic, independent verifier arithmetic, shared native
+parsing, source-admission policy and native-storage routing are different roles.
+Only calculation composition moves directly into the corresponding family. Reusable
+matrix behavior must first have a reviewed source owner; no new generic shared-code
+folder or second library is created as a shortcut. The retained independent verifier
+belongs to `reduction/common-space/independent-verification/` and must not import
+producer numerical implementation. A common destination owner does not justify
+merging colliding README files, tests or independent historical runs wholesale.
 
 ## Parent-source simulation migration
 
@@ -298,27 +342,66 @@ parallel navigation systems.
 10. **Run package checks.** Run affected tests first, then calculation Ruff checks,
     documentation builds, path/reference audits, and `git diff --check`.
 
-## First migration tranche
+## Common-space migration: applied tranche and remaining work
 
-The first tranche should be the unretained common-space work because it has a small,
-explicit boundary and no promoted scientific result:
+The initial [common-space file and ownership map](protocol/path-migrations/common-space-layout/README.md)
+records 83 pre-move files: 47 provisional destinations and 36 explicit holds for
+source ownership, cross-family source authority or historical implementation
+association. It authenticates the existing 15-member diagnostic capsule and
+ten-member verifier implementation inventory without reconstructing numerical
+results. The map is a frozen planning baseline, not the current location inventory
+or blanket approval to retire every listed path.
+
+The [first applied tranche](protocol/path-migrations/csd1-checkpoint-001/README.md)
+rehomed the seven-file producer checkpoint, preserved all five output files and
+updated its live reader, navigation and tests. Its old directory is absent.
+Existing producer implementation and authored inputs were not moved. The
+independent-verification family has subsequently been rehomed in the second
+tranche. The [third tranche](protocol/path-migrations/window-diagnostics-001/README.md)
+rehomed the 22-file window collection, preserving the replay source and all
+retained capsule/report bytes. The six shared input descriptions and reviews
+have since moved unchanged to `protocol/input-records/`, as recorded in the
+[input-record move](protocol/path-migrations/source-records-001/README.md).
+Reusable implementation that was not part of these moves remains unchanged.
+
+CSD1 and independent CSD1-V are retained, identity-bound executions, not disposable
+prototypes. Before each further bounded rehome, close that subset's incoming
+path/hash bindings and give unchanged historical references an explicit disposition.
+A data/adapter-only rehome need not await resolution of reusable mathematics
+ownership; moving the held implementation still requires that separate resolution.
+The following pre-move groupings describe the wider boundary, not an instruction
+to move all of it at once:
 
 ```text
+analysis/c6-b20-w21-slater-koster-definition-fit/
+analysis/common-space-producer/  # checkpoint already rehomed; see applied record
 common_space/diagnostics/
-    -> reduction/common-space/rank-diagnosis/
+    -> reduction/common-space/rank-diagnosis/ (per-file mapping required)
+
+analysis/common-space-verification/  # second tranche already applied
+common_space/verification/
+    -> reduction/common-space/independent-verification/ (per-file mapping required)
+
+analysis/wannier-window-remedy/
+    -> reduction/common-space/window-diagnostics/
 ```
 
-That tranche shall:
+The remaining common-space work shall:
 
-1. retain CSD0/CSD1 as a calculation producer;
-2. keep authenticated parsing in `projectkoios-simulations`;
-3. move reusable matrix behavior to an approved source owner before reuse;
-4. install direct calculation composition without a generic workflow layer;
-5. add an independent verifier under the separate canonical family;
-6. preserve fail-closed output-root behavior; and
-7. create no retained scientific execution without separate authorization.
+1. inventory every incoming path/hash binding and preserve exact as-run bytes;
+2. retain the original S110 stop, CSD1, failed CSD1-V and successful CSD1-V as
+   distinct historical records, not one newly invented atomic execution;
+3. keep authenticated native parsing in `projectkoios-simulations` and resolve the
+   calculation-incubated mathematics/policy ownership before moving code;
+4. retain producer/verifier numerical independence and use direct composition;
+5. preserve existing rank gates, source assertions, adopted decisions and native
+   rounding contracts without recalculation or inferred scientific acceptance;
+6. preserve fail-closed output-root behavior and require complete source-location
+   provenance for any separately authorized future retained numerical run; and
+7. treat window diagnostics as diagnostics, leaving CSD2, remedies, fits and new
+   calculator execution unselected and unauthorized by the migration.
 
-The second tranche should consolidate the three spatial-support directories into the
+A subsequent migration should consolidate the three spatial-support directories into the
 single `reduction/hopping/support-analysis/` family while preserving the distinction
 between authored design, calculated evaluation, and human disposition.
 

@@ -107,7 +107,7 @@ and scientifically unassessed by S30 alone**. It is eligible as the fixed source
 controlled reduction. The later S40 revealed-408 comparison failed parent-fidelity gap
 and effective-mass criteria, but those oracle labels limit physical claims rather than
 controlled-reduction eligibility; see
-[`../c6-b20-w21-revealed-408-development/`](../c6-b20-w21-revealed-408-development/).
+[saved DFT comparison](../../evaluation/development-parent-comparison/).
 
 | Artifact | SHA-256 |
 |---|---|

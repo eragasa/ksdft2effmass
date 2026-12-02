@@ -1,0 +1,120 @@
+{
+  "record_type": "silicon-csd1-checkpoint-location-migration",
+  "scope": "First bounded repository-family rehome; not a numerical execution or source-admission decision.",
+  "old_owner": "calculations/Si/bulk/analysis/common-space-producer",
+  "new_owner": "calculations/Si/bulk/reduction/common-space/rank-diagnosis",
+  "directory_label_only": "csd1-run-001 preserves original run-001 record identities/outcomes; no new execution.json or causal aggregation is manufactured.",
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-producer/README.md",
+      "new_path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/README.md",
+      "byte_size": 7774,
+      "sha256": "1b70d33c2a1678cf96c662b7f591488a92a3821618cad93d575f941c6b12c507",
+      "frozen_payload": false,
+      "new_byte_size": 8695,
+      "new_sha256": "e5221d4d93888db05acc97c33cee4af4874365bfc59e50c1a1a443ee6d8785ca"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-producer/run-001/human-readable-summary.txt",
+      "new_path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/human-readable-summary.txt",
+      "byte_size": 5677,
+      "sha256": "a1f339ae9a6170e9dfb0150d24413a1dba8da5122f9f5a4db2ea0febf6606b81",
+      "frozen_payload": true,
+      "new_byte_size": 5677,
+      "new_sha256": "a1f339ae9a6170e9dfb0150d24413a1dba8da5122f9f5a4db2ea0febf6606b81"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-producer/run-001/manifest.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/manifest.json",
+      "byte_size": 2375,
+      "sha256": "b550284f58d8e18e4cb7c240f527789a68840956c5fbd943e5b9aa9b5469780c",
+      "frozen_payload": true,
+      "new_byte_size": 2375,
+      "new_sha256": "b550284f58d8e18e4cb7c240f527789a68840956c5fbd943e5b9aa9b5469780c"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-producer/run-001/point-inventory.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/point-inventory.json",
+      "byte_size": 202169,
+      "sha256": "fd23080496ee077e967631a1cf4258301f4efc41d045557a03365d8bcaed19c7",
+      "frozen_payload": true,
+      "new_byte_size": 202169,
+      "new_sha256": "fd23080496ee077e967631a1cf4258301f4efc41d045557a03365d8bcaed19c7"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-producer/run-001/producer-completion.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/producer-completion.json",
+      "byte_size": 810,
+      "sha256": "0d03312dea85e6881fa432ee15f402ab9d0011e9312bfff749dcf2dc9d28c452",
+      "frozen_payload": true,
+      "new_byte_size": 810,
+      "new_sha256": "0d03312dea85e6881fa432ee15f402ab9d0011e9312bfff749dcf2dc9d28c452"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-producer/run-001/result.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/result.json",
+      "byte_size": 189612,
+      "sha256": "761d58b83a43a9544ad2aae1872ef91cd4ef5387dbae9a6db169a32ee5498dd8",
+      "frozen_payload": true,
+      "new_byte_size": 189612,
+      "new_sha256": "761d58b83a43a9544ad2aae1872ef91cd4ef5387dbae9a6db169a32ee5498dd8"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-producer/tests/test__CommonSpaceProducerCheckpoint.py",
+      "new_path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/tests/test__CommonSpaceProducerCheckpoint.py",
+      "byte_size": 4661,
+      "sha256": "7fd04942a5f3f14ca2a957d471e5a8c5111ad399a76c1bd8fbc49e419e922bc2",
+      "frozen_payload": false,
+      "new_byte_size": 5366,
+      "new_sha256": "ef5d555d966bb71262a7de11936a186878a8afe2f8e8066c58944fdc2af9009e"
+    }
+  ],
+  "preserved_source_snapshots": [
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1-checkpoint-001/preserved-source/producer-README-before.md.txt",
+      "byte_size": 7774,
+      "sha256": "1b70d33c2a1678cf96c662b7f591488a92a3821618cad93d575f941c6b12c507"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1-checkpoint-001/preserved-source/producer-tests-before.py.txt",
+      "byte_size": 4661,
+      "sha256": "7fd04942a5f3f14ca2a957d471e5a8c5111ad399a76c1bd8fbc49e419e922bc2"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1-checkpoint-001/preserved-source/verifier-adapter-before.py.txt",
+      "byte_size": 16947,
+      "sha256": "5d3bf0a75195ab4bc754016da74f8326817f1e9cddcea6df3a1a0c1ac4fa7c25"
+    }
+  ],
+  "historical_locator_dispositions": [
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/human-readable-summary.txt",
+      "disposition": "Original absolute output locators are immutable execution-time statements. Current storage is identified by the exact per-file map above."
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/wannier-window-remedy/validation.md",
+      "disposition": "Retained validation chronology remains verbatim; its old producer link is historical. Use new_owner above for current navigation."
+    },
+    {
+      "path": "docs/publications/research-monograph/appendices/M-preliminary-silicon-work.tex",
+      "disposition": "Reviewed manuscript source remains verbatim. Its old producer locator is available at the recorded repository revision and resolves to identical bytes under this map."
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/native-storage-001/as-run-source/calculations/Si/bulk/analysis/common-space-verification/run_verification.py.txt",
+      "disposition": "Immutable original adapter source snapshot; never a live reader or fallback."
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/common-space-layout/file-map.tsv",
+      "disposition": "Frozen pre-move planning inventory, superseded only for these seven paths by this later record."
+    }
+  ],
+  "boundaries": {
+    "compatibility_alias_or_dual_read": false,
+    "native_data_or_installation_moved": false,
+    "retained_output_bytes_changed": false,
+    "numerical_kernels_changed": false,
+    "retained_run_contract_or_scientific_admission_added": false,
+    "commit_or_push": false
+  },
+  "partial_scope": "Existing producer implementation/request/entrypoint and the verifier/window families remain in their existing locations. Only the independent adapter producer-file locator is updated."
+}

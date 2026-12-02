@@ -18,6 +18,7 @@ from projectkoios.integrations.wannier90 import (
     Wannier90UnitaryMatrixParser,
 )
 
+from common_space.native_storage import SiliconNativeStorageMigration
 from common_space.verification.native_inputs import CommonSpaceParsedNativeInputs
 from common_space.verification.source_admission import CommonSpaceReviewScope
 
@@ -103,7 +104,7 @@ class FileSourceDeclaration:
     sha256: str
 
     def resolve(self) -> Path:
-        """Resolve the declared path without fallback, escape, or inference."""
+        """Resolve a source through the fixed storage migration, never a fallback."""
         path = Path(self.declared_path)
         if self.location == "repository":
             if path.is_absolute() or ".." in path.parts:
@@ -118,7 +119,7 @@ class FileSourceDeclaration:
                 )
             return candidate
         if self.location == "absolute" and path.is_absolute():
-            return path
+            return SiliconNativeStorageMigration.retained().locate(path)
         raise ValueError(
             f"unsupported source location for {self.label}: {self.location}"
         )

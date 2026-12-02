@@ -1,6 +1,14 @@
 # C6-B20-W21 hopping-first Pareto synthesis contract
 
-**Status: V2 LATEST EXECUTION; FORMATTING-ONLY V3 LIVE AND UNEXECUTED**
+**The saved results are unchanged. The current script has an input-location update
+and has not been rerun on the real data.**
+
+Before the folder move, the recorded status was
+`V2 LATEST EXECUTION; FORMATTING-ONLY V3 LIVE AND UNEXECUTED`.
+The pre-move script is preserved in the
+[move record](../../protocol/path-migrations/parent-comparison-001/README.md).
+Only the locations of the saved development comparison and its point list changed;
+calculations, settings and scientific rules did not.
 
 This calculation-owned contract defines a characterization-only, no-calculator synthesis
 of the existing complete-shell evidence. Its goal is to expose channel-specific support
@@ -21,8 +29,8 @@ new value:
 | [`../c6-b20-w21-spatial-truncation-evaluation/truncation-evaluation.json`](../c6-b20-w21-spatial-truncation-evaluation/truncation-evaluation.json) | S100 existing complete-family evaluation on its retained domains | `1ac8bb59137e8dc7217df52f89c18a84e8599bcf82ec59f40a361929d4322a52` |
 | [`../c6-b20-w21-spatial-truncation-disposition/spatial-truncation-disposition.json`](../c6-b20-w21-spatial-truncation-disposition/spatial-truncation-disposition.json) | S105 selected full-support disposition | `519adfcf1101f7caa7916e04f3bf37879f4ad82b0f30e4ef38adc39770224f68` |
 | [`../construction-mesh-adequacy-recommendation/construction-mesh-candidates.json`](../construction-mesh-adequacy-recommendation/construction-mesh-candidates.json) | exact C6 construction mesh | `1e5ebb9dffa6a97a2f2445cfd6290aff4cd3d6c06c15e4e0e7d6bbde7826c803` |
-| [`../withheld-parent-validation-preflight/withheld-kpoint-manifest.json`](../withheld-parent-validation-preflight/withheld-kpoint-manifest.json) | exact 408-point development evaluation inventory | `754bce5030ef0e34eb092406b27d9094287b4f749e358ef36404040f44b8d2b4` |
-| [`../c6-b20-w21-revealed-408-development/development-result.json`](../c6-b20-w21-revealed-408-development/development-result.json) | revealed-parent evaluation overlay only | `bb1a6d0fab5d08fecaa0d86cbfe00e8670e7f089e289c6fabc59c32c6f76991d` |
+| [408-point development list](../../evaluation/development-parent-comparison/inputs/withheld-kpoint-manifest.json) | exact 408-point development evaluation inventory | `754bce5030ef0e34eb092406b27d9094287b4f749e358ef36404040f44b8d2b4` |
+| [saved development comparison](../../evaluation/development-parent-comparison/development-result.json) | revealed-parent evaluation overlay only | `bb1a6d0fab5d08fecaa0d86cbfe00e8670e7f089e289c6fabc59c32c6f76991d` |
 | [`../construction-mesh-adequacy-recommendation/successor-confirmation-holdout.json`](../construction-mesh-adequacy-recommendation/successor-confirmation-holdout.json) | confirmation-only geometry and non-consumption boundary | `51427c7389ae293566d865d42a3a8a8217b0fed4607ac65c5a97199ce6a383c8` |
 
 The candidate set is exactly the 18 nested complete physical-radius shells

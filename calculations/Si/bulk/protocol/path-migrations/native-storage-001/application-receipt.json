@@ -1,0 +1,17 @@
+{
+  "status": "applied-and-all-native-payloads-authenticated",
+  "at_utc": "2026-11-25T13:06:43.300487+00:00",
+  "authorization": "Operator: let\u2019s do this path migration",
+  "source_inventory_sha256": "6d683da9aa112e7a534f0d8d2ee100502f063c3f8bfc771949d284ce0414c283",
+  "occurrence_count": 41,
+  "file_count": 7870,
+  "total_bytes": 4345841066,
+  "all_file_sizes_sha256_modes_mtimes_preserved": true,
+  "old_occurrence_paths_absent": true,
+  "compatibility_aliases_created": false,
+  "shared_structures_catalog_moved": false,
+  "native_payloads_rewritten_or_deleted": false,
+  "calculator_execution": false,
+  "numerical_payloads_parsed": false,
+  "limits": "Same-filesystem directory renames with a durable progress journal; not a hostile-filesystem or multi-directory atomic-transaction guarantee. Candidate code is isolated and uncommitted, not deployed to main."
+}
