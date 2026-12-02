@@ -65,6 +65,12 @@ def string(value: JsonValue, name: str) -> str:
 
 def source_path(declaration: JsonObject, name: str) -> Path:
     path = Path(string(declaration["path"], f"{name} path"))
+    if path == Path(
+        "calculations/Si/bulk/analysis/withheld-parent-validation-preflight/withheld-kpoint-manifest.json"
+    ):
+        return REPOSITORY / (
+            "calculations/Si/bulk/evaluation/development-parent-comparison/inputs/withheld-kpoint-manifest.json"
+        )
     return path if path.is_absolute() else REPOSITORY / path
 
 

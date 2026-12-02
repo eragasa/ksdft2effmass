@@ -1,0 +1,110 @@
+{
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-revealed-408-development/README.md",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/preserved-source/README.md.txt",
+      "byte_size": 4122,
+      "sha256": "263086860c2056a4b00219ca3684589c49c10c8dd62b2ffebf0a8393d016ecc5"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-revealed-408-development/development-result-initial-linear-gate-disposition.json",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/development-result-initial-linear-gate-disposition.json",
+      "byte_size": 120879,
+      "sha256": "fbd9ab474328323f43d03754d01a0a9be115ea30739c1a4ac65ca47767d99459"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-revealed-408-development/development-result.json",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/development-result.json",
+      "byte_size": 121156,
+      "sha256": "bb1a6d0fab5d08fecaa0d86cbfe00e8670e7f089e289c6fabc59c32c6f76991d"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-revealed-408-development/hidden-oracle-role-correction.md",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/hidden-oracle-role-correction.md",
+      "byte_size": 1341,
+      "sha256": "29e58f90c40ec428e12d087b4d6b6b70bfcd18d9c539bdcd9f17aa3dd36f333d"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-revealed-408-development/run_analysis.py",
+      "new_path": "calculations/Si/bulk/evaluation/development-parent-comparison/run_analysis.py",
+      "byte_size": 22600,
+      "sha256": "c555f690fb0d6a7517bd61bcc3abee5acc30fc337e0bd3add358593f9b8f2952"
+    }
+  ],
+  "code_changes": [
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-design/prepare_design.py",
+      "before_source": "calculations/Si/bulk/protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-spatial-truncation-design__prepare_design.py.txt",
+      "before_sha256": "687ed568e392ea1c3ac333c543313cc57206d5a92903b7e3e015b5103224cc1d",
+      "old_literal": "analysis/c6-b20-w21-revealed-408-development",
+      "new_literal": "evaluation/development-parent-comparison",
+      "after_sha256": "24ec1f886454b154d409bd128fd102fb4772d0a742ddc4a905227c71cd5de9a1",
+      "assignment_changes": []
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/preflight/c6-b20-w21-gated-series/prepare_series.py",
+      "before_source": "calculations/Si/bulk/protocol/path-migrations/parent-comparison-001/preserved-source/simulations__preflight__c6-b20-w21-gated-series__prepare_series.py.txt",
+      "before_sha256": "61f93089be50203256a8defab85dbded49b26953ed25b7735eefb9412944ee93",
+      "old_literal": "analysis/c6-b20-w21-revealed-408-development",
+      "new_literal": "evaluation/development-parent-comparison",
+      "after_sha256": "ba4546af388dada950bc63c1a2d7011d1d01ede7b643777d053830787986ccb5",
+      "assignment_changes": [
+        {
+          "name": "S90_IMPLEMENTATION",
+          "old_expression": "S90_ROOT / \"prepare_design.py\"",
+          "new_expression": "BULK / \"protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-spatial-truncation-design__prepare_design.py.txt\"",
+          "preserved_path": "calculations/Si/bulk/protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-spatial-truncation-design__prepare_design.py.txt",
+          "sha256": "687ed568e392ea1c3ac333c543313cc57206d5a92903b7e3e015b5103224cc1d"
+        },
+        {
+          "name": "S100_IMPLEMENTATION",
+          "old_expression": "S100_ROOT / \"run_evaluation.py\"",
+          "new_expression": "BULK / \"protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-spatial-truncation-evaluation__run_evaluation.py.txt\"",
+          "preserved_path": "calculations/Si/bulk/protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-spatial-truncation-evaluation__run_evaluation.py.txt",
+          "sha256": "5e2779945974c4c9cbdf702236d3686d937964be3bb4ff480fe7c476d582436f"
+        }
+      ]
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/run_analysis.py",
+      "before_source": "calculations/Si/bulk/protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-hopping-pareto-synthesis__run_analysis.py.txt",
+      "before_sha256": "76321e9fa38b789dadd4d6b771ac57283deadf95e0c3249569af05287ad76a86",
+      "old_literal": "analysis/c6-b20-w21-revealed-408-development/development-result.json",
+      "new_literal": "evaluation/development-parent-comparison/development-result.json",
+      "after_sha256": "691afe41d8458dd1777df25c3da1a90b6c56e5c6d3d24c4627ef996d8209e665",
+      "assignment_changes": []
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-evaluation/run_evaluation.py",
+      "before_source": "calculations/Si/bulk/protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-spatial-truncation-evaluation__run_evaluation.py.txt",
+      "before_sha256": "5e2779945974c4c9cbdf702236d3686d937964be3bb4ff480fe7c476d582436f",
+      "old_literal": null,
+      "new_literal": null,
+      "assignment_changes": [
+        {
+          "name": "S90_IMPLEMENTATION",
+          "old_expression": "S90_ROOT / \"prepare_design.py\"",
+          "new_expression": "BULK / \"protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-spatial-truncation-design__prepare_design.py.txt\"",
+          "preserved_path": "calculations/Si/bulk/protocol/path-migrations/parent-comparison-001/preserved-source/analysis__c6-b20-w21-spatial-truncation-design__prepare_design.py.txt",
+          "sha256": "687ed568e392ea1c3ac333c543313cc57206d5a92903b7e3e015b5103224cc1d"
+        }
+      ],
+      "after_sha256": "ddbba83e583230719330650a1ed2c99160ac9f74fd2de02afce532746870f96b"
+    }
+  ],
+  "scope": "Move the existing revealed-408 development comparison without recomputing it. All five original files preserve their bytes; current README is separate from the original account.",
+  "historical_locator_dispositions": [
+    "Original paths inside the five retained files remain historical; per-file map identifies current storage.",
+    "Frozen truncation-design.json, series-plan.json and both Pareto execution/result/source archives keep original source paths and hashes; new location map does not rewrite those executions.",
+    "Current replaceable Pareto result remains the last saved result, not a rerun; the maintained action has an unexecuted input-location-only change. Its previous current code is preserved and checked."
+  ],
+  "boundaries": {
+    "validation_402_values_opened": false,
+    "results_recomputed": false,
+    "numerical_code_changed": false,
+    "expected_input_hashes_changed": false,
+    "compatibility_fallback_added": false,
+    "commit_or_push": false
+  },
+  "historical_source_note": "Consumers that check the saved support-design/evaluation implementation now read preserved exact originals with the same expected hashes, rather than treating location-adapted live scripts as their historical implementations."
+}

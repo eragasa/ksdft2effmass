@@ -1,0 +1,223 @@
+\chapter{Parent-Model and Wannier-Source Qualification}
+\label{ch:parent-source-qualification}
+
+\section{Abstract}
+
+A reduced Hamiltonian inherits limitations from its parent calculation and from
+the space retained by its Wannier construction. This chapter documents what the
+saved bulk-silicon calculations establish at those two levels. It distinguishes
+the provisional bootstrap, the later SSSP finite-setting parent, the earlier
+lower-energy-frozen Wannier candidate and the C6-B20-W21 source used in the
+completed reduction studies. The two Wannier candidates have different gap
+errors and must not be combined into one result. Provider eligibility and
+structural reconstruction do not establish physical adequacy. The prospective
+PseudoDojo production family remains a separate selection and qualification
+problem. No parent calculation, localization, comparison or figure was rerun
+for this chapter.
+
+\section{Introduction}
+
+A source-relative reduction study asks how faithfully a smaller model preserves
+a chosen reference. Parent qualification asks a different question: whether that
+reference is suitable for the intended physical use. Keeping both questions
+visible allows useful representation studies without presenting them as
+validated silicon predictions.
+
+The older calculation-status report records a sequence of changing candidates.
+Its historical ``current'' and ``next'' statements describe the stage at which
+they were written. They must not override later saved results or the current
+hopping-first methodology. In particular, its $0.52261$~eV candidate is not a
+second estimate of the C6-B20-W21 gap. An authoritative settings reconciliation
+separates these contexts without rewriting any consumed inputs or protocols.
+
+The same distinction applies to software and scientific status. Successful
+native completion, finite parsed data, authenticated inputs, provider eligibility,
+a structurally valid finite operator and intended-use adequacy are separate
+statements. An affirmative statement at one level does not silently promote the
+others.
+
+\section{Theory}
+
+\subsection{Finite-setting stability is not an infinite-limit bound}
+
+For an observable $q$ and two tested settings, agreement
+\begin{equation}
+ |q_j-q_{j+1}|\leq\tau_q
+\end{equation}
+establishes only the stated finite comparison. It does not establish
+$|q_j-q_\infty|\leq\tau_q$ without an additional error argument. Energy,
+stress, fixed-point bands, gaps, valley identity and curvature therefore need
+separate evidence. Printed bands at three diagnostic momenta do not locate a
+valley or converge an effective mass.
+
+\subsection{Parent, retained space and represented source}
+
+A Kohn--Sham parent operator, a retained Wannier space and its finite matrix
+representation are different objects. A compression $Q^\dagger O_AQ$ has a
+scientific meaning only after the parent space, retained frame, adjoint/metric,
+geometry, basis, gauge, units and energy reference are identified. Equal rank,
+similar spectra or an orbital projection label does not supply that map.
+Native ultrasoft overlaps must not be replaced by Euclidean overlaps by analogy.
+
+A converged Wannier occurrence can provide a candidate representation, but does
+not prove its intended-use contract or a global spread minimum. Likewise,
+accurate internal reconstruction does not show that a selected retained space
+captures the physical observables of interest. Parent-model error, numerical
+and discretization error, retained-space error and later reduction error remain
+separate.
+
+\subsection{Qualification depends on the physical branch}
+
+Pseudopotential identity, exchange-correlation approximation, relativistic
+branch, structure and calculator settings define the parent being tested.
+Changing those ingredients invalidates the transfer of old convergence claims.
+A source-family recommendation is not an admitted artifact, a cutoff hint is
+not a convergence result, and a finite scalar-relativistic model is not a
+spinor SOC source.
+
+\section{Methodology}
+
+\subsection{Preserve each executed context}
+
+Historical occurrences retain their consumed inputs, exact software and
+pseudopotential identities, authorizations, outputs, warnings and dispositions.
+Later plans do not relabel their bytes. SCF integration meshes and Wannier
+construction meshes are recorded separately, as are parent band count and
+retained rank. Failed localizations, corrected provider checks and unexecuted
+preflights remain distinct records rather than being collapsed into one success.
+
+The SSSP source uses PBE ultrasoft inputs. UPF is the file format, not a claim
+of LDA or of equivalence to a norm-conserving PseudoDojo file. The historical
+42/336~Ry pair and Wannier windows are not transferred to the prospective
+production branch.
+
+\subsection{Freeze the qualification question before execution}
+
+A prospective parent study must specify its physical branch, exact artifacts,
+geometry, occupations, solver, cutoff and mesh inventories, observable-specific
+criteria, warning policy, retained outputs and bounded execution authority.
+The Wannier study must additionally identify projections, windows, convergence
+controls, centers, spreads, ordering, sewing and direct-parent comparison roles.
+At crossings or degeneracies it must use declared cluster or projector objects,
+not undocumented eigenvector labels.
+
+The construction-216, revealed-development-408 and separate confirmation-402
+roles remain distinct. Once parent values are revealed and used in diagnosis,
+they are development evidence rather than a fresh confirmation set. The saved
+402-point confirmation values remain unobserved; this chapter does not freeze
+new predictions or authorize their inspection.
+
+\subsection{Warnings and optimizer behavior need scoped evidence}
+
+Neither return code zero nor a terminal completion message proves that a warning
+is harmless. The early bootstrap's IEEE investigations retain unresolved
+observable and flag-class questions. Later occurrences have their own native
+completion, finiteness and correlation assessments; one nonblocking diagnostic
+does not waive warnings for another occurrence.
+
+Large spread excursions or iteration exhaustion show nonstationarity, not by
+themselves floating-point failure or absence of an acceptable gauge. A change
+of bands, projections, windows or mesh is a new construction, not merely a retry.
+The observed convergence after a target-space revision supports a construction
+and optimization-landscape explanation, not a proof of global optimality.
+Arithmetic-precision escalation remains conditional under the controlling
+protocol, rather than a routine substitute for these distinctions.
+
+\section{Data and Results}
+
+\subsection{Three settings contexts}
+
+The provisional bootstrap selected 48/192~Ry with a shifted $8^3$ mesh for
+labeled development. Its compact record contains nine unique SCF and nine linked
+diagnostic NSCF executions. It did not establish an equilibrium production
+structure, infinite-basis accuracy, valley locations or mass convergence; the
+retained warning limitations remain in force.
+
+The later relaxed-S1 SSSP 1.3.0 PBE-efficiency parent uses 42/336~Ry, fixed
+occupations and a Gamma-centered $10^3$ SCF mesh. Its accepted finite-setting
+record gives energy differences of approximately $0.6180$~meV/atom for C42
+versus C60 and $0.2903$~meV/atom for K10 versus K12, under its calculation-owned
+$1.0$~meV/atom rules. Those are finite sampled-setting comparisons, not an
+infinite-limit bound or independent toolchain validation.
+
+The prospective common B/Si/P baseline is PseudoDojo ONCVPSP v0.5 PBE
+scalar-relativistic stringent, with exact artifact admission and
+observable-specific convergence still separate requirements. The final B:Si
+acceptor/SOC branch uses the separately specified v0.4 PBE fully relativistic
+stringent family with a matching host. Library cutoff hints are starting points,
+not new calculated settings. This chapter neither replaces those decisions nor
+claims that the historical SSSP calculations qualify either production branch.
+
+\subsection{Different Wannier candidates have different outcomes}
+
+The earlier $4^3$/12-band lower-energy-frozen candidate converged natively but
+failed its intended-use comparison. Its gap was about $0.52261$~eV against
+$0.61125$~eV for the parent, a $14.50\%$ relative discrepancy against the
+historical $5\%$ target. Its valley-location comparisons passed while mass
+comparisons failed. These statements belong to that earlier candidate.
+
+The later C6-B20-W21 source uses 216 Gamma-origin construction points, 20 parent
+bands, rank 10, outer window $[-6,21]$~eV and frozen window $[-5.85,8]$~eV.
+Those are its historical consumed settings, not newly selected parameters.
+The report retains failed C6/12-band localization attempts separately from the
+later 20-band construction. An initial provider rejection of the latter was a
+false negative from comparing lossy NNKP coordinates with higher-precision
+matrix coordinates; using the canonical WIN ordering corrected that association,
+not the scientific convergence criteria.
+
+The saved C6-B20-W21 development comparison reports a gap of
+about $0.68924$~eV against $0.61125$~eV, with relative error
+$12.76\%$. Its declared gap target is $5\%$.
+All valley-location targets passed, but the gap and the aggregate mass-target
+requirement failed. The exact result states that this limits physical-fidelity
+claims without changing provider eligibility or the use of the full operator
+as the reference for a separately gated controlled reduction. It is not an
+operational reduction gate or a newly accepted material model.
+
+\subsection{A band path is context, not qualification}
+
+The retained parent-path occurrence evaluated 241 ordered points on
+$L$--Gamma--$X$--Gamma with 20 parent bands. Its diagram shows the lowest 12
+parent bands and overlays the ten full-source Wannier bands. Both use the common
+native energy reference; display subtracts the parent path VBM without fitting
+a source shift. The path gaps, $0.6114$~eV and about $0.69046$~eV, are
+sampled-path observations, not replacements for the optimized gap records.
+
+The original calculation used fixed density and suppressed new path-wavefunction
+output. Its plotted parent energies come from the retained four-decimal-eV
+printed output, not from the unchanged inherited SCF QEXSD. The diagram does
+not define a DFT/Wannier operator subtraction, certify global extrema, or qualify
+mass or mesh convergence.
+
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20/figures/parent-dft-band-diagram.pdf}
+\caption{Existing accepted-S1 parent band path and full-source Wannier overlay.
+This scalar-relativistic PBE path visualizes a source/parent discrepancy. It is
+neither a quasiparticle or experimental spectrum nor physical qualification of
+the Wannier source. No path calculation or plot was rerun for this chapter.}
+\label{fig:protocol-parent-source-band-path}
+\end{figure}
+
+\section{Discussion}
+
+The saved record supports useful but different conclusions: finite-setting
+stability for a historical parent, native convergence and structural checks for
+particular Wannier occurrences, and negative physical-fidelity development
+comparisons. It does not support merging their settings or outcomes into one
+accepted production source. Internal compression studies remain meaningful
+provided their source-relative interpretation is explicit.
+
+The older report's statement that the C6 revealed comparison was ``next'' is
+historical; that comparison is now saved and negative. Its statements about
+unexecuted or failed predecessors remain attached to those predecessors.
+The current source-specific continuation is governed by CSD0, CSD1, independent
+CSD1-V, CSD2, human CSD3 and HF0--HF4, followed by an explicitly selected
+successor. The retained producer/verifier correlation does not remove the two
+rank-nine failures or establish the pending electronic symmetry actions.
+
+A new production branch therefore requires its own verified artifacts,
+scientifically authorized settings and qualification evidence. None is supplied
+by this narrative or by the existing parent-path figure. Independent numerical
+reconstruction, publication qualification and any new calculator execution
+remain separate work requiring their applicable authority.
+\clearpage

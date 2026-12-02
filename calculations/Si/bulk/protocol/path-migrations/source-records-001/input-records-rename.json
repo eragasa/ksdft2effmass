@@ -1,0 +1,51 @@
+{
+  "reason": "Operator accepted the clearer name input-records; source was ambiguous with program source code.",
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/protocol/source/README.md",
+      "new_path": "calculations/Si/bulk/protocol/input-records/README.md",
+      "byte_size": 1954,
+      "sha256": "c5f277ef4af779821b21833c8e8ca9bf349c0a0b2a5671f83654b27372f68a81"
+    },
+    {
+      "old_path": "calculations/Si/bulk/protocol/source/s30-state-identification-review.md",
+      "new_path": "calculations/Si/bulk/protocol/input-records/s30-state-identification-review.md",
+      "byte_size": 6723,
+      "sha256": "f13b8d96e8295f48c031662800bcb5a8d88e45bf62733f8e69212d7de4e48d5b"
+    },
+    {
+      "old_path": "calculations/Si/bulk/protocol/source/s30-state-space-identification.md",
+      "new_path": "calculations/Si/bulk/protocol/input-records/s30-state-space-identification.md",
+      "byte_size": 14877,
+      "sha256": "06da1f2590c2700380efce4b90b2d25e2e4abcc828bc7701bda99f800c7c3610"
+    },
+    {
+      "old_path": "calculations/Si/bulk/protocol/source/source-admission-preflight.md",
+      "new_path": "calculations/Si/bulk/protocol/input-records/source-admission-preflight.md",
+      "byte_size": 4424,
+      "sha256": "c981f0fb843fb89cebf8fb931a386af733ca05de9757b8507258b18ba2f442db"
+    },
+    {
+      "old_path": "calculations/Si/bulk/protocol/source/source-association-review.md",
+      "new_path": "calculations/Si/bulk/protocol/input-records/source-association-review.md",
+      "byte_size": 7005,
+      "sha256": "cf278aedacac3ef6587d6f75f154b5b0166146e09a054dbeb19e6f57b8cf4fb1"
+    },
+    {
+      "old_path": "calculations/Si/bulk/protocol/source/source-associations.md",
+      "new_path": "calculations/Si/bulk/protocol/input-records/source-associations.md",
+      "byte_size": 14220,
+      "sha256": "e25c91f03f733ab52254213b629310e8688b9358c139229b435f417b2a71e2d0"
+    },
+    {
+      "old_path": "calculations/Si/bulk/protocol/source/source-state-assertions.json",
+      "new_path": "calculations/Si/bulk/protocol/input-records/source-state-assertions.json",
+      "byte_size": 17424,
+      "sha256": "c01997f800728dfb7ac1925e8719af22033d4437949c72a3294850dd87a3add3"
+    }
+  ],
+  "contents_changed": false,
+  "runtime_change": "The existing checker now reads the same declaration from protocol/input-records/. Expected name, size and checksum are unchanged. No old-path fallback.",
+  "history": "migration.json remains the record of the earlier move from analysis to protocol/source. This explicit second map connects that intermediate name to the current folder. Earlier preserved documents and source snapshots are not rewritten.",
+  "commit_or_calculation": false
+}

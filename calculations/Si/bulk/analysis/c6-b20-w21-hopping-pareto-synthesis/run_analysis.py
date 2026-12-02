@@ -97,14 +97,14 @@ BOUND_INPUTS = (
     EvidenceBinding(
         identity="development_408_inventory",
         relative_path=(
-            "analysis/withheld-parent-validation-preflight/withheld-kpoint-manifest.json"
+            "evaluation/development-parent-comparison/inputs/withheld-kpoint-manifest.json"
         ),
         sha256=DEVELOPMENT_INVENTORY_SHA256,
     ),
     EvidenceBinding(
         identity="development_408_parent_overlay",
         relative_path=(
-            "analysis/c6-b20-w21-revealed-408-development/development-result.json"
+            "evaluation/development-parent-comparison/development-result.json"
         ),
         sha256="bb1a6d0fab5d08fecaa0d86cbfe00e8670e7f089e289c6fabc59c32c6f76991d",
     ),

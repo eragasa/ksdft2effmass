@@ -1,0 +1,334 @@
+\chapter{Silicon Fidelity and Band-Edge Evaluation Procedures}
+\label{ch:fidelity-evaluation-procedures}
+
+\section{Abstract}
+
+The retained fidelity ladder evaluates frozen reductions at fitted points, on
+independent interpolation meshes and through local band-edge observables.
+This chapter specifies its mesh roles, operational valley searches, Cartesian
+Hessian stencils, mass conventions and three-band valence construction.
+The intermediate witness has small all-band spectral RMS yet a large
+source-relative principal-mass change, illustrating why those diagnostics are
+not substitutes. The first bound-limited valley attempt remains distinct from
+the final multistart result. Implementation fallbacks and the limits of polar
+transport and least-squares residuals are stated without changing the code.
+All observations are retained producer-checked development evidence, not new
+calculations or silicon validation. No model is refitted and no 402-point
+confirmation values are opened.
+
+\section{Introduction}
+
+A finite average of band-energy differences tests neither all momenta nor the
+curvature near a particular minimum. Exact integrated operator error, sampled
+spectral error, local extremum location and local derivatives answer different
+questions. The evaluation procedure must also distinguish evidence of numerical
+stability from evidence that the parent model describes silicon adequately.
+
+The full C6--B20--W21 rank-ten Wannier operator is the reference. Three earlier
+shell-scale witnesses, H-shell-05, H-shell-10 and H-shell-16, retain 79, 201 and
+371 effective representatives. Their vectors are frozen before this ladder;
+these are not newly selected literal cutoffs or newly accepted models.
+The original conduction and valence chapters retain the saved plots and result
+narratives. This chapter supplies additional procedure detail without
+regenerating those figures. Detailed shell-radius, refitting-gradient,
+optimizer-start and scale-vector documentation remains separate work; the
+broader G06 inventory is not closed merely by documenting evaluation.
+
+\clearpage
+\section{Theory}
+
+\subsection{Coordinates, references and the distinct evaluation roles}
+
+Let $\mathbf k=B\boldsymbol\kappa$, with Cartesian $\mathbf k$ in
+\AA$^{-1}$, dimensionless primitive reciprocal $\boldsymbol\kappa$, and
+$B=2\pi A^{-\mathsf T}$ for the accepted direct basis. Displacing a Cartesian
+wavevector by $\delta\mathbf k$ therefore samples
+$(\boldsymbol\kappa+B^{-1}\delta\mathbf k)\bmod1$, not
+$\boldsymbol\kappa+\delta\mathbf k$. Matrix comparisons use the same
+orthonormal Wannier coordinates, native energy zero and eV unit, with no
+independent energy shift. This does not replace the ultrasoft parent metric
+with the identity.
+
+The historical inventories have different roles:
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}lX@{}}\toprule
+Inventory & Role and limitation\\\midrule
+Parent K10 SCF & Parent electronic-structure sampling, not the later interpolation grid.\\
+C6 construction216 & Source construction and represented-field sampling; not dense validation.\\
+Revealed408 & Development geometry used in fitting/evaluation; no direct-parent labels enter this source-only ladder.\\
+$12^3,20^3,32^3$ & Frozen-model interpolation tests, not new DFT calculations or new fitting data.\\
+Sector starts and stencils & Operational local feature evaluation, not a global-extremum proof.\\
+241-point parent path & Separately retained contextual diagram, not a fitting inventory or global-gap search.\\
+Unobserved402 & Excluded confirmation values, not consumed by this chapter or ladder.\\\bottomrule
+\end{tabularx}
+\end{center}
+A larger interpolation grid does not increase the DFT cutoff or construction
+mesh, change retained rank, or repair an inadequate Wannier parent.
+
+\subsection{Coefficient integration versus sampled losses}
+
+For unique effective ordinary coefficients of the represented Hermitian fields,
+normalized reciprocal integration gives the per-state operator RMS in eV,
+\begin{equation}
+ E_{\rm op,BZ}^2=\frac1{10}\int_{[0,1)^3}
+ \|H_{\rm r}(\boldsymbol\kappa)-H_W(\boldsymbol\kappa)\|_F^2\,d^3\boldsymbol\kappa
+ =\frac1{10}\sum_{\mathbf m}\|\Delta T_{\mathbf m}\|_F^2.
+\end{equation}
+The unit-volume reduced cube supplies the normalized measure. This Parseval
+quantity requires a fixed coefficient convention; it is not estimated from the
+408-point list. The normalized loss is $E_{\rm op,BZ}/E_0$, with reporting scale
+$E_0=1$~eV, not an acceptance tolerance.
+
+On the Gamma-origin tensor grids
+\begin{equation}
+ \mathcal G_N=\{(i/N,j/N,k/N):i,j,k=0,\ldots,N-1\},
+ \qquad N\in\{12,20,32\},
+\end{equation}
+the producer retains all-band RMS, maximum and 95th-percentile absolute ordered
+spectral errors, band-4 errors and sampled per-state operator RMS. A spectral
+RMS averages over ten states and all selected points; an operator RMS averages
+squared Frobenius differences per state. Their units may both be eV without
+the metrics being interchangeable. Agreement across these three grids is an
+observed interpolation trend, not a continuum-convergence certificate.
+
+\subsection{Operational six-valley capture}
+
+The script maps each fractional point to a minimum-norm Cartesian image among
+27 shifts with components $-1,0,1$. It then assigns the dominant absolute
+Cartesian component and its sign to one of six sectors. This describes the
+implemented image inventory, not a newly proved nearest-lattice algorithm.
+Ties use the array's first maximum component; the zero vector's label is an
+indexing convention, not a physical valley identification.
+
+For each model and sector, the eight lowest band-4 points from the $32^3$
+coarse grid supplement the source valley coordinate. Each start has its own
+Cartesian displacement box. The local function is
+\begin{equation}
+ f(\delta\mathbf k)=\epsilon_4\!\left[
+ (\boldsymbol\kappa_{\rm start}+B^{-1}\delta\mathbf k)\bmod1\right],
+ \qquad \delta\mathbf k\in[-0.12,0.12]^3\ \text{\AA}^{-1}.
+\end{equation}
+All band indices here are zero-based. The recorded final controls are L-BFGS-B,
+240 iterations at most, \texttt{ftol}$=10^{-14}$ and
+\texttt{gtol}$=10^{-10}$. No analytic Jacobian is supplied in the inspected
+minimizer call; its optimization gradient approximation is distinct from the
+later explicitly sampled Hessian and gradient diagnostics.
+
+A candidate with the wrong final signed-axis label is not eligible for that
+sector. The implementation selects the lowest successful matching result if
+one exists; otherwise it can select the lowest matching unsuccessful result
+and retain its failure flag. It raises when no candidate matches the sector.
+Thus the code is not a universal success-only admission gate. The stored v2
+study reports success and no active local bound for all selected valleys.
+The bound flag uses $|\delta k_i|\geq0.12-10^{-8}$ in inverse angstrom.
+These bounded searches identify operational sector minima, not certified global
+minima. No optimizer or tolerance is changed here.
+
+\subsection{Cartesian derivatives and mass units}
+
+At a fixed identified minimum, write $E_*=E(\mathbf k_*)$ in the
+following stencil expressions. For Cartesian step $h$, central derivatives are
+\begin{align}
+ g_i&=\frac{E(\mathbf k_*+h\mathbf e_i)-E(\mathbf k_*-h\mathbf e_i)}{2h},\\
+ K_{ii}&=\frac{E(\mathbf k_*+h\mathbf e_i)-2E_*+E(\mathbf k_*-h\mathbf e_i)}{h^2},\\
+ K_{ij}&=\frac{E(\mathbf k_*+h\mathbf e_i+h\mathbf e_j)
+ -E(\mathbf k_*+h\mathbf e_i-h\mathbf e_j)}{4h^2}\nonumber\\
+ &\quad+\frac{-E(\mathbf k_*-h\mathbf e_i+h\mathbf e_j)
+ +E(\mathbf k_*-h\mathbf e_i-h\mathbf e_j)}{4h^2}\quad(i\ne j).
+\end{align}
+$g_i$ has units eV\,\AA, and $K_{ij}$ has units eV\,\AA$^2$. The ladder uses
+$h=0.002$~\AA$^{-1}$. The comprehensive analysis reuses the final valley
+coordinates without reoptimization and evaluates
+$h\in\{0.001,0.002,0.005,0.01\}$~\AA$^{-1}$, retaining $0.002$ as primary.
+Gradient residual and stencil variation are diagnostics, not error enclosures.
+
+Writing $C=\hbar^2/m_e\simeq7.619964$~eV\,\AA$^2$ in the declared conversion,
+\begin{equation}
+ M^{-1}=K/C,\qquad M=CK^{-1},\qquad m_i/m_e=C/\kappa_i,
+\end{equation}
+where $\kappa_i$ are eigenvalues of $K$ and $M$ is dimensionless. The rounded
+value of $C$ is descriptive; exact stored tensors are not recomputed from it.
+An inverse requires the intended invertible curvature object. A singular or
+incorrect-sign curvature is not repaired by a pseudoinverse or clipped mass.
+For positive principal masses, the retained geometric conventions are
+\begin{align}
+ m_{{\rm DOS},v}&=(m_{v1}m_{v2}m_{v3})^{1/3},&
+ m_{{\rm cond},v}&=3/\sum_i m_{vi}^{-1},\\
+ m_{{\rm DOS},6}&=\left[\sum_v\sqrt{m_{v1}m_{v2}m_{v3}}\right]^{2/3},&
+ m_{{\rm cond},6}&=3/\operatorname{tr}\left[\tfrac16\sum_vM_v^{-1}\right].
+\end{align}
+Here the summary masses denote numerical values in electron-mass units.
+These conventions do not supply occupations, scattering, temperature, density,
+a physical density of states or a transport solution.
+
+\subsection{Valence subspaces and the failure of ordered branch labels}
+
+At Gamma, zero-based bands 1--3 define the upper-valence cluster. For source
+and candidate orthonormal frames $X_W,X_r$, singular values of $X_W^\dagger X_r$
+give principal angles $\arccos\sigma_i$; projector discrepancy is
+$\|X_rX_r^\dagger-X_WX_W^\dagger\|_F$. Cluster energies, centroid and splitting
+measure internal operator fidelity separately from subspace preservation.
+
+The ordered-branch diagnostic samples five positive points and their negative
+partners along normalized [100], [110] and [111], within half-windows
+$w\in\{0.005,0.01,0.02\}$~\AA$^{-1}$. It fits
+$E_n(t)=c_n+a_nt^2+b_nt^4$ and reports apparent curvature $2a_n$.
+Only negative curvature receives apparent hole mass $-C/(2a_n)$; missing masses
+are not replaced by positive magnitudes. Ordered eigenvalues can exchange
+identity at a degeneracy, so apparent stability after artificial splitting
+does not validate a scalar source branch mass.
+
+\subsection{Transported quadratic cluster operator}
+
+For each model separately, use its Gamma frame $X_0$ and displaced cluster
+frame $X(\mathbf q)$, where $\mathbf q$ now means a Cartesian displacement.
+Define
+\begin{equation}
+ X_0^\dagger X(\mathbf q)=L\Sigma R^\dagger,\qquad Q=LR^\dagger,
+ \qquad \mathcal H(\mathbf q)=Q\operatorname{diag}[\epsilon(\mathbf q)]Q^\dagger.
+\end{equation}
+The orientation matters: $Q$ maps displaced eigen-coordinates into Gamma
+coordinates; it is the adjoint of the corresponding right action on frames.
+The inspected polar helper forms a full SVD factor without an explicit
+singular-value rejection gate. The stored maximum principal angle is a
+conditioning diagnostic, not a rank-qualified unique-transport certificate.
+Clipping singular values into $[0,1]$ for angle reporting is not rank repair.
+No new rejection threshold or null-space completion policy is adopted here.
+
+Fit the even response
+$\Delta\mathcal H_+(\mathbf q)=\tfrac12[\mathcal H(\mathbf q)+\mathcal H(-\mathbf q)]-\mathcal H(0)$
+to six Hermitian coefficient matrices:
+\begin{align}
+ \Delta\mathcal H_{\rm fit}(\mathbf q)
+ &=q_x^2B_{xx}+q_y^2B_{yy}+q_z^2B_{zz}\nonumber\\
+ &\quad+2q_xq_yB_{xy}+2q_xq_zB_{xz}+2q_yq_zB_{yz}.
+\end{align}
+The 13 unoriented rays are normalized nonzero triples from
+$\{-1,0,1\}^3$ after identifying opposite signs. Four positive radii
+$w/4,w/2,3w/4,w$ give 52 even matrix observations per window. Both signs are
+evaluated before averaging; these are not 52 independently observed bands.
+The real design columns are $(q_x^2,q_y^2,q_z^2,2q_xq_y,2q_xq_z,2q_yq_z)$.
+Complex least squares fits all nine matrix entries using
+\texttt{numpy.linalg.lstsq} with \texttt{rcond=None}. Returned rank and singular
+values are not used as an additional fit-admission gate. Each resulting
+coefficient is replaced explicitly by its Hermitian part.
+
+The stored fit RMS is the Frobenius response residual per three retained states:
+\begin{equation}
+ R_{\rm fit}=\left[\frac1{3N_q}\sum_a
+ \|\Delta\mathcal H_+(\mathbf q_a)-\Delta\mathcal H_{\rm pred}(\mathbf q_a)\|_F^2\right]^{1/2}.
+\end{equation}
+The inspected script evaluates this residual before final Hermitian projection
+of the fitted coefficients. It is not independently recomputed here or
+relabeled as an exact post-projection residual or a physical error bar.
+
+For a unit direction $\mathbf n$, the curvature channels are eigenvalues of
+\begin{equation}
+ 2B(\mathbf n)=2\left[\sum_i n_i^2B_{ii}
+ +2\sum_{i<j}n_in_jB_{ij}\right].
+\end{equation}
+Candidate Gamma coefficients are polar-conjugated into the source Gamma frame
+before the joint coefficient comparison. The stored joint norm sums over the
+six coefficient matrices once, not over nine ordered Cartesian pairs. Window
+sensitivity compares with the primary $w=0.01$~\AA$^{-1}$ field by the same
+normalized norm. When $\mathcal H(0)$ is already split, these channels describe
+the quadratic matrix, not automatically Hessians of its ordered eigenbranches.
+They are non-SOC orbital channels, not physical HH/LH/SO, Luttinger or acceptor
+parameters.
+
+\subsection{Gap definitions and sampling limits}
+
+The ladder's feature gap compares the lowest identified conduction-sector
+energy with Gamma band 3. A dense-mesh indirect gap instead uses the sampled
+band-4 minimum and sampled band-3 maximum. Neither is a global-extremum proof.
+The comprehensive analysis also retains all ten ordered-band ranges and
+bandwidths on $32^3$ and direct gaps at Gamma, six conventional
+$\pm(2\pi/a)\mathbf e_i$ X points and eight $(\pi/a)(\pm1,\pm1,\pm1)$ L
+points. Equivalent-point spreads are finite symmetry diagnostics.
+
+Same-gauge operator and spectral differences retain their common native zero.
+Where an edge-relative value is required, the comprehensive request specifies
+each model's own Gamma VBM; that presentation convention must not silently
+shift a matrix-residual target. Local gap changes are reduced-model minus
+full-source differences, not DFT-parent or experimental errors.
+
+\section{Methodology}
+
+Only retained requests, scripts, results, report prose and existing figures
+were inspected. The original preliminary ladder attempt, final v2 ladder,
+comprehensive scalar/cluster analysis and later multiband amendment retain
+separate identities. In particular, five-point positive-ray controls in the
+original branch-fit request are not substituted for four radii on 13 rays in
+the multiband script. Existing imports and current source observations do not
+authenticate historical runtime bytes by themselves.
+
+The source inventory
+\path{protocol/fidelity-evaluation-procedures-chapter-sources.json} binds the
+inspected records and observed implementation limitations. No numerical script was
+imported or executed, no valleys or tensors were recomputed, no least-squares
+fit was rerun and no plot was regenerated. Unobserved402 remains excluded.
+The construction216, revealed408 and unobserved402 roles remain distinct.
+
+\section{Data and Results}
+
+The saved ladder gives the following rounded source-relative RMS values in eV.
+Ratios are quoted as reported, not recomputed from rounded entries:
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{Spectral} & \multicolumn{3}{c}{Operator}\\
+Witness & 408 & $32^3$ & Ratio & 408 & Parseval & Ratio\\\midrule
+H-shell-05 & 0.07242 & 0.18196 & 2.51 & 0.12814 & 0.26004 & 2.03\\
+H-shell-10 & 0.01320 & 0.02785 & 2.11 & 0.03229 & 0.05956 & 1.84\\
+H-shell-16 & 0.000404 & 0.000657 & 1.62 & 0.001394 & 0.001747 & 1.25\\\bottomrule
+\end{tabular}
+\normalsize
+\end{center}
+Reported $12^3$ to $32^3$ spectral changes are approximately 0.58\%, 1.38\% and
+1.23\%; sampled operator RMS agrees with Parseval within $5.56\times10^{-17}$~eV.
+These finite observations do not certify reciprocal continuum accuracy.
+
+The preliminary source-centered search reached its $0.08$~\AA$^{-1}$ bound
+for the H-shell-05 y valleys. The saved v2 method changes evaluation to the
+multistart $0.12$ box, not the frozen Hamiltonians. All selected v2 valley
+searches report success and no active bound; full-source valley energies agree
+with the earlier characterization within $1.51\times10^{-14}$~eV.
+The initial attempt remains retained, not overwritten or relabeled as final.
+
+H-shell-10 has dense all-band RMS below 0.028 eV while a principal mass changes
+by about 53.2\% from the source. The maximum reported four-stencil mass spread
+is below 0.172\%; stencil variation alone does not explain that reduction effect.
+The separate mass-convention audit reports maximum difference about
+$6.22\times10^{-15}$ in dimensionless mass units when recomputing formulas from
+saved tensors. It does not independently reconstruct valleys, Hessians, source
+fields or numerical differentiation. The source remains inadequate against
+separate revealed DFT-parent gap and most mass targets.
+
+At Gamma, the saved source splitting is about 0.02495 meV; H-shell-05,
+H-shell-10 and H-shell-16 split it by about 102.175, 54.806 and 2.496 meV.
+These observations explain why a recognizable cluster projector does not imply
+preservation of its internal Hamiltonian. The earlier valence chapter retains
+the full channel tables and plots; none is promoted to physical hole parameters.
+
+\section{Discussion}
+
+This escalation is deliberately one way: evaluated diagnostics do not refit the
+frozen witnesses. Fitted-point, dense-grid, integrated and local errors remain
+separate observations. Bounded searches, finite stencils, finite windows and
+polar conditioning constrain their interpretation rather than supply global
+bounds. A shared numerical algorithm controls a comparison convention; it does
+not independently validate that algorithm or its physical reference.
+
+The unsuccessful-search fallback and ungated SVD polar helper are disclosed
+implementation limits, not new behaviors to exercise or silently repair.
+Recorded positive outcomes must be read with their own success, bound and angle
+diagnostics. Independent reconstruction, runtime error bounds and material
+validation remain separate requirements. Documenting methods changes neither
+scientific acceptance nor the original source-time status.
+
+Detailed refitting controls, analytic gradients and complete shell/scale-vector
+inventories remain open beyond this evaluation chapter. The nineteen earlier
+chapter sources, four frozen protocols, original owner records and figures are
+preserved. No calculator execution, source/window/remedy selection, Formal
+access, publication, commit or new scientific gate follows.
+\clearpage

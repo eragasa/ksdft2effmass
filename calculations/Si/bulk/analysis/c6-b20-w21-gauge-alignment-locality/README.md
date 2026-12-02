@@ -28,7 +28,7 @@ A frozen request must authenticate the applicable exact bytes from:
 - [`../c6-b20-w21-untruncated-characterization/`](../c6-b20-w21-untruncated-characterization/)
   — S30 source identity, native HR/Wigner--Seitz reconstruction, units, energy
   reference, lattice, and structural checks;
-- [`../c6-b20-w21-revealed-408-development/`](../c6-b20-w21-revealed-408-development/)
+- [saved DFT comparison](../../evaluation/development-parent-comparison/)
   — the revealed 408-point direct-parent development overlay;
 - [`../construction-mesh-adequacy-recommendation/`](../construction-mesh-adequacy-recommendation/)
   — exact C6 construction coordinates and the unobserved 402-point confirmation

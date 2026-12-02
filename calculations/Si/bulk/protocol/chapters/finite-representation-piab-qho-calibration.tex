@@ -1,0 +1,365 @@
+\chapter{Finite-Representation Calibration with the Box and Oscillator}
+\label{ch:piab-qho-calibration}
+
+\section{Abstract}
+
+The particle in a box and harmonic oscillator separate errors that are easily
+confused in reduced Hamiltonians. The saved PIAB1D calculation solves a finite
+Dirichlet matrix accurately while its energies still differ from the continuum;
+compression onto its exact finite spectral subspace introduces no leakage.
+The QHO1D calculation compares a finite-box grid operator with a number-state
+reference only after an explicit common-coordinate injection. Its small-box
+regime shows why refining the grid need not recover the real-line oscillator.
+This chapter documents the retained methods, observed results and eleven
+unchanged figures. Finite algebra, mode resolution, boundary closure, retained
+dimension, sampled-state alignment and arithmetic remain separate channels.
+These are unsealed calibration calculations, not silicon validation, rigorous
+error bars or new Formal results. No numerical or plotting program was rerun.
+
+\section{Introduction}
+
+An eigenpair belongs to an operator on a declared domain. Accurate solution of a
+finite matrix is therefore not equivalent to accurate representation of an
+underlying differential operator. Nor does exact compression of that matrix
+establish that the compressed model describes a material. The calibration
+problems make those distinctions observable without needing a DFT parent.
+
+For the box, the continuum differential operator, finite-difference matrix,
+computed eigensystem and low-energy compression are distinct objects. For the
+oscillator, replacing the real line by a finite interval changes the domain
+before any grid is introduced. A comparison between a grid and a number-state
+matrix additionally requires a map between their unequal coordinate spaces.
+The presentation's generic DFT--PAW parent example is not a relabeling of the
+historical scalar-relativistic ultrasoft silicon source.
+
+These examples supply the conceptual bridge in the ICMSEP paper, not evidence
+for its silicon numbers. Increasing a plane-wave cutoff, construction mesh,
+retained rank, hopping support or evaluation inventory addresses different
+limits. Restoring all native Wannier blocks returns the fixed Wannier source,
+not its DFT parent. The scalar Mathieu precursor and historical silicon tutorial
+records remain separately owned: the former does not prove the rank-two
+headline, and tutorial controls do not qualify production silicon.
+
+\section{Theory}
+
+\subsection{PIAB: continuum operator and finite matrix}
+
+The time-independent equation $\widehat H|\psi_r\rangle=E_r|\psi_r\rangle$
+has spectral and coordinate representations. Formally,
+$H(x,x')=\langle x|\widehat H|x'\rangle$ acts through
+$\int H(x,x')\psi_r(x')\,dx'=E_r\psi_r(x)$; an unbounded differential
+operator requires its domain and may require a distributional kernel, not an
+ordinary matrix-valued function. In contrast, a finite orthonormal eigensystem
+gives the matrix identity $H_h=\sum_r E_{r,h}u_ru_r^{\mathsf T}$.
+Both representations need states as well as energies: an eigenvalue list alone
+does not fix the coordinate-space operator.
+
+On $0<x<L$, the zero-interior-potential box has
+$\widehat H=-\hbar^2\partial_x^2/(2m)$ with homogeneous Dirichlet domain.
+Its states and energies are
+\begin{equation}
+ \psi_r(x)=\sqrt{2/L}\sin(r\pi x/L),\qquad
+ E_r=\frac{\hbar^2\pi^2r^2}{2mL^2},\quad r=1,2,\ldots.
+\end{equation}
+Boundary conditions belong to the operator domain, not a finite endpoint
+potential. An expansion in continuum eigenstates reconstructs the operator
+through its action on that domain; it is not a finite matrix equality.
+
+Use $d$ independent interior coordinates and $N=d+2$ endpoint-inclusive nodes,
+with $h=L/(d+1)$. This resolves the reports' two grid-count conventions: the
+core execution's eight interior coordinates mean $d=8$, $N=10$, not ten
+independent degrees of freedom. The centered matrix and its exact eigenvalues
+are
+\begin{align}
+ H_h=T_{D,h}&=\frac{\hbar^2}{2mh^2}\operatorname{tridiag}(-1,2,-1),\\
+ E_{r,h}&=\frac{2\hbar^2}{mh^2}
+ \sin^2\!\left(\frac{r\pi}{2(d+1)}\right),\quad 1\leq r\leq d.
+ \label{eq:calibration-discrete-box}
+\end{align}
+The Euclidean-normalized eigenvectors are
+$u_{jr}=\sqrt{2/(d+1)}\sin[jr\pi/(d+1)]$. Their sine values at the nodes
+can be correct even when the continuum energies are not. Indeed,
+\begin{equation}
+ \frac{E_{r,h}}{E_r}
+ =\left[\frac{\sin\xi}{\xi}\right]^2,
+ \qquad \xi=\frac{r\pi}{2(d+1)}.
+ \label{eq:calibration-mode-resolution}
+\end{equation}
+For fixed $r$, the small-$h$ energy error is second order. At a fixed nonzero
+fractional index $r/(d+1)$, the ratio does not approach one. Modewise
+convergence is not uniform accuracy over every eigenvalue of an expanding
+matrix.
+
+\subsection{Invariant retention, leakage and normalization}
+
+With $U_M$ the lowest $M$ orthonormal finite eigenvectors, set
+$P=U_MU_M^{\mathsf T}$ and $Q=I-P$. Exact finite spectral identities give
+\begin{equation}
+ H_hU_M=U_MD_h,\quad U_M^{\mathsf T}H_hU_M=D_h,\quad QH_hU_M=0,
+ \label{eq:calibration-invariant-compression}
+\end{equation}
+where $D_h$ contains discrete energies. The embedded $PH_hP$ is $d\times d$;
+the reduced coordinate matrix is $M\times M$. Subtracting them requires an
+explicit embedding, not equal names. Replacing $D_h$ with the continuum
+$D=\operatorname{diag}(E_1,\ldots,E_M)$ instead gives
+$H_hU_M-U_MD=U_M(D_h-D)$, a dispersion residual, not projection leakage.
+For a non-invariant trial space, $QHP$ can be nonzero independently of solver
+accuracy. Exact frozen-window inclusion is not a general guarantee of
+invariance or off-node derivative fidelity in a disentangled Wannier space.
+
+The box calculation uses $L=m=\hbar=1$. Solver vectors satisfy
+$u^{\mathsf T}u=1$; nodal amplitudes for the homogeneous-Dirichlet quadrature
+are $u/\sqrt h$, with interior mass matrix $hI$. Endpoint-inclusive trapezoidal
+weights and the interior restriction are retained separately. This constant
+weight rescales normalization without changing the projector or compression
+when the metric is used consistently. It does not authorize substituting the
+Euclidean metric for an arbitrary nonuniform or ultrasoft overlap matrix.
+
+The stored retained-dimension rule uses a finite canonical ensemble,
+\begin{equation}
+ w_{>M}=\frac{\sum_{r>M}^{d}e^{-\beta E_{r,h}}}
+ {\sum_{r=1}^{d}e^{-\beta E_{r,h}}},\qquad
+ M_* =\min\{M:w_{>M}\leq\tau\}.
+\end{equation}
+The weights depend on the declared temperature/ensemble, not on eigenvalues
+being probabilities. For a specified pure state the omitted probability is
+instead $\sum_{r>M}|c_r|^2$. A small finite canonical tail does not bound
+continuum discretization error or justify a semiconductor rank selection.
+
+\subsection{Residual meaning precedes a norm or a potential label}
+
+For this box $H_h=T_{D,h}$, consistent and unmatched compression give
+\begin{align}
+ R_{\rm cons}&=PH_hP-PT_{D,h}P=0,\\
+ R_{\rm un}&=PH_hP-T_{D,h}=-QT_{D,h}Q.
+\end{align}
+The unmatched residual is the discarded kinetic sector, not a newly identified
+potential. The declared cyclic closure adds corner couplings to the same
+finite coordinate space, so
+$R_{\rm bc}=H_{D,h}-H_{{\rm cyclic},h}$ isolates a boundary realization
+change. It is not a potential-energy term either.
+
+Frobenius, spectral and maximum-entry norms respectively measure different
+aggregate, action and coordinate-local properties. A same-grid ratio
+$\|R\|_*/\|H_h\|_*$ removes one representation scale but does not align
+different grid spaces. Likewise an exact additive split $H=(T-K)+K$ gives no
+physical interpretation to $K$ without justified component classes. A sufficient
+uniqueness condition is
+$(\mathcal K-\mathcal K)\cap(\mathcal V-\mathcal V)=\{0\}$.
+More expressive fitting classes can lower residuals without becoming more
+physical.
+
+\subsection{QHO: a finite box and an explicit common-coordinate injection}
+
+The oscillator uses nondimensional $\hbar=m=\omega=1$. On the real line,
+$E_n=n+\tfrac12$ and the normalized Hermite states are
+\begin{equation}
+ \psi_n(x)=\frac{H_n(x)e^{-x^2/2}}{\pi^{1/4}\sqrt{2^n n!}},\qquad n\geq0.
+\end{equation}
+A Dirichlet grid on $[-b,b]$ instead represents
+$H_{b,h}=-\tfrac12\Delta_h+\tfrac12\operatorname{diag}(x_i^2)$ on its
+interior coordinates. Real-line Hermite states do not exactly satisfy this
+finite-box boundary. Refining $h$ at fixed $b$ does not remove that change of
+domain.
+
+For retained dimension $K$, sample $S_{in}=\sqrt h\,\psi_n(x_i)$ and form
+\begin{equation}
+ G=S^{\mathsf T}S,\qquad R=G^{-1/2},\qquad J=SR,\qquad
+ D_K=\operatorname{diag}(n+\tfrac12)_{n=0}^{K-1}.
+\end{equation}
+The inverse square root requires a positive definite Gram matrix. No
+pseudoinverse, dropped state or rank repair is inferred. Exact Gram algebra
+would make $J$ isometric; the computed binary64 construction has a separately
+measured defect. Only after defining this injection is
+\begin{equation}
+ \Delta_{b,h,K}=J^{\mathsf T}H_{b,h}J-D_K
+ \label{eq:calibration-qho-pullback}
+\end{equation}
+a comparison on common ordered number-state coordinates. It is not a
+subtraction of the full grid matrix from a $K\times K$ matrix.
+
+Using the direct diagonal $D_K$ is intentional. Truncated ladder matrices on
+states $0,\ldots,K-1$ have commutator
+$I-K|K-1\rangle\langle K-1|$; rebuilding the symmetric ladder Hamiltonian
+from their products subtracts $K/2$ times that top-state projector from $D_K$.
+For an exact isometry, compression fails to preserve products by
+\begin{equation}
+ J^{\mathsf T}ABJ-(J^{\mathsf T}AJ)(J^{\mathsf T}BJ)
+ =J^{\mathsf T}A(I-JJ^{\mathsf T})BJ.
+\end{equation}
+This exact finite algebra is a different channel from a finite spatial box.
+The report's formal highest-state index is $K_F=K-1$, whereas its Python
+retained dimension is $K$. No new Formal theorem or runtime certificate is
+claimed by this exposition.
+
+\subsection{Discrepancy and residual diagnostics}
+
+The oscillator retains $\|\Delta\|_F$, its reference-normalized ratio, separate
+diagonal/off-diagonal norms, $\|G-I\|_F$, $\|J^{\mathsf T}J-I\|_F$ and
+$\rho=\|H_{b,h}J-JD_K\|_F$. For an exact isometry,
+\begin{equation}
+ \Delta=J^{\mathsf T}(H_{b,h}J-JD_K),\qquad
+ \|\Delta\|_F\leq\rho.
+\end{equation}
+The binary64 observations are not interval-certified bounds. Diagonal and
+off-diagonal squared norms add to the squared total, not their unsquared norms.
+At fixed $b,K$, adjacent-grid changes compare the two pulled-back
+$K\times K$ matrices, never unequal-dimensional parent grid matrices. Such a
+change is neither a continuum error estimate nor a convergence certificate.
+
+\section{Methodology}
+
+The retained PIAB core uses eight interior coordinates and three retained
+states. Its source declares $\beta=0.1$ in inverse control-energy units and
+$\tau=0.01$ before selection; the finite ensemble then returns $M_*=3$.
+The dense grid series covers every interior dimension $8,9,\ldots,256$,
+separating fixed low modes, fixed higher modes and fractional mode indices.
+These historical choices are not new scientific thresholds.
+
+The retained QHO sweep is the 27-case ordered Cartesian product
+$b\in\{4,6,8\}$, requested spacing $h\in\{0.2,0.1,0.05\}$ and
+$K\in\{2,4,6\}$. The realized spacing and interior dimension are recorded,
+not replaced by the requested value by assumption. The state-resolved panel
+uses $(b,h,K)=(8,0.05,6)$ and displays four sign-aligned states. The sign choice
+is only for comparison. Numerical Gram normalization is distinguished from an
+exact isometry premise.
+
+The maintained executions are
+\path{piab1d/executions/direct-core-n8-m3/} and
+\path{qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/},
+relative to \path{calculations/}. Both have stored verification and rendering
+records and remain unsealed. PIAB verification independently reconstructs the
+finite difference matrix and discrete/continuum references. QHO verification
+uses independent Hermite evaluation, direct matrix construction and a separate
+norm route. These are recorded finite-problem checks, not replayed here.
+Prior QHO flat-case and semantic-section executions remain distinct, unchanged
+records; this chapter does not replace them with the maintained norm-owner run.
+
+The QHO adjacent-grid table is later typed post-analysis of saved case matrices,
+not another stage retroactively added to the execution. Its 18 pairs and 90
+reported derivation checks do not independently reconstruct the input matrices.
+Report-level formal crosswalks describe exact identities under their stated
+premises, not a new audit of Lean or a proof about serialized arrays. Original
+bibliographies remain unchanged; citation consolidation remains separate work.
+Bindings are in \path{protocol/piab-qho-calibration-chapter-sources.json}.
+No producer, verifier, cross-grid analysis or renderer was run for this chapter.
+
+\section{Data and Results}
+
+\subsection{Box: algebraic accuracy is not continuum accuracy}
+
+The stored finite reconstruction, leakage, projector and eigensolver diagnostics
+are near binary64 roundoff, yet continuum dispersion remains visible. At 256
+interior points, relative energy errors for fixed modes 1--3 are approximately
+$1.2452\times10^{-5}$, $4.9809\times10^{-5}$ and $1.1207\times10^{-4}$;
+reported final orders are $1.99998$, $1.99991$ and $1.99981$. These are observed
+finite-grid values, not uncertainty enclosures. Higher fixed modes approach the
+second-order regime later; modes growing with dimension retain the dispersion
+in Eq.~\eqref{eq:calibration-mode-resolution}.
+
+The unmatched residual has normalized spectral norm one in the retained
+example, while the boundary residual's Frobenius ratio decreases from about
+$0.209$ to $0.036$ across the sweep. Its spectral ratio approaches $0.25$ and
+its maximum-entry ratio stays $0.5$. Norm-dependent conclusions therefore do
+not contradict one another. For the illustrative decomposition shift, the
+reported unexplained Frobenius norms are $1.997$, $1.856$, $0.566$ and zero
+for scalar, diagonal, tridiagonal and unrestricted real-symmetric classes.
+The last zero is membership in a matrix class, not physical identification.
+
+\subsection{Oscillator: large-box refinement and a boundary-dominated regime}
+
+For $K=6$, the report gives the following relative common-coordinate
+Frobenius discrepancies:
+\begin{center}
+\begin{tabular}{@{}crrr@{}}\toprule
+Half-width $b$ & $h=0.20$ & $h=0.10$ & $h=0.05$\\\midrule
+4 & $1.0570\times10^{-2}$ & $1.2283\times10^{-2}$ & $2.4372\times10^{-2}$\\
+6 & $1.3370\times10^{-2}$ & $3.3708\times10^{-3}$ & $8.4448\times10^{-4}$\\
+8 & $1.3370\times10^{-2}$ & $3.3708\times10^{-3}$ & $8.4448\times10^{-4}$\\
+\bottomrule\end{tabular}
+\end{center}
+The large-box observations are consistent with second-order spatial refinement
+over this sequence. The $b=4$ discrepancy instead increases as the fixed box
+is better resolved; this is not a failed eigensolver or evidence that finer
+grids are universally worse. Finite-box closure and interior discretization
+are different effects.
+
+At $(8,0.05,6)$, the absolute discrepancy is about $7.1407\times10^{-3}$,
+with diagonal and off-diagonal norms $6.1581\times10^{-3}$ and
+$3.6150\times10^{-3}$. Gram and injection-isometry defects are about
+$9.93\times10^{-16}$ and $3.22\times10^{-15}$. Near-isometry therefore does
+not eliminate the larger Hamiltonian discrepancy. State differences for the
+first four displayed eigenvectors range from about $1.15\times10^{-4}$ to
+$1.11\times10^{-3}$ under the grid-weighted convention, despite visual overlay
+agreement. The later $b=8$, $K=6$ adjacent-grid changes are about
+$8.4552\times10^{-2}$ for $0.20\to0.10$ and $2.1362\times10^{-2}$ for
+$0.10\to0.05$, not errors against an unknown continuum limit.
+
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../piab1d/executions/direct-core-n8-m3/figures/spectrum-and-states.png}
+\caption{Saved PIAB finite spectrum and retained states. Accurate finite-matrix eigenvectors do not remove continuum-energy dispersion. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../piab1d/executions/direct-core-n8-m3/figures/figure_02_retained_dimension_selection.png}
+\caption{Saved finite canonical-tail selection: the authored ensemble and tolerance select three states. This does not select a silicon retained dimension. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../piab1d/executions/direct-core-n8-m3/figures/finite-algebraic-diagnostics.png}
+\caption{Saved PIAB finite algebraic diagnostics. Near-roundoff closure is not continuum or material accuracy. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../piab1d/executions/direct-core-n8-m3/figures/convergence-series.png}
+\caption{Saved fixed low-mode refinement. Observed orders approach two over the declared grids; this is not a uniform full-spectrum guarantee. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../piab1d/executions/direct-core-n8-m3/figures/higher-eigenpair-sweep.png}
+\caption{Saved full-spectrum dispersion and nodal-overlap diagnostics. A growing fractional mode index need not become continuum accurate. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../piab1d/executions/direct-core-n8-m3/figures/residual-matrices.png}
+\caption{Saved consistent, unmatched and boundary-closure residuals. Discarded kinetic content and changed boundary couplings are not inferred potentials. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../piab1d/executions/direct-core-n8-m3/figures/operator-residual-norms.png}
+\caption{Saved raw and same-grid-normalized residual norms. The norms answer different questions and do not align different grid spaces. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../piab1d/executions/direct-core-n8-m3/figures/kinetic-potential-decomposition.png}
+\caption{Saved illustrative component-class fits. An unrestricted exact fit establishes matrix-class membership, not physical identifiability. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-eigenstates.png}
+\caption{Saved QHO real-line and finite-grid state overlay for the selected case. Signs are aligned only for comparison; plot-scale agreement is not a distortion bound. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-eigenstate-distortion.png}
+\caption{Saved QHO state and energy distortions. These finite-grid development observations are not certified spectral enclosures. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../qho1d/executions/direct-spatial-truncation-3x3x3-physkit-norms/figures/qho1d-diagnostics.png}
+\caption{Saved QHO refinement, Gram, diagonal/off-diagonal and residual channels. Small-box boundary effects and interior grid error are not one continuum uncertainty. Unchanged image from an independently checked finite-problem execution, which remains unsealed. No renderer was rerun.}
+\end{figure}
+
+\section{Discussion}
+
+The calibration establishes a hierarchy of questions, not one combined error
+bar. First identify the modeled operator and domain. Then distinguish matrix
+solution, finite representation, retained-space invariance, coordinate alignment
+and approximation in a model class. Domain truncation is not interior stencil
+error; spectral retention is not spatial cutoff; and a same-grid normalized
+norm is not an alignment between different state spaces.
+
+For silicon this is a logical warning, not transferred numerical evidence.
+Frozen-window inclusion at construction nodes does not by itself control
+interpolated masses or general disentanglement leakage. Reinstating hopping
+blocks cannot repair an inadequate Wannier parent. PIAB thermal retention does
+not select a silicon rank, and oscillator finite-box trends do not prescribe a
+silicon mesh, window or physical branch.
+
+The reports' exact finite and formal identities coexist with open finite-box,
+regularity-to-spectrum and floating-point bounds. No real-line completeness,
+continuum convergence, material validation, sealed evidence or scientific gate
+closure follows from passing software checks. Original reports, execution
+records and figures remain unchanged. The 402-point values remain unopened;
+no Formal repository was updated or built and no calculation was replayed.
+\clearpage

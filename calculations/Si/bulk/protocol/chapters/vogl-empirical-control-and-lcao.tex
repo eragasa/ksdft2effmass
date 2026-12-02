@@ -1,0 +1,209 @@
+\chapter{The Vogl Empirical Control and LCAO Construction}
+\label{ch:vogl-empirical-control}
+
+\section{Abstract}
+
+An empirical tight-binding model supplies a useful software control only when
+its mathematical and provenance boundaries are explicit. This chapter documents
+the existing nearest-neighbor, spinless, non-SOC Vogl $sp^3s^*$ control, its
+accepted parameter transcription and its tetrahedral LCAO construction. The
+model uses an orthogonal ten-orbital basis and a fixed Bloch-phase convention.
+The retained checks cover the complete printed table, analytic structure
+factors, Hermitian assembly, the silicon Gamma spectrum, spectral periodicity
+and invalid inputs. They establish implementation behavior, not DFT/Wannier
+agreement or physical silicon validation. No parameters, source code or
+scientific settings are changed by this chapter.
+
+\section{Introduction}
+
+Before comparing a first-principles source with an orbital model, it is useful
+to know that the orbital-model implementation represents its own intended
+Hamiltonian correctly. The calculation-local Vogl control serves that limited
+purpose. Its scientific definition is the semi-empirical model of Vogl,
+Hjalmarson and Dow~\cite{Vogl1983}, not a fit performed by the present silicon
+DFT campaign. The technical report lists Harrison and Chadi--Cohen as
+LCAO background~\cite{Harrison1980,ChadiCohen1975}. Their primary texts have
+not been checked here against the displayed tetrahedral transform or individual
+Hamiltonian entries. The transform's orthogonality is shown below, while the
+specific empirical-model conventions are traced to the retained Vogl source
+audit and accepted transcription.
+
+This control must not be mistaken for the completed Wannier shell-refitting
+study. Ten empirical orbital coordinates and ten retained Wannier coordinates
+do not become the same physical space because their matrices have equal size.
+The empirical control neither supplies the missing common-space map nor
+qualifies a joint Slater--Koster fit. It is also separate from the provisional
+bootstrap and the prospective production pseudopotential branches.
+
+\section{Theory}
+
+\subsection{Orthonormal orbitals and tetrahedral hybrids}
+
+The published model uses a symmetrically orthogonalized quasi-atomic basis.
+Within that model, onsite $s,p_x,p_y,p_z$ orbitals have identity overlap. This
+is an explicit empirical-model assumption, not permission to replace a native
+ultrasoft overlap by the identity. Four tetrahedral hybrids are obtained using
+\begin{equation}
+ \begin{pmatrix}|h_1\rangle\\|h_2\rangle\\|h_3\rangle\\|h_4\rangle\end{pmatrix}
+ =\frac12
+ \begin{pmatrix}
+ 1&1&1&1\\1&1&-1&-1\\1&-1&1&-1\\1&-1&-1&1
+ \end{pmatrix}
+ \begin{pmatrix}|s\rangle\\|p_x\rangle\\|p_y\rangle\\|p_z\rangle\end{pmatrix}.
+\end{equation}
+The sign matrix $A$ satisfies $AA^{\mathsf T}=4I_4$, so $A/2$ is an orthogonal
+basis change preserving norms and inner products. Its sign patterns select
+$(1,1,1)$, $(1,-1,-1)$, $(-1,1,-1)$ and $(-1,-1,1)$. Forming hybrids
+changes a basis; it does not remove states, disentangle a subspace or perform
+spatial truncation. Adding the declared excited $s^*$ coordinate is a different
+model construction, not a consequence of the four-orbital transform.
+
+\subsection{Bloch convention and structure factors}
+
+For sublattice $b$ at position $\boldsymbol\nu_b$, the convention is
+\begin{equation}
+ |\alpha b\mathbf k\rangle=\frac{1}{\sqrt{N_c}}
+ \sum_{\mathbf R}e^{i\mathbf k\cdot(\mathbf R+\boldsymbol\nu_b)}
+ |\alpha b\mathbf R\rangle.
+\end{equation}
+Here $N_c$ counts cells in the normalized Bloch sum, not internal orbital rank.
+With conventional cubic lattice parameter $a_L$, the model's dimensionless
+Cartesian wavevector obeys $\mathbf k=(2\pi/a_L)\mathbf q$. This $\mathbf q$
+is not automatically the primitive reciprocal-coordinate convention of a
+Wannier calculation.
+
+For the four bond vectors $\mathbf r_n=(a_L/4)\mathbf d_n$, using the sign
+patterns above, define $e_n=e^{i\mathbf k\cdot\mathbf r_n}$. The published
+structure factors are
+\begin{align}
+ g_0&=(e_1+e_2+e_3+e_4)/4,&
+ g_1&=(e_1+e_2-e_3-e_4)/4,\\
+ g_2&=(e_1-e_2+e_3-e_4)/4,&
+ g_3&=(e_1-e_2-e_3+e_4)/4.
+\end{align}
+They are dimensionless. Bond reversal and orbital parity determine conjugation
+and signs; a symmetric-looking phase replacement is not an allowed convention
+change without an explicit basis transformation.
+
+\subsection{Ten-orbital Hamiltonian}
+
+The basis order is
+\begin{equation}
+ (s,p_x,p_y,p_z,s^*)_a\ \oplus\ (s,p_x,p_y,p_z,s^*)_c,
+\end{equation}
+where $a,c$ denote the published anion/cation sublattice labels, including when
+the two sites are chemically identical. The Hermitian matrix in eV is
+\begin{equation}
+ H(\mathbf q)=\begin{pmatrix}D_a&T(\mathbf q)\\T(\mathbf q)^\dagger&D_c\end{pmatrix},
+ \quad D_b=\operatorname{diag}[E(s,b),E(p,b),E(p,b),E(p,b),E(s^*,b)].
+\end{equation}
+The 13 printed parameters supply six onsite entries and seven transfer
+parameters. Representative hopping entries include $g_0V(s,s)$ and
+$g_jV(s_a,p_c)$, with the reversed orbital-direction signs fixed by the model.
+The $s^*$--$s$ and $s^*$--$s^*$ transfers are structural zeros; there is no
+fourteenth fitted table parameter. The $s^*$--$p$ transfers give the declared
+extension from an eight-orbital $sp^3$ model to this ten-orbital model.
+
+\section{Methodology}
+
+The maintained control reads the accepted Table 1 transcription, selects a
+compound row, forms the named structure factors and onsite/hopping blocks,
+assembles the Hermitian matrix and returns ascending finite-matrix eigenvalues.
+The table and implementation keep units, ordering, signs and zero couplings
+explicit. Matrices and intermediate records own read-only storage.
+
+The source audit identifies the printed Hamiltonian on page 367 and structure
+factors, definitions and Table 1 on page 368 of Vogl et al. The complete table
+has 16 compounds, 13 ordered parameters per compound and 208 eV-valued cells.
+The operator accepted the printed transcription on 22 October 2026. No table
+entry is refitted to the DFT or Wannier source for this control.
+
+The software checks cover table inventory, the silicon row and basis order;
+Gamma and X analytic structure factors; direct reconstruction of the four signed
+bond-phase averages; named matrix entries, signs and structural zeros; owned
+read-only blocks; exact Hermitian assembly; finite ordered spectra for every
+compound at the two control points; the silicon Gamma spectrum; and band-energy
+periodicity under an FCC reciprocal vector. That last check is spectral
+periodicity, not a claim that every matrix entry is unchanged in a site-phased
+basis. Invalid shapes, non-finite values, booleans, numeric strings and complex
+wavevector coordinates are rejected under the existing public contract.
+
+\section{Data and Results}
+
+\subsection{Accepted parameters and analytic software controls}
+
+The owner is \path{controls/vogl-sp3s-star/}, relative to
+\path{calculations/Si/bulk/}. The exact table hash is
+\begin{quote}\small
+\path{77d1766661d76778239a13e45e701c892c2ee4db0f74c43fb21df292da60ef27}.
+\end{quote}
+The source audit maps the published basis, structure factors, Hamiltonian blocks
+and full model to their named software records. Their sources, tests and source
+audit are bound in
+\path{protocol/vogl-control-chapter-sources.json}.
+
+For silicon, the equal-sublattice onsite values are $E_s=-4.2000$,
+$E_p=1.7150$ and $E_{s^*}=6.6850$~eV. The transfers are
+$V_{ss}=-8.3000$, $V_{xx}=1.7150$, $V_{xy}=4.5750$,
+$V_{s_ap_c}=V_{s_cp_a}=5.7292$ and
+$V_{s_a^*p_c}=V_{p_as_c^*}=5.3749$~eV. These quote the accepted empirical
+row, not newly calculated material parameters. The published parameter energy
+reference is not the QE native energy reference and is not fitted to it here.
+
+The existing analytic controls give $(g_0,g_1,g_2,g_3)=(1,0,0,0)$ at Gamma
+and $(0,0,0,i)$ at the declared Cartesian reduced X point $(0,0,1)$.
+The silicon Gamma eigenvalue control is
+\begin{equation}
+ (-12.50,0,0,0,3.43,3.43,3.43,4.10,6.685,6.685)\ \mathrm{eV}.
+\end{equation}
+These are tests of the empirical finite model and its implementation. They
+are not a new measured or first-principles silicon spectrum. No new band-path
+plot, material fit or calculator result is produced for this chapter.
+
+\subsection{Transcription disagreements and implementation provenance}
+
+The inspected development notebook agrees with 203 of the 208 table cells at
+four-decimal normalization. Five disagreements were resolved in favor of the
+printed Vogl table:
+\begin{center}\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Compound & Parameter & Accepted (eV) & Notebook (eV) \\
+\midrule
+AlAs & $E(s,a)$ & $-7.5273$ & $-7.5270$ \\
+AlSb & $E(s^*,a)$ & $6.7607$ & $6.7606$ \\
+AlSb & $V(s,s)$ & $-5.6448$ & $-5.6488$ \\
+GaP & $E(s,a)$ & $-8.1124$ & $-8.1224$ \\
+GaP & $V(s_a^*,p_c)$ & $4.6541$ & $4.6451$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The maintained implementation was written independently from the published
+model and accepted table. No Gist or notebook code was copied. The inspected
+Gist and the notebook attributed to Simon Phillpot remain development-lineage
+and cross-check records~\cite{MahdisadjadiGist,Phillpot2026}, not replacement
+scientific or software authorities. The technical report records that neither
+exposed an explicit license in the inspected material. This chapter grants no
+new license and imports no code from them.
+
+\section{Discussion}
+
+This control helps isolate software errors before an orbital-model comparison:
+a wrong phase, basis order or structural-zero slot can be detected against
+analytic and source-backed expectations. The tetrahedral transform also gives
+a simple example of an invertible basis change, distinct from deleting orbitals
+or compressing a state space.
+
+The limits are equally important. An empirical model that reproduces its own
+printed controls does not validate QE, Wannier90, pseudopotential convergence,
+a retained-space bridge or physical silicon predictions. Neither equal matrix
+size nor a visually similar band plot supplies a common-space identification.
+The historical rank-nine obstruction in the joint Wannier/Slater--Koster route
+is not repaired by the availability of this ten-orbital control.
+
+The chapter documents the accepted control and existing checks while preserving
+its source and parameter identities. It selects no reduced model, transfers no
+empirical parameters to the Wannier shell family and authorizes no new scientific
+calculation. Software-test success is reported as software behavior only.
+\clearpage

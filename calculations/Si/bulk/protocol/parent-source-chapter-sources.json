@@ -1,0 +1,68 @@
+{
+  "scope": "Source qualification narrative: historical contexts remain distinct, no artifact admission or scientific promotion follows.",
+  "source_changes": false,
+  "calculator_execution": false,
+  "validation_402_values_opened": false,
+  "sources": [
+    {
+      "path": "calculations/Si/bulk/technical-report/technical-report.tex",
+      "bytes": 50327,
+      "sha256": "4b83d7ac161db0b66efc79471bba92019e32d675b563b127b94909ef5a6eb6b9"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/decisions/historical-protocol-settings-reconciliation.md",
+      "bytes": 10377,
+      "sha256": "b4f684039188fd6c7b3c7ff575d47acadfc7e58332f0754431084a9ff0401729"
+    },
+    {
+      "path": "specification/dft-pseudopotential-library/v1/index.md",
+      "bytes": 9549,
+      "sha256": "e9acdfd0c20b4181b61ddcc2b2f4632000574f40c88341045aed72b16a284f7c"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/accepted-stable-pair.json",
+      "bytes": 2770,
+      "sha256": "953ba609c2c8a4be4c6049fa882592b050b16ffcf9080098bd8bfa4b829fc84b"
+    },
+    {
+      "path": "calculations/Si/bulk/provisional-use-disposition.md",
+      "bytes": 2546,
+      "sha256": "ea78f95bb58bee0e005498c639ce3dbc343189f34a01784cd35f5eae1e58f560"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/development-parent-comparison/development-result.json",
+      "bytes": 121156,
+      "sha256": "bb1a6d0fab5d08fecaa0d86cbfe00e8670e7f089e289c6fabc59c32c6f76991d"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/development-parent-comparison/hidden-oracle-role-correction.md",
+      "bytes": 1341,
+      "sha256": "29e58f90c40ec428e12d087b4d6b6b70bfcd18d9c539bdcd9f17aa3dd36f333d"
+    },
+    {
+      "path": "calculations/Si/bulk/research-protocol/controlled-reduction-protocol-hopping-first.tex",
+      "bytes": 68518,
+      "sha256": "2cfc03bbd4edce4387c7dad3e0cf75129b35b61a45594a33c036d6217e605ec4"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/decisions/s30-state-identification.md",
+      "bytes": 12492,
+      "sha256": "3c74b8bbd684b0aac6d47d44fdc52920c6435ad1f21292b8983c4f91f64ecf51"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20/README.md",
+      "bytes": 3128,
+      "sha256": "298c59e62be344e430d35fbff8fc4604ef24ac85ba78f8f3b114273e26f17ee7"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20/result/band-data.json",
+      "bytes": 204956,
+      "sha256": "e4a4c04eabb4cdc8f0dfef2e4b175c90ab3529b7406fbc29b2aa1aee148b5bcd"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20/figures/parent-dft-band-diagram.pdf",
+      "bytes": 31893,
+      "sha256": "cd96619a6c6082e63bda4ea53f36ee737ab076151a9097989cc8642f25940bcd"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+\chapter{Gauge Alignment and Real-Space Locality}
+\label{ch:gauge-alignment-locality}
+
+\section{Abstract}
+
+The complete spectrum of a periodic matrix field does not determine its
+real-space hopping distribution. This chapter documents the saved rank-ten
+C6-B20-W21 representation experiment from the technical reports. A frozen
+momentum-dependent unitary preserves the full spectrum to a maximum observed
+difference of $3.197\times10^{-14}$~eV while changing restricted alignment
+residuals, finite Fourier-block power and observed finite-support requirements.
+The nine original report figures show the construction, controls, error channels
+and parent overlay separately. These are producer-checked development findings
+inside a fixed represented Wannier space, not independent numerical
+reconstruction or evidence that the source is physically adequate. No program
+was rerun for this chapter.
+
+\section{Introduction}
+
+A band plot specifies energies, not a unique matrix field or localized basis.
+Momentum-dependent changes of frame can leave the complete bands unchanged
+while altering the Fourier coefficients used by a finite-range model. To say
+that one representation is cheaper or more local therefore requires a declared
+state space, gauge, Fourier route, support family and error criterion.
+
+The experiment isolates this distinction with a constructed attack. It is not
+a survey of normal Wannier90 outputs and is not the earlier comparison of two
+blocked localization trajectories. Its source is the full rank-ten Wannier
+operator, already defined as a finite represented reference. The experiment does
+not supply an off-mesh Kohn--Sham embedding, identify a Slater--Koster orbital
+space, or resolve the separate common-space rank failures.
+
+\section{Theory}
+
+For Hermitian rank-ten matrices in identified orthonormal Wannier coordinates,
+a pointwise unitary $U(\mathbf q)$ produces
+\begin{equation}
+ H_U(\mathbf q)=U(\mathbf q)^\dagger H_{\rm W}(\mathbf q)U(\mathbf q),
+ \qquad U(\mathbf q)^\dagger U(\mathbf q)=I_{10}.
+\end{equation}
+Here $\mathbf q$ uses dimensionless primitive reciprocal coordinates at the
+fixed source geometry. Energies are in eV and retain their common native
+reference. This coordinate metric does not replace the native ultrasoft overlap
+by the identity. Complete pointwise eigenvalues are unchanged by the displayed
+similarity, but a reciprocal-dependent $U$ generally changes the real-space
+coefficients. Deleting coefficients need not commute with that transformation.
+
+Alignment is part of the comparison. Identity coordinates, one global unitary,
+and a pointwise unitary are different allowed families. A residual under a
+restricted family is not automatically a difference of physical operators.
+The known generating inverse is an oracle control; recovering it is not a
+localization algorithm or an independently established physical identification.
+
+Two coefficient routes remain distinct: native HR/Wigner--Seitz blocks for the
+source shell studies, and finite-cyclic Fourier blocks obtained from sampled
+matrix fields for this attack. Converting cyclic blocks to ordinary lattice
+representatives can remove information. Its consequences, subsequent finite
+interpolation, deliberate support truncation, total represented-model error and
+direct-parent discrepancy are separate channels, not an additive error budget
+unless their relationship is explicitly established.
+
+\section{Methodology}
+
+The saved request fixes a depth-two alternating rank-ten Givens circuit using
+three Cartesian-axis harmonics, axis-maximum normalization and coefficient
+$\pi/8$. Reference and attacked fields are sampled on the centered $6^3$
+construction inventory. Four channels are retained: identity, one global
+Procrustes unitary, pointwise polar recovery, and the known generating inverse.
+Pointwise and known-inverse channels are controls, not deployable fitted gauges.
+
+The centered cyclic inventory has 216 records. Ordinary conversion retains the
+125 displacement vectors with components in $\{-2,-1,0,1,2\}$, dropping records
+touching the size-six Nyquist boundary. This declared finite route is not the
+383-representative native shell inventory. The separate size-six convention
+audit checks the mode ledger and radius labels; it does not reconstruct the
+unretained cyclic matrices or their removed coefficient power. Complete physical-radius supports
+are evaluated on the ordered 408-point development geometry with uniform
+weights. The geometry's point ordering is not an interpolated band path.
+
+The study records full-spectrum and frame checks, shell and displacement power,
+transport diagnostics, support-error curves and discrete non-dominated supports.
+Equal-attained-error projections use actually attained errors; they do not
+interpolate unsupported shells or infer missing crossings. Parent values appear
+only in a separately labeled development overlay after internal choices are
+fixed. The 402-point confirmation values remain excluded. No acceptance
+threshold is selected by any plot, and no QE or Wannier90 execution enters this
+Hamiltonian-only analysis.
+
+\section{Data and Results}
+
+The owner is \path{analysis/c6-b20-w21-gauge-alignment-locality/}, relative to
+\path{calculations/Si/bulk/}. Its original request, result and additive Pareto
+amendment retain their identities. The nine figures below are the original
+technical-report package. Source identities and figure hashes are listed in
+\path{protocol/technical-report-chapter-sources.json}.
+
+The full-spectrum difference is at most $3.197\times10^{-14}$~eV. Maximum frame
+defects are about 1.021 for identity and 1.020 for a global unitary, compared with
+$1.29\times10^{-15}$ for pointwise polar recovery and $5.06\times10^{-16}$ for
+the known inverse. These controls distinguish restricted alignment from
+complete-field equivalence.
+
+The reference and attacked non-onsite finite-block powers are $20.7574$ and
+$21.5057$~eV$^2$ per retained state. Finite-cyclic interpolation maximum sorted
+band errors are $0.3470$ and $0.3867$~eV, respectively. Those interpolation
+consequences must not be confused with the much smaller complete-field
+similarity residual. Different observed support frontiers then quantify the
+cost of approximating the chosen finite representations, not a universal law
+for every gauge or a proof about unsampled supports.
+
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/experiment-schematic.pdf}
+\caption{Saved experiment schematic: source, attack, alignment, finite Fourier
+conversion, support inventory and reporting projections.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/alignment-invariance.pdf}
+\caption{Saved alignment and invariance checks. Pointwise polar and known-inverse
+channels are oracle controls, not fitted localization methods.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/fourier-power-redistribution.pdf}
+\caption{Saved shell and cumulative Fourier-block power. Cyclic-to-ordinary
+removed power is a separate conversion channel, not deliberate truncation.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/pareto-support-error-frontiers.pdf}
+\caption{Saved discrete support-error frontiers. Markers identify observed
+non-dominated complete supports; connecting segments do not define new supports.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/equal-attained-error-support.pdf}
+\caption{Saved equal-attained-error support projection. A marked unattained
+error is not an interpolated threshold crossing.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/complete-spectrum-equivalence.pdf}
+\caption{Saved complete-spectrum equivalence over the ordered 408-point
+inventory. The horizontal ordering is not a continuous reciprocal-space path.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/transport-diagnostics.pdf}
+\caption{Saved transport singular values, Procrustes residuals, unitarity and
+closure/plaquette diagnostics for the applicable channels.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/displacement-block-power.pdf}
+\caption{Saved per-displacement block powers. Rank-ten blocks have no inferred
+atomic-orbital or Slater--Koster interpretation.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../analysis/c6-b20-w21-gauge-alignment-locality/figures/direct-parent-overlay.pdf}
+\caption{Saved revealed-parent development overlay, kept separate from internal
+gauge, conversion and truncation channels. It selects no attack or threshold.}
+\end{figure}
+
+\section{Discussion}
+
+The study supplies a controlled counterexample to identifying hopping locality
+with the complete spectrum. It does not imply that gauge or locality is
+arbitrary: once the representation and allowed transformations are fixed, the
+approximation problem is well defined. It does imply that a locality comparison
+must state those choices before assigning a physical interpretation.
+
+The source's separate negative DFT-parent gap and mass disposition remains in
+force. The oracle controls, producer checks and complete support inventory do
+not independently reconstruct the numerical study, prove global localization
+optimality or admit a physical silicon model. Source-model inadequacy and
+representation-dependent approximation are distinct findings. All numerical
+values here are quotations of saved development evidence, not newly computed
+results or permission for another execution.
+\clearpage

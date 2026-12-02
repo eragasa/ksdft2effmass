@@ -37,7 +37,7 @@ VALIDATION = (
     "withheld-parent-nscf-408-david/result/validation-result.json"
 )
 FIRST_HOLDOUT = (
-    BULK / "analysis/withheld-parent-validation-preflight/withheld-kpoint-manifest.json"
+    BULK / "evaluation/development-parent-comparison/inputs/withheld-kpoint-manifest.json"
 )
 ELIGIBLE_WIN = (
     BULK / "simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-"

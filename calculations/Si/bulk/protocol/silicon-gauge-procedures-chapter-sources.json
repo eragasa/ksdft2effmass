@@ -1,0 +1,124 @@
+{
+  "schema": "silicon-representation-gauge-reader-sources-v1",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6408,
+      "sha256": "e0c35d096f31b922ca96c81365a83829a4558310c611ab5489da5d780b5922e1"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/protocol.md",
+      "bytes": 14085,
+      "sha256": "46892c00355da7da03ef6498a9fb1c2f4e0502b34e1e479055930329e2850297"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/request.json",
+      "bytes": 4908,
+      "sha256": "aa596f95e1890097e1250e4fe394d6594b19621880cf63bb4e7d3b6befd8a198"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/run_analysis.py",
+      "bytes": 31841,
+      "sha256": "cc3d952881c97ae2aa518219d52bb29ce80adb7c58239f41c13b051d2302d6ce"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality/result.json",
+      "bytes": 799131,
+      "sha256": "0b802463af64be191b3fdedc07f732120de735efce227d1ae94cd6225f1b3ea4"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/independent-convention-verification/README.md",
+      "bytes": 2290,
+      "sha256": "c4ba6e66d20bee393703fbf3abb617c49f8c95cdba34a896a8c91c84e9a239e7"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/independent-convention-verification/result.json",
+      "bytes": 19957,
+      "sha256": "56c15bd597056cb1a607f2cd88100bb10da94af55d29f6606d868fb353d513cc"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/independent-convention-verification/conversion-ledger.json",
+      "bytes": 111355,
+      "sha256": "36f4e06e58081f2b6e13e42b77bf6b5b6f45aa337c2983bbb02596b7c932e036"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/independent-convention-verification/manifest.json",
+      "bytes": 864,
+      "sha256": "7b85ebd9d9cfd534e42519e491344ad561aa03c99bc71d3491ac9105142f79ec"
+    },
+    {
+      "path": "python/src/ksdft2effmass/periodic3d/rankN/gauge_alignment/transformation.py",
+      "bytes": 10506,
+      "sha256": "d962ca1a6bf65639b1e102ab7f470ba887864c1b85be5013c479d65b6edf71ac"
+    },
+    {
+      "path": "python/src/ksdft2effmass/gauge_transformation/givens.py",
+      "bytes": 7522,
+      "sha256": "1a62d6fe2cba4fe2b53951385563dd901119c2abc54df2418572461b49dca0f3"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+      "bytes": 10375,
+      "sha256": "69013bc56323d34472de4007a9f1c77856fa042979f0f209af80c905e63846ed"
+    }
+  ],
+  "numerical_replay": false,
+  "plot_regeneration": false,
+  "formal_repo_access": false,
+  "formal_changes": false,
+  "historical_executable_reauthenticated": false,
+  "new_gate_acceptance": false,
+  "source_disagreements": [
+    {
+      "subject": "Procrustes cutoff rule and transport threshold pair",
+      "protocol": {
+        "rule": "maximum",
+        "rank_pair": [
+          1e-12,
+          1e-10
+        ],
+        "transport_pair": [
+          1e-10,
+          1e-12
+        ]
+      },
+      "saved_request": {
+        "rule": "additive",
+        "rank_pair": [
+          1e-12,
+          1e-10
+        ],
+        "transport_pair": [
+          1e-12,
+          1e-10
+        ]
+      },
+      "disposition": "SAFE_TO_DEFER",
+      "consequence": "Both descriptions remain unchanged; this chapter does not select a prospective controlling policy.",
+      "revisit": "Before authorized replay or any claim that one numerical cutoff contract governed all records."
+    },
+    {
+      "subject": "Givens pair index",
+      "paper": "Generic pair (p,p+1), later p is called the right index.",
+      "inspected_code": "pair_index=left+1; angle coordinate is the right index j of pair (j-1,j).",
+      "disposition": "SAFE_TO_DEFER",
+      "consequence": "The chapter discloses the notation conflict and labels its code-based interpretation; no original source or historical result is rewritten.",
+      "revisit": "Before relying on the paper alone as an executable circuit specification."
+    }
+  ],
+  "unavailable_operands": [
+    "All 216 cyclic coefficient matrices",
+    "Independent removed-mode coefficient values and total power"
+  ],
+  "claim_boundary": "Narrative procedure coverage, not independent Fourier reconstruction or acceptance."
+}

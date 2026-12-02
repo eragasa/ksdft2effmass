@@ -37,7 +37,7 @@ S30_IMPLEMENTATION = S30_ROOT / "run_analysis.py"
 S30_INITIAL_RESULT = S30_ROOT / "characterization-result-initial-fixed-gate.json"
 S30_CORRECTION = S30_ROOT / "serialization-bound-correction.md"
 S30_RESULT = S30_ROOT / "characterization-result.json"
-S40_ROOT = BULK / "analysis/c6-b20-w21-revealed-408-development"
+S40_ROOT = BULK / "evaluation/development-parent-comparison"
 S40_IMPLEMENTATION = S40_ROOT / "run_analysis.py"
 S40_INITIAL_RESULT = (
     S40_ROOT / "development-result-initial-linear-gate-disposition.json"
@@ -45,10 +45,16 @@ S40_INITIAL_RESULT = (
 S40_CORRECTION = S40_ROOT / "hidden-oracle-role-correction.md"
 S40_RESULT = S40_ROOT / "development-result.json"
 S90_ROOT = BULK / "analysis/c6-b20-w21-spatial-truncation-design"
-S90_IMPLEMENTATION = S90_ROOT / "prepare_design.py"
+S90_IMPLEMENTATION = (
+    BULK / "protocol/path-migrations/parent-comparison-001/preserved-source/"
+    "analysis__c6-b20-w21-spatial-truncation-design__prepare_design.py.txt"
+)
 S90_DESIGN = S90_ROOT / "truncation-design.json"
 S100_ROOT = BULK / "analysis/c6-b20-w21-spatial-truncation-evaluation"
-S100_IMPLEMENTATION = S100_ROOT / "run_evaluation.py"
+S100_IMPLEMENTATION = (
+    BULK / "protocol/path-migrations/parent-comparison-001/preserved-source/"
+    "analysis__c6-b20-w21-spatial-truncation-evaluation__run_evaluation.py.txt"
+)
 S100_LAUNCH_FAILURE = S100_ROOT / "initial-analysis-failure.md"
 S100_INITIAL_RESULT = (
     S100_ROOT / "truncation-evaluation-initial-incomplete-diagnostics.json"

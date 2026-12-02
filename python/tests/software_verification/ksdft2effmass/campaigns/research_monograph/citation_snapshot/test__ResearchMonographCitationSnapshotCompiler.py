@@ -179,8 +179,9 @@ class TestResearchMonographCitationSnapshotCompiler:
         Requirement: The expanded working composition is tested independently of
         the unchanged historical 49-file regression expectations.
 
-        Acceptance: Chapter 9 and Appendix N are consumed; the composition has
-        51 TeX files, 258 calls, 330 occurrences, and the same 138 bibliography
+        Acceptance: Chapter 9 is consumed and Appendix N is retired into existing
+        domain chapters/supporting Appendix B; the composition has 50 TeX files,
+        258 calls, 330 occurrences, and the same 138 bibliography
         entries, with no missing, duplicate, or uncited keys.
 
         Limitations: The local fixture HEAD authenticates copied working bytes,
@@ -195,8 +196,8 @@ class TestResearchMonographCitationSnapshotCompiler:
             )
             .snapshot
         )
-        assert len(snapshot.source_files) == 51
-        assert len(snapshot.include_instances) == 51
+        assert len(snapshot.source_files) == 50
+        assert len(snapshot.include_instances) == 50
         assert len(snapshot.calls) == 258
         assert len(snapshot.occurrences) == 330
         assert len(snapshot.bibliography_entries) == 138
@@ -205,7 +206,19 @@ class TestResearchMonographCitationSnapshotCompiler:
         assert (
             prefix + "chapters/symmetry-actions-and-represented-subspaces.tex" in paths
         )
-        assert prefix + "appendices/N-auxiliary-mathematical-constructions.tex" in paths
+        assert (
+            prefix + "appendices/N-auxiliary-mathematical-constructions.tex"
+            not in paths
+        )
+        for relocated_source in (
+            "chapters/admissible-sets-and-certificates.tex",
+            "chapters/bloch-periodic-finite-differences.tex",
+            "chapters/composite-band-gauge-alignment.tex",
+            "chapters/periodic-geometry.tex",
+            "chapters/bulk-representations.tex",
+            "appendices/B-hilbert-schmidt-and-frobenius.tex",
+        ):
+            assert prefix + relocated_source in paths
         assert snapshot.missing_keys == ()
         assert snapshot.duplicate_keys == ()
         assert snapshot.uncited_keys == ()

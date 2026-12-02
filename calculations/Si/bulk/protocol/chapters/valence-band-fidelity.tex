@@ -1,0 +1,259 @@
+\chapter{Valence-Band Fidelity and Multiband Curvature}
+\label{ch:valence-band-fidelity}
+
+\section{Abstract}
+
+Near a valence degeneracy, preserving a recognizable subspace does not guarantee
+preservation of the operator within it. This chapter documents the existing
+non-SOC valence analysis of the full C6-B20-W21 Wannier source and the three
+frozen shell-scale witnesses. It records Gamma-cluster splitting and rotation,
+directional dispersions, ordered-branch fit instability, and the transported
+three-band quadratic operator used instead of assigning separate hole masses.
+H-shell-05 and H-shell-10 strongly split the source cluster and alter its
+curvature channels; H-shell-16 is closer but does not reproduce the source
+splitting exactly. Existing direct-gap, equivalent-point and bandwidth checks
+complete the band-edge picture. These are producer-checked, source-relative
+results, not physical silicon heavy-hole, light-hole or split-off parameters.
+All figures and numerical results are reused from the saved study without rerunning it.
+
+\section{Introduction}
+
+The upper valence manifold cannot generally be understood as three unrelated
+smooth scalar bands. At a degeneracy, sorting eigenvalues can exchange branch
+identity as momentum changes. A Hessian or quartic fit of each independently
+ordered branch can then depend strongly on direction and fitting window, even
+when the underlying matrix field is well behaved.
+
+Spatial reduction introduces a second difficulty. A reduced model may keep a
+subspace close to the source valence subspace while changing its internal
+splitting and curvature. The study must therefore separate subspace fidelity,
+operator fidelity within that subspace, and the consequences for directional
+curvature. The existing analysis supplies all three rather than treating one
+small projector discrepancy as sufficient evidence of valence fidelity.
+
+The reference and witnesses are the same rank-ten, common-gauge models used in
+Chapter~\ref{ch:conduction-band-fidelity}. Their valence-edge comparison is a
+completed study, not the proposed pure-gauge experiment discussed separately.
+The scalar-relativistic, non-SOC source describes an orbital manifold and does
+not supply the spin--orbit-resolved silicon valence branches.
+
+\section{Theory}
+
+\subsection{Cluster identity and internal splitting}
+
+At Gamma the saved analysis selects zero-based bands 1--3 as a three-dimensional
+upper-valence cluster inside the common ten-dimensional Wannier coordinate
+space. This is not the entire four-band occupied valence space. If $X_{\rm W}$
+and $X_{\rm r}$ are orthonormal cluster frames, singular values $\sigma_i$ of
+$X_{\rm W}^\dagger X_{\rm r}$ give principal angles
+$\theta_i=\arccos\sigma_i$. The Frobenius projector discrepancy is
+\begin{equation}
+ \left\|X_{\rm r}X_{\rm r}^\dagger-X_{\rm W}X_{\rm W}^\dagger\right\|_F.
+\end{equation}
+These quantities concern the subspace. Cluster energies, centroid and splitting
+concern the represented operator within it and must be recorded separately.
+
+\subsection{Transported quadratic operator}
+
+For each model, let $X_0$ be its Gamma cluster frame and $X(\mathbf k)$ its
+nearby frame. Cartesian reciprocal displacements $\mathbf k$ have units of
+\AA$^{-1}$. From
+\begin{equation}
+ X_0^\dagger X(\mathbf k)=L\Sigma R^\dagger, \qquad Q=LR^\dagger,
+\end{equation}
+the saved polar transport forms the displaced cluster matrix in Gamma
+coordinates as
+\begin{equation}
+ \mathcal H(\mathbf k)=Q\operatorname{diag}[\epsilon(\mathbf k)]Q^\dagger.
+\end{equation}
+The even part relative to $\mathcal H(0)$ is fitted to a Hermitian quadratic
+field
+\begin{align}
+ H_{\rm eff}(\mathbf k)=H_{\rm eff}(0)
+ &+k_x^2B_{xx}+k_y^2B_{yy}+k_z^2B_{zz}\nonumber\\
+ &+2k_xk_yB_{xy}+2k_xk_zB_{xz}+2k_yk_zB_{yz}.
+\end{align}
+The matrices $B_{ij}$ have units of eV\,\AA$^2$. For a Cartesian unit direction
+$\mathbf n$, the curvature channels are the eigenvalues of twice the
+corresponding contraction $B(\mathbf n)$. Negative channels are converted to
+apparent hole-mass ratios by $-C/\kappa$, using the same curvature conversion
+constant $C=\hbar^2/m_e$ as in the conduction chapter. These are matrix-curvature
+channels, not assignments of physical HH, LH or split-off bands. If a reduced
+model already has a split $H_{\rm eff}(0)$, the channels are not automatically
+Hessians of its individually nondegenerate branches.
+
+For source-relative coefficient comparison, the candidate Gamma frame is
+polar-aligned to the source Gamma frame. The same unitary conjugates all six
+candidate coefficient matrices. The reported coefficient error is their joint
+Frobenius difference divided by the source joint Frobenius norm. Equal rank
+alone would not justify this subtraction; the shared ambient coordinates and
+the explicit frame alignment are part of the comparison.
+
+\section{Methodology}
+
+\subsection{Cluster and ordered-branch diagnostics}
+
+The primary analysis records cluster energies, splitting, overlap singular
+values, projector distance and principal angles at Gamma. It then deliberately
+tests the inadequate ordered-branch convention along [100], [110] and [111].
+Five positive points and their negative partners are fitted to
+$E_n(k)=c_n+a_nk^2+b_nk^4$ inside half-windows
+$0.005$, $0.010$ and $0.020$~\AA$^{-1}$. Apparent hole masses are reported
+only for negative fitted curvature $2a_n$; missing curves denote positive
+curvature, not clipped or repaired mass values. These branch fits are instability
+diagnostics, not the primary physical object.
+
+\subsection{Multiband fit and window sensitivity}
+
+The multiband amendment uses the 13 unoriented rays obtained from nonzero
+vectors in $\{-1,0,1\}^3$, identifying opposite directions. Four radii per ray
+and paired positive/negative samples give 52 even matrix observations for each
+half-window. The six coefficient matrices are fitted by complex linear least
+squares and explicitly Hermitian symmetrized. The saved primary half-window is
+$0.010$~\AA$^{-1}$. Transport conditioning, normalized per-state RMS fit
+residuals, directional channels and changes across all three windows are retained.
+Window sensitivity is distinct from source-relative reduction error; no new
+threshold or model selection is inferred from the fit residual.
+
+\subsection{Direct gaps, equivalent points and bandwidths}
+
+The study also records direct gaps at Gamma, six conventional X points and
+eight conventional L points, including spreads among nominally equivalent
+points in the declared geometry. Ordered-band extrema and bandwidths are
+sampled on an independent Gamma-origin $32^3$ mesh. These finite-representation
+checks neither certify global extrema nor independently establish exact crystal
+symmetry. Models and their earlier shell scales remain frozen throughout. The separate
+402-point confirmation values remain unobserved and excluded from this study.
+
+\section{Data and Results}
+
+The primary records are \path{evaluation/source-relative-band-edge/result.json},
+\path{evaluation/source-relative-band-edge/plot-data.json} and
+\path{evaluation/source-relative-band-edge/multiband-result.json}, relative to
+\path{calculations/Si/bulk/}. The figures are the unchanged version-3 figures
+used in Ragasa2026icmsep. Values below are rounded from those saved
+producer-checked records; this chapter performs no numerical reconstruction.
+
+\subsection{Cluster splitting and subspace rotation}
+
+The full-source Gamma splitting is $0.02495$~meV. It becomes $102.175$,
+$54.806$ and $2.496$~meV in H-shell-05, H-shell-10 and H-shell-16.
+Their maximum source-cluster principal angles are only $1.856$, $0.925$ and
+$0.0420$ degrees. Thus retaining a nearby three-dimensional subspace can coexist
+with a much larger change in its internal near-degeneracy.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../evaluation/source-relative-band-edge/figures-v3/gamma-valence-cluster-fidelity.pdf}
+\caption{Existing Gamma-cluster splitting and source-subspace rotation. These
+are separate conditions: a small principal angle does not ensure a small
+internal splitting. Source-relative, non-SOC development results.}
+\label{fig:protocol-valence-cluster}
+\end{figure}
+
+\subsection{Directional dispersions and unstable scalar fits}
+
+The ordered upper source branch is not hole-like in every tested window in any
+of the three directions. Finite ordered-branch masses change by up to about
+$75.5\%$ with window choice. The moderate reductions can appear more stable
+under this convention because their artificial cluster splitting removes the
+source degeneracy. That apparent stability is not improved physical fidelity.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../evaluation/source-relative-band-edge/figures-v3/directional-valence-cluster-dispersions.pdf}
+\caption{Existing ordered valence-cluster dispersions near Gamma along the
+three declared directions. They expose degeneracy lifting and branch-ordering
+issues; they do not assign physical silicon hole branches.}
+\label{fig:protocol-valence-dispersions}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../evaluation/source-relative-band-edge/figures-v3/directional-valence-mass-sensitivity.pdf}
+\caption{Existing ordered-branch fit-window sensitivity. Missing curves denote
+positive fitted curvature, for which an apparent hole mass is not reported.
+The figure motivates the multiband treatment rather than a scalar-mass claim.}
+\label{fig:protocol-valence-window}
+\end{figure}
+
+\subsection{Multiband curvature and coefficient fidelity}
+
+At the primary window, the full-source apparent channel-mass triplets in
+electron-mass units are $(0.1411,0.2771,0.3015)$ along [100],
+$(0.09690,0.3119,2.923)$ along [110], and
+$(0.08770,0.6971,0.7722)$ along [111]. These are non-SOC curvature channels,
+not HH, LH or split-off masses.
+
+After alignment, the quadratic-coefficient errors of the three witnesses are
+$9.54\%$, $5.88\%$ and $0.279\%$; maximum channel-mass changes are
+$38.9\%$, $19.7\%$ and $4.53\%$. The largest changes occur in weak-curvature,
+large-mass channels. Across the three tested windows, coefficient-field changes
+are below about $0.41\%$, and primary fit residuals are approximately
+$5$--$6\times10^{-7}$~eV RMS. Small fit residuals do not eliminate reduction
+error or establish physical correctness.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../evaluation/source-relative-band-edge/figures-v3/multiband-valence-curvature-channels.pdf}
+\caption{Existing directional non-SOC curvature channels of the transported
+three-band quadratic operator. Their matrix definition avoids assigning an
+independently ordered band at the Gamma degeneracy.}
+\label{fig:protocol-valence-channels}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../evaluation/source-relative-band-edge/figures-v3/multiband-valence-fidelity-summary.pdf}
+\caption{Existing valence-fidelity summary: Gamma splitting, aligned quadratic
+operator error and channel-mass consequences. None is replaced by a global
+spectral RMS or by a projector-only comparison.}
+\label{fig:protocol-valence-summary}
+\end{figure}
+
+\subsection{High-symmetry gaps and dense bandwidths}
+
+The source direct-gap spreads are $0.00366$~meV among X points and
+$0.0239$~meV among L points. H-shell-05 increases them to $150.1$ and
+$68.7$~meV; H-shell-10 to $36.7$ and $63.9$~meV; H-shell-16 to
+$0.427$ and $2.97$~meV. The source Gamma direct gap is $2.55542$~eV;
+the corresponding shifts are about $-41.8$, $-42.0$ and $-1.00$~meV.
+These direct-gap observations are distinct from the indirect-gap changes in
+the conduction chapter.
+
+On the sampled $32^3$ mesh all four valence maxima remain at Gamma. Maximum
+ordered-band bandwidth changes are about $354$, $81.1$ and $3.14$~meV for the
+three witnesses. This does not certify unsampled extrema or prove an exact
+physical symmetry violation.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{../evaluation/source-relative-band-edge/figures-v3/high-symmetry-edge-fidelity.pdf}
+\caption{Existing direct-gap and equivalent-point checks. They characterize
+the finite represented models in the declared geometry, not experimental
+symmetry breaking or independent physical validation.}
+\label{fig:protocol-valence-high-symmetry}
+\end{figure}
+
+\section{Discussion}
+
+The saved study separates three failures a single band RMS could hide:
+artificial splitting of a near-degenerate cluster, changes in its aligned
+quadratic operator, and amplified errors in weak-curvature channels. Directional
+ordered-branch plots are part of that evidence, not a failed calculation to be
+discarded. Their instability explains why the matrix-valued response is the
+appropriate reported source-relative object.
+
+H-shell-16 is closer to the source than the moderate witnesses, but its Gamma
+splitting remains roughly two orders of magnitude above the source splitting.
+Neither that comparison nor the small numerical fit residual selects an
+accepted reduction. The full source is not physically qualified by preserving
+its own features, and non-SOC channels cannot be promoted to physical silicon
+hole or acceptor parameters.
+
+This chapter documents the completed valence work, including its plots and
+limits. It does not relabel it as an isolated gauge-variation experiment or
+populate the separate proposed valence-gauge study with unrelated data. No new
+SOC branch, source construction, fitting, threshold waiver or calculator
+execution is adopted.
+\clearpage

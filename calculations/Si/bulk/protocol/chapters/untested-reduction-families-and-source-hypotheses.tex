@@ -1,0 +1,280 @@
+\chapter{Untested Reduction Families and Source Hypotheses}
+\label{ch:comparison-hypotheses}
+
+\section{Abstract}
+
+The native-shell experiments establish finite, source-relative results for
+literal deletion and bounded whole-shell scaling. They do not establish the
+support required by entrywise, orbital-pair-distance, orbital-channel or
+symmetry-constrained alternatives. Nor do they establish that a different
+Wannier window, trial space or disentanglement method would improve both
+parent fidelity and locality. This chapter distinguishes those proposed
+comparisons, explains the possible mechanisms, and states what evidence would
+discriminate between them. Existing window diagnostics constrain one atomic
+bridge failure but construct no replacement Wannier source. All alternatives
+remain untested here; no new model, source, window or remedy is selected.
+
+\section{Introduction}
+
+A reduction result depends on what is allowed to change. Removing complete
+translation blocks leaves fewer choices than fitting their entries, but a new
+constraint can also remove choices. Results from one family therefore cannot
+be extrapolated merely by calling another model ``short range.'' The retained
+371-of-383-block near-full-support observation belongs to the native
+whole-block Bravais-shell studies and their stated finite tests and witnesses.
+It is not a universal silicon lower bound or a global infeasibility result for
+other coefficient families.
+
+A second question lies upstream: why does the fixed Wannier source fail some
+DFT-parent band-edge targets, and why does its gauge have long-range tails?
+Separate error channels can share a cause without being interchangeable.
+The ICMSEP discussion proposes window/projectability mechanisms and several
+symmetry baselines. The following account preserves their status as hypotheses,
+not newly demonstrated capabilities or a calculation plan ready for execution.
+
+\clearpage
+\section{Theory}
+
+\subsection{What changes in each candidate family}
+
+The reference here is the fixed rank-ten C6--B20--W21 non-SOC Wannier operator,
+with its native basis, gauge, common energy reference, eV units, lattice geometry
+and effective ordinary Hermitian coefficients. The earlier method chapter
+specifies its whole-shell scales. Comparisons within that same representation
+can distinguish the following proposed freedoms.
+
+\paragraph{Entrywise reduction.}
+Instead of deleting an entire block, a mask could retain selected matrix entries.
+For effective coefficients obeying $T(-\mathbf R)=T(\mathbf R)^\dagger$, a
+binary real paired mask can obey
+\begin{equation}
+ M_{ab}(\mathbf R)=M_{ba}(-\mathbf R),\qquad
+ \widehat T_{ab}(\mathbf R)=M_{ab}(\mathbf R)T_{ab}(\mathbf R),
+\end{equation}
+as a sufficient rule preserving the ordinary Hermitian pairing. This formula illustrates literal
+entry deletion, not an implemented selector. Fitting retained entries is a
+further change, with different parameter bounds and identifiability questions.
+An entry-magnitude cutoff also needs a declared gauge and scale; its sparsity
+is not invariant under arbitrary changes of Wannier coordinates.
+Hermiticity alone does not supply crystal symmetry or physical fidelity.
+
+\paragraph{Orbital-pair-distance reduction.}
+A Bravais radius ignores the intracell separation of a pair. With $\mathbf R$
+defined to point to the cell containing the second orbital, a possible pair
+radius is
+\begin{equation}
+ \rho_{ab}(\mathbf R)=\|\mathbf R+\mathbf r_b-\mathbf r_a\|,
+ \qquad \mathbf R=A\mathbf m.
+\end{equation}
+Centers, lattice vectors, home-cell representatives and length units must all
+be declared. Moving a Wannier center representative between cells relabels
+translation coefficients; a consistent physical-pair criterion must relabel
+both together. This is not permission to reinterpret a native cell-gauge
+coefficient as a full-center-gauge coefficient without the corresponding phase
+convention. Pairs within one block can have different distances, so block count
+and entry count become different complexity measures.
+
+\paragraph{Orbital-channel reduction.}
+Grouping coefficients into channels is another ansatz, not a synonym for shell
+scaling. A label attached to a Wannier coordinate does not by itself establish
+an atomic angular-momentum orbital, a bond direction or a Slater--Koster
+channel. A channel model would need its own basis correspondence and constraints.
+The attempted rank-ten atomic anchoring fails at Gamma and one other
+construction point. Neither renaming coordinates nor using a pseudoinverse or
+dropping a direction supplies the missing identification. A purely Wannier
+pair grouping could be studied without making that atomic claim, but it must
+not be reported as an admitted atomic-channel model.
+
+These families are not automatically nested. A free-entry fit can contain
+whole-shell scaling only if it explicitly permits those vectors and uses
+compatible support, bounds and equality constraints. A symmetry restriction,
+physical-pair cutoff or different rank can change that relation. Comparing
+complexity would require declared counts of blocks, entries, independent real
+parameters and symmetry-linked orbits, not a replacement of all costs by the
+number 371.
+
+\subsection{Three different symmetry interventions}
+
+The source paper proposes symmetry-adapted Wannier construction, post-hoc
+hopping symmetrization and symmetry constraints during fitting as three untested
+interventions. Its Sakuma, Gresch and WannSymm references are retained as
+literature leads \cite{sakuma2013,gresch2018,zhi2022}, not a checked attribution
+of all three interventions to each work. In particular, a bibliography entry
+naming a symmetry-analysis code does not establish a constrained-fitting
+capability. The three proposed interventions act at different stages. Symmetry-adapted construction constrains the retained frame and can
+change the source itself. Post-hoc symmetrization changes an existing hopping
+field and generally changes its spectrum; it is not merely a unitary gauge
+change. A constrained fit instead restricts the candidate coefficients while
+leaving its declared target fixed.
+
+In a two-sublattice crystal, a space-group operation can send an orbital pair
+to a pair represented at another Bravais translation. Equal scaling inside a
+Bravais-radius shell need not respect the entire electronic symmetry orbit.
+Broken cancellations are therefore a plausible contributor to the observed
+Gamma splittings and X/L spreads, not a measured attribution or an established
+reduction in required support.
+
+Any such intervention needs compatible electronic actions on the retained
+space, including orbital mixing and translation/sewing phases. The geometric
+inventory of lattice operations and reciprocal-point permutations is not that
+representation. CSD2 electronic actions and covariance remain unestablished;
+no matrices for group averaging are supplied by the present chapter. Spinful,
+antiunitary and projective extensions cannot be silently inferred from the
+spinless finite matrix convention. Hermiticity and inversion-complete support
+are necessary structural controls here, not substitutes for those actions.
+
+\subsection{A shared-source mechanism is plausible, not established}
+
+The retained source uses a ten-state Wannier space, a $6^3$ construction mesh
+and a frozen interval reaching 8~eV, with $sp^3$ plus radial-$s$ trial content
+and no $3d$-augmented projection set. The paper proposes that an over-constrained
+retained-space selection or limited trial projectability could both degrade
+DFT-parent band-edge fidelity and make a smooth gauge harder to obtain,
+increasing Fourier tails. It cites automated Wannierisation and projectability
+disentanglement as literature leads for comparison \cite{vitale2020,qiao2023}.
+Their retained bibliography entries identify these topics, but the primary
+texts and applicability conditions have not been checked here. They do not
+establish the proposed joint causal mechanism or demonstrate improvement of
+this retained silicon source.
+
+For normalized parent states and a declared trial span $\mathcal T$, a
+conceptual projectability is
+\begin{equation}
+ p_{n\mathbf k}=\|P_{\mathcal T}\psi_{n\mathbf k}\|_S^2,
+ \qquad 0\leq p_{n\mathbf k}\leq1,
+\end{equation}
+where $P_{\mathcal T}$ is the orthogonal projector in the physical overlap
+metric $S$. Raw squared overlaps with nonorthogonal or unnormalized trials
+are not automatically this quantity. In the historical ultrasoft data, AMN
+already contains the overlap action; applying $S$ again is not a correction.
+No new band-resolved projectability array is calculated here.
+
+Changing an outer window changes the available parent states. Changing the
+frozen interval changes the states that must be retained. Changing trial
+content changes the trial span; adding $3d$ functions does not establish a
+physical $3d$ population or necessarily prescribe the final retained rank.
+Changing disentanglement changes a subspace selection, whereas changing gauge
+inside the same selected subspace changes its coordinates. These interventions
+need separate hypotheses and admissible comparisons.
+
+Fourier tails also depend on gauge at fixed spectrum, as the existing gauge
+attack demonstrates. Limited source fidelity, gauge dependence, finite
+construction sampling and optimizer trajectory are thus competing or interacting
+explanations. A simultaneous improvement in two diagnostics would be evidence
+of a useful candidate, but without controlled comparisons would not identify
+one unique cause. No monotonic improvement from wider windows, more trials or
+symmetrization is guaranteed.
+
+\section{Methodology}
+
+This is a source-bound analysis of proposed comparisons. The paper's family
+and causal-hypothesis sections, original bibliography, existing shell/gauge/
+parent/bridge chapters, retained window findings and controlling physical and
+numerical specifications are the evidence. The inventory
+\path{protocol/comparison-hypotheses-chapter-sources.json} records their
+identities. Five bibliography entries are copied verbatim from the paper for
+this chapter's citations, not externally reverified or substituted with new
+literature. The broader bibliography audit remains separate.
+
+The following are discriminating questions for a separately authorized future
+study, not executed stages or newly frozen settings.
+
+\begin{enumerate}
+\item To test coefficient-family expressivity, keep the source, state space,
+gauge, geometry, energy reference and evaluation roles fixed. Declare the
+alternative freedom, bounds, Hermitian pairing, symmetry relations and cost
+before interpreting any support comparison. Compare the same candidate on
+spectral, operator and local-observable channels. Absence of a local optimizer
+witness still cannot certify infeasibility.
+\item To test broken cancellations, first establish the electronic symmetry
+representation and its covariance checks. Distinguish changing the source by
+symmetrization from fitting a symmetric reduction to the unchanged source.
+Measure symmetry defects, source modification, fidelity and support separately;
+smaller Gamma splitting alone is not proof of better parent agreement.
+\item To test window, trial-content or projectability hypotheses, qualify each
+new source against a compatible parent before reduction. Distinguish altered
+availability, frozen-state constraints, subspace selection and gauge. Record
+rank and the atomic bridge separately from parent gap/mass errors and Fourier
+tails. Where possible, change one intervention at a time and disclose unavoidable
+coupling rather than assigning causality from a combined modification.
+\item To test sampling effects, distinguish SCF integration, Wannier construction,
+fit408 and off-mesh evaluation. A denser evaluation grid is not a new
+construction mesh or a converged parent. Freeze candidates before broader
+assessment and preserve the separation of construction216, revealed408 and
+unobserved402. This chapter neither opens confirmation values nor allocates
+those values to a new development role.
+\end{enumerate}
+
+A changed source or rank is not automatically an operator on the old identified
+space. Spectral/observable comparisons and matrix subtraction need their own
+appropriate contracts; the latter requires compatible state spaces, gauges,
+metrics and energy references first. Source and reduced/source errors must not
+be combined into a certified DFT error without the required alignment and
+conditional error bounds.
+
+\section{Data and Results}
+
+\subsection{Retained observations constrain, but do not decide, the hypotheses}
+
+The completed whole-shell studies show literal deletion error and bounded
+renormalization tradeoffs in their declared families. H-shell-16 closely
+preserves the Wannier source across the tested internal channels; H-shell-10
+has dense spectral RMS below 0.028~eV while its reported maximum principal
+electron-mass change is 53.2\%. Those are source-relative observations, not
+results from entrywise or symmetry-constrained fits. The revealed comparison
+also shows failure of the source's declared DFT-parent gap and electron-mass
+targets. Neither small reduced/source loss nor restoration of all source blocks
+repairs that upstream discrepancy.
+
+No alternative entrywise, pair-distance, orbital-channel or symmetry-constrained
+support frontier is supplied by these records. There is no comparative support
+number, fitted vector or uncertainty bound for those proposed families here.
+Likewise there is no replacement localized Hamiltonian from the proposed
+$3d$-augmented or projectability-disentangled branch in this evidence scope.
+
+\subsection{What the window diagnostic actually resolves}
+
+The retained diagnostics resolve trial independence in the twenty-band parent,
+so generic trial dependence there is not the supported explanation of the
+bridge failure. At Gamma the original outer window already removes the needed
+trial direction: its uncertainty-inclusive minimum-singular-value upper bound
+is about $1.12435\times10^{-11}$, below the original raw gate
+$5.890206739032098\times10^{-7}$. Merely changing localization within that
+same window cannot meet that gate for the declared trials. This is not an
+exact physical nullspace, a symmetry assignment, or proof that the same
+mechanism causes all source/DFT error and all Fourier tails.
+
+The sampled extended-window preflight admits 49 additional states at 49
+construction points while keeping the frozen interval unchanged. It establishes
+conditional pointwise availability and an existence argument for rank-ten
+subspaces with nonsingular trial overlap. It constructs no such Wannier frame
+or Hamiltonian and proves neither the frozen raw threshold nor global
+smoothness, periodicity, symmetry covariance, locality or band-edge fidelity.
+Thus the paper's statement that no alternative window source was constructed
+is compatible with the existence of these later algebraic window diagnostics.
+An available state is not a selected source or a demonstrated remedy.
+
+\section{Discussion}
+
+The most useful next distinction is between an alternative worth comparing
+and an alternative shown to work. Entrywise freedom can change a sparsity
+question; pair distances can change geometry accounting; symmetry constraints
+can change cancellations; and window/trial/disentanglement interventions can
+change the source. None has a measured improvement here simply because it is
+scientifically motivated. The chapter supplies G07's missing narrative without
+turning those possibilities into selected inputs or completed experiments.
+
+Historical SSSP ultrasoft results remain observations of that historical
+parent, not production qualification for the prospective PseudoDojo ONCVPSP
+v0.5 PBE scalar-relativistic stringent baseline. Final B:Si SOC work remains
+the separate v0.4 PBE fully relativistic stringent branch with a matching host;
+no scalar/spinor operator subtraction or physical hole-parameter promotion is
+licensed by these proposals.
+
+The four frozen methodologies and the ordered CSD1/CSD1-V/CSD2, human CSD3 and
+HF handoff boundaries remain controlling. Rank failure is not repaired, no
+successor is admitted, and TD-BEL-003 remains open. G07 narrative coverage is
+not a causal diagnosis, independent numerical reconstruction, physical validation
+or publication readiness. No calculation, refit, source/window/remedy selection,
+confirmation-data access or Formal update was performed.
+\clearpage

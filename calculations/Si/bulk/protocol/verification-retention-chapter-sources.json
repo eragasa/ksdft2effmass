@@ -1,0 +1,163 @@
+{
+  "scope": "Existing verification evidence, preservation policy and prospective human-decision sequence; not a new verification or gate-acceptance receipt.",
+  "numerical_replay": false,
+  "new_gate_acceptance": false,
+  "source_changes": false,
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6408,
+      "sha256": "e0c35d096f31b922ca96c81365a83829a4558310c611ab5489da5d780b5922e1"
+    },
+    {
+      "path": "docs/publications/research-monograph/chapters/verification-and-evidence-vocabulary.tex",
+      "bytes": 15134,
+      "sha256": "e70900590b34daddac32524affa1917436752dbbd4e9893ea4f77aa055fd502c"
+    },
+    {
+      "path": "docs/publications/research-monograph/chapters/proof-architecture.tex",
+      "bytes": 4321,
+      "sha256": "70022e9f0f3971e73c58d1741aa6120f7b80068299e3aca1300790d55da271f3"
+    },
+    {
+      "path": "calculations/Si/bulk/research-protocol/research-protocol.tex",
+      "bytes": 22455,
+      "sha256": "230aa0cebb37cf28a2e2e7cdcf1186d5ded98971217be3bbb8beadc2879d9dad"
+    },
+    {
+      "path": "calculations/Si/bulk/research-protocol/controlled-reduction-protocol.tex",
+      "bytes": 28724,
+      "sha256": "80cf67acf00d6b906a64471ed06379a321bca71ed5b6636174c634a30d8b2380"
+    },
+    {
+      "path": "calculations/Si/bulk/research-protocol/controlled-reduction-protocol-post-s110.tex",
+      "bytes": 37018,
+      "sha256": "3ec2902a94ebe78eba1e223a0ee4ef99075f4bd86238398b67d370fa88224653"
+    },
+    {
+      "path": "calculations/Si/bulk/research-protocol/controlled-reduction-protocol-hopping-first.tex",
+      "bytes": 68518,
+      "sha256": "2cfc03bbd4edce4387c7dad3e0cf75129b35b61a45594a33c036d6217e605ec4"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/input-records/s30-state-identification-review.md",
+      "bytes": 6723,
+      "sha256": "f13b8d96e8295f48c031662800bcb5a8d88e45bf62733f8e69212d7de4e48d5b"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/decisions/s30-state-identification.md",
+      "bytes": 12492,
+      "sha256": "3c74b8bbd684b0aac6d47d44fdc52920c6435ad1f21292b8983c4f91f64ecf51"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/input-records/source-state-assertions.json",
+      "bytes": 17424,
+      "sha256": "c01997f800728dfb7ac1925e8719af22033d4437949c72a3294850dd87a3add3"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/README.md",
+      "bytes": 8663,
+      "sha256": "df1a3b07e1a8f35b910820deb45e637c9ca547bc8ded7810809cb5906ff89cee"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/README.md",
+      "bytes": 10293,
+      "sha256": "d385537d72917381616b9f0668c36b52afb5a6de68787ad18ef6d845dfdecb82"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1v-checkpoint-001/README.md",
+      "bytes": 3572,
+      "sha256": "cb87a0d3057ff87e342f5f252fb5f10e9c6927ae4836feaed3ee8bcf2c0620d5"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1v-checkpoint-001/migration.json",
+      "bytes": 9554,
+      "sha256": "51619160a449563954ab0d8e1bb536810c95a770a0ec4f1b5a7f8e63852b320a"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-slater-koster-definition-fit/level-1-foundation-disposition.md",
+      "bytes": 1726,
+      "sha256": "417e1436efbae2390c9b3e4891afe0e8e06cad8e2a3e237cfafd0627290397c1"
+    },
+    {
+      "path": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis/executions/identity-gap-v2/hopping-pareto-synthesis-result.json",
+      "bytes": 230821,
+      "sha256": "1af973546b6e1a9687a51433b0ba61227b9f2d13b711d89e789a3ba7c29e6b50"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/technical-report.tex",
+      "bytes": 50327,
+      "sha256": "4b83d7ac161db0b66efc79471bba92019e32d675b563b127b94909ef5a6eb6b9"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/result.json",
+      "bytes": 189612,
+      "sha256": "761d58b83a43a9544ad2aae1872ef91cd4ef5387dbae9a6db169a32ee5498dd8"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/point-inventory.json",
+      "bytes": 202169,
+      "sha256": "fd23080496ee077e967631a1cf4258301f4efc41d045557a03365d8bcaed19c7"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/human-readable-summary.txt",
+      "bytes": 5677,
+      "sha256": "a1f339ae9a6170e9dfb0150d24413a1dba8da5122f9f5a4db2ea0febf6606b81"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/producer-completion.json",
+      "bytes": 810,
+      "sha256": "0d03312dea85e6881fa432ee15f402ab9d0011e9312bfff749dcf2dc9d28c452"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/rank-diagnosis/executions/csd1-run-001/manifest.json",
+      "bytes": 2375,
+      "sha256": "b550284f58d8e18e4cb7c240f527789a68840956c5fbd943e5b9aa9b5469780c"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/independent-verification.json",
+      "bytes": 3700679,
+      "sha256": "3ed6f7bb54086ac8005acea8c34a9a47c475b14878618da4b5c6eaa01ac532ee"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/manifest.json",
+      "bytes": 1898,
+      "sha256": "c1e3900a531e53c275938448bd4c5db29e864f8a00060edd38056f9c882e1f93"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/execution.log",
+      "bytes": 1670,
+      "sha256": "d1a5d82342116c89859b6986c7b1fe14f77be617d890049534ed9e053ffa09b5"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/comparison-adapter-before.py.txt",
+      "bytes": 16734,
+      "sha256": "a6715bbd715423366c53fbb7124c57134eeef5821027834c85366bd0e8e1ef13"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/independent-verification.json",
+      "bytes": 3700679,
+      "sha256": "3ed6f7bb54086ac8005acea8c34a9a47c475b14878618da4b5c6eaa01ac532ee"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/manifest.json",
+      "bytes": 1898,
+      "sha256": "9db48ea644da434c60205542837a103669193fb23020067e5024fff3b61da3de"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/execution.log",
+      "bytes": 375,
+      "sha256": "9b5081b173d0f791a2c9a2c0bca9dade35c3c14953da4b1384cd20bab673c4d8"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/producer-correlation.json",
+      "bytes": 717,
+      "sha256": "c1979a548d41ddb3de81e398d5317972029d47fab1c6d30dae1d2405295b5d72"
+    },
+    {
+      "path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/rejected-repeat.log",
+      "bytes": 564,
+      "sha256": "e861837563ac5c697b2d0c4e7c5d86b56cd54db2559fc330fd71fc96b644bbce"
+    }
+  ]
+}

@@ -112,6 +112,256 @@ uncompressed parent representation. Projection may also change mathematical
 form: a potential local in the original coordinate representation need not be
 representable by multiplication by a scalar function on the retained space.
 
+\subsection{Exact frame identities and their hypotheses}
+\label{sec:training-exact-frame-identities}
+
+Let \(\mathcal H\) now be a finite ambient state space of dimension \(D\),
+with a fixed orthonormal basis. Let \(\mathcal E=\mathbb C^N\) be a retained
+coefficient space, with \(1\leq N\leq D\). A matrix
+\(F\in\mathbb C^{D\times N}\) represents a reconstruction map
+\(J_F:\mathcal E\to\mathcal H\): the ambient coordinates of \(J_Fx\)
+are \(Fx\). Initially do not assume its columns orthonormal or independent.
+For an ambient operator matrix \(A\in\mathbb C^{D\times D}\), define
+\begin{equation}
+ P_F=FF^\dagger,\qquad B_F=F^\dagger AF,\qquad
+ Z_F=FB_FF^\dagger.
+\end{equation}
+Their sizes are respectively \(D\times D\), \(N\times N\), and
+\(D\times D\). Here frames are dimensionless, and \(A,B_F,Z_F\) use
+the same declared operator unit and energy reference when energy-valued.
+Direct adjoint and association rules give
+\begin{equation}
+ P_F^\dagger=P_F,\qquad
+ B_F^\dagger=F^\dagger A^\dagger F,\qquad Z_F=P_FAP_F.
+ \label{eq:training-frame-unconditional-identities}
+\end{equation}
+Thus Hermiticity of \(A\) suffices for Hermiticity of \(B_F\), without
+orthonormality. But Hermiticity of \(P_F\) alone does not make it a
+projector. For example, the dimensionless scalar matrix \(F=(2)\) gives
+\(P_F=(4)\) and \(P_F^2=(16)\ne P_F\).
+
+If \(F^\dagger F=I_N\), association additionally yields
+\begin{equation}
+ P_F^2=F(F^\dagger F)F^\dagger=P_F,\quad
+ P_FF=F(F^\dagger F)=F,\quad F^\dagger P_FF=I_N.
+ \label{eq:training-frame-isometry-identities}
+\end{equation}
+The range of \(P_F\) is then exactly \(\operatorname{Ran}F\): its output
+always lies there and it fixes every \(Fx\). It is the orthogonal projector,
+and \(B_F\) is the matrix of the compressed operator on that range in the
+orthonormal frame. These are sufficient hypotheses, not an assertion that
+idempotence of \(FF^\dagger\) alone forces every column of \(F\) to be
+orthonormal. Outside this setting \(F^\dagger AF\) is a pulled-back form
+matrix, not automatically the coefficient-action matrix in a nonorthonormal
+basis; Chapter~\ref{ch:symmetry-actions-represented-subspaces} distinguishes these objects.
+
+For an exact unitary \(U\in\mathbb C^{N\times N}\), let \(F'=FU\).
+Even without \(F^\dagger F=I_N\), direct substitution gives
+\begin{equation}
+ P_{F'}=P_F,\qquad B_{F'}=U^\dagger B_FU,\qquad Z_{F'}=Z_F.
+ \label{eq:training-frame-right-action-identities}
+\end{equation}
+The first identity cancels \(UU^\dagger=I_N\), the second is the adjoint
+product rule, and the third follows from the projector-sandwich expression
+in Equation~\eqref{eq:training-frame-unconditional-identities}. If the frame
+is exactly orthonormal, \((FU)^\dagger FU=U^\dagger U=I_N\) also preserves
+that condition. The matrix identities do not on their own establish an
+orthogonal projector, retained-subspace invariance under \(A\), or equality
+of compressed and ambient spectra. They do not repair numerical Gram defects.
+
+\section{Stability of finite compression}
+\label{sec:training-compression-perturbation}
+
+\subsection{Spaces, coordinates, and norms}
+
+Fix a finite ambient state Hilbert space \(\mathcal H\) of dimension \(D\)
+and a retained coefficient space \(\mathcal E=\mathbb C^N\), where
+\(1\leq N\leq D\). Choose an orthonormal ambient basis, identifying ambient
+coordinates with \(\mathbb C^D\). Let \(C,F\in\mathbb C^{D\times N}\)
+represent reconstruction maps \(J_C,J_F:\mathcal E\to\mathcal H\):
+\(Cx\) and \(Fx\) are the ambient coordinates of reconstructed states for
+\(x\in\mathcal E\). Assume exact isometry,
+\(C^\dagger C=F^\dagger F=I_N\), and a declared identification of retained
+coordinate labels; equal dimensions alone do not identify physical states.
+Let \(H\in\mathbb C^{D\times D}\) represent one common linear operator
+\(\widehat H:\mathcal H\to\mathcal H\), in one energy unit and reference.
+Hermiticity will be needed only for the spectral conclusions.
+
+For a fixed selected unitary \(U:\mathcal E\to\mathcal E\), put \(G=FU\).
+The two pulled-back operator matrices on \(\mathcal E\), and the ambient
+orthogonal projectors, are
+\begin{align}
+ A_C&=C^\dagger HC,\qquad A_G=G^\dagger HG=U^\dagger(F^\dagger HF)U,\\
+ P_C&=CC^\dagger,\qquad P_G=GG^\dagger=FF^\dagger.
+\end{align}
+Define \(\Delta=C-G\in\mathbb C^{D\times N}\) and
+\(\Pi=P_C-P_G\in\mathbb C^{D\times D}\). The frame discrepancy
+\(\Delta\) depends on the relative frame; the projector discrepancy \(\Pi\)
+does not depend on the internal right-unitary choice \(U\). The estimates
+hold for each fixed \(U\); they do not select an optimizer or enlarge an
+admissible alignment family.
+
+For \(X\in\mathbb C^{m\times n}\), with positive dimensions, define the
+Euclidean operator norm and unnormalized Frobenius norm by
+\begin{equation}
+ \lVert X\rVert_2=\sup_{\lVert x\rVert_2=1}\lVert Xx\rVert_2,
+ \qquad \lVert X\rVert_{\mathrm F}^2=\sum_{i=1}^m\sum_{j=1}^n|X_{ij}|^2.
+\end{equation}
+The vector norm is Euclidean in the corresponding coefficient space.
+Put \(h=\lVert H\rVert_2\). Frames and projectors are dimensionless in
+these normalized coordinates; operator discrepancies below have energy units.
+For compatible matrices \(X,Y\), with columns \(y_j\) of \(Y\),
+\begin{equation}
+ \lVert XY\rVert_{\mathrm F}^2=\sum_j\lVert Xy_j\rVert_2^2
+ \leq\lVert X\rVert_2^2\sum_j\lVert y_j\rVert_2^2.
+\end{equation}
+Taking nonnegative square roots and then using adjoint invariance of both
+norms proves
+\begin{equation}
+ \lVert XY\rVert_{\mathrm F}\leq\lVert X\rVert_2\lVert Y\rVert_{\mathrm F},
+ \qquad
+ \lVert XY\rVert_{\mathrm F}\leq\lVert X\rVert_{\mathrm F}\lVert Y\rVert_2.
+ \label{eq:training-mixed-norm-products}
+\end{equation}
+Both norms are nonnegative and satisfy the triangle inequality; the operator
+norm is submultiplicative. Rowwise Cauchy--Schwarz gives
+\(\lVert Xx\rVert_2^2\leq\lVert X\rVert_{\mathrm F}^2\lVert x\rVert_2^2\),
+so \(\lVert X\rVert_2\leq\lVert X\rVert_{\mathrm F}\).
+Exact isometry implies \(\lVert C\rVert_2=\lVert G\rVert_2=1\) and
+\(\lVert P_C\rVert_2,\lVert P_G\rVert_2\leq1\).
+
+\subsection{Retained and ambient compression estimates}
+
+\begin{proposition}[Finite compression stability]
+Under the preceding hypotheses,
+\begin{align}
+ \lVert A_C-A_G\rVert_2&\leq2h\lVert\Delta\rVert_2,\\
+ \lVert A_C-A_G\rVert_{\mathrm F}&\leq2h\lVert\Delta\rVert_{\mathrm F}.
+ \label{eq:training-compression-frobenius-bound}
+\end{align}
+\end{proposition}
+\begin{proof}
+Adding and subtracting \(G^\dagger HC\) gives
+\(A_C-A_G=\Delta^\dagger HC+G^\dagger H\Delta\).
+Apply the triangle inequality, operator-norm submultiplicativity, and
+Equation~\eqref{eq:training-mixed-norm-products}. Each summand contributes at
+most \(h\lVert\Delta\rVert_2\), respectively
+\(h\lVert\Delta\rVert_{\mathrm F}\). Equality of the retained ranges
+was not assumed.
+\end{proof}
+
+The ambient matrices \(P_CHP_C,P_GHP_G:\mathbb C^D\to\mathbb C^D\)
+embed each compression with zero action on its own discarded sector. Instead
+of the retained-coordinate identity, they satisfy
+\begin{equation}
+ P_CHP_C-P_GHP_G=\Pi HP_C+P_GH\Pi.
+\end{equation}
+The same norm arguments give
+\begin{align}
+ \lVert P_CHP_C-P_GHP_G\rVert_2&\leq2h\lVert\Pi\rVert_2,\\
+ \lVert P_CHP_C-P_GHP_G\rVert_{\mathrm F}&\leq2h\lVert\Pi\rVert_{\mathrm F}.
+ \label{eq:training-projector-sandwich-bound}
+\end{align}
+These \(D\times D\) discrepancies are not the \(N\times N\) matrix
+\(A_C-A_G\), and frame and projector discrepancies are not interchangeable.
+
+\subsection{Leakage and invariance}
+
+Define the reconstruction residual, or leakage, as
+\(L_C=HC-CA_C:\mathbb C^N\to\mathbb C^D\). Substitution gives
+\(L_C=(I_D-P_C)HC\). Thus \(L_C=0\) if and only if the ambient operator
+preserves \(\operatorname{Ran}C\). Equivalently, there exists a retained
+action matrix \(K\in\mathbb C^{N\times N}\) with \(HC=CK\): multiplying
+by \(C^\dagger\) forces \(K=C^\dagger HC=A_C\), and conversely this
+identity makes the leakage zero. This proves closure of the represented
+range, not that it is the physically intended retained sector.
+
+Define \(L_G=HG-GA_G\) similarly. Subtraction gives the exact identity
+\begin{equation}
+ L_C-L_G=H\Delta-\Pi HC-P_GH\Delta.
+\end{equation}
+If the reference is invariant, \(L_G=0\), the mixed-norm product bounds
+applied to these three terms give
+\begin{equation}
+ \lVert L_C\rVert_{\mathrm F}
+ \leq2h\lVert\Delta\rVert_{\mathrm F}+h\lVert\Pi\rVert_{\mathrm F}.
+ \label{eq:training-reference-leakage-bound}
+\end{equation}
+Without reference invariance this bounds \(\lVert L_C-L_G\rVert_{\mathrm F}\),
+not \(\lVert L_C\rVert_{\mathrm F}\) alone. Since \(L_{FU}=L_FU\), a
+right-unitary change preserves reference invariance.
+
+Exact isometry is essential. For the one-dimensional synthetic matrices
+\(H=(1)\), \(C=(2)\), the range is the whole ambient space but
+\(HC-C(C^\dagger HC)=(2)-(8)=(-6)\ne0\): \(CC^\dagger=(4)\) is not
+a projector. Nonorthogonal frames require the appropriate Gram metric and
+dual map, as in Definition~\ref{def:symmetry-compression-leakage}. A small
+numerical Gram defect cannot simply be replaced by an exact identity.
+
+\subsection{Ordered spectral consequences}
+
+Now assume \(H=H^\dagger\), making \(A_C,A_G\) Hermitian. For a Hermitian
+\(N\times N\) matrix \(A\), let \(\lambda_j(A)\), \(1\leq j\leq N\),
+denote its eigenvalues in ascending order, with multiplicity. Define
+\begin{equation}
+ e_{\max}=\max_j|\lambda_j(A_C)-\lambda_j(A_G)|,\qquad
+ e_{\mathrm{rms}}=\left(\frac1N\sum_{j=1}^N
+ |\lambda_j(A_C)-\lambda_j(A_G)|^2\right)^{1/2}.
+\end{equation}
+Weyl and Hoffman--Wielandt, respectively, from
+Section~\ref{sec:training-spectral-order-bridge}, give
+\begin{align}
+ e_{\max}&\leq\lVert A_C-A_G\rVert_2
+ \leq2h\lVert\Delta\rVert_2\leq2h\lVert\Delta\rVert_{\mathrm F},\\
+ e_{\mathrm{rms}}&\leq\frac{\lVert A_C-A_G\rVert_{\mathrm F}}{\sqrt N}
+ \leq\frac{2h\lVert\Delta\rVert_{\mathrm F}}{\sqrt N}.
+ \label{eq:training-compression-spectral-bounds}
+\end{align}
+The divisor uses retained dimension \(N\), not ambient dimension \(D\),
+and normalizes RMS over bands, not maximum error or reciprocal samples.
+The full-vector reversal in that section matches Formal's decreasing ordered
+carrier; it does not authenticate numerical arrays, resolve eigenvector
+identities at degeneracy, or establish a runtime gauge.
+
+For an exact synthetic counterexample to confusing maximum and RMS, take
+\(D=3\), \(N=2\), \(H=\operatorname{diag}(a,0,0)\), with \(a>0\) in
+the chosen energy unit. Using ambient standard basis vectors \(e_1,e_2,e_3\),
+let \(C=[e_1\ e_2]\), \(F=[e_2\ e_3]\), and \(U=I_2\). Both ranges
+are invariant and both leakages vanish, but
+\(A_C=\operatorname{diag}(a,0)\), \(A_G=0\). Consequently
+\(e_{\max}=a\) whereas
+\(e_{\mathrm{rms}}=\lVert A_C-A_G\rVert_{\mathrm F}/\sqrt2=a/\sqrt2\).
+The latter cannot bound the maximum error. Vanishing leakage also does not
+identify the two retained sectors. This example is algebraic, not silicon
+evidence.
+
+\subsection{Applicability and proof boundary}
+
+A common real energy shift \(H\mapsto H+cI_D\) adds \(cI_N\) to both
+retained compressions and leaves their difference and each leakage unchanged.
+It instead adds \(c\Pi\) to the ambient sandwich difference. The scale
+\(h=\lVert H\rVert_2\) also depends on the chosen energy zero; the energy
+reference must remain explicit.
+
+These exact finite-dimensional estimates do not bound an unbounded continuum
+Hamiltonian or changing the finite parent itself. A proposed model matrix
+\(M\in\mathbb C^{N\times N}\), acting on the same declared \(\mathcal E\),
+has its own discrepancy \(M-A_C\), distinct from \(A_C-A_G\). Only
+compatible norms, units, and coordinate identifications permit combining their
+bounds by the triangle inequality. Parent-model, discretization, source-input,
+and model-reduction errors remain separate. Approximate orthonormality, parsing
+uncertainty, eigensolver residuals, and roundoff need quantified treatment of
+their own. No polar repair, discarded direction, threshold change, or campaign
+admission follows from these bounds.
+
+The corresponding exact algebra resides in Formal's
+\path{ProjectKoios/BandGauge/Projection/} modules
+\path{ApproximateCompression.lean}, \path{MixedNormCompression.lean},
+\path{OrderedSpectralCompression.lean}, and \path{OrderedSpectralRmsCompression.lean}.
+The source crosswalk names the owning declarations. This hand exposition and
+statement correspondence do not complete PRF-05 admission, independent runtime
+verification, or scientific validation. No new Lean build is claimed.
+
 \section{Spectral retention}
 \index{spectral reconstruction}
 

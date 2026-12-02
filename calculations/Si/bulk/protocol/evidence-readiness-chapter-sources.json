@@ -1,0 +1,245 @@
+{
+  "schema": "cross-owner-evidence-and-readiness-reader-sources-v1",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6408,
+      "sha256": "e0c35d096f31b922ca96c81365a83829a4558310c611ab5489da5d780b5922e1"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/evidence-allocation.md",
+      "bytes": 2650,
+      "sha256": "ecf94606ad5edd79bccb733ca870cc96fe40a0ab451d53caea4027cece186f5a"
+    },
+    {
+      "path": "calculations/piab1d/README.md",
+      "bytes": 12424,
+      "sha256": "c7ad6bd4497126c11263ca4113f550c8243263db322b6be9a999b2025c2b9d8d"
+    },
+    {
+      "path": "calculations/qho1d/README.md",
+      "bytes": 4782,
+      "sha256": "68e43014647fe741c3c8d4f9020cf6ade199d9b377ae11afacd957dedcbd529a"
+    },
+    {
+      "path": "calculations/mathieu1d/README.md",
+      "bytes": 7937,
+      "sha256": "e76a912df53f1627d07108106c753c35eb2ef957c90d7f27bcbf014f15d89db0"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/README.md",
+      "bytes": 21367,
+      "sha256": "f27a11c79b1c8f3daa20ec3da9378eabdf81a9f3c5511cb90a1fd8f1821347be"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026d/v1/appendices/C-non-production-bootstrap.md",
+      "bytes": 1020,
+      "sha256": "1bb805c91778275ecb9d622412ac7920b07fb1509eb299f7a5ef5fe200bfeb44"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026d/v1/appendices/D-read-only-wannier90-silicon-tutorial-preview.md",
+      "bytes": 3979,
+      "sha256": "fcc74dc65dae5757115506482b4f76450e114d2d6e4c58a7d92e54b56eae8494"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/independent-convention-verification/README.md",
+      "bytes": 2290,
+      "sha256": "c4ba6e66d20bee393703fbf3abb617c49f8c95cdba34a896a8c91c84e9a239e7"
+    },
+    {
+      "path": "calculations/Si/bulk/evaluation/independent-convention-verification/result.json",
+      "bytes": 19957,
+      "sha256": "56c15bd597056cb1a607f2cd88100bb10da94af55d29f6606d868fb353d513cc"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+      "bytes": 22248,
+      "sha256": "2dc76ca68a95addf311eee64fb9d57b2e21ea372767f1afa00ceb3bfa06f161c"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+      "bytes": 16335,
+      "sha256": "a21650ca2aa1043973224226a846f37180ac98eb6deb67483d8d5e36ff7ffb04"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+      "bytes": 20164,
+      "sha256": "34a4b3f75e6c35829cabdfe11956f6324bc81886a7585a7d41ac40cda51538fa"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/finite-rank-gauge-locality-separation.tex",
+      "bytes": 12676,
+      "sha256": "91a7bb02869e1a792ee294299bcab3a2fd66b4f42a339bbe81c090e7a13cce1f"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+      "bytes": 12464,
+      "sha256": "f79ebd275e3480c1ad8067f13c1188e87ef6701df989bec621a47ff4848df2e6"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+      "bytes": 15343,
+      "sha256": "89240119e4f7d846820eb530f3c940a86ec3d5ebff122c266e96aa84249d4f4f"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex",
+      "bytes": 17767,
+      "sha256": "4ef216325dc4c567f5d27034fcd38d3cb27937b7522b0a699a67dcef97752876"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+      "bytes": 18500,
+      "sha256": "331c27dd30554721489f46ff33790a8e5d2880aa8ce4ae8b10506cdca19b6bc7"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/development-inputs-001/README.md",
+      "bytes": 2046,
+      "sha256": "5a1ec9a3c74d42ab3a062806613247053c0fd1bae12c528ab39102c6ef7d4434"
+    }
+  ],
+  "owner_inventory": [
+    {
+      "label": "Rank-two theory and controlled development",
+      "local_record_surface": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality",
+      "boundary": "Restricted analytic premises and bounded v2 scope, not all development surfaces."
+    },
+    {
+      "label": "Mathieu scalar precursor",
+      "local_record_surface": "calculations/mathieu1d",
+      "boundary": "Separate unsealed direct calculation and independent verification, not rank-two or silicon evidence."
+    },
+    {
+      "label": "PIAB spectral calibration",
+      "local_record_surface": "calculations/piab1d",
+      "boundary": "Finite-problem verification and rendering, no execution-wide seal or silicon validation."
+    },
+    {
+      "label": "QHO spatial calibration",
+      "local_record_surface": "calculations/qho1d",
+      "boundary": "Unsealed finite-box/grid comparison, not rigorous continuum error bounds."
+    },
+    {
+      "label": "Construction-mesh recommendation",
+      "local_record_surface": "calculations/Si/bulk/analysis/construction-mesh-adequacy-recommendation",
+      "boundary": "Design and unobserved402 boundary, not calculator execution."
+    },
+    {
+      "label": "Untruncated C6 characterization",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-untruncated-characterization",
+      "boundary": "Source/structural characterization, not material adequacy."
+    },
+    {
+      "label": "Revealed408 development comparison",
+      "local_record_surface": "calculations/Si/bulk/evaluation/development-parent-comparison",
+      "boundary": "Development oracle; gap and almost all masses fail."
+    },
+    {
+      "label": "Parent-validation preflight and revealed NSCF context",
+      "local_record_surface": "calculations/Si/bulk/evaluation/development-parent-comparison/inputs",
+      "boundary": "Preflight is not execution; separately retained revealed Davidson evidence has its own authority."
+    },
+    {
+      "label": "Accepted-S1 parent band path",
+      "local_record_surface": "calculations/Si/bulk/simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-bands-l-gamma-x-gamma-b20",
+      "boundary": "Contextual fixed-density path, not global-extremum or convergence guarantee."
+    },
+    {
+      "label": "Operator qualification",
+      "local_record_surface": "calculations/Si/bulk/analysis/provider-eligible-operator-qualification",
+      "boundary": "Structural/provider admission, not scientific acceptance."
+    },
+    {
+      "label": "Frozen-gauge sensitivity",
+      "local_record_surface": "calculations/Si/bulk/evaluation/conduction-gauge-sensitivity",
+      "boundary": "Neither compared operator admitted."
+    },
+    {
+      "label": "Spatial-truncation design",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-design",
+      "boundary": "Hierarchy only, no reduced-radius selection."
+    },
+    {
+      "label": "Spatial-truncation evaluation",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-evaluation",
+      "boundary": "Declared literal family only."
+    },
+    {
+      "label": "Spatial-truncation disposition",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-spatial-truncation-disposition",
+      "boundary": "Full support H_T=H_W retained; not a nontrivial compact model."
+    },
+    {
+      "label": "Gauge/alignment/locality",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-gauge-alignment-locality",
+      "boundary": "Producer checked; independent reconstruction pending."
+    },
+    {
+      "label": "Literal two-loss exploration",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-tau1-tau2-posthoc-exploration",
+      "boundary": "Post-hoc descriptive thresholds, no global family extrapolation."
+    },
+    {
+      "label": "Refitted shell witnesses",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-refitted-ws-shell-witness-posthoc",
+      "boundary": "Constructive bounded search; no global infeasibility certificate."
+    },
+    {
+      "label": "Frozen fidelity ladder",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-wannier-only-fidelity-ladder",
+      "boundary": "Same frozen vectors, source-relative assessment only."
+    },
+    {
+      "label": "Comprehensive band-edge and multiband analysis",
+      "local_record_surface": "calculations/Si/bulk/evaluation/source-relative-band-edge",
+      "boundary": "Non-SOC producer-checked development results; no physical HH/LH/SO claim."
+    },
+    {
+      "label": "Independent convention audit",
+      "local_record_surface": "calculations/Si/bulk/evaluation/independent-convention-verification",
+      "boundary": "Mass formulas and integer inventory only; no fields/valleys/Hessians/removed power reconstruction."
+    },
+    {
+      "label": "Atomic common-space gate",
+      "local_record_surface": "calculations/Si/bulk/reduction/common-space/rank-diagnosis",
+      "boundary": "Negative rank gate with separate CSD1-V evidence; no silicon fit vector."
+    },
+    {
+      "label": "Hopping Pareto synthesis",
+      "local_record_surface": "calculations/Si/bulk/analysis/c6-b20-w21-hopping-pareto-synthesis",
+      "boundary": "Unresolved development evaluation; no support selected."
+    },
+    {
+      "label": "Historical QE bootstrap record",
+      "local_record_surface": "docs/publications/papers/Ragasa2026d/v1/appendices/C-non-production-bootstrap.md",
+      "boundary": "Reported tutorial execution/extraction only; this link identifies the narrative record, not newly discovered payloads."
+    },
+    {
+      "label": "Read-only rank-four Wannier tutorial record",
+      "local_record_surface": "docs/publications/papers/Ragasa2026d/v1/appendices/D-read-only-wannier90-silicon-tutorial-preview.md",
+      "boundary": "Same-frame finite controls; post-hoc input correspondence is not complete causal provenance."
+    }
+  ],
+  "numerical_replay": false,
+  "independent_reconstruction_performed": false,
+  "external_availability_survey": false,
+  "public_deposition_performed": false,
+  "doi_updated": false,
+  "publication_authorized": false,
+  "confirmation_values_accessed": false,
+  "formal_repo_access": false,
+  "formal_changes": false,
+  "new_gate_acceptance": false,
+  "plot_regeneration": false,
+  "availability_scope": "Reports source-time absence of a complete authenticated public package; neither a present global absence claim nor an authentication of current public deposition.",
+  "scope": "Narrative inventory and claim/readiness boundaries, not scientific promotion, source admission, sealing, release or execution authority."
+}

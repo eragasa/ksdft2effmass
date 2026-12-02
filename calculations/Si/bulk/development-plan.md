@@ -249,9 +249,9 @@ execution authorized by this task.**
 Follow the [current hopping-first protocol](research-protocol/controlled-reduction-protocol-hopping-first.tex):
 CSD0, complete CSD1, independent CSD1-V, CSD2, the human CSD3 decision, and HF0--HF4
 remain prerequisites to activating a selected successor. The retained
-[window-remedy diagnostics](analysis/wannier-window-remedy/) motivate this task;
+[window diagnostics](reduction/common-space/window-diagnostics/) motivate this task;
 pointwise algebraic feasibility is not a qualified Wannier source.
-The earlier [source-association review](analysis/wannier-window-remedy/source-association-review.md)
+The earlier [source-association review](protocol/input-records/source-association-review.md)
 reported an inconclusive nominal/executed geometry identification before the later
 full-source identification and source-specific adoption.
 The [geometry-identification draft](protocol/decisions/geometry-identification-draft.md)
@@ -259,18 +259,18 @@ received [independent review](protocol/decisions/geometry-identification-review.
 with no remaining technical blockers after a focused wording correction. It remains
 unadopted and addresses only a native coefficient-space sub-obligation, not the full
 S30 physical-space association required for CSD0.
-The subsequent [full S30 identification review](analysis/wannier-window-remedy/s30-state-identification-review.md)
+The subsequent [full S30 identification review](protocol/input-records/s30-state-identification-review.md)
 found no blocking findings and conditionally supports that association on the declared
 216-point domain. No additional physical map is missing for that bounded association;
 off-mesh KS embedding is not a CSD0 requirement. The scientific owner subsequently
 [adopted that bounded source interpretation](protocol/decisions/s30-state-identification.md),
-with explicit source paths and a [prepared v1 declaration](analysis/wannier-window-remedy/source-state-assertions.json).
+with explicit source paths and a [prepared v1 declaration](protocol/input-records/source-state-assertions.json).
 The general CSD0 rule and protocol bytes are unchanged; this is not CSD3 or a window
 selection. Declaration preparation alone promoted no gate or execution authority.
-The separately authorized [CSD1 producer checkpoint](analysis/common-space-producer/)
+The separately authorized [CSD1 producer checkpoint](reduction/common-space/rank-diagnosis/)
 now contains the 216-point reconstruction, complete geometric construction-index
 inventory and actual completion evidence. It preserves two rank-nine points under
-the frozen gate. The subsequent authorized [independent CSD1-V checkpoint](analysis/common-space-verification/)
+the frozen gate. The subsequent authorized [independent CSD1-V checkpoint](reduction/common-space/independent-verification/)
 now authenticates the complete real bundle and verifies/correlates all 216 points under
 the declared source/uncertainty contract. A strict declaration-link repair kept legacy
 request descriptions distinct from content-addressed IDs, without rewriting historical
@@ -280,7 +280,7 @@ unestablished and unrun; CSD3, HF gates and candidate selection remain stopped.
 - [x] Retain and review the compact window-diagnostic results and reproduction scripts,
   with input identities, error assumptions, and the distinction between sampled
   feasibility and unestablished off-mesh behavior, frame smoothness, and fidelity.
-  See the [retained checkpoint and bounded review](analysis/wannier-window-remedy/validation.md);
+  See the [retained checkpoint and bounded review](reduction/common-space/window-diagnostics/validation.md);
   this does not complete CSD1-V or select a new construction.
 - [ ] Review the candidate window, parent/interface compatibility, and prospective
   validation criteria. Record any actual window-selection decision under

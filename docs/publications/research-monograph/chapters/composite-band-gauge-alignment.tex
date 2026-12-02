@@ -580,6 +580,103 @@ Hamiltonian without changing its complete spectral content.
 This attack is a controlled positive test. Recovering it does not show that an
 unknown alignment between independent physical calculations has been found.
 
+\subsection{Exact construction, recovery, and convention identity}
+\label{sec:training-exact-gauge-contracts}
+
+The known-gauge argument is not restricted to a diagonal rank-two parent.
+Fix positive dimensions \(N\leq D\), an ambient state space with orthonormal
+coordinates \(\mathbb C^D\), and a retained coefficient space
+\(\mathcal E=\mathbb C^N\). Let
+\(F_0\in\mathbb C^{D\times N}\) represent an exactly isometric
+reconstruction map from \(\mathcal E\) into the ambient space, and let
+\(K_0\in\mathbb C^{N\times N}\) represent an arbitrary operator on
+\(\mathcal E\). Let \(U\in U(N)\) be an exact unitary in those coordinates.
+Define the constructed frame and represented operator by
+\begin{equation}
+ F_1=F_0U,\qquad K_1=U^\dagger K_0U.
+ \label{eq:training-known-gauge-construction}
+\end{equation}
+The two reference objects are supplied independently; these equations do not
+prove that \(K_0\) is the compression of a particular ambient parent. If
+\(A\in\mathbb C^{D\times D}\) is such a parent matrix and
+\(K_0=F_0^\dagger AF_0\), substitution also gives
+\(K_1=F_1^\dagger AF_1\). Frame entries are dimensionless; \(K_0,K_1,A\)
+share the declared operator units and energy convention where energy-valued.
+
+Unitarity gives exact recovery in the right-action direction:
+\begin{equation}
+ F_1U^\dagger=F_0UU^\dagger=F_0,\qquad
+ UK_1U^\dagger=UU^\dagger K_0UU^\dagger=K_0.
+ \label{eq:training-known-gauge-recovery}
+\end{equation}
+Also \(F_1^\dagger F_1=I_N\). For every complex spectral parameter \(z\)
+in the same operator unit as \(K_0\),
+\begin{equation}
+ \det(zI_N-K_1)
+ =\det\!\left[U^\dagger(zI_N-K_0)U\right]
+ =\det(zI_N-K_0).
+\end{equation}
+The last equality uses determinant multiplicativity and
+\(\det(U^\dagger)\det(U)=1\). Thus the characteristic polynomial and
+complex spectrum are unchanged, even for non-Hermitian \(K_0\). Formal's
+spectrum statement is equality of complex spectral sets; the displayed
+characteristic-polynomial argument additionally explains preservation of
+algebraic multiplicities as a hand result. This supplies neither real ordered
+band labels without Hermiticity nor a runtime eigensolver correspondence.
+Known-inverse recovery does not establish success of an unknown-alignment
+search, smoothness, periodicity, or a permitted global gauge family.
+
+For any square matrix \(W\in\mathbb C^{N\times N}\) define the
+congruence map \(\Phi_W(K)=W^\dagger KW\) on square operator arrays
+\(K\in\mathbb C^{N\times N}\). For arbitrary such matrices \(S,T\),
+association and the adjoint product rule prove
+\begin{equation}
+ \Phi_{I_N}(K)=K,\qquad
+ \Phi_T(\Phi_S(K))=\Phi_{ST}(K),\qquad
+ \Phi_W(K)^\dagger=\Phi_W(K^\dagger).
+ \label{eq:training-right-gauge-composition}
+\end{equation}
+Indeed the middle expression is
+\(T^\dagger S^\dagger KST=(ST)^\dagger K(ST)\), consistent with
+successively changing a column frame \(F\in\mathbb C^{D\times N}\)
+by \(S\), then \(T\), to obtain \(F(ST)\). In particular congruence preserves Hermiticity even without
+unitarity. Spectral preservation is a different claim: the preceding proof
+assumes unitarity. For example \(W=(2)\), \(K=(1)\) gives
+\(\Phi_W(K)=(4)\), not the same spectrum. A generic congruence is not the
+similarity law of a coefficient-action operator in a nonorthonormal basis.
+
+An alignment convention must separately state its gauge-group family, action
+side and inner-product convention. Formal's \path{FiniteGaugeAlignmentIdentity}
+records those choices; its represented dimension is the cardinality of its
+retained index type, exactly \(N\) on \(\operatorname{Fin}N\), not an
+unrelated dimension label. Its implemented convention is Euclidean, unitary,
+and right-acting on column frames. A left-action vocabulary constructor is
+not an implemented left-frame transformation: a retained right action \(FU\)
+and an ambient left action \(LF\), with \(L\in\mathbb C^{D\times D}\),
+refer to different maps. Metadata alone does not prove \(F^\dagger F=I_N\),
+choose samples or an objective, or establish physical applicability.
+
+To expose the separate metric premise, let
+\(\Gamma\in\mathbb C^{N\times N}\) be a fixed dimensionless matrix and let
+\(S,T\in\mathbb C^{N\times N}\) satisfy
+\(S^\dagger\Gamma S=\Gamma\), \(T^\dagger\Gamma T=\Gamma\).
+Then identity preserves \(\Gamma\), and
+\begin{equation}
+ (ST)^\dagger\Gamma(ST)
+ =T^\dagger(S^\dagger\Gamma S)T
+ =T^\dagger\Gamma T=\Gamma.
+\end{equation}
+These equations need no positivity. In particular \(\Gamma=0\), \(S=0\)
+satisfy the bare equation without invertibility or a state-space norm.
+If instead \(\Gamma\) is a Hermitian positive-definite Gram matrix, the
+same equation preserves the norm \(\sqrt{x^\dagger\Gamma x}\) for
+\(x\in\mathcal E\); it forces a zero kernel and hence invertibility in
+this equal finite dimension. This is the qualified metric isometry of
+Definition~\ref{def:symmetry-metric-map}. The Euclidean unitary case uses
+\(\Gamma=I_N\). Formal's \path{IsMetricUnitary} owns the bare equation,
+not a positivity certificate, metric-aware optimizer or runtime verifier.
+None of these source contracts promotes a frozen PRF-05 admission status.
+
 \section{Pointwise and globally constrained alignment}
 \index{Procrustes alignment!pointwise}
 \index{alignment!global unitary}
@@ -967,6 +1064,89 @@ and $\mathcal K$ supplies exact quadrature for the squared finite series, Parsev
 $\epsilon_{H,F,\mathrm{rms}}^2$ equal the omitted-block power divided by $M$. This
 identity does not extend automatically to interpolation-plus-truncation residuals,
 nonuniform weights, incomplete transforms, or a separately removed cyclic Nyquist term.
+
+\section{Normalized torus averages and constrained Bessel coefficients}
+\label{sec:gauge-constrained-bessel}
+\index{Bessel function}
+
+A scalar phase field provides an analytic illustration of Fourier coefficients
+on the reduced torus. The continuous average below is not the finite sampled
+hopping transform above; its normalization and dependent bond coordinates must
+be kept explicit. Supplementary coefficient and shell-tail bounds are derived
+in Section~\ref{sec:bessel-truncation-bounds}.
+
+Write $q=(q_1,\ldots,q_d)\in[0,1)^d$ for a dimensionless reduced torus
+coordinate. The normalized average of an integrable function $f$ is
+$\langle f\rangle=\int_{[0,1)^d}f(q)\,dq$, so $\langle1\rangle=1$.
+For real $x$ and integer $n$, define the integer-order Bessel coefficient by
+\begin{equation}
+  J_n(x)=\frac1{2\pi}\int_0^{2\pi}
+       e^{ix\sin\theta}e^{-in\theta}\,d\theta.
+  \label{eq:auxiliary-bessel-coefficient}
+\end{equation}
+Here $\theta=2\pi q$ is an angle, and the Fourier coefficient uses a negative
+forward phase. Expanding
+$e^{ix\sin\theta}=\exp[(x/2)(e^{i\theta}-e^{-i\theta})]$
+in absolutely convergent exponential series gives, for $n\geq0$,
+\begin{equation}
+  J_n(x)=\sum_{k=0}^{\infty}
+     \frac{(-1)^k(x/2)^{n+2k}}{k!(n+k)!},\qquad
+  J_{-n}(x)=(-1)^nJ_n(x).
+  \label{eq:auxiliary-bessel-series}
+\end{equation}
+The summation index $k$ is an auxiliary nonnegative integer, not a wavevector.
+Absolute convergence justifies termwise integration and extraction of the
+matching exponential power. In particular
+$\langle e^{ix\sin(2\pi q)}\rangle=J_0(x)$. For a sum of functions of
+independent torus coordinates, Fubini factorizes the exponential average;
+for example $\langle\exp[i\sum_{j=1}^d x_j\sin(2\pi q_j)]\rangle
+=\prod_{j=1}^d J_0(x_j)$. This is the normalized circle/product-torus
+construction, not a statement that arbitrary dependent bond phases factorize.
+
+To expose the dependence, let $b_1,\ldots,b_m\in\mathbb Z^d$ be oriented
+bond vectors and let $\mathsf B$ be the $d\times m$ integer matrix with
+these columns. For the unit-modulus scalar field
+$f(q)=\exp[ix\sum_{\nu=1}^m\sin(2\pi b_\nu\cdot q)]$, its coefficient
+at displacement $p\in\mathbb Z^d$ is
+\begin{equation}
+  c_p=\sum_{\ell\in\mathbb Z^m:\,\mathsf B\ell=p}
+           \prod_{\nu=1}^m J_{\ell_\nu}(x).
+  \label{eq:auxiliary-constrained-bessel-coefficient}
+\end{equation}
+The vector $\ell$ lists Bessel orders; the integer constraint enforces the
+Fourier displacement. At $p=0$ this is a constrained zero-mode sum, not in
+general $J_0(x)^m$. Orientation matters because reversing a bond reverses
+its sine phase.
+
+The maintained triangular kernel uses bonds $(1,0),(0,1),(1,-1)$.
+Writing $p=(p_1,p_2)$, its coefficient is
+\begin{equation}
+ c_p=\sum_{k\in\mathbb Z}J_{p_1-k}(x)J_{p_2+k}(x)J_k(x).
+ \label{eq:auxiliary-triangular-bessel-kernel}
+\end{equation}
+The FCC kernel uses $e_1,e_2,e_3,e_2-e_1,e_3-e_1,e_3-e_2$, where $e_j$
+are the standard integer coordinate vectors. For $p=(p_1,p_2,p_3)$ it is
+\begin{equation}
+ c_p=\sum_{a,b,c\in\mathbb Z}
+ J_{p_1+a+b}(x)J_{p_2-a+c}(x)J_{p_3-b-c}(x)J_a(x)J_b(x)J_c(x).
+ \label{eq:auxiliary-fcc-bessel-kernel}
+\end{equation}
+Here $a,b,c$ are auxiliary Bessel indices, unrelated to basis-change matrices
+in other chapters. These are scalar Fourier constructions, not atomic
+populations or authenticated electronic symmetry actions.
+
+The maintained owner is
+\path{python/src/ksdft2effmass/band_equivalence_hopping_locality/constrained_bessel.py}.
+Its zero-mode request accepts an independent argument $x\in[0,\pi/2]$;
+its tail request uses $x=2\alpha/m$, with maximum rotation amplitude
+$\alpha\in[0,\pi/4]$ and bond count $m=3$ or $6$.
+Geometry-specific kernel caps and the displacement-shell resource cap are
+software policies, not physical convergence claims. Its SciPy/binary64 values
+and explicitly supplied numerical margin are diagnostics, not a formal
+interval-arithmetic certificate. The Formal normalized-circle, product-torus
+and Bessel-zero families supply separate exact analysis; this discussion does
+not claim they mechanize these dependent-bond kernels, runtime sums or tail
+outputs.
 
 \section{Training and withheld roles}
 \index{withheld mesh!multiband alignment}

@@ -1,0 +1,54 @@
+{
+  "schema": "rank-two-theory-reader-sources-v1",
+  "numerical_replay": false,
+  "plot_regeneration": false,
+  "formal_source_changes": false,
+  "new_lean_build": false,
+  "new_gate_acceptance": false,
+  "sources": [
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/presentation/presentation.tex",
+      "bytes": 66304,
+      "sha256": "f576e7afa64e5ed943bb1540264deb193c8c67741ad520cf4e50c4e437c1d5f2"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/references.bib",
+      "bytes": 10649,
+      "sha256": "e839209f507c485674f870f479e1ff19ef099e5cbc6f8656f3ae2b6bd6bbde87"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/protocol/experimental-protocol.tex",
+      "bytes": 106307,
+      "sha256": "08a8351f9b22c421bd95678d2ca12977e901d59c9f77662ab9f98587b7f09fd0"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/protocol/publication-figure-storyboard.md",
+      "bytes": 8152,
+      "sha256": "4583fe586a16000a57f0e44dd08d7c08a205ebd38cffb52c067a50cfa0b70305"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/protocol/figures/storyboard/01-analytic-benchmark.pdf",
+      "bytes": 30859,
+      "sha256": "4a969d5c40fd7ab0033135d803ee0f916ca92e2f26e8b61503e5d615ce77247e"
+    },
+    {
+      "path": "docs/architecture/v2/ksdft2effmass/periodic/retained-spaces-and-operators.md",
+      "bytes": 5918,
+      "sha256": "ec662e6c239ab8ad8323b5cbd4dbbe0054aa61bf8e15445dfcfce861f2aea31e"
+    }
+  ],
+  "evidence_class": "Existing analytic argument and unchanged analytic storyboard design panel; not a new numerical benchmark or independent reconstruction.",
+  "domain_boundary": "Original lambda>0 family stays strict. At mu=0 the unrestricted floor is an infimum unless the closure lambda>=0 is explicitly considered. Contained-ellipse tests require containment in the actual domain.",
+  "locality_premises": [
+    "flat nonzero traceless real-symmetric parent",
+    "same real-rotation orbit",
+    "normalized continuum measure or matched uniform finite transform"
+  ],
+  "bibliography": "Original DLMF 10.12 association retained by inline link; no bibliography edited, copied or newly literature-validated.",
+  "formal_policy": "No Formal repository access or changes in this step; no build, promotion or proof-status update."
+}

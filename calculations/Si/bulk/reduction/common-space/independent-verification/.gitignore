@@ -1,0 +1,4 @@
+# Compact, hash-bound historical execution evidence; not runtime scratch logs.
+!executions/csd1v-run-001/execution.log
+!executions/csd1v-run-002/execution.log
+!executions/csd1v-run-002/rejected-repeat.log

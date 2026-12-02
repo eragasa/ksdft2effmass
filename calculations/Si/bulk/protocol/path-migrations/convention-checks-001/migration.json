@@ -1,0 +1,45 @@
+{
+  "scope": "Move the existing independent mass-convention and displacement-inventory checks; no new audit or numerical reconstruction.",
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-independent-convention-audit/README.md",
+      "new_path": "calculations/Si/bulk/evaluation/independent-convention-verification/preserved-source/README.md.txt",
+      "byte_size": 1538,
+      "sha256": "b213974a77c46b0b77a246cc98447063a5e6274494980f6fa3a0749f614afb88"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-independent-convention-audit/conversion-ledger.json",
+      "new_path": "calculations/Si/bulk/evaluation/independent-convention-verification/conversion-ledger.json",
+      "byte_size": 111355,
+      "sha256": "36f4e06e58081f2b6e13e42b77bf6b5b6f45aa337c2983bbb02596b7c932e036"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-independent-convention-audit/manifest.json",
+      "new_path": "calculations/Si/bulk/evaluation/independent-convention-verification/manifest.json",
+      "byte_size": 864,
+      "sha256": "7b85ebd9d9cfd534e42519e491344ad561aa03c99bc71d3491ac9105142f79ec"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-independent-convention-audit/result.json",
+      "new_path": "calculations/Si/bulk/evaluation/independent-convention-verification/result.json",
+      "byte_size": 19957,
+      "sha256": "56c15bd597056cb1a607f2cd88100bb10da94af55d29f6606d868fb353d513cc"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/c6-b20-w21-independent-convention-audit/run_audit.py",
+      "new_path": "calculations/Si/bulk/evaluation/independent-convention-verification/run_audit.py",
+      "byte_size": 22138,
+      "sha256": "431b67434f36d41f44be0b65e6475674b461f8f5642711d01103acbe47b598df"
+    }
+  ],
+  "readme_note": "The original README is manifest-bound and retained byte-identically under preserved-source/README.md.txt. A current navigation README will be added without overwriting the original.",
+  "code_note": "run_audit.py remains byte-identical. Old/new family directories have equal depth; REPOSITORY = ROOT.parents[4] and both existing analysis input paths still resolve.",
+  "historical_locator_dispositions": [
+    "Original artifact paths in manifest.json and result.json remain the run-time statements; this exact map supplies current storage.",
+    "The unchanged referee-response-5.md publication text retains its historical location reference; the same record remains available at the new location and the original Git revision."
+  ],
+  "new_execution_or_scientific_acceptance": false,
+  "compatibility_copy_or_alias": false,
+  "native_data_or_software_move": false,
+  "commit_or_push": false
+}

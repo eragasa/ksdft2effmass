@@ -18,7 +18,7 @@ competing permanent source tree.
 
 - [`diagnostics/`](diagnostics/) contains the CSD0/CSD1 producer used to authenticate
   the adopted C6-B20-W21 source meaning and reconstruct the blocked S110 rank gate.
-  Its [retained checkpoint](../analysis/common-space-producer/) includes the complete
+  Its [retained checkpoint](../reduction/common-space/rank-diagnosis/) includes the complete
   216-point field and an exhaustive geometric construction-index inventory.
 
 - [`verification/`](verification/) contains declared native-byte correlation through
@@ -27,7 +27,7 @@ competing permanent source tree.
   unitary controls, complete-grid composition, separate numerical artifacts, and later
   producer comparison. Reviewed source assertions and producer prerequisites must be
   supplied externally; matching declarations alone do not substantiate them. Only
-  synthetic tests and the separately authorized [retained CSD1-V run](../analysis/common-space-verification/)
+  synthetic tests and the separately authorized [retained CSD1-V run](../reduction/common-space/independent-verification/)
   have exercised its verification/correlation. An authenticated adapter consumes
   the producer's original reconstruction result after independent computation. It does
   not manufacture completed point-inventory evidence or source review. Higher arithmetic

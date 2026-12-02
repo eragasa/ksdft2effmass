@@ -31,7 +31,8 @@ applications without redefining the primary discussion.
 7. `chapters/bloch-periodic-finite-differences.tex` — Bloch seams and sparse
    finite-difference representations;
 8. `chapters/projection-and-retained-spaces.tex` — projection, exact retained
-   operators, eliminated-space downfolding, and projection-induced loss of exact
+   operators, frame-identity hypotheses, mixed-norm compression stability, leakage and ordered spectral
+   bounds, eliminated-space downfolding, and projection-induced loss of exact
    finite range;
 9. `chapters/symmetry-actions-and-represented-subspaces.tex` — metric-aware
    actions, retained-subspace closure, covariance, intertwiners, isotypic
@@ -44,7 +45,7 @@ applications without redefining the primary discussion.
     truncation, direct fitting, and withheld evaluation;
 12. `chapters/composite-band-gauge-alignment.tex` — composite Bloch frames, the
     Bloch--Wannier bridge, polar transport, reciprocal closure, Procrustes
-    alignment, block hoppings, and gauge-dependent locality; and
+    alignment, arbitrary-rank known-gauge contracts, block hoppings, and gauge-dependent locality; and
 13. `chapters/verification-and-evidence-vocabulary.tex` — bounded claims,
     verification, validation, uncertainty, and negative evidence.
 
@@ -53,9 +54,25 @@ applications without redefining the primary discussion.
 1. `chapters/model-adequacy.tex` — the scientific motivation and distinction
    between exact retention and model-class approximation;
 2. `chapters/operator-comparison.tex` — common-space identification, gauge,
-   energy reference, represented differences, and residuals;
-3. `chapters/admissible-sets-and-certificates.tex` — weighted normalized
-   spectral and operator losses, references integrated with the corresponding
+   energy reference, represented differences, finite residual-channel
+   decompositions, maximum/RMS triangle bounds, and the deliberate-truncation
+   Fourier-tail boundary;
+3. `chapters/admissible-sets-and-certificates.tex` — rank-two Pauli coordinates,
+   ordered-band perturbation, exact alignment-family inclusion/strictness and
+   feasibility directions, restricted harmonic alignment, finite-inventory central
+   versus common-channel witness compatibility and conditional attainment,
+   tagged mandatory error/structural channels and four-stage total-budget headroom,
+   disjoint channel composition and extended same-witness residual requirements,
+   concrete finite operator-norm losses and fixed-alignment perturbation budgets,
+   finite Pareto feasibility, independent cost selection and exact finite checks,
+   weighted normalized
+   spectral and operator losses, correlation/curvature and budget premises,
+   full-ellipse overlap and original-coordinate distance, qualified rectangle
+   restriction and individual constrained minima, extended/nonempty set distances,
+   compact attainment, ambient inner-product balls and model-preimage limits,
+   exact rational separation predicates, supplied uncertainty enclosures and
+   checker-versus-runtime boundaries,
+   references integrated with the corresponding
    fitting and expressivity concepts, constrained alignment families,
    admissible-set intersections, common witnesses, quadratic geometry, and
    separation certificates; and
@@ -70,7 +87,16 @@ applications without redefining the primary discussion.
 | Fractional and Cartesian coordinates | `chapters/periodic-geometry.tex` (`ch:training-periodic-geometry`) | `chapters/computational-quantities.tex`; `chapters/bloch-periodic-finite-differences.tex` | Periodic coordinate map after general coordinate metadata |
 | Vectors, bases, and matrices | `chapters/finite-representations.tex` (`ch:training-finite-representations`) | `chapters/quantum-states-and-operators.tex`; `chapters/operator-comparison.tex` | Finite coordinate representations |
 | Ascending/decreasing ordered spectra and maximum/RMS errors | `chapters/hermitian-eigensystems.tex` (`sec:training-spectral-order-bridge`) | `chapters/mechanization-status.tex`; `chapters/computational-quantities.tex` | Explicit full-vector reversal with multiplicity; distinct Weyl and Hoffman--Wielandt normalizations, not runtime authentication |
-| Auxiliary lattice, finite-decision, Bessel and synthetic Bain mathematics | `appendices/N-auxiliary-mathematical-constructions.tex` (`app:auxiliary-mathematical-constructions`) | `chapters/mechanization-status.tex`; `chapters/composite-band-gauge-alignment.tex` | Bounded treatments of additional source families, with numerical-certificate and material-execution limits; not exhaustive declaration-level coverage |
+| Finite compression stability and leakage | `chapters/projection-and-retained-spaces.tex` (`sec:training-compression-perturbation`) | `chapters/hermitian-eigensystems.tex`; `chapters/symmetry-actions-and-represented-subspaces.tex`; Appendix C | Exact-isometry frame versus ambient-projector bounds; reference-zero leakage; distinct maximum and retained-rank RMS spectral bounds, not numerical premise authentication |
+| Exact frame hypotheses and known-gauge contracts | `chapters/projection-and-retained-spaces.tex` (`sec:training-exact-frame-identities`); `chapters/composite-band-gauge-alignment.tex` (`sec:training-exact-gauge-contracts`) | `chapters/symmetry-actions-and-represented-subspaces.tex`; `chapters/finite-dimensional-foundations.tex` | Unconditional frame identities versus exact isometry; right-action composition/recovery; convention metadata and bare metric equation versus qualified isometry; no frozen PRF-05 status change |
+| Concrete aligned-operator losses and perturbation budgets | `chapters/admissible-sets-and-certificates.tex` (`sec:admissible-aligned-operator-budget`) | `chapters/operator-comparison.tex`; `sec:admissible-finite-compatibility`; `current-library-capability-crosswalk.md` | Exact reference-to-candidate pullback, finite maximum induced operator norm, common-alignment stability and sufficient budget headroom; explicit alignment-data projection; unchanged channel, membership and spectral witness obligations; no optimizer/runtime or material admission |
+| Mandatory-channel composition and extended residual witnesses | `chapters/admissible-sets-and-certificates.tex` (`sec:admissible-channel-composition`) | `sec:admissible-channel-budgets`; `sec:admissible-finite-compatibility`; `current-library-capability-crosswalk.md` | Disjoint left/right origins and outer error/structural tags; conjunction at one candidate/alignment; compose precise data before schema replacement; explicit selected-model headroom derives total only, never waiving extra requirements or unchanged central/spectral obligations |
+| Mandatory channels and four-stage budget headroom | `chapters/admissible-sets-and-certificates.tex` (`sec:admissible-channel-budgets`) | `chapters/operator-comparison.tex` (`sec:operator-finite-residual-channels`); `current-library-capability-crosswalk.md` | Same-witness exact inequalities and structural propositions; tagged replacement is not composition; all four finite-maximum channels versus three under explicit total headroom; central budgets remain distinct and unchanged |
+| Finite residual channels and Fourier-tail boundaries | `chapters/operator-comparison.tex` (`sec:operator-finite-residual-channels`) | `chapters/isolated-band-fourier-reduction.tex`; `chapters/composite-band-gauge-alignment.tex` | Three-field/two-increment and four-stage identities; maximum/RMS triangle bounds, not scalar-error additivity; Parseval for deliberate truncation with distinct sample, rank, and energy normalizations |
+| Weighted loss bridges and qualified quadratic sublevels | `chapters/admissible-sets-and-certificates.tex` (`sec:admissible-weighted-loss-bridge`; `sec:admissible-quadratic-premises`) | `chapters/operator-comparison.tex`; `chapters/hermitian-eigensystems.tex` | Normalized sample/rank/energy coefficients, correlation bound and reduced loss formulas; nonnegative budgets, zero curvature, radius radicands and unconstrained versus domain-constrained minima |
+| Rank-two Pauli coordinates and harmonic loss geometry | `chapters/admissible-sets-and-certificates.tex` (`sec:admissible-rank-two-pauli`; `sec:admissible-rank-two-harmonic`) | `chapters/hermitian-eigensystems.tex`; `chapters/composite-band-gauge-alignment.tex` | Coordinate signs, ordered bands, Frobenius versus maximum/RMS bounds; doubled-angle real rotations and canonical harmonic optimum, not a full-unitary or runtime optimizer |
+| Finite Pareto, thresholds, costs and exact Boolean checks | `chapters/admissible-sets-and-certificates.tex` (`sec:admissible-finite-decisions`; `sec:admissible-finite-pareto`; `sec:admissible-finite-pareto-checks`) | `sec:admissible-interval-cutoff`; `current-library-capability-crosswalk.md` | Weak-all/strict-any dominance; finite feasible-front equivalence versus independent cost minimization; ties and empty cases; supplied cost minimizers under relaxation; prioritized logical two-channel outcomes; finite exact-check interfaces, not runtime authentication or physical admission |
+| Lattice matching, interval decisions, Bessel and synthetic Bain mathematics | Domain chapters and supplementary Appendix B, as detailed in the consolidation map below | `chapters/mechanization-status.tex`; `current-library-capability-crosswalk.md` | Bounded treatments of additional source families, with numerical-certificate and material-execution limits; not exhaustive declaration-level coverage |
 | Source-neutral Formal proof library versus PRF-05 admission | `chapters/mechanization-status.tex` (`sec:mechanization-library-versus-admission`) | `chapters/proof-architecture.tex` | Proof existence, statement matching, admission, independent backend completion, runtime binding and physical validation remain separate |
 | Hermitian eigensystems | `chapters/hermitian-eigensystems.tex` (`ch:training-hermitian-eigensystems`) | `chapters/quantum-states-and-operators.tex`; `chapters/particle-in-a-box-higher-dimensions.tex`; `chapters/projection-and-retained-spaces.tex` | Eigenpairs, spectral decomposition, Rayleigh quotients, degeneracy, projectors, coordinate freedoms, and numerical diagnostics |
 | One-dimensional particle in a box | `chapters/quantum-states-and-operators.tex` (`ch:training-quantum-operators`) | `appendices/D-particle-in-a-box-residuals.tex` | Characteristic-equation solution, Born interpretation, and finite representation on $[a,b]$ |
@@ -179,6 +205,29 @@ applications without redefining the primary discussion.
 | Two-dimensional defect-extraction program | `appendices/J-two-dimensional-defect-extraction.tex` (`app:two-dimensional-defect-extraction`) | `appendices/H-two-dimensional-wannier-reduction.tex`; `appendices/I-impurity-effective-mass-models.tex` | Active controlled synthetic task with no result; material transfer remains proposed |
 | Candidate contemporary literature | `appendices/L-candidate-contemporary-literature.tex` (`app:candidate-contemporary-literature`) | `citation-audit.md`; `references.bib` | Prospective review queue; bibliography presence is not source acceptance |
 | Preliminary silicon evidence | `appendices/M-preliminary-silicon-work.tex` (`app:preliminary-silicon-work`) | `chapters/first-principles-bulk-parent.tex`; `chapters/tight-binding-slater-koster.tex`; `chapters/current-evidence-boundary.tex`; `appendices/F-bulk-silicon-reduction-routes.tex` | Bounded tutorial and finite-setting records, an external read-only Wannier decomposition prototype, and one blocked rank-deficient $sp^3s^*$ common-space admission; no fit or production validation |
+
+## Consolidation map: former Appendix N
+
+Appendix N is retired; the composition now includes **13 appendices**, with no
+replacement catch-all appendix. Its existing mathematical treatments have one
+expository home each, with the following reading route:
+
+| Topic | Current home | Preserved boundary |
+|---|---|---|
+| Pareto definitions, feasibility, independent cost and exact finite checks | `chapters/admissible-sets-and-certificates.tex`, `sec:admissible-finite-decisions` | Filtering preserves threshold existence, not arbitrary minimum cost or scientific admission. |
+| Interval decisions and first-passing boundaries | Same chapter, `sec:admissible-interval-cutoff` | Actual enclosures, unresolved versus rejected, all earlier allowed cutoffs decisively rejected; no monotonicity assumption or changed rank gate. |
+| Finite lattice barrier and interface coordinates | `chapters/bloch-periodic-finite-differences.tex`, `sec:lattice-barrier-matching` | Explicitly a different, open-lead boundary problem from Bloch-periodic seams; transfer/amplitude algebra is not a flux-probability or continuum-convergence result. |
+| Normalized torus/Bessel coefficients | `chapters/composite-band-gauge-alignment.tex`, `sec:gauge-constrained-bessel` | Continuous normalized averages versus finite sampled transforms; independent coordinates versus dependent bonds. |
+| Supplementary kernel and shell-tail derivations | Existing `appendices/B-hilbert-schmidt-and-frobenius.tex`, `sec:bessel-truncation-bounds` | Scalar Parseval calculation, not an identification with matrix operator norms; conditional exact bounds do not certify floating evaluation. |
+| Synthetic Bain metric and integer-coordinate bridge | `chapters/periodic-geometry.tex`, `sec:synthetic-bain-geometry` | Units, fixed reduced versus Cartesian coordinates, and the finite-quotient applicability conditions. |
+| Synthetic Bain common state space | `chapters/bulk-representations.tex`, `sec:synthetic-bain-common-space` | Explicit cell permutation and internal-component roles, not material strain response, selected execution or validation. |
+
+Legacy equation labels and the interval/Pareto section aliases remain at their
+new homes. The obsolete umbrella appendix label is retired with its references;
+the mechanization chapter links directly to the relevant sections. Source
+inventories and implementation crosswalks remain in repository documentation.
+No new mathematics, source-coverage closure, scientific settings or calculation
+results are established by this editorial consolidation.
 
 ## Navigation rules for agents
 

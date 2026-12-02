@@ -5,6 +5,38 @@ bulk-silicon parent, Wannier bridge, and joint spectral/operator reduction used 
 Paper D (`Ragasa2026d`). Paper D consumes this calculation; it does not own or rename
 the calculation evidence.
 
+## Native payload locations
+
+Native silicon occurrences are stored at
+`~/projects/ksdft2effmass/Si/bulk/<occurrence>/`; the path migration preserved every
+payload's bytes.
+See the [explicit location contract and replay boundaries](protocol/path-migrations/native-storage-001/README.md).
+Frozen execution records retain their original paths; they are not fresh
+execution authority or automatically portable run commands.
+
+## Repository layout
+
+The first repository-family migration is applied: the retained CSD1 producer
+checkpoint now lives in
+[`reduction/common-space/rank-diagnosis/`](reduction/common-space/rank-diagnosis/),
+with its original run under `executions/csd1-run-001/`. Seven files were moved;
+all five retained outputs are byte-identical. Live navigation, the verifier's
+input locator and checkpoint tests use the new location. The old producer
+directory is absent from this checkout.
+
+The [per-file migration record](protocol/path-migrations/csd1-checkpoint-001/README.md)
+explains preserved historical locators. The second tranche also rehomed the
+[independent-verification family](reduction/common-space/independent-verification/),
+preserving both attempts and all nine retained files. Its adapter uses the new
+repository-root depth; verifier arithmetic remains unchanged. The third tranche rehomed the
+[window-diagnostic collection](reduction/common-space/window-diagnostics/),
+including its unchanged replay source and retained evidence. The six shared input
+descriptions and reviews are now in [`protocol/input-records/`](protocol/input-records/), with
+their contents unchanged. The old window-diagnostic directory is gone. Existing producer
+implementation and inputs remain in place; the rest of the migration is pending. This repository
+rehome does not move native data or software to the expected `~/projectkoios/`
+workspace or `~/qe/` installation root, or authorize a new scientific run.
+
 ## Status
 
 **Planning and evidence aggregation; no accepted production parent.** A previously
@@ -45,13 +77,13 @@ The completed native Quantum ESPRESSO and Wannier90 occurrence directories are s
 outside Git under:
 
 ```text
-~/projects/ksdft2effmass/
+~/projects/ksdft2effmass/Si/bulk/
 ```
 
 In particular, the retained `C6-B20-W21` rank-10 Wannier Hamiltonian is:
 
 ```text
-~/projects/ksdft2effmass/si-accepted-s1-wannier90-localization-c6-b20-w21-aiida-precise-v1/run/silicon_hr.dat
+~/projects/ksdft2effmass/Si/bulk/si-accepted-s1-wannier90-localization-c6-b20-w21-aiida-precise-v1/run/silicon_hr.dat
 ```
 
 Its associated `silicon_wsvec.dat`, `silicon_u.mat`, `silicon_u_dis.mat`, checkpoint,
@@ -77,9 +109,9 @@ library owners. Workflow integration is intentionally outside this extraction.
 
 ## Contents
 
-- [`canonical-layout-migration.md`](canonical-layout-migration.md) — proposed target
-  hierarchy, family-level old-to-new path crosswalk, migration gates, and
-  legacy-retirement sequence; no retained bytes have been moved or deleted yet.
+- [`canonical-layout-migration.md`](canonical-layout-migration.md) — target hierarchy,
+  pre-move inventory, applied CSD1 checkpoint rehome and remaining migration work.
+  The retained outputs were relocated without changing their bytes.
 - [`protocol/decisions/qe-simulation-design-from-rankn.md`](protocol/decisions/qe-simulation-design-from-rankn.md)
   — new-parent QE campaign design derived from finite-rank workflow lessons and the
   authoritative bulk specifications; planning only, with no execution authority.
@@ -93,17 +125,30 @@ library owners. Workflow integration is intentionally outside this extraction.
 - [`simulations/`](simulations/) — documentation-first scientific, architecture,
   execution, verification, and readiness contracts for future Project Koios-backed
   simulation stages; currently contains no runnable production stage.
-- [`analysis/`](analysis/) — verified-input analysis boundary, current supportable
-  conclusions, and the calculation-local
-  [Vogl 1983 LCAO `sp3s*` control](analysis/controls/vogl-sp3s-star/).
+- [`analysis/`](analysis/) — verified-input analysis boundary and current
+  supportable conclusions.
+- [`controls/vogl-sp3s-star/`](controls/vogl-sp3s-star/) — the Vogl 1983 LCAO
+  `sp3s*` reference model, kept separate from the DFT and Wannier calculations.
 - [`common_space/`](common_space/) — calculation-owned CSD0/CSD1 producer and
   independent CSD1-V verification implementation, not a supported library package.
-  The [retained producer checkpoint](analysis/common-space-producer/) and
-  [independent verification checkpoint](analysis/common-space-verification/) cover
+  The [retained producer checkpoint](reduction/common-space/rank-diagnosis/) and
+  [independent verification checkpoint](reduction/common-space/independent-verification/) cover
   all 216 construction points under the declared source/uncertainty contract.
   The two rank-nine failures remain; verification/correlation is not rank-ten
   admission. CSD2 electronic symmetry actions and a CSD3 successor disposition
   remain unestablished; no fit or production qualification follows.
+- [`evaluation/development-parent-comparison/`](evaluation/development-parent-comparison/)
+  — saved comparison with the 408 revealed DFT points, including the earlier
+  result and later correction; separate from the unobserved 402-point data.
+- [`evaluation/conduction-gauge-sensitivity/`](evaluation/conduction-gauge-sensitivity/)
+  — saved comparison of the blocked 500- and 1000-iteration operators; neither
+  becomes an accepted source or a validated effective-mass model.
+- [`evaluation/source-relative-band-edge/`](evaluation/source-relative-band-edge/)
+  — saved non-SOC band-edge comparisons, multiband amendment and original figures;
+  preservation relative to the Wannier source, not physical silicon validation.
+- [`evaluation/independent-convention-verification/`](evaluation/independent-convention-verification/)
+  — saved mass-convention and displacement-inventory checks; this is not a full
+  independent reconstruction of the silicon Hamiltonian.
 - [`technical-report/`](technical-report/) — calculation-facing synthesis and links to
   the detailed design and retained audits.
 

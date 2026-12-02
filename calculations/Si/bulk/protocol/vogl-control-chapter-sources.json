@@ -1,0 +1,58 @@
+{
+  "scope": "Existing empirical control, source transcription and implementation provenance; not a DFT-derived or physically validated silicon model.",
+  "source_changes": false,
+  "parameter_changes": false,
+  "external_code_imported": false,
+  "sources": [
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/README.md",
+      "bytes": 2785,
+      "sha256": "5ebfb2736941cd45ab318542b8568bca741c75dc2dd0719a235f4453655711d5"
+    },
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/source-audit.md",
+      "bytes": 4793,
+      "sha256": "cca91070fd2ab08bd0e7a4d5e9caed4a92ace51f136c3e71cba2982b00877560"
+    },
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/table1.json",
+      "bytes": 8333,
+      "sha256": "77d1766661d76778239a13e45e701c892c2ee4db0f74c43fb21df292da60ef27"
+    },
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/tests/conftest.py",
+      "bytes": 233,
+      "sha256": "a27cb4355ce8875f49b993afb7b504c1b8e7452d4c7e0bc5edb4a20a28f0da3f"
+    },
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/tests/test__Vogl1983LcaoSp3sStarModel.py",
+      "bytes": 9265,
+      "sha256": "8dde6c440329cb373f9cb8c553f1e334f9ec3f9484a6bc40db35da32a1287580"
+    },
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/vogl1983_lcao_sp3sstar/__init__.py",
+      "bytes": 568,
+      "sha256": "e2f035aef5464feab782535dfef77badc1c28460fdaac23aa0d8bc55f3d9b761"
+    },
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/vogl1983_lcao_sp3sstar/model.py",
+      "bytes": 11384,
+      "sha256": "85d01bd232c06760c2f648f098f94004dc8b5c36d75aa5efd01a71ef6cd1bd2b"
+    },
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/vogl1983_lcao_sp3sstar/table1.py",
+      "bytes": 6052,
+      "sha256": "f6c39bfa2436300517ac2e3f378b8a1102d9bb48c24810e2e11c32978ef3f709"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/technical-report.tex",
+      "bytes": 50327,
+      "sha256": "4b83d7ac161db0b66efc79471bba92019e32d675b563b127b94909ef5a6eb6b9"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/references.bib",
+      "bytes": 2102,
+      "sha256": "930246934f3738d965bf605f55259e4d50e41431324310b16a1de281f18f0dcc"
+    }
+  ]
+}

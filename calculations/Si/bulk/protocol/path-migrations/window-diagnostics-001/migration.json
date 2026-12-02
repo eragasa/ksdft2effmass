@@ -1,0 +1,267 @@
+{
+  "record_type": "silicon-window-diagnostic-collection-location-migration",
+  "scope": "Third bounded data/adapter rehome; 22 moved files, six source-authority documents held, no new numerical execution or window adoption.",
+  "old_owner": "calculations/Si/bulk/analysis/wannier-window-remedy",
+  "new_owner": "calculations/Si/bulk/reduction/common-space/window-diagnostics",
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/README.md",
+      "byte_size": 7264,
+      "sha256": "92c9ddcb903b6693826c2f9f4b9bbf86dcd03020bbc8c6ccca918b1d0d8a1a96",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/README.md",
+      "frozen_payload": false,
+      "new_sha256": "b34acb3394a39004aa91fce1e1f251d595a9b16781f204862ee64003421bbb1d",
+      "new_byte_size": 8106
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/findings.md",
+      "byte_size": 5452,
+      "sha256": "332ee982cab9a2fc17d83d08c03e908e45a11bc25f8faf8547290d57e59bf54b",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/findings.md",
+      "frozen_payload": true,
+      "new_sha256": "332ee982cab9a2fc17d83d08c03e908e45a11bc25f8faf8547290d57e59bf54b",
+      "new_byte_size": 5452
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/independent-review.md",
+      "byte_size": 2920,
+      "sha256": "4ea312a229ce80d7736988707e6c744f268e34a94fa0cc20679e861f18dedf53",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/independent-review.md",
+      "frozen_payload": true,
+      "new_sha256": "4ea312a229ce80d7736988707e6c744f268e34a94fa0cc20679e861f18dedf53",
+      "new_byte_size": 2920
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/inputs/characterization-result.json",
+      "byte_size": 56310,
+      "sha256": "37f654ae31bc21e43b768bf2b9da5edabd88c195e3f6e1c87708eaa1c4773c18",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/inputs/characterization-result.json",
+      "frozen_payload": true,
+      "new_sha256": "37f654ae31bc21e43b768bf2b9da5edabd88c195e3f6e1c87708eaa1c4773c18",
+      "new_byte_size": 56310
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/inputs/protocol-at-diagnosis.tex",
+      "byte_size": 68518,
+      "sha256": "2cfc03bbd4edce4387c7dad3e0cf75129b35b61a45594a33c036d6217e605ec4",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/inputs/protocol-at-diagnosis.tex",
+      "frozen_payload": true,
+      "new_sha256": "2cfc03bbd4edce4387c7dad3e0cf75129b35b61a45594a33c036d6217e605ec4",
+      "new_byte_size": 68518
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/inputs/request.json",
+      "byte_size": 5458,
+      "sha256": "0dd0d97cdc6134a30073b9d54a54077bba93b579882ef709de47534ca59ff89e",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/inputs/request.json",
+      "frozen_payload": true,
+      "new_sha256": "0dd0d97cdc6134a30073b9d54a54077bba93b579882ef709de47534ca59ff89e",
+      "new_byte_size": 5458
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/inputs/slater-koster-definition-fit-result.json",
+      "byte_size": 119010,
+      "sha256": "b9b8403dfc8b24df01e1671f582697440e1a211d60e0e70c9b0f621dfa086e98",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/inputs/slater-koster-definition-fit-result.json",
+      "frozen_payload": true,
+      "new_sha256": "b9b8403dfc8b24df01e1671f582697440e1a211d60e0e70c9b0f621dfa086e98",
+      "new_byte_size": 119010
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/inputs/spatial-truncation-disposition.json",
+      "byte_size": 6187,
+      "sha256": "519adfcf1101f7caa7916e04f3bf37879f4ad82b0f30e4ef38adc39770224f68",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/inputs/spatial-truncation-disposition.json",
+      "frozen_payload": true,
+      "new_sha256": "519adfcf1101f7caa7916e04f3bf37879f4ad82b0f30e4ef38adc39770224f68",
+      "new_byte_size": 6187
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/manifest.json",
+      "byte_size": 3287,
+      "sha256": "0646e09f312fb3d9d853030ac14a41b14e579f5321d1ee9d120db76265e4f7fc",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/manifest.json",
+      "frozen_payload": true,
+      "new_sha256": "0646e09f312fb3d9d853030ac14a41b14e579f5321d1ee9d120db76265e4f7fc",
+      "new_byte_size": 3287
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/original_scripts/ksd-silicon-trial-subspace-diagnostic.py",
+      "byte_size": 10977,
+      "sha256": "a56d0755fc8ec4f9f6ddf58a5896d409e2f21cf055c13112758aba76076672ac",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/original_scripts/ksd-silicon-trial-subspace-diagnostic.py",
+      "frozen_payload": true,
+      "new_sha256": "a56d0755fc8ec4f9f6ddf58a5896d409e2f21cf055c13112758aba76076672ac",
+      "new_byte_size": 10977
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/original_scripts/ksd_silicon_gamma_excluded_bands.py",
+      "byte_size": 9799,
+      "sha256": "8e704afd6d726d52ac652765e206c1546b0ebe02f3abe1bd89c327a284f1fee8",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/original_scripts/ksd_silicon_gamma_excluded_bands.py",
+      "frozen_payload": true,
+      "new_sha256": "8e704afd6d726d52ac652765e206c1546b0ebe02f3abe1bd89c327a284f1fee8",
+      "new_byte_size": 9799
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/original_scripts/ksd_silicon_gamma_window.py",
+      "byte_size": 7507,
+      "sha256": "eddc12e617e55dd210877292c81039e73d52dd2dc7da8de5006f08f0fb144d7b",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/original_scripts/ksd_silicon_gamma_window.py",
+      "frozen_payload": true,
+      "new_sha256": "eddc12e617e55dd210877292c81039e73d52dd2dc7da8de5006f08f0fb144d7b",
+      "new_byte_size": 7507
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/original_scripts/ksd_silicon_trial_whitening.py",
+      "byte_size": 12292,
+      "sha256": "7e84941aaae539fb099ea8e501a311e7c8e4d83c43a65897d727ee1ee11916de",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/original_scripts/ksd_silicon_trial_whitening.py",
+      "frozen_payload": true,
+      "new_sha256": "7e84941aaae539fb099ea8e501a311e7c8e4d83c43a65897d727ee1ee11916de",
+      "new_byte_size": 12292
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/original_scripts/ksd_silicon_window_feasibility.py",
+      "byte_size": 12199,
+      "sha256": "e33b4241b7fa2f851f85f15eb7e9bb550ea3a31dc1f9b51b3953339ce4aca615",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/original_scripts/ksd_silicon_window_feasibility.py",
+      "frozen_payload": true,
+      "new_sha256": "e33b4241b7fa2f851f85f15eb7e9bb550ea3a31dc1f9b51b3953339ce4aca615",
+      "new_byte_size": 12199
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/reproduce.py",
+      "byte_size": 16173,
+      "sha256": "5e4316a5d2f248f60849bf28bf679adaf4ee9564cf6514963c203870d78b8837",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/reproduce.py",
+      "frozen_payload": true,
+      "new_sha256": "5e4316a5d2f248f60849bf28bf679adaf4ee9564cf6514963c203870d78b8837",
+      "new_byte_size": 16173
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/results/gamma-excluded-bands.json",
+      "byte_size": 8499,
+      "sha256": "029f8909204f1d9cb4884be0d13dfa7efeef8858fffbbc4aa90803477911a0f3",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/gamma-excluded-bands.json",
+      "frozen_payload": true,
+      "new_sha256": "029f8909204f1d9cb4884be0d13dfa7efeef8858fffbbc4aa90803477911a0f3",
+      "new_byte_size": 8499
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/results/gamma-window.json",
+      "byte_size": 4027,
+      "sha256": "d224115991a4f65bdf6cf542b20c168dc86d99bb7abf287dc6075a30f1ffcf49",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/gamma-window.json",
+      "frozen_payload": true,
+      "new_sha256": "d224115991a4f65bdf6cf542b20c168dc86d99bb7abf287dc6075a30f1ffcf49",
+      "new_byte_size": 4027
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/results/trial-subspace-diagnostic.json",
+      "byte_size": 185587,
+      "sha256": "7e8df9f678c5c77e997be492dad0bc68a0c7f1a214e0bc889e02a16d26954a28",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/trial-subspace-diagnostic.json",
+      "frozen_payload": true,
+      "new_sha256": "7e8df9f678c5c77e997be492dad0bc68a0c7f1a214e0bc889e02a16d26954a28",
+      "new_byte_size": 185587
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/results/trial-whitening.json",
+      "byte_size": 296042,
+      "sha256": "fea454ee5687d75f09e0cec102dadd101622745f478513dacdaf5e89fb3ee75c",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/trial-whitening.json",
+      "frozen_payload": true,
+      "new_sha256": "fea454ee5687d75f09e0cec102dadd101622745f478513dacdaf5e89fb3ee75c",
+      "new_byte_size": 296042
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/results/window-feasibility.json",
+      "byte_size": 195056,
+      "sha256": "515794a998ee09d5c27104667d13e0ede0cc5b87c1c518e5d360cc12b1c8bf45",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/results/window-feasibility.json",
+      "frozen_payload": true,
+      "new_sha256": "515794a998ee09d5c27104667d13e0ede0cc5b87c1c518e5d360cc12b1c8bf45",
+      "new_byte_size": 195056
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/tests/test__WindowRemedyCheckpoint.py",
+      "byte_size": 4809,
+      "sha256": "077eb12b2062602361053515fb1406a42a3f7121f0bca6db6c5c14210a7980e1",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/tests/test__WindowRemedyCheckpoint.py",
+      "frozen_payload": false,
+      "new_sha256": "434f8dca0464d8f3e2271a562ae58a2935fe4232808c9504563930ef22e9609e",
+      "new_byte_size": 5872
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/validation.md",
+      "byte_size": 17165,
+      "sha256": "b4516a3d0ecb6423be1039eb56a7be4cc74f573c84fdc08109217b0d0a2886fe",
+      "new_path": "calculations/Si/bulk/reduction/common-space/window-diagnostics/validation.md",
+      "frozen_payload": true,
+      "new_sha256": "b4516a3d0ecb6423be1039eb56a7be4cc74f573c84fdc08109217b0d0a2886fe",
+      "new_byte_size": 17165
+    }
+  ],
+  "held_source_authority": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/s30-state-identification-review.md",
+      "byte_size": 6723,
+      "sha256": "f13b8d96e8295f48c031662800bcb5a8d88e45bf62733f8e69212d7de4e48d5b"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/s30-state-space-identification.md",
+      "byte_size": 14877,
+      "sha256": "06da1f2590c2700380efce4b90b2d25e2e4abcc828bc7701bda99f800c7c3610"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/source-admission-preflight.md",
+      "byte_size": 4424,
+      "sha256": "c981f0fb843fb89cebf8fb931a386af733ca05de9757b8507258b18ba2f442db"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/source-association-review.md",
+      "byte_size": 7005,
+      "sha256": "cf278aedacac3ef6587d6f75f154b5b0166146e09a054dbeb19e6f57b8cf4fb1"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/source-associations.md",
+      "byte_size": 14220,
+      "sha256": "e25c91f03f733ab52254213b629310e8688b9358c139229b435f417b2a71e2d0"
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/wannier-window-remedy/source-state-assertions.json",
+      "byte_size": 17424,
+      "sha256": "c01997f800728dfb7ac1925e8719af22033d4437949c72a3294850dd87a3add3"
+    }
+  ],
+  "snapshots": [
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/window-diagnostics-001/preserved-source/README.md.txt",
+      "sha256": "92c9ddcb903b6693826c2f9f4b9bbf86dcd03020bbc8c6ccca918b1d0d8a1a96",
+      "byte_size": 7264
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/window-diagnostics-001/preserved-source/test__WindowRemedyCheckpoint.py.txt",
+      "sha256": "077eb12b2062602361053515fb1406a42a3f7121f0bca6db6c5c14210a7980e1",
+      "byte_size": 4809
+    }
+  ],
+  "capsule": "The original manifest and all fifteen members retain their exact bytes and internal relative paths; this is a diagnostic collection, not a newly fabricated atomic execution.",
+  "dependency_boundary": "reproduce.py is moved byte-identically. Its archived numerical reference stays beside it, and private exact-matrix/shared native imports stay with their existing unchanged implementation owner. No mathematics extraction is imposed by this data rehome.",
+  "historical_locator_dispositions": [
+    "All six held source-authority records retain their exact bytes and direct admission bindings. Any diagnostic-relative references within them are historical locators interpreted from their original directory and the explicit per-file map here, not live fallback paths.",
+    "Moved findings.md, independent-review.md and validation.md retain original report bytes and original locator context; relative references outside the capsule are historical, with source locations and repository revisions preserved. The maintained README supplies current navigation.",
+    "Reviewed monograph Appendix M, prior migration records and all original source snapshots retain their original window-diagnostic locators; this later per-file record provides current storage.",
+    "Original scripts retain their original absolute locations and exploratory commands as provenance; they are not newly asserted portable entrypoints."
+  ],
+  "boundaries": {
+    "source_assertion_or_adopted_meaning_changed": false,
+    "replay_source_changed": false,
+    "capsule_member_or_review_bytes_changed": false,
+    "compatibility_copy_symlink_or_fallback": false,
+    "scientific_execution_or_window_selection": false,
+    "native_data_or_software_relocated": false,
+    "commit_or_push": false
+  }
+}

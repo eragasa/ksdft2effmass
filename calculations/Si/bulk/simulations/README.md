@@ -182,7 +182,7 @@ Wannierisation convergence after the enlarged budget. It is retained under
 [`evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-iter1000-blocked/`](evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier90-localization-conduction-frozen-iter1000-blocked/).
 Its authorization is consumed and no retry is authorized. The authorized execution-free
 comparison of the two blocked operators is retained under
-[`../analysis/conduction-frozen-gauge-sensitivity/`](../analysis/conduction-frozen-gauge-sensitivity/).
+[`../evaluation/conduction-gauge-sensitivity/`](../evaluation/conduction-gauge-sensitivity/).
 It finds small source-mesh reconstruction differences but large between-mesh spectral,
 edge, and curvature sensitivity, so the failure is not an innocuous stopping-criterion
 technicality and further iteration-only extension is not supported. The operator then
@@ -365,7 +365,7 @@ records the exact technical and evidence disposition. The separately authorized
 [`S30 full untruncated characterization`](../analysis/c6-b20-w21-untruncated-characterization/)
 is also complete: source reconstruction, pair Hermiticity, valleys, curvatures, masses,
 and locality were retained without spatial truncation. The separately authorized
-[`S40 revealed-408 comparison`](../analysis/c6-b20-w21-revealed-408-development/) is
+[saved comparison with the 408 revealed points](../evaluation/development-parent-comparison/) is
 complete without a calculator invocation. All valley positions pass, while the indirect
 gap and 17 of 18 direction-matched effective masses fail their parent-fidelity
 criteria. These revealed values are development-oracle labels, not operational

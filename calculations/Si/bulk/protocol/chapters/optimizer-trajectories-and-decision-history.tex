@@ -1,0 +1,270 @@
+\chapter{Optimizer Trajectories and Decision History}
+\label{ch:optimizer-history}
+
+\section{Abstract}
+
+The retained silicon localization sequence contains successful executable
+completions, failed optimizer gates, prospective policy revisions and a later
+provider-reference correction. These are different events. This chapter follows
+the initial unwindowed construction, eight conduction-frozen diagnostics,
+the lower-energy frozen construction and the later C6-B20-W21 source. A transient
+spread plateau did not prevent renewed excursions, and a smaller final spread
+did not establish convergence. Later eligible sources still failed separate
+parent-fidelity requirements. The chapter preserves the historical decisions
+without changing tolerances, rerunning localization or claiming a global minimum.
+
+\section{Introduction}
+
+Wannier90 owns the localization calculation. The scientific task here is to
+interpret its saved trajectories and decide which subsequent comparisons are
+legitimate. A zero process return code says that an executable completed; it
+does not say that both optimization stages passed their native convergence
+rules. Conversely, failure of one declared local search does not prove that
+no admissible frame exists.
+
+The distinction matters because changes to iteration budgets, target windows,
+parent-band inventories and the acceptance policy answer different questions.
+This history complements the source qualification and retained-space chapters.
+It does not replace their negative physical-fidelity and atomic-alignment
+results, and it does not turn historical development settings into production
+qualification for the prospective PseudoDojo branches.
+
+\section{Theory}
+
+\subsection{Two optimizations and two kinds of convergence coordinate}
+
+For an entangled parent band space, disentanglement selects a retained subspace;
+Wannierisation then varies its internal gauge to minimize spread. In the usual
+spread decomposition $\Omega=\Omega_I+\widetilde\Omega$, the gauge-invariant
+part depends on the selected subspace, while the gauge-dependent part is minimized
+within it. Rank, projections, outer/frozen windows and the sampled parent states
+therefore belong to the scientific construction, not merely the local solver.
+A change of frozen subspace is not a fixed-space gauge experiment.
+
+Let $\Omega_t$ be the native total spread at iteration $t$, in
+\AA$^2$. A useful saved-trajectory diagnostic for a window of $w$ iterations is
+\begin{equation}
+ d_{t,w}=\max_{j=t,\ldots,t+w-1}|\Omega_j-\Omega_{j-1}|.
+\end{equation}
+Its comparison tolerance has units \AA$^2$. This diagnostic does not replace
+the native convergence message or redefine its boundary cases. The separate
+native disentanglement fractional change is dimensionless; its tolerance
+\texttt{dis\_conv\_tol} is not a spread tolerance or an energy tolerance.
+Neither quantity is a bound on effective-mass error.
+
+A short sequence of small successive changes is an operational stopping rule,
+not a global-minimum certificate, proof of robustness or bound on all future
+iterations. Large excursions also do not by themselves establish an arithmetic
+failure. Source precision, arithmetic stability, local optimization and
+physical adequacy require distinct evidence.
+
+\subsection{Four independent questions}
+
+The history must preserve four questions: did the executable finish, did both
+optimizations satisfy their declared rules, did the interface/matrix checks pass,
+and did the resulting source meet the intended scientific requirements?
+Native completion, finite matrices, unitarity, isometry and Hermiticity cannot
+substitute for missing convergence messages. Passing all those checks cannot
+substitute for parent-relative gaps, valley positions, curvatures and masses.
+A lower spread is not a comparison of two sources' physical adequacy.
+
+\section{Methodology}
+
+The chapter reads retained decisions, campaign summaries, trajectory diagnostics
+and the later provider-reverification record. Its 46 unchanged source files are
+bound in \path{protocol/optimizer-history-chapter-sources.json}. Tables quote saved
+summaries with rounded displays where stated. No native trajectory is
+recomputed and no plot is generated. The source identities and original input
+settings remain unchanged.
+
+Each historical fresh occurrence had its own input and authorization. The
+conduction-frozen guiding, trial-step, fixed-step and CG-cadence diagnostics
+returned to their declared comparator rather than silently accumulating all
+previous changes. Failed checkpoints were not used as restart inputs. An
+iteration-budget amendment and a target-space revision are reported separately.
+No old authorization is made reusable by this narrative.
+
+The AiiDA-derived coordinates refer to the pinned
+\texttt{aiida-wannier90-workflows} 3.1.0 source~\cite{AiiDAWannier90Workflows310}.
+They are calculation-owned adaptations, not execution or adoption of the
+complete external workflow. The retained calculation-owned precise-adaptation
+decision records the relevant YAML and builder identities. The bibliography's
+note about an earlier moderate-protocol inspection is not evidence of that
+precise tuple by itself. No new upstream source inspection or workflow execution
+is implied; no package is installed or changed here.
+
+\section{Data and Results}
+
+\subsection{The initial unwindowed failure}
+
+The first rank-ten occurrence returned zero but exhausted 200 disentanglement
+iterations and 100 Wannierisation iterations. The recorded fractional change
+reached about $3.089\times10^{-5}$ near iterations 157--158 before rising to
+$1.191\times10^{-4}$ at iteration 200. The final spread change was about
+$-4.49\times10^{-6}$~\AA$^2$, without the required Wannierisation message.
+
+The next fresh occurrence enabled preconditioning, raised the two budgets to
+1000 and 500, and reduced disentanglement mixing from 0.5 to 0.2, without
+changing the scientific construction or thresholds. This was a declared bundle
+of optimizer controls, not a one-variable causal test. Wannierisation converged
+at iteration 86, but disentanglement still exhausted 1000 iterations at
+$3.815\times10^{-6}$. Convergence of one stage did not repair the other.
+
+\subsection{Eight conduction-frozen diagnostics}
+
+On the 64-point, twelve-band construction, the frozen interval
+$[6.00,19.02]$~eV contained all eight sampled conduction bands and excluded all
+four valence bands. Rank ten left only two remaining dimensions for valence
+selection. The outer interval remained $[-5.85,19.02]$~eV in the native QE
+energy reference. This changed the scientific target, not merely the optimizer.
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Diagnostic & Declared coordinate & Wannierisation endpoint \\
+\midrule
+Conduction-frozen baseline & 500 iterations & budget exhausted \\
+Iteration extension & 1000 iterations & budget exhausted \\
+Guiding centers & enabled & 1000, not converged \\
+Parabolic trial step & 1.0 instead of 2.0 & 1000, not converged \\
+Fixed step & 1.0 & 1000, not converged \\
+CG reset cadence & 1 instead of native 5 & 1000, not converged \\
+Long CG cadence & 200 & 1000, not converged \\
+Long CG budget extension & 4000 iterations & budget exhausted \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All eight saved campaigns report native completion with return code zero,
+disentanglement convergence at iteration 531 and no Wannierisation convergence.
+The dimensionless final disentanglement change was $9.017\times10^{-11}$.
+The historical Wannierisation gate was $10^{-10}$~\AA$^2$ with a three-iteration
+window. The trial and fixed steps are dimensionless algorithmic coordinates;
+CG cadence 200 was an external-workflow-informed diagnostic, not a universal
+literature value. An earlier statement that the optimizer ladder was exhausted
+was explicitly corrected when that additional bounded CG diagnostic was found.
+
+The existing 500/1000 comparison is a comparison of two blocked outputs, not
+an isolated pure-gauge experiment. It found close source-mesh conduction spectra
+but large off-mesh differences. Its separate chapter retains the minima,
+curvature and mass limitations; those results do not admit either blocked output.
+
+\subsection{The 4000-iteration trajectory and transient plateau}
+
+The final long-CG occurrence ended at total spread 36.557416368~\AA$^2$,
+with signed final change $-2.48\times10^{-5}$~\AA$^2$. Its spread was only
+about 0.00608~\AA$^2$ below the 1000-iteration predecessor. The best
+three-iteration window started at 1413 and had maximum absolute change
+$5.02\times10^{-8}$~\AA$^2$: 502 times the historical campaign tolerance.
+Five windows met the retrospective two-atom moderate comparison
+$2\times10^{-7}$~\AA$^2$; the first started at iteration 1411. None met the
+precise comparison $2\times10^{-9}$~\AA$^2$, even over three iterations.
+
+After iteration 1000, 277 iterations had absolute changes greater than
+0.05~\AA$^2$, the last at iteration 3934. Thus a moderate-policy stopping
+rule would have stopped during a short plateau before observing the later
+excursions. This counterfactual comparison does not reclassify the run or prove
+that every occurrence stopped under a moderate policy is unreliable.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Iteration block & Largest $|\Delta\Omega|$ (\AA$^2$) & Net change (\AA$^2$) \\
+\midrule
+1--1000 & 8.79 & $-60.17233$ \\
+1001--2000 & 0.918 & $+0.00832$ \\
+2001--3000 & 12.3 & $+0.00868$ \\
+3001--4000 & 1.08 & $-0.01195$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+These rounded entries quote the saved trajectory analysis, not a new reduction
+of native WOUT data. The late excursions and positive net changes distinguish
+a local plateau from sustained decrease. No global-minimum conclusion follows.
+
+\subsection{Prospective policy and lower-energy construction}
+
+The historical review found that $10^{-10}$~\AA$^2$ came from a native numeric
+default, not an observable-error budget. The native default window was $-1$;
+the campaign explicitly enabled a three-iteration test. Therefore the numeric
+default alone was not an active three-step scientific acceptance rule.
+
+The accepted next policy was prospective: $2\times10^{-9}$~\AA$^2$ over six
+iterations for the exact two-atom cell, with dimensionless disentanglement
+tolerance initially unchanged at $10^{-10}$. Earlier blocked runs kept their
+original dispositions. The moderate comparison was not adopted as a production
+eligibility rule, and no mapping from spread-change tolerance to acceptable
+mass, valley or interpolation error was established.
+
+The lower-energy frozen interval $[-5.85,8]$~eV then protected all four valence
+bands and zero to two sampled conduction states per point. It froze 304 of
+768 sampled states, with four to six frozen states at every point. This was a
+new construction. Its first occurrence exhausted its 1000-step disentanglement
+budget; the separately declared fresh 2000-step occurrence converged at
+iteration 1290, followed by Wannierisation at 189, with total spread
+19.532839107~\AA$^2$. Provider eligibility followed, not scientific acceptance.
+Its later 14.50\% gap discrepancy belongs to this C4 source and remains separate
+from the later C6-B20-W21 result.
+
+\subsection{C6 failures, staged source changes and later eligibility}
+
+The twelve-band C6 construction held numerical windows fixed, but its outer
+inventory changed to twelve, eleven and ten states at 142, 62 and twelve points.
+Fixed numerical windows did not guarantee a mesh-stable selected band inventory.
+This observation did not establish that the varying inventory caused failure.
+
+The first C6 localization exhausted 2000 disentanglement steps at
+$4.679\times10^{-8}$ versus the unchanged dimensionless $10^{-10}$ criterion.
+Wannierisation converged at 316 but could not rescue it. A fresh 4000-step
+disentanglement-budget amendment converged at 3068, while Wannierisation failed
+by 4000 steps. Its final absolute spread change was
+$1.26\times10^{-5}$~\AA$^2$, 6300 times the $2\times10^{-9}$~\AA$^2$ gate.
+The stop rule barred automatic iteration extension or mesh escalation.
+
+C6-T1, with a full twelve-band outer envelope $[-6,21]$~eV, was prepared but
+never executed. It must not be counted as a successful or failed localization.
+A later, separate review selected twenty parent bands and then the C6-B20-W21
+window. The same numeric envelope on a twenty-band parent admitted 228 additional
+band-13/14 states; it was not the unexecuted twelve-band C6-T1 source.
+
+The later precise convergence adaptation adopted a coherent tuple: 40000-step
+ceilings for both stages, CG cadence 200, six-step Wannierisation window,
+$2\times10^{-9}$~\AA$^2$ spread tolerance and dimensionless
+$2\times10^{-9}$ disentanglement tolerance. Both tolerances follow the pinned
+workflow's site-count scaling for this two-atom cell, but have different units.
+The tuple superseded an unexecuted hybrid preflight. It did not adopt the
+factor-three thirty-band parent, automatic mesh, PBEsol pseudopotential or retry
+machinery. Old occurrences were not retested against it.
+
+C6-B20-W21 converged natively at disentanglement iteration 1517 and
+Wannierisation iteration 378, with spread 21.022751219~\AA$^2$. The initial
+provider rejection was a reference-space false negative: ten-decimal matrix
+coordinates had been compared with the lossy eight-decimal NNKP presentation.
+No-calculator reverification against the canonical WIN block gave fractional
+coordinate residuals about $3.30\times10^{-11}$ under the unchanged
+$10^{-10}$ coordinate gate. This gate is neither of the optimizer tolerances.
+The correction did not rerun localization or waive a failed native convergence
+criterion. The occurrence became provider-eligible; later parent-fidelity and
+atomic-alignment failures remained separate. Final spreads from different target
+spaces are not an ordered certificate of physical fidelity.
+
+\section{Discussion}
+
+The evidence supports a bounded diagnosis, not a universal optimizer verdict.
+A local search can plateau and later leave the plateau. Changing a budget tests
+that search under a new declared ceiling; changing windows or parent bands
+changes the scientific construction. Neither outcome certifies global
+optimality, and a failed local search is not an infeasibility proof.
+
+The lower-energy C4 and later C6-B20-W21 sources demonstrate why eligibility
+must precede, not replace, scientific evaluation. Their convergence does not
+remove their different parent-relative failures or the later common-space
+rank stop. Historical ``next'' and ``current'' statements remain chronology,
+not authority to repeat a consumed occurrence or activate an unselected branch.
+
+No new budget, tolerance, window, source or successor is adopted here. Native
+outputs, failed attempts and superseded preflights retain their identities.
+The unobserved 402-point confirmation values remain unopened. The separate
+joint spectral/operator decision and residual-attribution questions still need
+their own reader-oriented treatment.
+\clearpage

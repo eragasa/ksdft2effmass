@@ -33,7 +33,7 @@ Floating normalization is not asserted to be exact. The existing Gamma
 mapping and its frozen comparison are preserved; no weights are copied from Gamma
 to another point. Serialization makes detached lists from immutable tuple fields.
 Historical S30/S105/S110 bytes are unchanged. The separately authorized
-[retained producer checkpoint](../../analysis/common-space-producer/) now contains a
+[retained producer checkpoint](../../reduction/common-space/rank-diagnosis/) now contains a
 new 216-point reconstruction; it is not independent verification.
 
 The scientific request remains with its owner at
@@ -80,7 +80,7 @@ inventory and actual completion evidence. This is not electronic symmetry analys
 correlation, shared provider parsing, independent exact overlap reconstruction,
 Gram-rank and input-error bounds, deficient-direction and unitary controls, complete-grid
 composition, exclusive numerical output, and subsequent producer comparison. Only
-synthetic tests and a separately authorized [retained CSD1-V run](../../analysis/common-space-verification/)
+synthetic tests and a separately authorized [retained CSD1-V run](../../reduction/common-space/independent-verification/)
 have exercised its numerical verification. The complete real source bundle now
 authenticates, and all 216 independent Gram results correlate with the original producer
 under the declared source/uncertainty contract. This does not establish a CSD2 electronic

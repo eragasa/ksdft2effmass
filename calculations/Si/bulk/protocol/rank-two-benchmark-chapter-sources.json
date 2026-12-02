@@ -1,0 +1,335 @@
+{
+  "schema": "rank-two-benchmark-reader-sources-v1",
+  "numerical_replay": false,
+  "plot_regeneration": false,
+  "formal_changes": false,
+  "new_gate_acceptance": false,
+  "sources": [
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/README.md",
+      "bytes": 21367,
+      "sha256": "f27a11c79b1c8f3daa20ec3da9378eabdf81a9f3c5511cb90a1fd8f1821347be"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/protocol.md",
+      "bytes": 3504,
+      "sha256": "e613ad987845173312f686d3a4af95c927358bbcca7aa0fb251524b99594dacc"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/protocol/experimental-protocol.tex",
+      "bytes": 106307,
+      "sha256": "08a8351f9b22c421bd95678d2ca12977e901d59c9f77662ab9f98587b7f09fd0"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/technical-report/README.md",
+      "bytes": 1933,
+      "sha256": "e48e6d7c3d1b0717a7f2c2079deb236249c253421ac5bb8e6c5ed9dc386f7ac4"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/nested-channel-crosswalk.md",
+      "bytes": 13233,
+      "sha256": "a1fd83fa7a3876e2797b63ec6463f1db85cc624c277ddfb267ec5ba8a8912291"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/donor-parity-audit.md",
+      "bytes": 11424,
+      "sha256": "fb468930c5c91bfa67a1e9f90b080ccd12cdfed23a3a23b165161fbd00ff6e83"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/five-scale-consistency.md",
+      "bytes": 5207,
+      "sha256": "311e94fa9f470bbfbf0e632f762d8c29330cbac03592a84fc20d87e45c3eedd2"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/complete-five-scale-execution-plan.md",
+      "bytes": 8344,
+      "sha256": "aa6ad81dd91d24158f9c822f3d651c938d868ebc72c46f24c10d1963f8aeb797"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/README.md",
+      "bytes": 19592,
+      "sha256": "34f7df57aeadd439677b8cb960e0ecd85fb76ac751fe779b976b78d0f902b0ce"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/range-inflation-preview-narrative.md",
+      "bytes": 3238,
+      "sha256": "e068268e453dcf825d71b3fe729d5ee12804b4f8084ef30dfec646df27ecbd31"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/truncation-error-channel-decomposition-narrative.md",
+      "bytes": 3133,
+      "sha256": "565b0fadebd1fbaeb22a932074b04e97ff4d33ae4514aa7c94cb7ed15a7a88d7"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/workflow/truncation/experiment.py",
+      "bytes": 22879,
+      "sha256": "fb6c91a162216e470cb293ecf79277d179dfcaad0b5cec3b614e160cbe96fbac"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/run_01_calculation.py",
+      "bytes": 8781,
+      "sha256": "615e6a0d067b3c5996f755983dfb863bc0cfb0b961a5b59c94ab65e854ca97be"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/run_02_verification.py",
+      "bytes": 3589,
+      "sha256": "933d6310864159223e72bf172fc3c11b78e38dbc91eae14bca239af115b2069f"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/run_03_render.py",
+      "bytes": 5945,
+      "sha256": "edcfdba1611a07ed6c3bd0aff43f8794744b7e1378c358a1929072cf1d152ead"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/inputs/smooth-threshold-continuum.csv",
+      "bytes": 10869,
+      "sha256": "09452fb9a202c351b756681598e6910891f0208f73da2388e27fdf8638cbc9ae"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/amplitude-resolution.csv",
+      "bytes": 773,
+      "sha256": "e3ca18e0e636aa5623365b7e8acaf3837bef0f4344c1355f4565c7ab1016c29b"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/diagnostic-catalog.csv",
+      "bytes": 12346,
+      "sha256": "a9f4d39af6fe682f4964ef0c3c9bc2f4a7ddc1595700faae1589681ea2bf0e5c"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/hopping-power-map.csv",
+      "bytes": 37490,
+      "sha256": "256d3750899af828b11ed1e96a471593e3bfe12a13e9920481fc4561df5f40e4"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/momentum-refinement.csv",
+      "bytes": 1086,
+      "sha256": "d7ebcebde6fe1915f5841fe68d598f89d81a17379a7f8a0484ff96033f751f0f"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/nonflat-amplitude-resolution.csv",
+      "bytes": 746,
+      "sha256": "72873cbaa911a20145700148b77b4deb885617c7f37c08c9e468aaadb2ef8d18"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/nonflat-continuum.csv",
+      "bytes": 9494,
+      "sha256": "d59c34e829025a66037fa97f7be6408ef6a40fc393f66c9a6da99e17034f38f9"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/nonflat-hopping-power-map.csv",
+      "bytes": 56543,
+      "sha256": "f48ddc94f6559853c1c9124cddae29d890f06f747bddfd36e72c3460817601a0"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/nonflat-momentum-refinement.csv",
+      "bytes": 1365,
+      "sha256": "cd513a6fea1d4f28984e857f64c2995cf7fab493e9775ddef64ec1b4dc8c28d3"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/nonflat-selected-hopping-tails.csv",
+      "bytes": 2345,
+      "sha256": "98c9c46430e4840ad7497a1a6f0a61591ef87e1acf68353bcb6d5054c8515857"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/parent-family-continuum.csv",
+      "bytes": 41249,
+      "sha256": "1ab9a26544f70f2f53ad798f6ab61aa9f72b7f065f5dc3fa67ff84f8b5557597"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/parent-family-summary.csv",
+      "bytes": 2270,
+      "sha256": "aa249ec7b19b8126e906f10ee657e79998c81980e6531440d2da2c0359c1aeb9"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/sampled-range-decisions.csv",
+      "bytes": 27747,
+      "sha256": "724f6ea95cd798b643efcfe7ae728f9dc9f019a27ebaf90b4279c7f2a11e1848"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/selected-hopping-tails.csv",
+      "bytes": 2289,
+      "sha256": "5e81b380307d9af9f39efb477a97fef6904cd1642c1da2b230b66ad3364d8574"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/truncation-consequences.csv",
+      "bytes": 1527499,
+      "sha256": "84c1769c98d737f2e65e53c1ea105cca9c01e7f36c39713112c6649a2f92c40c"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/truncation-refinement.csv",
+      "bytes": 123719,
+      "sha256": "bf3b3c80cc7b9ee37da00ad02735368a9b1b5b281d5af56098f77a2cc0d09b20"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/simulations/development/results/truncation-summary.csv",
+      "bytes": 1597,
+      "sha256": "5c18c4d8506f0a4e54b921cb7d508862c9ed8067bf879a1fe5e403a8a15a7575"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v1/results/calculation.json",
+      "bytes": 39494319,
+      "sha256": "29c1a2bdd7ec85b721cb9c9248ba0961cd1472278cf79a33f641eaa9e657dd01"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v1/execution.json",
+      "bytes": 869,
+      "sha256": "ae8e384c7b00e9855dc30298805ffd4a665cf8757bb2f99148886978bc3db6a3"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v1/verification/manifest.json",
+      "bytes": 581,
+      "sha256": "2d761ddb490b15903335c91ca28c1f0b88ed229167a69a5483457f5b1341b388"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v1/verification/verification.json",
+      "bytes": 123039,
+      "sha256": "0f3768713c24a66d1f7d672eb258a120b7343830e35c499a549e5ca8b7ca7e51"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v1/UNSEALED.md",
+      "bytes": 97,
+      "sha256": "15264b7bcd9ba00e4bc8777788f43eb2fec0d377070285ecbffb24796fb46242"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/results/calculation.json",
+      "bytes": 39494319,
+      "sha256": "29c1a2bdd7ec85b721cb9c9248ba0961cd1472278cf79a33f641eaa9e657dd01"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/execution.json",
+      "bytes": 869,
+      "sha256": "c849bd6c0908dc810bfc50af48ccd9408f4cf2b7d508222817307d04b2764e3f"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/verification/manifest.json",
+      "bytes": 581,
+      "sha256": "43cd04da99735cb6116df3bb0988c614c23b55305c546a429d20809ad94cd057"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/verification/verification.json",
+      "bytes": 123042,
+      "sha256": "cf74d9fd35f3419bec4bd98ac5535396337f37df9fcc8de56a9ae5e369a92691"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/UNSEALED.md",
+      "bytes": 97,
+      "sha256": "15264b7bcd9ba00e4bc8777788f43eb2fec0d377070285ecbffb24796fb46242"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/figures/rendering.json",
+      "bytes": 1222,
+      "sha256": "a63271297716ad51a545498cdf412442e01efd57976c081a9f3f1feecd918408"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/band-equivalence-locality-scientific-story.pdf",
+      "bytes": 57110,
+      "sha256": "191d8fff0dbc777a6268c0e1e3dd481f8160da11bc9b5797510919ca9e57b2a8"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/range-inflation-preview.pdf",
+      "bytes": 33239,
+      "sha256": "08b0ad0959d083aa0e36b8f3531aed853d40f71df7b291c4235dc15fdcc542e4"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-error-channel-decomposition.pdf",
+      "bytes": 44088,
+      "sha256": "13e48321309f56d08191cc0ae81b9940f46bbe89842a8701dc469ace217285a0"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/frame-sewing-diagnostics.pdf",
+      "bytes": 23599,
+      "sha256": "14e149980b2c8553d408fa0b14c9e104f04716315ae66cae09b05d0139cc56b8"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/hamiltonian-spectral-diagnostics.pdf",
+      "bytes": 31844,
+      "sha256": "d2481b139153b6a33c8e15544b90f4bb37f2103f65e840f3b3dd339750346ffd"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/sampled-range-decision-map.pdf",
+      "bytes": 31470,
+      "sha256": "cdcc4a1b5f6ca5bdb72c7ffe5d10ffee77196e83576aca17d396d3d3a185cb3e"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-band-consequences.pdf",
+      "bytes": 36836,
+      "sha256": "1c7bfcd9507ab1673237df7bb8b409113a6ee44c0d432bbc11efe0b724935d67"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/figures/embedded-rank2-momentum-refinement.png",
+      "bytes": 100330,
+      "sha256": "5d3e5b24ce26fef40611095a90f6bffcc10a4dc2cca2236498c8d9b2a056424e"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/figures/embedded-rank2-adaptive-amplitude-refinement.png",
+      "bytes": 138325,
+      "sha256": "d63d23515b2bcb8f79a13dd98cec8141b8254ce93fc2f89d634084c45aba08ad"
+    }
+  ],
+  "figures": [
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/band-equivalence-locality-scientific-story.pdf",
+      "bytes": 57110,
+      "sha256": "191d8fff0dbc777a6268c0e1e3dd481f8160da11bc9b5797510919ca9e57b2a8"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/range-inflation-preview.pdf",
+      "bytes": 33239,
+      "sha256": "08b0ad0959d083aa0e36b8f3531aed853d40f71df7b291c4235dc15fdcc542e4"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-error-channel-decomposition.pdf",
+      "bytes": 44088,
+      "sha256": "13e48321309f56d08191cc0ae81b9940f46bbe89842a8701dc469ace217285a0"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/frame-sewing-diagnostics.pdf",
+      "bytes": 23599,
+      "sha256": "14e149980b2c8553d408fa0b14c9e104f04716315ae66cae09b05d0139cc56b8"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/hamiltonian-spectral-diagnostics.pdf",
+      "bytes": 31844,
+      "sha256": "d2481b139153b6a33c8e15544b90f4bb37f2103f65e840f3b3dd339750346ffd"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/sampled-range-decision-map.pdf",
+      "bytes": 31470,
+      "sha256": "cdcc4a1b5f6ca5bdb72c7ffe5d10ffee77196e83576aca17d396d3d3a185cb3e"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-band-consequences.pdf",
+      "bytes": 36836,
+      "sha256": "1c7bfcd9507ab1673237df7bb8b409113a6ee44c0d432bbc11efe0b724935d67"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/figures/embedded-rank2-momentum-refinement.png",
+      "bytes": 100330,
+      "sha256": "5d3e5b24ce26fef40611095a90f6bffcc10a4dc2cca2236498c8d9b2a056424e"
+    },
+    {
+      "path": "calculations/periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/figures/embedded-rank2-adaptive-amplitude-refinement.png",
+      "bytes": 138325,
+      "sha256": "d63d23515b2bcb8f79a13dd98cec8141b8254ce93fc2f89d634084c45aba08ad"
+    }
+  ],
+  "evidence_boundary": "Seven development-preview figures and two authenticated unsealed direct-v2 diagnostics are distinct. Passing bounded verification does not authenticate all five-scale preview rows.",
+  "source_description_mismatch": "Paper says N=512, M=1025 for headline; preview owner says N=256, M=1025. Chapter quotes the preview and does not authenticate a separate headline execution.",
+  "offnode_operands": "Direct comparison rotates the full ordinary finite reference; it is not an independent off-node parent eigensolve.",
+  "historical_source_limit": "v1 retains pre-remediation script digests, not separate original script byte copies. Current inspected scripts are not substituted as historical executions.",
+  "immutable_attempts": [
+    "direct-embedded-rank2-controlled-v1: failed verification",
+    "direct-embedded-rank2-controlled-v2: passed verification, same calculation digest, unsealed"
+  ],
+  "scope_counts": {
+    "development_truncation_rows": 2805,
+    "direct_v2_scale_one_rows": 561,
+    "rows_outside_direct_v2": 2244
+  },
+  "verification_reexecuted": false
+}

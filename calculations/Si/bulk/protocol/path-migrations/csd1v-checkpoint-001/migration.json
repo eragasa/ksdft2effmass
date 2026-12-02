@@ -1,0 +1,161 @@
+{
+  "record_type": "silicon-csd1v-family-location-migration",
+  "scope": "Second bounded repository-family rehome, not a new numerical execution or scientific acceptance decision.",
+  "old_owner": "calculations/Si/bulk/analysis/common-space-verification",
+  "new_owner": "calculations/Si/bulk/reduction/common-space/independent-verification",
+  "files": [
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/README.md",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/README.md",
+      "byte_size": 9128,
+      "sha256": "2fe232417ff4ca3590f13fe43dc6817331ea366057e930c7cc2f130bdddc6d28",
+      "frozen_payload": false,
+      "new_sha256": "d385537d72917381616b9f0668c36b52afb5a6de68787ad18ef6d845dfdecb82",
+      "new_byte_size": 10293
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-001/comparison-adapter-before.py.txt",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/comparison-adapter-before.py.txt",
+      "byte_size": 16734,
+      "sha256": "a6715bbd715423366c53fbb7124c57134eeef5821027834c85366bd0e8e1ef13",
+      "frozen_payload": true,
+      "new_sha256": "a6715bbd715423366c53fbb7124c57134eeef5821027834c85366bd0e8e1ef13",
+      "new_byte_size": 16734
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-001/execution.log",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/execution.log",
+      "byte_size": 1670,
+      "sha256": "d1a5d82342116c89859b6986c7b1fe14f77be617d890049534ed9e053ffa09b5",
+      "frozen_payload": true,
+      "new_sha256": "d1a5d82342116c89859b6986c7b1fe14f77be617d890049534ed9e053ffa09b5",
+      "new_byte_size": 1670
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-001/independent-verification.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/independent-verification.json",
+      "byte_size": 3700679,
+      "sha256": "3ed6f7bb54086ac8005acea8c34a9a47c475b14878618da4b5c6eaa01ac532ee",
+      "frozen_payload": true,
+      "new_sha256": "3ed6f7bb54086ac8005acea8c34a9a47c475b14878618da4b5c6eaa01ac532ee",
+      "new_byte_size": 3700679
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-001/manifest.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-001/manifest.json",
+      "byte_size": 1898,
+      "sha256": "c1e3900a531e53c275938448bd4c5db29e864f8a00060edd38056f9c882e1f93",
+      "frozen_payload": true,
+      "new_sha256": "c1e3900a531e53c275938448bd4c5db29e864f8a00060edd38056f9c882e1f93",
+      "new_byte_size": 1898
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-002/execution.log",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/execution.log",
+      "byte_size": 375,
+      "sha256": "9b5081b173d0f791a2c9a2c0bca9dade35c3c14953da4b1384cd20bab673c4d8",
+      "frozen_payload": true,
+      "new_sha256": "9b5081b173d0f791a2c9a2c0bca9dade35c3c14953da4b1384cd20bab673c4d8",
+      "new_byte_size": 375
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-002/independent-verification.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/independent-verification.json",
+      "byte_size": 3700679,
+      "sha256": "3ed6f7bb54086ac8005acea8c34a9a47c475b14878618da4b5c6eaa01ac532ee",
+      "frozen_payload": true,
+      "new_sha256": "3ed6f7bb54086ac8005acea8c34a9a47c475b14878618da4b5c6eaa01ac532ee",
+      "new_byte_size": 3700679
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-002/manifest.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/manifest.json",
+      "byte_size": 1898,
+      "sha256": "9db48ea644da434c60205542837a103669193fb23020067e5024fff3b61da3de",
+      "frozen_payload": true,
+      "new_sha256": "9db48ea644da434c60205542837a103669193fb23020067e5024fff3b61da3de",
+      "new_byte_size": 1898
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-002/producer-correlation.json",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/producer-correlation.json",
+      "byte_size": 717,
+      "sha256": "c1979a548d41ddb3de81e398d5317972029d47fab1c6d30dae1d2405295b5d72",
+      "frozen_payload": true,
+      "new_sha256": "c1979a548d41ddb3de81e398d5317972029d47fab1c6d30dae1d2405295b5d72",
+      "new_byte_size": 717
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run-002/rejected-repeat.log",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/executions/csd1v-run-002/rejected-repeat.log",
+      "byte_size": 564,
+      "sha256": "e861837563ac5c697b2d0c4e7c5d86b56cd54db2559fc330fd71fc96b644bbce",
+      "frozen_payload": true,
+      "new_sha256": "e861837563ac5c697b2d0c4e7c5d86b56cd54db2559fc330fd71fc96b644bbce",
+      "new_byte_size": 564
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/run_verification.py",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/run_verification.py",
+      "byte_size": 16994,
+      "sha256": "d214001d924f7042ec4dd35620f4d73ce18761195407d19f93f2d56e5624708b",
+      "frozen_payload": false,
+      "new_sha256": "b0020687ed8a6affe200fd4ac774321fe7ebe14ce42da2eb6e2c1dee07557b56",
+      "new_byte_size": 16994
+    },
+    {
+      "old_path": "calculations/Si/bulk/analysis/common-space-verification/tests/test__RetainedCommonSpaceVerification.py",
+      "new_path": "calculations/Si/bulk/reduction/common-space/independent-verification/tests/test__RetainedCommonSpaceVerification.py",
+      "byte_size": 6073,
+      "sha256": "432e6774b11b332ba47f7c9e24400a453c5a2001b4dbf61e69a474584acbaa65",
+      "frozen_payload": false,
+      "new_sha256": "ec8b32e8170e8663bdcf57e3671b2d8bbd164fcc452795b08c183c10f2d9f21d",
+      "new_byte_size": 6876
+    }
+  ],
+  "snapshots": [
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1v-checkpoint-001/preserved-source/README.md.txt",
+      "sha256": "2fe232417ff4ca3590f13fe43dc6817331ea366057e930c7cc2f130bdddc6d28",
+      "byte_size": 9128
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1v-checkpoint-001/preserved-source/producer-README-before.md.txt",
+      "sha256": "e5221d4d93888db05acc97c33cee4af4874365bfc59e50c1a1a443ee6d8785ca",
+      "byte_size": 8695
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1v-checkpoint-001/preserved-source/run_verification.py.txt",
+      "sha256": "d214001d924f7042ec4dd35620f4d73ce18761195407d19f93f2d56e5624708b",
+      "byte_size": 16994
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1v-checkpoint-001/preserved-source/storage-tests-before.py.txt",
+      "sha256": "59ceede89b6e917c3290b66caa99d28adbad9f020fa0110a12a348be97a08528",
+      "byte_size": 6512
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/path-migrations/csd1v-checkpoint-001/preserved-source/test__RetainedCommonSpaceVerification.py.txt",
+      "sha256": "432e6774b11b332ba47f7c9e24400a453c5a2001b4dbf61e69a474584acbaa65",
+      "byte_size": 6073
+    }
+  ],
+  "adapter_change": "Only BULK parent depth 2 -> 3 relative to __file__; previous native-store and producer-checkpoint routing remain as already maintained. No arithmetic or source-admission contract changes.",
+  "chronology": "run-001 remains the failed comparison attempt; run-002 remains the completed comparison. Rejected-repeat receipt remains a later event, not a third numerical run. Directory labels do not create execution IDs.",
+  "historical_locator_dispositions": [
+    "Original locators within all nine attempt/receipt files remain execution-time statements; per-file mapping supplies present storage.",
+    "Native-storage-001 original adapter snapshot and identity inventory retain their historical paths and hashes.",
+    "CSD1-checkpoint-001 metadata and preserved-source remain the record of that earlier migration, not an always-current navigation inventory. The producer README snapshot here preserves its pre-second-tranche bytes.",
+    "Common-space-layout/file-map.tsv remains the frozen 83-file pre-move plan; this record supersedes its twelve verification-family destinations only.",
+    "calculations/Si/bulk/analysis/wannier-window-remedy/validation.md retains its original verification link as immutable validation chronology; the current target is the new owner and exact per-file mapping above.",
+    "docs/publications/research-monograph/appendices/M-preliminary-silicon-work.tex remains reviewed manuscript source with historical verification locators; its recorded revisions and this map identify the same retained files."
+  ],
+  "boundaries": {
+    "retained_bytes_changed": false,
+    "arithmetic_kernels_changed": false,
+    "compatibility_alias_or_old_path_fallback": false,
+    "native_data_or_software_relocated": false,
+    "new_numerical_execution_or_admission": false,
+    "commit_or_push": false
+  }
+}

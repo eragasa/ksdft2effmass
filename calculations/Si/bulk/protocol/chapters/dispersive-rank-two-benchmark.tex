@@ -1,0 +1,326 @@
+\chapter{The Controlled Dispersive Rank-Two Benchmark}
+\label{ch:dispersive-rank-two-benchmark}
+
+\section{Abstract}
+
+The exact rank-two theory isolates a flat-parent mechanism. The saved synthetic
+benchmark asks whether a spectrum-preserving frame change also increases the
+finite range needed to approximate a dispersive retained operator. A finite-range
+four-state parent supplies an isolated lower two-state subspace, a transported
+periodic frame and a smooth internal rotation. In the stored development preview,
+the fully dispersive endpoint needs cutoffs 4 and 10 for the reference and rotated
+representations at the same sampled maximum band-error target of
+$10^{-8}E_{\rm ref}$. This is a bounded sampled comparison, not a continuum
+localization length. Seven original publication-preview figures and two retained
+verification-scope figures are reused unchanged. The failed v1 verification,
+passing but unsealed v2, incomplete five-scale retained coverage and unresolved
+refinement outcomes remain explicit. No calculation or plot was regenerated.
+
+\section{Introduction}
+
+A local parent need not have a finite-range matrix representation after spectral
+retention in a momentum-dependent frame. A further internal frame change can
+alter that representation again while preserving the complete retained bands.
+The benchmark separates these operations rather than treating a Fourier tail as
+a failure of the original finite-range parent.
+
+The scientific question is operational: under the same ordinary-support rule,
+sampled evaluation inventory and error target, which representation reaches the
+target first? The answer depends on all three choices. It is neither a fit to
+silicon nor an assertion that every rotation worsens locality. The flat-parent
+identity of Chapter~\ref{ch:rank-two-compatibility} is not imposed on dispersive
+results, and the rank-$N$ existence theorem is not numerical verification of them.
+
+The publication preview spans five parent scales. The later direct-v2 package
+independently checks only its declared bounded scope. These are related but
+not interchangeable evidence owners. A complete grid of saved CSV values is
+not the same thing as a complete independently reconstructed retained package.
+
+\section{Theory}
+
+\subsection{A finite-range parent and a retained spectral space}
+
+Take a synthetic one-dimensional cell of period $a_0$, with four ordered
+orthonormal coordinates per cell and $q=ka_0/(2\pi)\in[-1/2,1/2)$.
+There is no silicon structure or spin/SOC assignment. Use one arbitrary positive
+energy unit $E_{\rm ref}$, not a band gap. Define dimensionless blocks
+\begin{align}
+ D_L&=\begin{pmatrix}-1.20&0.06\\0.06&-0.35\end{pmatrix},&
+ D_U&=\begin{pmatrix}1.00&0.04\\0.04&1.75\end{pmatrix},\\
+ J_L&=\operatorname{diag}(0.15,-0.10),&
+ J_U&=\operatorname{diag}(0.05,-0.04),\quad
+ V=\operatorname{diag}(0.12,0.10).
+\end{align}
+The parent is
+\begin{equation}
+ K(q;\rho)/E_{\rm ref}=t_0+zt_1+z^{-1}t_1^\dagger,\quad
+ t_0=\begin{pmatrix}D_L&0\\0&D_U\end{pmatrix},\quad
+ t_1=\rho\begin{pmatrix}J_L&V\\0&J_U\end{pmatrix},\quad
+ z=e^{2\pi\mathrm{i}q}.
+ \label{eq:benchmark-parent}
+\end{equation}
+For $\rho>0$ it has parent range one; $\rho=0$ is onsite only. The sampled
+homotopy uses $\rho\in\{0,0.25,0.5,0.75,1\}$. Each parent has its own
+splitting scale $\kappa(\rho)$, recomputed from the transported traceless
+field. Gauge equivalence compares representations at fixed $\rho$, not the
+five different parents with one another. The two lowest Hermitian
+eigenstates are retained, with the second-to-third gap monitored. Because of
+intersector coupling, their projector varies with momentum. Retention is a
+spectral construction, not deletion of two fixed cell orbitals. Within an
+orthonormal retained frame $F_i$, the represented field is
+$H_i=F_i^\dagger K(q_i;\rho)F_i$, in the same native control energy reference.
+
+\subsection{Transport, sewing and the prescribed internal rotation}
+
+Let $Y_i$ be the raw ambient-by-two eigenvector frame. Starting at $q_0=-1/2$,
+polar/Procrustes transport uses
+\begin{equation}
+ F_i^\dagger Y_{i+1}=L_i\Sigma_iR_i^\dagger,\qquad
+ F_{i+1}=Y_{i+1}R_iL_i^\dagger.
+\end{equation}
+Overlap rank and conditioning are qualification gates: no missing direction is
+completed or repaired. Orthonormality and projector reconstruction are checked.
+Transporting the duplicate endpoint gives a sewing unitary with phases
+$\gamma_j\in(-\pi,\pi]$. If its diagonalizing frame is $Z$, the correction
+\begin{equation}
+ W_i=Z\operatorname{diag}(e^{-\mathrm{i}(i/N)\gamma_1},
+ e^{-\mathrm{i}(i/N)\gamma_2})Z^\dagger,\qquad F_i\leftarrow F_iW_i
+\end{equation}
+distributes the mismatch and requires corrected endpoint closure. The phases,
+branch convention and common coordinates are part of the representation.
+Then $U_a(q)=R[a\sin(2\pi q)]$, $0\leq a\leq\pi/4$, defines
+$A_a=U_a^\dagger HU_a$. Complete pointwise spectra are preserved; a subsequent
+operator comparison permits one global real rotation, not this known inverse.
+
+\subsection{Finite Fourier, ordinary support and off-node operands}
+
+On the half-open construction nodes $q_i=-1/2+i/N$,
+\begin{equation}
+ h_R^{(N)}=\frac1N\sum_i e^{-2\pi\mathrm{i}q_iR}H_i.
+\end{equation}
+For even $N$, the centered cyclic mode $-N/2$ is removed before ordinary-lattice
+use. Its coefficient power is a conversion diagnostic, not deliberate cutoff
+error or an assigned off-node Hermitian band. The remaining ordinary inventory
+is $-N/2+1,\ldots,N/2-1$, with Hermitian partner condition
+$h_{-R}=h_R^\dagger$.
+
+The development truncation producer constructs the full ordinary reference
+$H_N^{\rm ord}(q)$ from those coefficients. Crucially, its direct comparison
+at an evaluation point is
+\begin{equation}
+ A_{\rm dir}(q)=U_a(q)^\dagger H_N^{\rm ord}(q)U_a(q).
+ \label{eq:benchmark-offnode}
+\end{equation}
+Here ``direct'' means direct rotation of that finite ordinary reference, not a
+new four-state eigensolve or an independently identified continuum retained
+frame at the evaluation point. The attacked construction samples supply a
+separate ordinary Fourier interpolant $A_N^{\rm ord}$. A cutoff $R_c$ retains
+all ordinary modes with $|R|\leq R_c$, defining $A_{N,R_c}^{\rm ord}$.
+
+The three matrix residuals are respectively
+$A_N^{\rm ord}-A_{\rm dir}$ (interpolation),
+$A_{N,R_c}^{\rm ord}-A_N^{\rm ord}$ (deliberate truncation), and
+$A_{N,R_c}^{\rm ord}-A_{\rm dir}$ (total). Their matrices add, but their
+reported maximum/RMS norms and ordered-spectrum errors are not algebraically
+additive. Reference cutoff errors use the full ordinary reference as their
+baseline. This operand distinction prevents a sampled finite-model result from
+being described as a continuum-parent guarantee.
+
+\section{Methodology}
+
+\subsection{Inventories and decision rules}
+
+The shifted evaluation nodes are
+\begin{equation}
+ q_j^{\rm eval}=-\frac12+\frac{j+1/(N+1)}{M},\quad 0\leq j<M,
+\end{equation}
+with construction/evaluation disjointness checked. The stored primary preview
+uses $N=256$, $M=1025$, five parent scales, 33 directly evaluated amplitudes and
+every integer cutoff $0,\ldots,16$. The nonflat momentum diagnostic uses
+$N=32,64,128,256,512$ and 65 amplitudes. Threshold-adjacent cutoff stability
+uses $N=128,256,512$ with $M=4N+1$. These are distinct inventories, not one
+fictitious combined execution.
+
+For target $\tau$, the selected band cutoff is the first tested integer whose
+maximum sorted-band difference from its declared reference is at most
+$\tau E_{\rm ref}$. Matrix decisions separately use maximum Frobenius error
+divided by $E_{\rm ref}$; this is not the per-state RMS loss in the theory
+chapter. RMS channels do not select the quoted cutoffs. No passing cutoff
+within the cap means no sampled witness within that cap, not global
+infeasibility. A reported selection is checked against the preceding integer.
+
+The publication's compressed description associates its headline with
+$N=512$, $M=1025$, while the range-preview owner explicitly states $N=256$,
+$M=1025$. Both descriptions remain unchanged. The table below is attributed
+to the preview's $N=256$ source; this chapter does not authenticate a separate
+$N=512$, $M=1025$ execution for it or silently substitute the $M=2049$ stability
+slice. The source-description mismatch is disclosed, not resolved by rerunning.
+
+\subsection{Qualification, refinement and verification are different}
+
+The inspected direct producer specifies external gap at least $1E_{\rm ref}$,
+transport singular value at least $0.99$, frame tolerance $10^{-10}$ and
+relative rank tolerance $10^{-12}$. Harmonic degeneracy controls are
+$10^{-14}$ absolute and $10^{-13}$ relative. These are quoted software controls,
+not newly selected accuracy requirements. Its final-mesh parent family uses
+$N=256$ and 33 amplitudes; momentum refinement is scale one, and adaptive
+amplitude refinement uses $N=128$, an initial eight intervals, four refinement
+levels and a 129-evaluation cap. Independent verification uses the unchanged
+$10^{-10}$ tolerance, distinct from draft refinement tolerance
+$1.01\times10^{-8}$ and the $10^{-8}$ support-decision target.
+
+The flat analytic curve is evaluated directly rather than reconstructed from
+shared amplitude nodes. Historical midpoint tests rejected the coarse uniform
+interpolant; shared-node agreement alone is zero by construction. The nonflat
+64-interval interpolant also fails its midpoint controls. Installed adaptive
+refinement adds disjoint quarter-point validation as a capability. The saved
+v2 plot explicitly states ``No disjoint validation retained'': that capability
+does not create missing observations in this execution. An implemented method
+or passing verifier does not turn an unresolved refinement into convergence.
+
+This chapter reads source documents, saved records and existing figures only.
+Bindings are in \path{protocol/rank-two-benchmark-chapter-sources.json}.
+No producer, verifier, fitting, refinement or plotting program was executed.
+The current script identities are not substituted for missing historical
+pre-remediation source copies. No Formal repository is updated or built.
+
+\section{Data and Results}
+
+\subsection{Saved spectral, frame and locality observations}
+
+On the finest nonflat development mesh ($N=512$), the minimum sampled external
+gap is $1.0566461211E_{\rm ref}$; the minimum transport singular value is
+$0.9999997323$. Complete bands agree to about $1.45\times10^{-15}E_{\rm ref}$
+over its 65 amplitudes. At $a=\pi/4$, the saved correlation is about
+$0.5079908088$, the minimum operator threshold $0.4004394264$, and the
+exact-spectrum joint threshold $0.4611609032$. Non-onsite power rises from
+$0.0323839143$ to $0.1761532501$ in the source's per-state energy-squared
+convention. These are quoted development values, not new evaluations or a
+Bessel comparator for the dispersive parent.
+
+Across the sampled parent homotopy, the scale-normalized minimum threshold at
+maximum rotation changes from about $0.8815979$ to $0.8613625$. The normalized
+departure from the flat residual--tail identity reaches about $-0.0767265$ at
+$\rho=1$. The representation effect survives at the sampled nodes, but the
+flat equality does not. Five parent scales do not certify a continuous
+homotopy or continuous amplitude coverage.
+
+\subsection{Equal sampled accuracy has different support costs}
+
+The stored preview gives the following dispersive endpoint decisions at
+$(\rho,a)=(1,\pi/4)$:
+\begin{center}
+\begin{tabular}{@{}crrr@{}}\toprule
+Dimensionless target $\tau$ & Reference $R_c$ & Comparison $R_c$ & Difference\\
+\midrule
+$10^{-6}$ & 3 & 8 & 5\\
+$10^{-8}$ & 4 & 10 & 6\\
+$10^{-10}$ & 6 & 12 & 6\\
+$10^{-12}$ & 7 & 14 & 7\\
+\bottomrule\end{tabular}
+\end{center}
+At $R_c=3$, its reference maximum band error is approximately
+$5.53\times10^{-8}E_{\rm ref}$, versus comparison total error
+$1.86\times10^{-2}E_{\rm ref}$. At $R_c=8$, they are approximately
+$4.22\times10^{-14}$ and $8.65\times10^{-7}E_{\rm ref}$, respectively.
+Near $R_c=16$ the errors reach the observed interpolation/binary64 floor,
+not a proven exact zero. Interpolation alone is reported below about
+$2.35\times10^{-14}E_{\rm ref}$ over the primary preview; conversion power
+near $10^{-31}E_{\rm ref}^2$ is a different quantity, not a band-error bound.
+
+The development refinement account reports unchanged $10^{-8}$ decisions on
+its three construction meshes. The later byte-bound consistency assessment
+checks 2,805 consequence rows, 495 refinement rows and 660 selected channel
+ranges against stored tables, without reconstructing their Hamiltonians.
+Its agreement is internal table/decision consistency, not independent
+reconstruction of all five-scale numerical surfaces.
+
+\subsection{Failures, unchanged results and bounded independent coverage}
+
+The unsealed direct-v1 calculation completed but failed aggregate independent
+verification because its independent route did not encode the exact
+zero-amplitude identity. Stored parent-family point defects include approximately
+$6.53\times10^{-9}$ and $6.70\times10^{-9}$ against the unchanged
+$10^{-10}$ tolerance. The failure and its verification record remain retained;
+there are no v1 figures. Historical script digests exist, but separate byte
+copies of the two pre-remediation scripts are absent in the current owner,
+a provenance limitation rather than permission to reconstruct them by guess.
+
+The separately identified direct-v2 passes after exact-identity remediation,
+with byte-identical calculation JSON. Its six rendered figures are authenticated
+from stored verification. Passing means bounded independent software-route
+agreement for those bytes, not sealing or scientific validation. Its retained
+scope is the five-member final-mesh family and scale-one momentum, adaptive
+amplitude and truncation channels. Of the 2,805 development truncation rows,
+only the 561 scale-one rows have direct-v2 retained counterparts; 2,244 rows do
+not. The saved donor-parity audit's 18,513 mapped scalar comparisons agree
+within $10^{-13}$, a separate comparison tolerance, not an expansion of scope.
+
+Momentum dispositions also differ substantively. The historical donor says
+\texttt{converged} under its narrower frame-invariant diagnostics. The installed
+owner includes the primitive-link Procrustes residual in its parent diagnostic.
+Its final adjacent-mesh change, about $0.0009154031$, remains above the draft
+$1.01\times10^{-8}$ control, so its outcome is unresolved. Shrinking neighbor
+separation and overlap singular values approaching one do not by themselves
+establish mesh convergence. The adaptive-amplitude record also retains failed
+level dispositions; passing verification authenticates that unresolved result,
+not a continuous-amplitude claim.
+
+A proposed complete-five-scale lifecycle exists as implementation and planning
+only. It does not supply the missing retained slices or amend v1/v2. Its older
+authorization note is not authorization for execution in this editorial step.
+
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/band-equivalence-locality-scientific-story.pdf}
+\caption{Original development scientific-story preview. Exact spectral equivalence, restricted alignment and finite coefficient locality are different channels. This broad preview is not authenticated in full by the bounded direct-v2 package.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/range-inflation-preview.pdf}
+\caption{Original five-scale range-inflation preview: first passing cutoffs within the tested integers, not a continuum optimum. Its source narrative specifies construction mesh 256; the different mesh description in the publication is not silently substituted.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-error-channel-decomposition.pdf}
+\caption{Original development decomposition. Nyquist coefficient power, sampled interpolation, deliberate truncation and total spectral consequences are distinct; the norms are not stacked as additive errors.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/frame-sewing-diagnostics.pdf}
+\caption{Original development frame/sewing diagnostics. Gap and overlap are qualification checks; numerical closure and projector reconstruction do not imply continuum convergence.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/hamiltonian-spectral-diagnostics.pdf}
+\caption{Original development Hamiltonian/spectrum diagnostics. Matrix-field differences and complete-band invariance precede the separate finite-support approximation.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/sampled-range-decision-map.pdf}
+\caption{Original development decision map. Hamiltonian and spectral support decisions are separate channels; sampled cells do not certify continuous parent-scale or amplitude domains.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/analysis/development/figures/truncation-band-consequences.pdf}
+\caption{Original development band consequences at common ordinary cutoffs. The off-node direct target rotates the finite ordinary reference, not a newly reconstructed continuum parent.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/figures/embedded-rank2-momentum-refinement.png}
+\caption{Original authenticated direct-v2 scale-one momentum-refinement plot. The installed broader parent diagnostic remains unresolved; this is not the donor's narrower convergence disposition. The execution is unsealed.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{../../../periodic1d/rank2/band-equivalence-versus-hopping-locality/executions/direct-embedded-rank2-controlled-v2/figures/embedded-rank2-adaptive-amplitude-refinement.png}
+\caption{Original authenticated direct-v2 adaptive-amplitude plot. Failed refinement levels and validation scope remain reportable outcomes even though verification of the stored record passes. This supplies no complete five-scale amplitude certificate.}
+\end{figure}
+
+\section{Discussion}
+
+The benchmark shows a finite, source-specific cost of representation choice:
+complete spectra can remain equal while the same sampled band target requires
+more ordinary hopping range. It does not establish a universal monotonic
+range law, continuum locality, velocity/curvature fidelity or effective masses.
+The parent, retained spectral subspace, finite interpolant, ordinary conversion
+and deliberate cutoff are different objects and error sources.
+
+The figures preserve their evidence classes. The seven development
+figures do not become fully authenticated merely because direct-v2 verifies a
+bounded overlap. The two retained diagnostic plots illustrate v2's narrower
+scope and unresolved refinement, not the complete five-scale preview. All nine
+images are original files. Numerical replay, plot regeneration, execution
+sealing, publication acceptance, Formal changes and scientific gate closure are
+outside this chapter. The 402-point silicon values remain unopened.
+\clearpage

@@ -25,7 +25,7 @@ interaction check remain production-acceptance gates.
 
 ## Development controls
 
-The [Vogl 1983 LCAO `sp3s*` control](controls/vogl-sp3s-star/) contains the accepted
+The [Vogl 1983 LCAO `sp3s*` control](../controls/vogl-sp3s-star/) contains the accepted
 16-compound, 13-parameter Table 1 transcription and an independently implemented
 spinless ten-band Bloch Hamiltonian. Its calculation-local package is
 `vogl1983_lcao_sp3sstar`.
@@ -36,11 +36,11 @@ qualify the production parent, a Wannier bridge, or the planned local-model hier
 
 ## Current supportable conclusions
 
-- The separately authorized [CSD1 producer checkpoint](common-space-producer/)
+- The separately authorized [CSD1 producer checkpoint](../reduction/common-space/rank-diagnosis/)
   authenticates the adopted S30 source meaning and retains the actual 216-point rank
   reconstruction, geometric construction-index inventory and completion evidence.
   It preserves the two rank-nine raw-gate failures. The subsequently authorized
-  [independent CSD1-V checkpoint](common-space-verification/) verifies and correlates
+  [independent CSD1-V checkpoint](../reduction/common-space/independent-verification/) verifies and correlates
   the complete field under the declared source/uncertainty contract. Geometric index
   relations are not electronic symmetry actions or physical validation; CSD2 is unrun.
 - The no-calculator
@@ -88,7 +88,7 @@ qualify the production parent, a Wannier bridge, or the planned local-model hier
   principal-mass changes are approximately 67.7%, 53.2%, and 2.54%. This is a
   Wannier-source compression result, not DFT or silicon validation.
 - The authorized no-calculator
-  [`C6-B20-W21` comprehensive non-SOC band-edge analysis](c6-b20-w21-wannier-only-comprehensive-band-edge/)
+  [`C6-B20-W21` comprehensive non-SOC band-edge analysis](../evaluation/source-relative-band-edge/)
   extends the same frozen models to full electron mass tensors, derived six-valley mass
   conventions, Gamma-valence cluster projectors and splittings, direct-gap symmetry
   checks, ordered-band bandwidths, and a degeneracy-aware three-band quadratic valence
@@ -101,7 +101,7 @@ qualify the production parent, a Wannier bridge, or the planned local-model hier
   multiband diagnostics, not physical SOC heavy-hole, light-hole, split-off, acceptor,
   transport, DFT-parent, or silicon-validation results.
 - The independent no-calculator
-  [`C6-B20-W21` numerical-convention audit](c6-b20-w21-independent-convention-audit/)
+  [independent convention checks](../evaluation/independent-convention-verification/)
   recomputes the single- and six-valley DOS and equal-population conductivity-mass
   conventions from retained tensors without importing the silicon producers. The
   maximum formula-level difference is `6.22e-15`. It also retains a complete 216-record
@@ -119,7 +119,7 @@ qualify the production parent, a Wannier bridge, or the planned local-model hier
   result is explicitly not independently reconstructed and is development evidence,
   not publication-qualified silicon validation.
 - The authorized no-calculator
-  [`C6-B20-W21` revealed-408 development comparison](c6-b20-w21-revealed-408-development/)
+  [comparison with the 408 revealed DFT points](../evaluation/development-parent-comparison/)
   applies the unchanged 5% gap, 3% valley-position, and 8% per-mass targets. All six
   valley positions pass, but the indirect gap, all six longitudinal masses, and eleven
   of twelve transverse masses fail. These revealed-parent values are development-oracle
@@ -168,13 +168,13 @@ qualify the production parent, a Wannier bridge, or the planned local-model hier
   [hopping-first post-S110 protocol](../research-protocol/controlled-reduction-protocol-hopping-first.tex)
   preserves the blocked result and requires the characterization-only Pareto synthesis
   before any separately authorized continuation fit.
-- The retained [Wannier window-remedy diagnostic checkpoint](wannier-window-remedy/)
+- The retained [window-diagnostic checkpoint](../reduction/common-space/window-diagnostics/)
   separates parent-trial independence, Gamma window loss, excluded-band response,
   and sampled frozen-state feasibility. Its tested cap remains unselected, the
   original S110 alignment remains blocked, and it supplies no new Wannier operator,
   symmetry attribution, CSD1-V completion, or production qualification.
 - The
-  [withheld-parent validation package](withheld-parent-validation-preflight/)
+  [saved inputs for the 408-point comparison](../evaluation/development-parent-comparison/inputs/)
   froze 408 candidate-conditioned, construction-disjoint QE coordinates and exact
   intended-use criteria before one separately authorized NSCF invocation. The direct
   comparison completed: all valley-position targets were met, but the indirect-gap
@@ -188,7 +188,7 @@ qualify the production parent, a Wannier bridge, or the planned local-model hier
   comparison supplies the intended-use disposition while leaving provider eligibility
   and structural validity unchanged.
 - The execution-free
-  [conduction-frozen gauge-sensitivity diagnostic](conduction-frozen-gauge-sensitivity/)
+  [conduction-frozen gauge-sensitivity diagnostic](../evaluation/conduction-gauge-sensitivity/)
   finds that the blocked 500- and 1000-iteration operators agree at source points but
   differ substantially in between-mesh interpolation, conduction-edge location,
   curvature, and locality diagnostics. Neither operator is accepted, and further

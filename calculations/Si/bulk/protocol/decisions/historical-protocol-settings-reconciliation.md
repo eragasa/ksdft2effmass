@@ -40,10 +40,10 @@ and SHA-256 table. Its four roles are:
    arithmetic-precision escalation. Already retained diagnostic occurrences remain
    bound to their consumed request/protocol identities.
 
-The retained window-diagnostic [protocol snapshot](../../analysis/wannier-window-remedy/inputs/protocol-at-diagnosis.tex)
+The retained window-diagnostic [protocol snapshot](../../reduction/common-space/window-diagnostics/inputs/protocol-at-diagnosis.tex)
 is an execution-context copy, not another current authority. The retained
 [diagnosis request](../../analysis/c6-b20-w21-slater-koster-definition-fit/common-space-diagnosis-request.json)
-and [source-state declaration](../../analysis/wannier-window-remedy/source-state-assertions.json)
+and [source-state declaration](../input-records/source-state-assertions.json)
 retain their exact source associations. Existing content-addressed source IDs must
 not be replaced with older human-readable descriptions or older provider hashes.
 
@@ -99,7 +99,7 @@ optimality, common-space admission or intended-use adequacy. Other failed or
 unexecuted window/optimizer trials retain their own decisions and consumed inputs;
 they are not relabeled as this successful native localization occurrence.
 
-The [later window diagnostics](../../analysis/wannier-window-remedy/README.md)
+The [later window diagnostics](../../reduction/common-space/window-diagnostics/README.md)
 examined a different sampled upper-cap membership class. Its midpoint remains an
 **unselected diagnostic representative**, not a newly localized operator or an
 amendment of the historical W21 input. In particular, do not confuse historical W21
@@ -134,9 +134,9 @@ qualification; apparent numerical similarity does not establish equivalence.
 
 ## Retained diagnosis is not scientific promotion
 
-The [CSD1 producer](../../analysis/common-space-producer/) retains the complete
+The [CSD1 producer](../../reduction/common-space/rank-diagnosis/) retains the complete
 216-point reconstruction, including two rank-nine failures under the frozen raw
-overlap gate. The [independent CSD1-V checkpoint](../../analysis/common-space-verification/)
+overlap gate. The [independent CSD1-V checkpoint](../../reduction/common-space/independent-verification/)
 authenticates and correlates the complete field under its declared contract. This
 supports the recorded diagnosis, not rank-ten passage or a new window selection.
 

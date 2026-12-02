@@ -1,0 +1,453 @@
+{
+  "schema": "ksdft2effmass.protocol.reader-citation-support.v1",
+  "purpose": "Bounded review of existing inline citation roles against retained records; not primary-source authentication or a comprehensive external-claim audit.",
+  "counts": {
+    "chapters": 24,
+    "cited_chapters": 3,
+    "uncited_chapters": 21,
+    "citation_groups": 6,
+    "distinct_keys": 11,
+    "retained_record_only": 4,
+    "primary_text_review_needed": 7
+  },
+  "chapters": [
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/conduction-band-fidelity.tex",
+      "bytes": 11701,
+      "sha256": "98c6a06034bdc32895b22705228e018d6e32da48e85b9c5069c5323c1a4848d2",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/conduction-band-gauge-sensitivity.tex",
+      "bytes": 10570,
+      "sha256": "7c6d23e6a8a9e54f709701f4a660e899a30459d0c010edb606b41a9dcdbe2917",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/cross-owner-evidence-and-publication-readiness.tex",
+      "bytes": 16009,
+      "sha256": "ba464da619aeeccb773290670421e067cbc2662d95f1a40fe74e64c0a9a52586",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/dispersive-rank-two-benchmark.tex",
+      "bytes": 20164,
+      "sha256": "34a4b3f75e6c35829cabdfe11956f6324bc81886a7585a7d41ac40cda51538fa",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/finite-rank-gauge-locality-separation.tex",
+      "bytes": 12676,
+      "sha256": "91a7bb02869e1a792ee294299bcab3a2fd66b4f42a339bbe81c090e7a13cce1f",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/finite-representation-piab-qho-calibration.tex",
+      "bytes": 22248,
+      "sha256": "2dc76ca68a95addf311eee64fb9d57b2e21ea372767f1afa00ceb3bfa06f161c",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/gauge-alignment-and-locality.tex",
+      "bytes": 10375,
+      "sha256": "69013bc56323d34472de4007a9f1c77856fa042979f0f209af80c905e63846ed",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/joint-decisions-and-residual-attribution.tex",
+      "bytes": 15611,
+      "sha256": "7646863aefaa208797dcc4c47f6472db1738c2257a8a71f9441dbe5638a40587",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/literal-and-refitted-shell-reduction.tex",
+      "bytes": 10029,
+      "sha256": "30f772daece2d75f1e8313883e5cf20f02fac475ca7b45d6d07b732d45dcf066",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/native-shell-refitting-methods-and-frozen-controls.tex",
+      "bytes": 17767,
+      "sha256": "4ef216325dc4c567f5d27034fcd38d3cb27937b7522b0a699a67dcef97752876",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+      "bytes": 15029,
+      "sha256": "d37ab1ad63e70df6e015ff088a7f43d48b376be8859da1e714d79402a3b605a3",
+      "inline_occurrences": [
+        {
+          "command": "cite",
+          "key": "AiiDAWannier90Workflows310",
+          "line": 88
+        }
+      ],
+      "citation_contexts_checked": true,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/parent-model-and-source-qualification.tex",
+      "bytes": 12464,
+      "sha256": "f79ebd275e3480c1ad8067f13c1188e87ef6701df989bec621a47ff4848df2e6",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/proposed-outlook-and-physical-branch-dependencies.tex",
+      "bytes": 12919,
+      "sha256": "6ddba4f00b95cc4492f339ff8edec4d34643e18a192b2a854cfe44d504799ad3",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/rank-two-compatibility-geometry.tex",
+      "bytes": 16335,
+      "sha256": "a21650ca2aa1043973224226a846f37180ac98eb6deb67483d8d5e36ff7ffb04",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/retained-space-bridge-and-rank-failure.tex",
+      "bytes": 15628,
+      "sha256": "62dc66f055aee417f14aa0415280b1f314bb806ae4c26e29e1ab81ec3e05a387",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/scientific-software-types-and-human-llm-development.tex",
+      "bytes": 18294,
+      "sha256": "44d61e79ff2d16a4291962d98904d342e47bccfa8103922f858b99a67d367d50",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-fidelity-and-band-edge-evaluation-procedures.tex",
+      "bytes": 18500,
+      "sha256": "331c27dd30554721489f46ff33790a8e5d2880aa8ce4ae8b10506cdca19b6bc7",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/silicon-representation-and-gauge-procedures.tex",
+      "bytes": 18617,
+      "sha256": "157ce58eb45471d628c588eae797a1b573b275eec00c00b577d370fdc78c3800",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/study-location-and-computational-environment.tex",
+      "bytes": 11256,
+      "sha256": "fb65d559220864912cdcc7cf3ad2e292b77090dba35ff9ed86c68e08109fdae1",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex",
+      "bytes": 16451,
+      "sha256": "408f56e353c0ae127b5aca550e62876cc13161dfd05e1cafed8cc98cf7612f3d",
+      "inline_occurrences": [
+        {
+          "command": "cite",
+          "key": "sakuma2013",
+          "line": 101
+        },
+        {
+          "command": "cite",
+          "key": "gresch2018",
+          "line": 101
+        },
+        {
+          "command": "cite",
+          "key": "zhi2022",
+          "line": 101
+        },
+        {
+          "command": "cite",
+          "key": "vitale2020",
+          "line": 134
+        },
+        {
+          "command": "cite",
+          "key": "qiao2023",
+          "line": 134
+        }
+      ],
+      "citation_contexts_checked": true,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/valence-band-fidelity.tex",
+      "bytes": 13731,
+      "sha256": "17aab6db15e5c625b5b8e4192e9a97afd9e39be493f8afb50ca23b38da159372",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/valence-gauge-sensitivity.tex",
+      "bytes": 10555,
+      "sha256": "6c2d8ca1e32881488054b8140d2feb663086d3d9590c439eca70ac495e4e8dcc",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/verification-retention-and-human-decisions.tex",
+      "bytes": 15343,
+      "sha256": "89240119e4f7d846820eb530f3c940a86ec3d5ebff122c266e96aa84249d4f4f",
+      "inline_occurrences": [],
+      "citation_contexts_checked": false,
+      "uncited_external_claims_reviewed": false
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/chapters/vogl-empirical-control-and-lcao.tex",
+      "bytes": 10542,
+      "sha256": "47a2d8d8c05dec5b631725443c5c4b9b098be5b1cc3565577a60d3ee0c56ada8",
+      "inline_occurrences": [
+        {
+          "command": "cite",
+          "key": "Vogl1983",
+          "line": 23
+        },
+        {
+          "command": "cite",
+          "key": "Harrison1980",
+          "line": 25
+        },
+        {
+          "command": "cite",
+          "key": "ChadiCohen1975",
+          "line": 25
+        },
+        {
+          "command": "cite",
+          "key": "MahdisadjadiGist",
+          "line": 185
+        },
+        {
+          "command": "cite",
+          "key": "Phillpot2026",
+          "line": 185
+        }
+      ],
+      "citation_contexts_checked": true,
+      "uncited_external_claims_reviewed": false
+    }
+  ],
+  "citation_groups": [
+    {
+      "chapter": "calculations/Si/bulk/protocol/chapters/optimizer-trajectories-and-decision-history.tex",
+      "line": 88,
+      "keys": [
+        "AiiDAWannier90Workflows310"
+      ]
+    },
+    {
+      "chapter": "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex",
+      "line": 101,
+      "keys": [
+        "sakuma2013",
+        "gresch2018",
+        "zhi2022"
+      ]
+    },
+    {
+      "chapter": "calculations/Si/bulk/protocol/chapters/untested-reduction-families-and-source-hypotheses.tex",
+      "line": 134,
+      "keys": [
+        "vitale2020",
+        "qiao2023"
+      ]
+    },
+    {
+      "chapter": "calculations/Si/bulk/protocol/chapters/vogl-empirical-control-and-lcao.tex",
+      "line": 23,
+      "keys": [
+        "Vogl1983"
+      ]
+    },
+    {
+      "chapter": "calculations/Si/bulk/protocol/chapters/vogl-empirical-control-and-lcao.tex",
+      "line": 25,
+      "keys": [
+        "Harrison1980",
+        "ChadiCohen1975"
+      ]
+    },
+    {
+      "chapter": "calculations/Si/bulk/protocol/chapters/vogl-empirical-control-and-lcao.tex",
+      "line": 185,
+      "keys": [
+        "MahdisadjadiGist",
+        "Phillpot2026"
+      ]
+    }
+  ],
+  "reference_checks": [
+    {
+      "key": "Vogl1983",
+      "support": "retained-record-only",
+      "local_role": "Empirical-model attribution and recorded printed model/table locators; not a fresh primary-PDF reading.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "Harrison1980",
+      "support": "primary-text-review-needed",
+      "local_role": "Background only; exact local hybrid/matrix attribution unchecked.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "ChadiCohen1975",
+      "support": "primary-text-review-needed",
+      "local_role": "Background only; exact local hybrid/matrix attribution unchecked.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "MahdisadjadiGist",
+      "support": "retained-record-only",
+      "local_role": "Historical lineage/cross-check record only; no fresh identity or licensing conclusion.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "Phillpot2026",
+      "support": "retained-record-only",
+      "local_role": "Historical notebook attribution/cross-check record only; no fresh authorship or licensing conclusion.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "AiiDAWannier90Workflows310",
+      "support": "retained-record-only",
+      "local_role": "Precise tuple traced to the separate calculation-owned decision, not the earlier moderate-inspection bibliography note alone.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "sakuma2013",
+      "support": "primary-text-review-needed",
+      "local_role": "Symmetry literature lead; exact method conditions and relevance unverified.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "gresch2018",
+      "support": "primary-text-review-needed",
+      "local_role": "Symmetry literature lead; no attribution of every proposed intervention.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "zhi2022",
+      "support": "primary-text-review-needed",
+      "local_role": "Symmetry-analysis title does not establish constrained-fitting capability.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "vitale2020",
+      "support": "primary-text-review-needed",
+      "local_role": "Wannierisation literature lead; not evidence of the proposed joint causal mechanism.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    },
+    {
+      "key": "qiao2023",
+      "support": "primary-text-review-needed",
+      "local_role": "Projectability literature lead; source applicability and causal mechanism unverified.",
+      "primary_text_read_in_this_review": false,
+      "fresh_source_authentication": false
+    }
+  ],
+  "sources": [
+    {
+      "path": "calculations/Si/bulk/controls/vogl-sp3s-star/source-audit.md",
+      "bytes": 4793,
+      "sha256": "cca91070fd2ab08bd0e7a4d5e9caed4a92ace51f136c3e71cba2982b00877560"
+    },
+    {
+      "path": "calculations/Si/bulk/simulations/aiida-precise-convergence-adaptation-decision.md",
+      "bytes": 4044,
+      "sha256": "9d2e8269d1f2351d1c3b3228c24f4b2baad6505c1c1039da8889412b3cba6238"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/technical-report.tex",
+      "bytes": 50327,
+      "sha256": "4b83d7ac161db0b66efc79471bba92019e32d675b563b127b94909ef5a6eb6b9"
+    },
+    {
+      "path": "calculations/Si/bulk/technical-report/references.bib",
+      "bytes": 2102,
+      "sha256": "930246934f3738d965bf605f55259e4d50e41431324310b16a1de281f18f0dcc"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/references.bib",
+      "bytes": 10649,
+      "sha256": "e839209f507c485674f870f479e1ff19ef099e5cbc6f8656f3ae2b6bd6bbde87"
+    },
+    {
+      "path": "docs/publications/papers/Ragasa2026icmsep/v1/manuscript.tex",
+      "bytes": 139525,
+      "sha256": "c79a05c0722b75e155c30e33495c138cff55fa1959c92571af32fa5b8c825edc"
+    },
+    {
+      "path": "docs/publications/research-monograph/citation-audit.md",
+      "bytes": 78010,
+      "sha256": "51bf28e2fa0251410990ca68a04635fa27a1902a86a7e47cd50b0f3887a73069"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/comparison-hypotheses-references.bib",
+      "bytes": 1733,
+      "sha256": "759059911d450747a8500714a5224626177183a8fd606fafa8273dc88548a94b"
+    },
+    {
+      "path": "calculations/Si/bulk/protocol/citation-support-review.md",
+      "bytes": 6975,
+      "sha256": "456a78e3fd3ead30939105f5580d246b038603325c0532382e31c9ed8241b2be"
+    }
+  ],
+  "retained_record_review_performed": true,
+  "external_lookup": false,
+  "fresh_primary_source_reads": false,
+  "primary_source_claim_review_complete": false,
+  "all_external_claims_reviewed": false,
+  "numerical_replay": false,
+  "formal_changes": false,
+  "confirmation_values_accessed": false,
+  "scientific_acceptance": false,
+  "bibliography_metadata_changed": false,
+  "primary_support_review_outcome": "REVIEW_INCONCLUSIVE",
+  "global_review_outcome": "CHANGES_REQUIRED",
+  "operator_request": "NONE"
+}
