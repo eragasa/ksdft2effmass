@@ -230,7 +230,6 @@ class ExternalExecutionRequest:
         ):
             if type(tuple_value) is not tuple:
                 raise TypeError(f"{tuple_name} must be a built-in tuple")
-            checked: list[str] = []
             for index, item in enumerate(tuple_value):
                 name = f"{tuple_name}[{index}]"
                 if type(item) is not str:
@@ -243,13 +242,10 @@ class ExternalExecutionRequest:
                     raise ValueError(f"{name} must be Unicode NFC")
                 if _ID_PATTERN.fullmatch(item) is None:
                     raise ValueError(f"{name} is not a portable identifier")
-                checked.append(item)
-            checked_tuple = tuple(checked)
-            if checked_tuple != tuple(sorted(checked_tuple)) or len(
-                set(checked_tuple)
-            ) != len(checked_tuple):
+            if tuple_value != tuple(sorted(tuple_value)) or len(
+                set(tuple_value)
+            ) != len(tuple_value):
                 raise ValueError(f"{tuple_name} must be unique and lexically sorted")
-            object.__setattr__(self, tuple_name, checked_tuple)
         if type(self.provenance_id) is not str:
             raise TypeError("provenance_id must be a built-in str")
         if not self.provenance_id:
@@ -326,7 +322,6 @@ class ExternalExecutionResult:
             raise TypeError("status must be an ExternalExecutionStatus")
         if type(self.output_artifact_ids) is not tuple:
             raise TypeError("output_artifact_ids must be a built-in tuple")
-        checked: list[str] = []
         for index, item in enumerate(self.output_artifact_ids):
             name = f"output_artifact_ids[{index}]"
             if type(item) is not str:
@@ -339,13 +334,10 @@ class ExternalExecutionResult:
                 raise ValueError(f"{name} must be Unicode NFC")
             if _ID_PATTERN.fullmatch(item) is None:
                 raise ValueError(f"{name} is not a portable identifier")
-            checked.append(item)
-        output_artifact_ids = tuple(checked)
-        if output_artifact_ids != tuple(sorted(output_artifact_ids)) or len(
-            set(output_artifact_ids)
-        ) != len(output_artifact_ids):
+        if self.output_artifact_ids != tuple(sorted(self.output_artifact_ids)) or len(
+            set(self.output_artifact_ids)
+        ) != len(self.output_artifact_ids):
             raise ValueError("output_artifact_ids must be unique and lexically sorted")
-        object.__setattr__(self, "output_artifact_ids", output_artifact_ids)
         for value, name in (
             (self.manifest_id, "manifest_id"),
             (self.provenance_id, "provenance_id"),
@@ -429,7 +421,6 @@ class ExternalExecutionFailure:
             raise TypeError("code must be an ExternalFailureCode")
         if type(self.diagnostic_paths) is not tuple:
             raise TypeError("diagnostic_paths must be a built-in tuple")
-        checked: list[str] = []
         for index, path in enumerate(self.diagnostic_paths):
             name = f"diagnostic_paths[{index}]"
             if type(path) is not str:
@@ -460,13 +451,10 @@ class ExternalExecutionFailure:
                 for character in path
             ):
                 raise ValueError(f"{name} contains a prohibited control character")
-            checked.append(path)
-        diagnostic_paths = tuple(checked)
-        if diagnostic_paths != tuple(sorted(diagnostic_paths)) or len(
-            set(diagnostic_paths)
-        ) != len(diagnostic_paths):
+        if self.diagnostic_paths != tuple(sorted(self.diagnostic_paths)) or len(
+            set(self.diagnostic_paths)
+        ) != len(self.diagnostic_paths):
             raise ValueError("diagnostic_paths must be unique and lexically sorted")
-        object.__setattr__(self, "diagnostic_paths", diagnostic_paths)
         if type(self.provenance_id) is not str:
             raise TypeError("provenance_id must be a built-in str")
         if not self.provenance_id:

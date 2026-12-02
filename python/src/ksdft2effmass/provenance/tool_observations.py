@@ -247,7 +247,6 @@ class VerificationObservation:
             raise TypeError("status must be a VerificationStatus")
         if type(self.evidence_artifact_ids) is not tuple:
             raise TypeError("evidence_artifact_ids must be a built-in tuple")
-        checked: list[str] = []
         for index, item in enumerate(self.evidence_artifact_ids):
             name = f"evidence_artifact_ids[{index}]"
             if type(item) is not str:
@@ -260,15 +259,12 @@ class VerificationObservation:
                 raise ValueError(f"{name} must be Unicode NFC")
             if _ID_PATTERN.fullmatch(item) is None:
                 raise ValueError(f"{name} is not a portable identifier")
-            checked.append(item)
-        evidence_artifact_ids = tuple(checked)
-        if evidence_artifact_ids != tuple(sorted(evidence_artifact_ids)) or len(
-            set(evidence_artifact_ids)
-        ) != len(evidence_artifact_ids):
+        if self.evidence_artifact_ids != tuple(
+            sorted(self.evidence_artifact_ids)
+        ) or len(set(self.evidence_artifact_ids)) != len(self.evidence_artifact_ids):
             raise ValueError(
                 "evidence_artifact_ids must be unique and lexically sorted"
             )
-        object.__setattr__(self, "evidence_artifact_ids", evidence_artifact_ids)
         if type(self.provenance_id) is not str:
             raise TypeError("provenance_id must be a built-in str")
         if not self.provenance_id:
