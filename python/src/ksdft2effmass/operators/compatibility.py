@@ -256,7 +256,6 @@ class OperatorRecordCompatibilityResult:
         self._require_string(self.candidate_identifier, "candidate identifier")
         issues = self._require_issue_tuple(self.issues)
         self._validate_issues(issues, self.rules_applied)
-        object.__setattr__(self, "issues", issues)
 
     @property
     def rules_applied(self) -> tuple[OperatorRecordCompatibilityMismatchCode, ...]:
