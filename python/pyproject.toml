@@ -38,6 +38,7 @@ classifiers = [
 dependencies = [
     "matplotlib>=3.8",
     "numpy>=2.3,<3",
+    "projectkoios==0.0.0",
     "projectkoios-optimization[numpy,scipy]==0.1.0.dev0",
     "projectkoios-physkit==0.1.3.dev0",
     "projectkoios-simulations==0.1.0.dev0",
@@ -161,6 +162,7 @@ override-dependencies = ["projectkoios-physkit==0.1.3.dev0"]
 
 
 [tool.uv.sources]
+projectkoios = { git = "https://github.com/eragasa/projectkoios.git", rev = "0fa0f84f2307e12239583c43e5a7018938d49906" }
 projectkoios-optimization = { git = "https://github.com/eragasa/projectkoios-optimization.git", rev = "f0fa13693543c89b2c40f11583a1140df0cf7b0b" }
 projectkoios-physkit = { git = "https://github.com/eragasa/projectkoios-physkit.git", rev = "de47fb7b895cdd5b4d9ab6ef1ed4f418029bace4" }
 projectkoios-simulations = { git = "https://github.com/eragasa/projectkoios-simulations.git", rev = "841f5e34afd0a83c9a63da10c41a9d513c1caa80" }

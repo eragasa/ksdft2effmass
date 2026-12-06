@@ -36,7 +36,10 @@ import os
 import subprocess
 import sys
 import zipfile
+from email.parser import BytesParser
+from importlib.metadata import distribution
 from pathlib import Path, PurePosixPath
+from shutil import copyfile
 
 import pytest
 
@@ -206,46 +209,56 @@ def test_artifact__wheel_content__matches_exact_runtime_inventory_and_excludes_t
 
 
 def test_artifact__wheel_import__succeeds_without_ambient_site_packages(
-    built_provenance_wheel: Path,
+    built_provenance_wheel: Path, tmp_path: Path
 ) -> None:
     """Evidence ID: SV-PROV-395
 
-    Requirement: The built wheel supplies the provenance package to an interpreter using
-    only the
-    wheel plus the Python standard library, without ambient site-packages.
+    Requirement: The built wheel supplies provenance with the standard library
+    and its declared Project Koios serialization dependency, without ambient
+    site-packages or the numerical runtime.
 
-    Method: Run the current interpreter with ``-I -S``, prepend the exact wheel to
-    ``sys.path``,
-    import provenance, and print its file origin and one stable public sentinel.
+    Method: Stage only the installed Project Koios serialization modules. Run
+    ``-I -S`` with those modules and the exact KSD wheel on ``sys.path``.
 
-    Oracle: Isolated Python import semantics, the exact wheel path, the package
-    ``__init__.py``
-    suffix, and ``ArtifactIdentity`` class name define the independent import oracle.
+    Oracle: Exact wheel and dependency origins and the ``ArtifactIdentity``
+    sentinel distinguish the built artifact from an ambient installation.
 
-    Acceptance: The subprocess exits zero within 30 seconds; its origin is lexically the
-    exact wheel
-    plus ``ksdft2effmass/provenance/__init__.py``; its sentinel is ``ArtifactIdentity``.
+    Acceptance: The subprocess exits zero within 30 seconds and reports the
+    expected origins and sentinel. Wheel metadata declares the staged provider.
 
-    Interpretation: Failure indicates isolated import, wheel origin, or sentinel drift
-    rather than
-    archive inventory, general installation, or release failure.
-
-    Limitations: This covers one current interpreter and platform, excludes dependency
-    availability
-    elsewhere, and does not duplicate the complete public API inventory.
+    Limitations: This covers one current interpreter and platform, not general
+    dependency installation or the complete public API inventory.
     """
     wheel = built_provenance_wheel.resolve()
+    provider = distribution("projectkoios")
+    with zipfile.ZipFile(wheel) as archive:
+        (metadata_path,) = (
+            name for name in archive.namelist() if name.endswith(".dist-info/METADATA")
+        )
+        metadata = BytesParser().parsebytes(archive.read(metadata_path))
+    assert f"projectkoios=={provider.version}" in metadata.get_all("Requires-Dist", [])
+
+    dependency_root = tmp_path.resolve() / "dependencies"
+    serialization = PurePosixPath("projectkoios/serialization")
+    for entry in provider.files or ():
+        if entry.is_relative_to(serialization) and entry.suffix == ".py":
+            target = dependency_root / entry
+            target.parent.mkdir(parents=True, exist_ok=True)
+            copyfile(entry.locate(), target)
+
     code = "\n".join(
         (
             "import sys",
-            "sys.path.insert(0, sys.argv[1])",
+            "sys.path[:0] = sys.argv[1:]",
             "import ksdft2effmass.provenance as provenance",
+            "import projectkoios.serialization.enums as enums",
             "print(provenance.__file__)",
             "print(provenance.ArtifactIdentity.__name__)",
+            "print(enums.__file__)",
         )
     )
     imported = subprocess.run(
-        [sys.executable, "-I", "-S", "-c", code, str(wheel)],
+        [sys.executable, "-I", "-S", "-c", code, str(wheel), str(dependency_root)],
         cwd=wheel.parent,
         check=False,
         capture_output=True,
@@ -253,9 +266,8 @@ def test_artifact__wheel_import__succeeds_without_ambient_site_packages(
         timeout=30,
     )
     assert imported.returncode == 0, imported.stderr
-    lines = imported.stdout.splitlines()
-    assert len(lines) == 2, lines
-    wheel_prefix = f"{wheel.as_posix()}/"
-    assert lines[0].startswith(wheel_prefix)
-    assert lines[0][len(wheel_prefix) :] == "ksdft2effmass/provenance/__init__.py"
-    assert lines[1] == "ArtifactIdentity"
+    assert imported.stdout.splitlines() == [
+        f"{wheel.as_posix()}/ksdft2effmass/provenance/__init__.py",
+        "ArtifactIdentity",
+        (dependency_root / serialization / "enums.py").as_posix(),
+    ]

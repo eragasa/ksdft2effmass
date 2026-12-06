@@ -24,6 +24,7 @@ validation, exactly-once completion or human acceptance is established.
 """
 
 import subprocess
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import ExitStack
 from dataclasses import FrozenInstanceError, replace
@@ -619,8 +620,8 @@ class TestWorkflowRunDispatchEntryCommitter:
         worker = (
             Path(__file__).parent.parent / "persistence/resources/entry-fault-worker.py"
         )
-        # Resolving the venv interpreter's symlink loses its environment.
-        interpreter = str(Path(__file__).parents[5] / ".venv/bin/python")
+        # Keep the invoking environment; resolving its symlink loses the venv.
+        interpreter = sys.executable
         count = 2 if mode == "race" else 1
         with ExitStack() as stack:
             workers = [

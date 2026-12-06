@@ -19,6 +19,7 @@ This structural test makes no scientific, numerical, or wire-compatibility claim
 """
 
 import pytest
+from projectkoios.serialization import contracts as projectkoios_contracts
 
 from ksdft2effmass.campaigns.periodic_1d import (
     Periodic1DCompositeCampaignJsonSerializer,
@@ -34,7 +35,8 @@ from ksdft2effmass.campaigns.research_monograph.impurity_defect_2d import (
 from ksdft2effmass.ksdft.pw import KohnShamPlaneWaveCalculationRecordJsonSerializer
 from ksdft2effmass.operators import OperatorRecordJsonSerializer
 from ksdft2effmass.provenance import ProvenanceJsonSerializer
-from ksdft2effmass.serialization import JsonCodec
+from ksdft2effmass.serialization import JsonCodec, JsonDeserializer, JsonSerializer
+from ksdft2effmass.serialization import contracts as ksd_contracts
 
 pytestmark = pytest.mark.software_verification
 SUT = JsonCodec
@@ -92,6 +94,19 @@ CODEC_CLASSES = (
 
 class TestJsonCodec:
     """Own structural evidence for the shared public JSON codec ABC."""
+
+    def test_public_imports__resolve_to_projectkoios_contracts(self) -> None:
+        assert JsonCodec is ksd_contracts.JsonCodec is projectkoios_contracts.JsonCodec
+        assert (
+            JsonSerializer
+            is ksd_contracts.JsonSerializer
+            is projectkoios_contracts.JsonSerializer
+        )
+        assert (
+            JsonDeserializer
+            is ksd_contracts.JsonDeserializer
+            is projectkoios_contracts.JsonDeserializer
+        )
 
     @pytest.mark.parametrize("codec_class", CODEC_CLASSES)
     def test_method__subclass_contract__covers_direct_json_codecs(

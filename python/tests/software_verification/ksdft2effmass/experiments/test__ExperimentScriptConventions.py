@@ -12,23 +12,32 @@ class TestExperimentScriptConventions:
     _REPOSITORY = Path(__file__).resolve().parents[5]
     _EXPERIMENTS = _REPOSITORY / "experiments"
 
-    @classmethod
-    def _entrypoints(cls) -> dict[str, tuple[ast.Module, ast.FunctionDef]]:
+    @staticmethod
+    def _entrypoints(
+        experiments: Path,
+    ) -> dict[str, tuple[ast.Module, ast.FunctionDef]]:
         entrypoints: dict[str, tuple[ast.Module, ast.FunctionDef]] = {}
-        for path in sorted(cls._EXPERIMENTS.rglob("*.py")):
-            relative = path.relative_to(cls._EXPERIMENTS)
-            if "tests" in relative.parts or "src" in relative.parts:
-                continue
-            module = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
-            mains = tuple(
-                node
-                for node in module.body
-                if isinstance(node, ast.FunctionDef) and node.name == "main"
+        for directory, subdirectories, filenames in experiments.walk():
+            subdirectories[:] = sorted(
+                name
+                for name in subdirectories
+                if not name.startswith(".") and name not in {"tests", "src"}
             )
-            if len(mains) > 1:
-                raise AssertionError(f"multiple main functions: {relative}")
-            if mains:
-                entrypoints[relative.as_posix()] = (module, mains[0])
+            for filename in sorted(filenames):
+                path = directory / filename
+                if path.suffix != ".py":
+                    continue
+                relative = path.relative_to(experiments)
+                module = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+                mains = tuple(
+                    node
+                    for node in module.body
+                    if isinstance(node, ast.FunctionDef) and node.name == "main"
+                )
+                if len(mains) > 1:
+                    raise AssertionError(f"multiple main functions: {relative}")
+                if mains:
+                    entrypoints[relative.as_posix()] = (module, mains[0])
         return entrypoints
 
     @staticmethod
@@ -75,10 +84,20 @@ class TestExperimentScriptConventions:
             for node in ast.walk(main)
         )
 
+    def test_entrypoint_discovery__ignores_local_virtual_environments(
+        self, tmp_path: Path
+    ) -> None:
+        entrypoint = tmp_path / "study/run.py"
+        dependency = tmp_path / "study/.venv/lib/site-packages/package/run.py"
+        for path in (entrypoint, dependency):
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("def main():\n    return 0\n", encoding="utf-8")
+        assert set(self._entrypoints(tmp_path)) == {"study/run.py"}
+
     def test_every_entrypoint_has_the_standard_process_contract(self) -> None:
         """Require documented integer roots that terminate through SystemExit."""
         assert self._EXPERIMENTS.is_dir()
-        for path, (module, main) in self._entrypoints().items():
+        for path, (module, main) in self._entrypoints(self._EXPERIMENTS).items():
             assert ast.get_docstring(module), path
             assert isinstance(main.returns, ast.Name), path
             assert main.returns.id == "int", path
