@@ -22,6 +22,7 @@ from projectkoios.physkit.units import (
 from scipy import sparse  # type: ignore[import-untyped]
 
 from ksdft2effmass.serialization import (
+    JsonValue,
     SerializableValue,
     TypedJsonMappingDeserializer,
     TypedJsonMappingSerializer,
@@ -219,10 +220,20 @@ class TestTypedJsonValueCodec:
             with pytest.raises(TypeError, match="fixed-width"):
                 SUT().serialize(np.asarray([1.0], dtype=np.longdouble))
 
+    def test_serialize_bytes__dense_integer_array__retains_ksd_wire(self) -> None:
+        values = np.asarray([1, -2], dtype=np.int8)
+        wire = (
+            b'{\n  "__ksd_type__": "numpy_array",\n'
+            b'  "data": [\n    1,\n    -2\n  ],\n'
+            b'  "dtype": "|i1",\n  "shape": [\n    2\n  ]\n}\n'
+        )
+
+        assert SUT().serialize_bytes(values) == wire
+
     def test_deserialize__integer_array_overflow__rejects_without_wrapping(
         self,
     ) -> None:
-        encoded = {
+        encoded: dict[str, JsonValue] = {
             "__ksd_type__": "numpy_array",
             "dtype": "|u1",
             "shape": [1],
@@ -231,6 +242,58 @@ class TestTypedJsonValueCodec:
 
         with pytest.raises(OverflowError, match="exceeds"):
             SUT().deserialize(encoded)
+
+    @pytest.mark.parametrize(
+        "csr_type", (sparse.csr_array, sparse.csr_matrix), ids=("array", "matrix")
+    )
+    def test_serialize_bytes__noncanonical_csr__preserves_input_buffers(
+        self, csr_type: type[sparse.csr_array] | type[sparse.csr_matrix]
+    ) -> None:
+        source = csr_type(
+            (
+                np.array([4.0, 2.0, 3.0, 0.0]),
+                np.array([2, 0, 2, 1], dtype=np.int32),
+                np.array([0, 4], dtype=np.int32),
+            ),
+            shape=(1, 3),
+        )
+        canonical = sparse.csr_array(
+            (
+                np.array([2.0, 7.0]),
+                np.array([0, 2], dtype=np.int32),
+                np.array([0, 2], dtype=np.int32),
+            ),
+            shape=(1, 3),
+        )
+        buffers = (source.data, source.indices, source.indptr)
+        snapshots = tuple(buffer.copy() for buffer in buffers)
+        codec = SUT()
+
+        assert codec.serialize_bytes(source) == codec.serialize_bytes(canonical)
+        current_buffers = (source.data, source.indices, source.indptr)
+        for current, original, snapshot in zip(
+            current_buffers, buffers, snapshots, strict=True
+        ):
+            assert current is original
+            np.testing.assert_array_equal(current, snapshot, strict=True)
+
+    def test_serialize__one_dimensional_csr__rejects_unsupported_shape(self) -> None:
+        source = sparse.csr_array([1.0, 0.0])
+
+        with pytest.raises(ValueError, match="sparse inputs must be two-dimensional"):
+            SUT().serialize(source)
+
+    def test_deserialize__standalone_arrays__returns_writable_storage(self) -> None:
+        codec = SUT()
+        dense = codec.deserialize(codec.serialize(np.array([1.0])))
+        csr = codec.deserialize(codec.serialize(sparse.csr_array([[1.0, 0.0]])))
+
+        assert isinstance(dense, np.ndarray)
+        assert dense.flags.writeable
+        assert isinstance(csr, sparse.csr_array)
+        assert all(
+            buffer.flags.writeable for buffer in (csr.data, csr.indices, csr.indptr)
+        )
 
     def test_deserialize__noninteger_sparse_indices__rejects(self) -> None:
         encoded = {

@@ -25,7 +25,7 @@ explicitly labeled and do not claim implemented or supported source.
 | `integration` | Native calculator/file-format adapters such as Quantum ESPRESSO and Wannier90 integration | Generic scientific analysis or workflow policy |
 | `workflows` | Calculator-independent task, workflow, gate, run-state, and execution-authority contracts | Scientific algorithms and native external-tool behavior |
 | `provenance` | Portable artifact, execution, lineage, and external-tool provenance records | Scientific validity or campaign-specific result meaning |
-| `serialization` | Shared typed JSON contracts, scientific-value normalization, mapping byte actions, and final typed-record boundaries | Domain schemas, filesystem persistence, provenance policy, or scientific interpretation |
+| `serialization` | Re-exports the Project Koios JSON contract and string-wire enum bases; owns KSD scientific-value normalization, mapping byte actions, and final typed-record boundaries | Domain schemas, filesystem persistence, provenance policy, or scientific interpretation |
 | `certifications` | Proposition-specific typed certification records, exact endpoint decisions, and producer/verifier artifact correlation | Scientific analyses, numerical engines in general, parallel JSON schemas, scientific validation, or human acceptance |
 | `visualizations` | Domain-neutral visualization projection serialization, figure composition contracts, PNG admission, authentication mechanics, and closed-inventory enforcement | Family scientific projections, plot inventories, calculation paths, scientific interpretation, or publication policy |
 | `structures` | Atomic periodic-structure records | Finite represented matrices or lattice-model calculations |

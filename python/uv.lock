@@ -993,6 +993,7 @@ dependencies = [
     { name = "matplotlib" },
     { name = "numpy" },
     { name = "pint" },
+    { name = "projectkoios" },
     { name = "projectkoios-optimization", extra = ["numpy", "scipy"] },
     { name = "projectkoios-physkit" },
     { name = "projectkoios-simulations" },
@@ -1041,6 +1042,7 @@ requires-dist = [
     { name = "numpy", specifier = ">=2.3,<3" },
     { name = "pint", specifier = ">=0.26,<0.27" },
     { name = "pip", marker = "extra == 'dev'", specifier = ">=25.2" },
+    { name = "projectkoios", git = "https://github.com/eragasa/projectkoios.git?rev=0fa0f84f2307e12239583c43e5a7018938d49906" },
     { name = "projectkoios-optimization", extras = ["numpy", "scipy"], git = "https://github.com/eragasa/projectkoios-optimization.git?rev=f0fa13693543c89b2c40f11583a1140df0cf7b0b" },
     { name = "projectkoios-physkit", git = "https://github.com/eragasa/projectkoios-physkit.git?rev=de47fb7b895cdd5b4d9ab6ef1ed4f418029bace4" },
     { name = "projectkoios-simulations", git = "https://github.com/eragasa/projectkoios-simulations.git?rev=841f5e34afd0a83c9a63da10c41a9d513c1caa80" },
@@ -1572,6 +1574,14 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/f9/e2/3e91f31a7d2b083fe6ef3fa267035b518369d9511ffab804f839851d2779/pluggy-1.6.0.tar.gz", hash = "sha256:7dcc130b76258d33b90f61b658791dede3486c3e6bfb003ee5c9bfb396dd22f3", size = 69412, upload-time = "2025-05-15T12:30:07.975Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/54/20/4d324d65cc6d9205fabedc306948156824eb9f0ee1633355a8f7ec5c66bf/pluggy-1.6.0-py3-none-any.whl", hash = "sha256:e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746", size = 20538, upload-time = "2025-05-15T12:30:06.134Z" },
+]
+
+[[package]]
+name = "projectkoios"
+version = "0.0.0"
+source = { git = "https://github.com/eragasa/projectkoios.git?rev=0fa0f84f2307e12239583c43e5a7018938d49906#0fa0f84f2307e12239583c43e5a7018938d49906" }
+dependencies = [
+    { name = "jsonschema" },
 ]
 
 [[package]]

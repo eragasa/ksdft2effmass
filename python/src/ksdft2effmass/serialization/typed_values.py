@@ -26,8 +26,9 @@ from projectkoios.physkit.units import (
 )
 from scipy import sparse  # type: ignore[import-untyped]
 
-type JsonScalar = None | bool | int | float | str
-type JsonValue = JsonScalar | list[JsonValue] | dict[str, JsonValue]
+from ._json_values import JsonScalar as JsonScalar
+from ._json_values import JsonValue as JsonValue
+from ._numerical_values import NumericalValuePayloadCodec
 
 
 @runtime_checkable
@@ -69,8 +70,8 @@ class TypedJsonValueCodec:
 
     NumPy support is limited to fixed-width integer, binary floating-point, and
     binary complex dtypes through 64-bit real components. Integer decoding rejects
-    out-of-range JSON values rather than wrapping them. SciPy sparse inputs are
-    reconstructed as canonical CSR arrays.
+    out-of-range JSON values rather than wrapping them. Serialization converts
+    two-dimensional SciPy sparse inputs to canonical CSR without modifying them.
     """
 
     __slots__ = ("_enum_ids", "_enum_types")
@@ -236,11 +237,27 @@ class TypedJsonValueCodec:
                 "member": value.name,
             }
         if isinstance(value, np.generic):
-            return self._serialize_numpy_scalar(value)
+            dtype, data = NumericalValuePayloadCodec.scalar_components(value)
+            return {_tag: "numpy_scalar", "dtype": dtype, "data": data}
         if isinstance(value, np.ndarray):
-            return self._serialize_ndarray(value)
+            dtype, shape, data = NumericalValuePayloadCodec.array_components(value)
+            return {
+                _tag: "numpy_array",
+                "dtype": dtype,
+                "shape": [*shape],
+                "data": data,
+            }
         if isinstance(value, sparse.spmatrix | sparse.sparray):
-            return self._serialize_sparse(value)
+            csr_data, indices, indptr, csr_shape = (
+                NumericalValuePayloadCodec.csr_components(value)
+            )
+            return {
+                _tag: "scipy_csr_array",
+                "data": self.serialize(csr_data),
+                "indices": self.serialize(indices),
+                "indptr": self.serialize(indptr),
+                "shape": self.serialize(csr_shape),
+            }
         if isinstance(value, Unitless):
             return {_tag: "unitless"}
         if isinstance(value, PhysicalUnit):
@@ -321,7 +338,9 @@ class TypedJsonValueCodec:
         Returns
         -------
         SerializableValue
-            Reconstructed typed value with immutable numerical storage.
+            Reconstructed typed value. Standalone NumPy arrays and SciPy CSR
+            arrays have writable buffers; PhysKit quantities retain their own
+            storage contracts.
 
         Raises
         ------
@@ -360,11 +379,37 @@ class TypedJsonValueCodec:
                 raise ValueError("enum member is not defined by its registered type")
             return enum_value
         if tag == "numpy_scalar":
-            return self._deserialize_numpy_scalar(value)
+            self._require_keys(value, {_tag, "dtype", "data"})
+            return NumericalValuePayloadCodec.reconstruct_scalar(
+                dtype_metadata=value["dtype"], data=value["data"]
+            )
         if tag == "numpy_array":
-            return self._deserialize_ndarray(value)
+            self._require_keys(value, {_tag, "dtype", "shape", "data"})
+            return NumericalValuePayloadCodec.reconstruct_array(
+                dtype_metadata=value["dtype"],
+                shape_metadata=value["shape"],
+                data=value["data"],
+            )
         if tag == "scipy_csr_array":
-            return self._deserialize_sparse(value)
+            self._require_keys(value, {_tag, "data", "indices", "indptr", "shape"})
+            data = self.deserialize(value["data"])
+            indices = self.deserialize(value["indices"])
+            indptr = self.deserialize(value["indptr"])
+            shape = self.deserialize(value["shape"])
+            csr_shape = (
+                (shape[0], shape[1])
+                if isinstance(shape, tuple)
+                and len(shape) == 2
+                and type(shape[0]) is int
+                and type(shape[1]) is int
+                else None
+            )
+            return NumericalValuePayloadCodec.reconstruct_csr(
+                data=data if isinstance(data, np.ndarray) else None,
+                indices=indices if isinstance(indices, np.ndarray) else None,
+                indptr=indptr if isinstance(indptr, np.ndarray) else None,
+                shape=csr_shape,
+            )
         if tag == "unitless":
             self._require_keys(value, {_tag})
             return Unitless()
@@ -453,251 +498,7 @@ class TypedJsonValueCodec:
             )
         raise ValueError(f"unknown typed JSON tag: {tag}")
 
-    def _serialize_numpy_scalar(self, value: np.generic) -> dict[str, JsonValue]:
-        self._validate_dtype(value.dtype)
-        if value.dtype.kind == "c":
-            represented = complex(value)
-            if not np.isfinite(represented.real) or not np.isfinite(represented.imag):
-                raise ValueError("complex NumPy scalar must be finite")
-            data: JsonValue = {
-                "real": represented.real,
-                "imaginary": represented.imag,
-            }
-        elif value.dtype.kind == "f":
-            represented_float = float(value)
-            if not np.isfinite(represented_float):
-                raise ValueError("floating NumPy scalar must be finite")
-            data = represented_float
-        else:
-            data = int(value)
-        return {
-            _tag: "numpy_scalar",
-            "dtype": value.dtype.str,
-            "data": data,
-        }
-
-    def _serialize_ndarray(self, value: np.ndarray) -> dict[str, JsonValue]:
-        self._validate_dtype(value.dtype)
-        if value.dtype.kind == "c":
-            if not np.all(np.isfinite(value.real)) or not np.all(
-                np.isfinite(value.imag)
-            ):
-                raise ValueError("complex NumPy array must be finite")
-            data: JsonValue = {
-                "real": value.real.tolist(),
-                "imaginary": value.imag.tolist(),
-            }
-        else:
-            if value.dtype.kind == "f" and not np.all(np.isfinite(value)):
-                raise ValueError("floating NumPy array must be finite")
-            data = value.tolist()
-        return {
-            _tag: "numpy_array",
-            "dtype": value.dtype.str,
-            "shape": [int(dimension) for dimension in value.shape],
-            "data": data,
-        }
-
-    def _serialize_sparse(self, value: SparseMatrix) -> dict[str, JsonValue]:
-        if value.dtype.kind not in "iufc":
-            raise TypeError(
-                "sparse matrix must contain numeric data excluding booleans"
-            )
-        canonical = sparse.csr_array(value)
-        canonical.sum_duplicates()
-        canonical.eliminate_zeros()
-        canonical.sort_indices()
-        return {
-            _tag: "scipy_csr_array",
-            "data": self.serialize(np.asarray(canonical.data)),
-            "indices": self.serialize(np.asarray(canonical.indices)),
-            "indptr": self.serialize(np.asarray(canonical.indptr)),
-            "shape": self.serialize((int(canonical.shape[0]), int(canonical.shape[1]))),
-        }
-
-    def _deserialize_numpy_scalar(self, value: dict[str, JsonValue]) -> np.generic:
-        self._require_keys(value, {_tag, "dtype", "data"})
-        dtype = self._dtype(value["dtype"])
-        data = value["data"]
-        if dtype.kind == "c":
-            if not isinstance(data, dict) or set(data) != {"real", "imaginary"}:
-                raise TypeError("complex scalar data must contain real and imaginary")
-            real = data["real"]
-            imaginary = data["imaginary"]
-            if type(real) not in (int, float) or type(imaginary) not in (int, float):
-                raise TypeError("complex scalar components must be JSON numbers")
-            if isinstance(real, int) and type(real) is int:
-                real_number: int | float = real
-            elif isinstance(real, float) and type(real) is float:
-                real_number = real
-            else:
-                raise TypeError("complex scalar real part must be a JSON number")
-            if isinstance(imaginary, int) and type(imaginary) is int:
-                imaginary_number: int | float = imaginary
-            elif isinstance(imaginary, float) and type(imaginary) is float:
-                imaginary_number = imaginary
-            else:
-                raise TypeError("complex scalar imaginary part must be a JSON number")
-            represented_array = np.empty((), dtype=dtype)
-            represented_array.real[...] = real_number
-            represented_array.imag[...] = imaginary_number
-            represented: int | float | complex = represented_array.item()
-        else:
-            if isinstance(data, int) and type(data) is int:
-                represented = data
-            elif isinstance(data, float) and type(data) is float:
-                represented = data
-            else:
-                raise TypeError("real scalar data must be a JSON number")
-            if dtype.kind in "iu":
-                if type(represented) is not int:
-                    raise TypeError("integer scalar data must be a JSON integer")
-                self._validate_integer(represented, dtype)
-        result = np.asarray(represented, dtype=dtype)[()]
-        if not isinstance(result, np.generic):
-            raise TypeError("decoded scalar did not produce a NumPy scalar")
-        if dtype.kind in "fc" and not np.isfinite(result):
-            raise ValueError("decoded NumPy scalar must be finite")
-        return result
-
-    def _deserialize_ndarray(self, value: dict[str, JsonValue]) -> np.ndarray:
-        self._require_keys(value, {_tag, "dtype", "shape", "data"})
-        dtype = self._dtype(value["dtype"])
-        shape = self._shape(value["shape"])
-        data = value["data"]
-        if dtype.kind == "c":
-            if not isinstance(data, dict) or set(data) != {"real", "imaginary"}:
-                raise TypeError("complex array data must contain real and imaginary")
-            self._validate_real_array_data(data["real"])
-            self._validate_real_array_data(data["imaginary"])
-            real = np.asarray(data["real"], dtype=np.float64)
-            imaginary = np.asarray(data["imaginary"], dtype=np.float64)
-            if real.size == 0 and 0 in shape:
-                real = real.reshape(shape)
-            if imaginary.size == 0 and 0 in shape:
-                imaginary = imaginary.reshape(shape)
-            if real.shape != shape or imaginary.shape != shape:
-                raise ValueError("complex array component shapes must match metadata")
-            result = np.empty(shape, dtype=dtype)
-            result.real[...] = real
-            result.imag[...] = imaginary
-        else:
-            if dtype.kind in "iu":
-                self._validate_integer_array_data(data, dtype)
-            else:
-                self._validate_real_array_data(data)
-            result = np.asarray(data, dtype=dtype)
-            if result.size == 0 and 0 in shape:
-                result = result.reshape(shape)
-            if result.shape != shape:
-                raise ValueError("array shape must match metadata")
-        if dtype.kind in "fc" and not np.all(np.isfinite(result)):
-            raise ValueError("decoded NumPy array must be finite")
-        return result
-
-    def _deserialize_sparse(self, value: dict[str, JsonValue]) -> sparse.csr_array:
-        self._require_keys(value, {_tag, "data", "indices", "indptr", "shape"})
-        data = self.deserialize(value["data"])
-        indices = self.deserialize(value["indices"])
-        indptr = self.deserialize(value["indptr"])
-        shape = self.deserialize(value["shape"])
-        if not isinstance(data, np.ndarray):
-            raise TypeError("CSR data must decode to numpy.ndarray")
-        if not isinstance(indices, np.ndarray) or not isinstance(indptr, np.ndarray):
-            raise TypeError("CSR indices must decode to numpy.ndarray")
-        if indices.dtype.kind not in "iu" or indptr.dtype.kind not in "iu":
-            raise TypeError("CSR indices must use integer NumPy dtypes")
-        if data.ndim != 1 or indices.ndim != 1 or indptr.ndim != 1:
-            raise ValueError("CSR data, indices, and row offsets must be vectors")
-        if not (
-            isinstance(shape, tuple)
-            and len(shape) == 2
-            and all(type(dimension) is int for dimension in shape)
-        ):
-            raise TypeError("CSR shape must decode to an integer pair")
-        result = sparse.csr_array((data, indices, indptr), shape=shape)
-        result.check_format(full_check=True)
-        return result
-
     @staticmethod
     def _require_keys(value: dict[str, JsonValue], expected: set[str]) -> None:
         if set(value) != expected:
             raise ValueError("typed JSON object fields do not match its tag")
-
-    @classmethod
-    def _dtype(cls, value: JsonValue) -> np.dtype[np.generic]:
-        if type(value) is not str:
-            raise TypeError("NumPy dtype metadata must be a string")
-        dtype = np.dtype(value)
-        cls._validate_dtype(dtype)
-        return dtype
-
-    @staticmethod
-    def _validate_dtype(dtype: np.dtype[np.generic]) -> None:
-        supported_item_sizes = {
-            "i": frozenset({1, 2, 4, 8}),
-            "u": frozenset({1, 2, 4, 8}),
-            "f": frozenset({2, 4, 8}),
-            "c": frozenset({8, 16}),
-        }
-        item_sizes = supported_item_sizes.get(dtype.kind)
-        if item_sizes is None or dtype.itemsize not in item_sizes:
-            raise TypeError(
-                "NumPy dtype must be a fixed-width integer, binary float, or "
-                "binary complex type excluding booleans"
-            )
-
-    @staticmethod
-    def _validate_integer(value: int, dtype: np.dtype[np.generic]) -> None:
-        bits = 8 * dtype.itemsize
-        if dtype.kind == "u":
-            minimum = 0
-            maximum = (1 << bits) - 1
-        else:
-            minimum = -(1 << (bits - 1))
-            maximum = (1 << (bits - 1)) - 1
-        if value < minimum or value > maximum:
-            raise OverflowError("integer JSON value exceeds the declared NumPy dtype")
-
-    @classmethod
-    def _validate_integer_array_data(
-        cls,
-        value: JsonValue,
-        dtype: np.dtype[np.generic],
-    ) -> None:
-        if isinstance(value, list):
-            for item in value:
-                cls._validate_integer_array_data(item, dtype)
-            return
-        if type(value) is not int:
-            raise TypeError("integer NumPy array data must contain JSON integers")
-        cls._validate_integer(value, dtype)
-
-    @classmethod
-    def _validate_real_array_data(cls, value: JsonValue) -> None:
-        if isinstance(value, list):
-            for item in value:
-                cls._validate_real_array_data(item)
-            return
-        number: int | float
-        if isinstance(value, int) and type(value) is int:
-            number = value
-        elif isinstance(value, float) and type(value) is float:
-            number = value
-        else:
-            raise TypeError("floating NumPy array data must contain JSON numbers")
-        if not np.isfinite(number):
-            raise ValueError("floating NumPy array data must be finite")
-
-    @staticmethod
-    def _shape(value: JsonValue) -> tuple[int, ...]:
-        if not isinstance(value, list) or not all(
-            type(dimension) is int and dimension >= 0 for dimension in value
-        ):
-            raise TypeError("NumPy shape metadata must be nonnegative integers")
-        dimensions: list[int] = []
-        for dimension in value:
-            if not isinstance(dimension, int) or type(dimension) is not int:
-                raise TypeError("NumPy shape dimensions must be built-in integers")
-            dimensions.append(dimension)
-        return tuple(dimensions)

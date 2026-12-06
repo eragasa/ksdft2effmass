@@ -7,6 +7,8 @@ from pathlib import Path
 
 import pytest
 
+from silicon_protocol_source_support import silicon_reader_source_bytes
+
 type JsonValue = (
     None | bool | int | float | str | list[JsonValue] | dict[str, JsonValue]
 )
@@ -91,7 +93,7 @@ class TestBulkSiliconScientificOpeningProtocol:
             assert type(row) is dict
             path = row["path"]
             assert type(path) is str
-            data = (repository_root / path).read_bytes()
+            data = silicon_reader_source_bytes(repository_root, path)
             assert row["bytes"] == len(data)
             assert row["sha256"] == hashlib.sha256(data).hexdigest()
         for flag in [

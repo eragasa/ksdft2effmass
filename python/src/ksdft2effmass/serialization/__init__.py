@@ -1,8 +1,8 @@
 """Public type-preserving JSON serialization contracts.
 
-The dependency-free abstract contracts load eagerly. NumPy- and PhysKit-aware typed
-serialization owners load only when their public symbols are requested, so a consumer
-of :class:`JsonCodec` does not acquire unrelated numerical runtime dependencies.
+The shared Project Koios contracts and enum base load eagerly. KSD's NumPy- and
+PhysKit-aware typed serialization owners load only when their public symbols are
+requested, so importing :class:`JsonCodec` does not load the scientific codec.
 """
 
 from typing import TYPE_CHECKING, TypeAliasType
