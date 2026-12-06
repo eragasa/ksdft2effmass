@@ -277,6 +277,24 @@ class TestTypedJsonValueCodec:
             assert current is original
             np.testing.assert_array_equal(current, snapshot, strict=True)
 
+    def test_serialize__one_dimensional_csr__rejects_unsupported_shape(self) -> None:
+        source = sparse.csr_array([1.0, 0.0])
+
+        with pytest.raises(ValueError, match="sparse inputs must be two-dimensional"):
+            SUT().serialize(source)
+
+    def test_deserialize__standalone_arrays__returns_writable_storage(self) -> None:
+        codec = SUT()
+        dense = codec.deserialize(codec.serialize(np.array([1.0])))
+        csr = codec.deserialize(codec.serialize(sparse.csr_array([[1.0, 0.0]])))
+
+        assert isinstance(dense, np.ndarray)
+        assert dense.flags.writeable
+        assert isinstance(csr, sparse.csr_array)
+        assert all(
+            buffer.flags.writeable for buffer in (csr.data, csr.indices, csr.indptr)
+        )
+
     def test_deserialize__noninteger_sparse_indices__rejects(self) -> None:
         encoded = {
             "__ksd_type__": "scipy_csr_array",

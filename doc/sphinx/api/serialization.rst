@@ -29,8 +29,10 @@ The codec rejects booleans and nonnumeric NumPy dtypes, nonfinite values, unsupp
 extended-precision dtypes, integer overflow, duplicate JSON keys, nonstandard JSON
 numeric constants, unregistered enums, malformed sparse indices, and ambiguous plain
 mappings using its reserved tag key. Serialization emits deterministic UTF-8 bytes
-with sorted keys and a final newline. Sparse inputs are converted to canonical CSR
-without modifying the input data or index buffers.
+with sorted keys and a final newline. Only two-dimensional sparse inputs are
+supported; they are converted to canonical CSR without modifying the input data or
+index buffers. Decoded standalone NumPy and SciPy CSR arrays have writable
+buffers. PhysKit quantities retain their own storage contracts.
 
 .. autoclass:: BaseTypedRecord
    :members:

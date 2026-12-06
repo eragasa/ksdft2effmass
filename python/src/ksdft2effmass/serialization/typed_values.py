@@ -70,8 +70,8 @@ class TypedJsonValueCodec:
 
     NumPy support is limited to fixed-width integer, binary floating-point, and
     binary complex dtypes through 64-bit real components. Integer decoding rejects
-    out-of-range JSON values rather than wrapping them. SciPy sparse inputs are
-    reconstructed as canonical CSR arrays.
+    out-of-range JSON values rather than wrapping them. Serialization converts
+    two-dimensional SciPy sparse inputs to canonical CSR without modifying them.
     """
 
     __slots__ = ("_enum_ids", "_enum_types")
@@ -338,7 +338,9 @@ class TypedJsonValueCodec:
         Returns
         -------
         SerializableValue
-            Reconstructed typed value with immutable numerical storage.
+            Reconstructed typed value. Standalone NumPy arrays and SciPy CSR
+            arrays have writable buffers; PhysKit quantities retain their own
+            storage contracts.
 
         Raises
         ------

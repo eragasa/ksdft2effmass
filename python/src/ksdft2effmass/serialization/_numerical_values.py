@@ -64,11 +64,13 @@ class NumericalValuePayloadCodec:
     def csr_components(
         value: sparse.spmatrix | sparse.sparray,
     ) -> tuple[np.ndarray, np.ndarray, np.ndarray, tuple[int, int]]:
-        """Return canonical CSR components without modifying the supplied value."""
+        """Return canonical CSR components for a two-dimensional sparse input."""
         if value.dtype.kind not in "iufc":
             raise TypeError(
                 "sparse matrix must contain numeric data excluding booleans"
             )
+        if value.ndim != 2:
+            raise ValueError("sparse inputs must be two-dimensional")
         canonical = sparse.csr_array(value, copy=True)
         canonical.sum_duplicates()
         canonical.eliminate_zeros()
