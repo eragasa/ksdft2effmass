@@ -20,10 +20,16 @@ cd ..
 Use `python/.venv/bin/python` for ordinary Python execution. If it is missing,
 stop and synchronize with uv rather than falling back to another interpreter.
 
-Runtime dependencies remain NumPy and SciPy. `jsonschema`, mypy, pytest, Ruff,
-and coverage are development dependencies. SNAKES, notebook tooling, and the
-Sphinx/MyST documentation toolchain are declared extras included by
-`--all-extras`.
+Runtime dependencies include NumPy, SciPy, Matplotlib, Pint, and the Project
+Koios distributions listed in `python/pyproject.toml`. The locked checkout
+uses pinned Git revisions for the Project Koios distributions. A built wheel
+records distribution names and version requirements, not the checkout's uv
+source overrides; building the wheel does not verify that a package index can
+supply those dependencies.
+
+`jsonschema`, mypy, pytest, Ruff, and coverage are development dependencies.
+SNAKES, notebook tooling, and the Sphinx/MyST documentation toolchain are
+installed through extras included by `--all-extras`.
 
 ## Optional focused synchronization
 
