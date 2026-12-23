@@ -9,11 +9,46 @@
       "sut": "BandStructureComparator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__band_comparison_internal_slice.py",
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_reports_supplied_maximum.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_rejects_missing_prerequisites.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_orders_incompatibility_findings.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_includes_tolerance_boundary.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparisonResult__constructor_rejects_false_structure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparisonResult"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/test__init__exports.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
-      "artifact": "caller-aligned normalized-band comparison contract"
+      "artifact": "analysis package-root exclusion of band comparison types"
     },
     {
       "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_raises_on_overflow.py",
