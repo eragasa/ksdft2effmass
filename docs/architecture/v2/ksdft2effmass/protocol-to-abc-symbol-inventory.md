@@ -45,7 +45,7 @@ that every affected module already imports the ABC owner.
 | Production consumer | `workflows/persistence.py:WorkflowRunAtomicRepository.store` and constructor check | Annotate/check `AbstractAtomicRevisionStore`. |
 | Positive test doubles | `CompleteStore` in `python/tests/ksdft2effmass/persistence/store/test__AbstractAtomicRevisionStore__requires_nominal_inheritance.py`; `CountingStore` in `workflows/persistence/test__WorkflowRunAtomicRepository__nested_history.py`; `Store` in `test__WorkflowRunAtomicRepository.py` | Inherit explicitly. |
 | Negative test double | `StoreLookalike` in the same nominal inheritance test | Remain non-nominal and be rejected. |
-| Evidence | `persistence/test__SQLiteAtomicRevisionStore.py`, the backend-neutral tests in `python/tests/ksdft2effmass/persistence/store/`, and the two Workflow repository modules above | Replace structural-conformance assertions with nominal acceptance/lookalike rejection and retired-name absence. |
+| Evidence | SQLite tests in `python/tests/ksdft2effmass/persistence/sqlite/`, the export check in `python/tests/ksdft2effmass/persistence/test__init__exports.py`, backend-neutral tests in `python/tests/ksdft2effmass/persistence/store/`, and the two Workflow repository modules above | Replace structural-conformance assertions with nominal acceptance/lookalike rejection and retired-name absence. |
 
 ## Dispatch ABCs
 
