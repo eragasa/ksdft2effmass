@@ -30,14 +30,14 @@
       "sut": "ParameterStudyRevision"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveBackendBinding.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveBackendBinding__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveBackendBinding"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveEnergyCutoff.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveEnergyCutoff__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

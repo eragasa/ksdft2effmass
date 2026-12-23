@@ -2,53 +2,60 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveBackendBinding.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveBackendBinding__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveBackendBinding"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveBackendCompilationCompiled.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveBackendCompilationCompiled__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveBackendCompilationCompiled"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveBackendCompilationFailure.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveBackendCompilationFailure__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveBackendCompilationFailure"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveCalculator.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/calculator/test__AbstractPlaneWaveCalculator__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
-      "sut": "PlaneWaveCalculator"
+      "sut": "AbstractPlaneWaveCalculator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveEnergyCutoff.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveEnergyCutoff__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveEnergyCutoff"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveReciprocalMesh.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveReciprocalMesh__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveReciprocalMesh"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__calculator_public_api.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/test__init__exports.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
-      "artifact": "public calculator package surface"
+      "artifact": "public plane-wave calculator package exports"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/calculators/test__init__exports.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "artifact": "calculator and DFT package-root exclusions"
     }
   ]
 }

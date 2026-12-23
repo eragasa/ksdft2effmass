@@ -122,7 +122,7 @@ maintained implementation inheriting its exact ABC.
 
 The coordinated implementation updates at least these maintained evidence surfaces:
 
-- `python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveCalculator.py` and calculator public-API tests;
+- the plane-wave ABC suite at `python/tests/ksdft2effmass/calculators/dft/pw/calculator/test__AbstractPlaneWaveCalculator__execute.py` and the calculator package export suites at `python/tests/ksdft2effmass/calculators/test__init__exports.py` and `python/tests/ksdft2effmass/calculators/dft/pw/test__init__exports.py`;
 - the three operator representation test modules and their ownership resource;
 - `persistence/test__SQLiteAtomicRevisionStore.py` and `test__store_contract.py`;
 - Workflow model, observation, control, persistence, public-API, and engine tests;
