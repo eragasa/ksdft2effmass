@@ -48,7 +48,7 @@
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
-      "artifact": "analysis package-root exclusion of band comparison types"
+      "artifact": "analysis package-root export inventory and submodule boundaries"
     },
     {
       "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_raises_on_overflow.py",
@@ -177,11 +177,39 @@
       "sut": "SparseLocalityResidualResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__qoi_reference_target_contract.py",
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__ScalarQuantityOfInterestDefinition__constructor_preserves_qoi_fields.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ScalarQuantityOfInterestDefinition"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__ScalarQuantityOfInterestDefinition__constructor_rejects_invalid_metadata.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ScalarQuantityOfInterestDefinition"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__DftScalarQuantityOfInterestReferenceTarget__constructor_binds_evidence.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "DftScalarQuantityOfInterestReferenceTarget"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__ScalarQuantityOfInterestEvaluationFailure__constructor_keeps_failure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ScalarQuantityOfInterestEvaluationFailure"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__integration__qoi_evaluation_and_target_admission.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
-      "artifact": "public scalar QoI and DFT reference target"
+      "artifact": "scalar evaluation and DFT reference-target admission"
     }
   ]
 }
