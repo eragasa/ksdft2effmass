@@ -15,16 +15,33 @@ Membership in the QE distribution does not make every executable required.
 The public Python integration distinguishes four reusable software operations:
 `QuantumEspressoScfTask`, `QuantumEspressoNscfTask`,
 `QuantumEspressoBandPathTask`, and `QuantumEspressoBandsExtractionTask`. Each
-retains an exact QE execution input and delegates through an explicitly injected
-plane-wave calculator port. Downstream operations require a mechanically
-completed predecessor result with exact native-state lineage. These software
-contracts do not select scientific settings, establish numerical convergence, or
-authorize a QE executable. `QuantumEspressoSimulation` is the immutable application
-composition for one such Task: it binds the Task's equal exact execution input and
-identical calculator object together with a separate Workflow dispatch-effect
-executor. `LocalQuantumEspressoExecutor` implements that effect port. The composition
-does not invoke either boundary or retain a result. DOS remains deferred until its
-executable and result boundary is defined.
+retains an exact QE execution input and defines an operation without invoking a
+calculator. Downstream inputs retain the relevant predecessor native-state
+references. `QuantumEspressoSimulation` binds one of these Tasks and its equal
+execution input to a separately selected calculator and a Workflow dispatch-effect
+executor. `LocalQuantumEspressoExecutor` implements that effect port. The
+composition does not invoke either dependency, retain a result, or grant permission
+to run QE. DOS remains deferred until its executable and result boundary is defined.
+
+(plane-wave-calculator-migration)=
+## Migrate from `PlaneWaveCalculator`
+
+`ksdft2effmass.calculators.dft.pw` now exports `AbstractPlaneWaveCalculator` in
+place of the `PlaneWaveCalculator` Protocol. This is a breaking Python API change:
+the old name is no longer importable, and a matching `execute` method alone does
+not satisfy the new abstract base class (ABC).
+
+- For implementations and test doubles, import `AbstractPlaneWaveCalculator` and
+  inherit from `AbstractPlaneWaveCalculator[InputT, OutputT]` with the concrete
+  input and output record types. Keep the signature
+  `execute(self, simulation_input: InputT, context: TaskExecutionContext) -> OutputT`.
+  Replace old Protocol annotations and runtime checks with the corresponding ABC.
+- Supply the selected calculator to `QuantumEspressoSimulation`, not to the
+  definition-only Task. Code that relied on a Task to invoke an injected
+  calculator must use the Workflow dispatch route for an authorized external run.
+- Keep `LocalQuantumEspressoExecutor` on the separate
+  `AbstractSimulationDispatchEffect` boundary. Inheriting the calculator ABC
+  does not confer execution authority.
 
 ## SCF, NSCF, and band roles
 
