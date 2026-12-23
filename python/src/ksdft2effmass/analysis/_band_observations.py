@@ -1,8 +1,7 @@
-"""Private calculator-neutral represented band observations for analysis.
+"""Defining module for values exported by :mod:`.band_comparison`.
 
-These immutable values hold normalized representation and alignment metadata. They do
-not perform comparison or establish parent-model equivalence. The records are
-analysis inputs rather than crystal-structure state.
+These immutable values hold supplied band samples and metadata. They do not
+perform comparison, verify alignment, or establish parent-model equivalence.
 """
 
 from __future__ import annotations
@@ -13,7 +12,7 @@ from enum import StrEnum
 
 
 class DftBackend(StrEnum):
-    """Closed backends exercised by the initial internal slice."""
+    """QE and ABINIT provenance labels; neither selects nor runs a backend."""
 
     QUANTUM_ESPRESSO = "quantum_espresso"
     ABINIT = "abinit"
@@ -42,11 +41,16 @@ class BandStructureObservationIdentity:
 
 @dataclass(frozen=True, slots=True)
 class BandStructureObservation:
-    """Calculator-neutral represented bands and explicit alignment metadata.
+    """One finite spectrum with declared representation and alignment metadata.
 
-    ``eigenvalues`` is absent when the maintained observation references an
-    external complete spectrum rather than embedding it. Absence is explicit and
-    prevents numerical comparison.
+    Positive point and band counts are built-in ``int`` values. The lattice
+    parameter and wavefunction cutoff are positive finite built-in ``float``
+    values in bohr and hartree, respectively. Eigenvalues, if present, are a
+    point-by-band tuple of tuples of finite built-in ``float`` values in
+    ``energy_unit``. The component order and common energy zero must be
+    established before calling the comparator; this record does not check
+    physical alignment. ``None`` for eigenvalues describes an observation that
+    does not embed the complete spectrum and cannot be compared numerically.
     """
 
     identity: BandStructureObservationIdentity

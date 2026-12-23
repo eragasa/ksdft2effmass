@@ -1,8 +1,8 @@
-r"""Software verification of private normalized-band comparison contract.
+r"""Software verification of the normalized-band comparison contract.
 
 Evidence profile: routine
 
-Bounded artifact scope: private normalized-band comparison contract.
+Bounded artifact scope: caller-aligned normalized-band comparison.
 
 Facet and represented meaning
 
@@ -25,15 +25,13 @@ from dataclasses import replace
 import pytest
 
 import ksdft2effmass.analysis as analysis_package
-from ksdft2effmass.analysis._band_comparison import (
+from ksdft2effmass.analysis.band_comparison import (
     BandComparisonSpecification,
+    BandEnergyUnit,
     BandStructureComparator,
     BandStructureComparisonIssueCode,
     BandStructureComparisonOutcome,
     BandStructureComparisonResult,
-)
-from ksdft2effmass.analysis._band_observations import (
-    BandEnergyUnit,
     BandStructureObservation,
     BandStructureObservationIdentity,
     DftBackend,
@@ -213,7 +211,7 @@ class TestBandComparisonInternalSlice:
         Method: Make every independently represented compatibility prerequisite fail
         across two intrinsically valid observations.
 
-        Oracle: The private contract declares thirteen issue codes in comparison-check
+        Oracle: The contract declares thirteen issue codes in comparison-check
         order, from system mismatch through unavailable complete spectra.
 
         Acceptance: The result is rejected with exactly those thirteen ordered codes,
@@ -359,25 +357,22 @@ class TestBandComparisonInternalSlice:
                 True,
             )
 
-    def test_artifact__public_api__keeps_private_comparison_names_unexported(
+    def test_artifact__public_api__keeps_comparison_names_off_package_root(
         self,
     ) -> None:
         """Evidence ID: SV-BAND-COMPARISON-006
 
-        Requirement: The revisable comparison slice is absent from the supported
-        ``ksdft2effmass.analysis`` package surface.
+        Requirement: The comparison contract is not re-exported at the analysis root.
 
-        Method: Inspect the package namespace for every private comparison contract
-        name.
+        Method: Inspect the package root for the six comparison contract names.
 
-        Oracle: The accepted initial-slice architecture explicitly defers public
-        exports.
+        Oracle: The supported route is ``ksdft2effmass.analysis.band_comparison``.
 
         Acceptance: None of the six comparison names is present on the package root.
 
-        Interpretation: Failure identifies accidental public-contract expansion.
+        Interpretation: Failure identifies accidental root export expansion.
 
-        Limitations: Namespace absence does not prevent direct private-module imports.
+        Limitations: This does not test the exports of the supported submodule.
         """
         prohibited_names = {
             "BandComparisonSpecification",

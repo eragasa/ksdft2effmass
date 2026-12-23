@@ -9,7 +9,10 @@ silicon SCF-to-bands observations.
 This decision authorizes no scientific executable invocation, dependency change,
 external computation, retry, scientific-setting change, numerical comparison,
 validation, or release. The resulting Python surfaces remain private and
-revisable; this page does not accept a stable public API or wire format.
+revisable; this page does not accept a stable public API or wire format. The
+later [caller-aligned band comparison](../analysis/index.md#caller-aligned-band-comparison)
+public module supersedes only the private comparison import route. It does not
+promote the Workflow probe, authenticate alignment, or adopt a wire format.
 
 The later [repository-wide Protocol-to-ABC decision](../protocol-to-abc-migration.md)
 supersedes this historical probe's structural-port mechanism and terminology. The

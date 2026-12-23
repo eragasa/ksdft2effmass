@@ -1,8 +1,8 @@
-"""Private fail-closed comparison of normalized band observations.
+"""Compare complete band spectra that the caller has already aligned.
 
-Comparison policy belongs to this analysis ActionObject rather than to the
-independently valid periodic observations.  Results establish software behavior
-only, not physical equivalence or scientific validation.
+The caller supplies the point and band correspondence, including the energy
+reference. The comparator checks declared metadata and compares paired entries;
+it does not align spectra, authenticate an alignment, or calibrate a tolerance.
 """
 
 from __future__ import annotations
@@ -11,12 +11,38 @@ import math
 from dataclasses import dataclass
 from enum import StrEnum
 
-from ._band_observations import BandEnergyUnit, BandStructureObservation
+from ._band_observations import (
+    BandEnergyUnit,
+    BandStructureObservation,
+    BandStructureObservationIdentity,
+    DftBackend,
+)
+
+__all__ = [
+    "BandComparisonSpecification",
+    "BandEnergyUnit",
+    "BandStructureComparator",
+    "BandStructureComparisonIssue",
+    "BandStructureComparisonIssueCode",
+    "BandStructureComparisonOutcome",
+    "BandStructureComparisonResult",
+    "BandStructureObservation",
+    "BandStructureObservationIdentity",
+    "DftBackend",
+]
 
 
 @dataclass(frozen=True, slots=True)
 class BandComparisonSpecification:
-    """Explicit alignment and tolerance policy for two band observations."""
+    """Declare metadata and absolute tolerances for two caller-aligned spectra.
+
+    The required band count is a positive built-in ``int``. The lattice
+    tolerance is in bohr; cutoff and eigenvalue tolerances are in hartree.
+    Tolerances are finite, nonnegative built-in ``float`` values. Comparison
+    accepts only hartree spectra and never converts units. Required identities
+    state the caller's alignment declarations; matching them is not a physical
+    alignment check.
+    """
 
     required_system_identity: str
     required_path_topology: tuple[str, ...]
@@ -47,7 +73,7 @@ class BandComparisonSpecification:
         if not isinstance(self.required_energy_unit, BandEnergyUnit):
             raise TypeError("required_energy_unit must be BandEnergyUnit")
         if self.required_energy_unit is not BandEnergyUnit.HARTREE:
-            raise ValueError("the internal comparison slice requires hartree")
+            raise ValueError("band comparison requires hartree")
         self._require_string(
             self.required_comparison_grid_identity,
             "required_comparison_grid_identity",
@@ -93,14 +119,14 @@ class BandComparisonSpecification:
 
 
 class BandStructureComparisonOutcome(StrEnum):
-    """Closed fail-closed numerical comparison outcome."""
+    """Whether comparison ran or the supplied metadata or spectra were rejected."""
 
     COMPARED = "compared"
     REJECTED = "rejected"
 
 
 class BandStructureComparisonIssueCode(StrEnum):
-    """Closed incompatibility reasons for the initial comparison slice."""
+    """Metadata and completeness failures that prevent numerical comparison."""
 
     SYSTEM_MISMATCH = "system_mismatch"
     WORKFLOW_TOPOLOGY_MISMATCH = "workflow_topology_mismatch"
@@ -136,7 +162,15 @@ class BandStructureComparisonIssue:
 
 @dataclass(frozen=True, slots=True)
 class BandStructureComparisonResult:
-    """Structured comparison or fail-closed incompatibility report."""
+    """Diagnostic for the delivered eigenvalues, or structured input rejection.
+
+    A compared result stores a finite nonnegative built-in ``float`` maximum
+    in hartree and the result of its rounded-value tolerance comparison. A
+    rejected result contains issues and no numerical fields. Construction
+    checks these variants, not that the comparator ran or that the supplied
+    boolean agrees with a particular tolerance. The result is not an alignment
+    witness or a threshold certificate.
+    """
 
     outcome: BandStructureComparisonOutcome
     workflow_structure_compatible: bool
@@ -186,7 +220,7 @@ class BandStructureComparisonResult:
 
 
 class BandStructureComparator:
-    """ActionObject applying one explicit fail-closed comparison specification."""
+    """Compare ordered point-by-band entries without solving or aligning them."""
 
     def execute(
         self,
@@ -194,7 +228,24 @@ class BandStructureComparator:
         right: BandStructureObservation,
         specification: BandComparisonSpecification,
     ) -> BandStructureComparisonResult:
-        """Compare aligned complete spectra or return structured rejection."""
+        """Return the maximum paired difference in hartree and its diagnostic.
+
+        The caller has already paired points and bands in a common coordinate,
+        channel and energy-reference convention. Metadata mismatches or missing
+        complete spectra return a rejected result before any subtraction.
+        Accepted spectra are compared by supplied indices using built-in float
+        subtraction; the reported maximum passes when it is less than or equal
+        to the specified tolerance. This tests the computed value, not an
+        enclosure of the exact-real maximum.
+
+        Raises
+        ------
+        TypeError
+            An input is not the exact declared observation or specification type.
+        ValueError
+            A paired floating-point subtraction overflows: the maximum is not
+            finite and no comparison result is returned.
+        """
         if type(left) is not BandStructureObservation:
             raise TypeError("left must be BandStructureObservation")
         if type(right) is not BandStructureObservation:
@@ -223,6 +274,10 @@ class BandStructureComparator:
             )
             for left_value, right_value in zip(left_row, right_row, strict=True)
         )
+        # Finite eigenvalues can still overflow on subtraction. Do not produce
+        # a diagnostic that treats a nonfinite maximum as a tolerance decision.
+        if not math.isfinite(maximum):
+            raise ValueError("maximum_absolute_difference_hartree must be finite")
         return BandStructureComparisonResult(
             BandStructureComparisonOutcome.COMPARED,
             structure_compatible,

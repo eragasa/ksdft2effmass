@@ -11,6 +11,7 @@ see :doc:`model-systems`.
    :maxdepth: 1
 
    ksdft2effmass/analysis/spectral_dispersion
+   ksdft2effmass/analysis/band_comparison
 
 .. currentmodule:: ksdft2effmass.analysis
 

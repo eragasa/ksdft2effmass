@@ -6,14 +6,28 @@
       "mode": "artifact_owned",
       "evidence_class": "numerical_verification",
       "evidence_profile": "claim_bearing",
-      "artifact": "the private aligned band-comparison probe"
+      "artifact": "the caller-aligned synthetic band-comparison probe"
     },
     {
       "path": "python/tests/software_verification/ksdft2effmass/analysis/test__band_comparison_internal_slice.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
-      "artifact": "private normalized-band comparison contract"
+      "artifact": "caller-aligned normalized-band comparison contract"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_raises_on_overflow.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__integration__band_comparison_exports.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "artifact": "supported band-comparison submodule exports"
     },
     {
       "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundaryPhaseStudyResult.py",

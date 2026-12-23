@@ -1,8 +1,8 @@
-r"""Numerical verification of the private aligned band-comparison probe.
+r"""Numerical verification of the caller-aligned band comparison.
 
 Evidence profile: claim_bearing
 
-Bounded artifact scope: the private aligned synthetic band-comparison probe.
+Bounded artifact scope: the aligned synthetic band-comparison probe.
 
 Facet and represented meaning
 
@@ -39,13 +39,11 @@ validation, uncertainty quantification, or human acceptance.
 
 import pytest
 
-from ksdft2effmass.analysis._band_comparison import (
+from ksdft2effmass.analysis.band_comparison import (
     BandComparisonSpecification,
+    BandEnergyUnit,
     BandStructureComparator,
     BandStructureComparisonOutcome,
-)
-from ksdft2effmass.analysis._band_observations import (
-    BandEnergyUnit,
     BandStructureObservation,
     BandStructureObservationIdentity,
     DftBackend,
@@ -72,7 +70,7 @@ class TestAlignedBandComparisonProbe:
         synthetic comparison metadata and distinct calculator provenance labels.
 
         Method: Supply literal metadata and the caller's explicit point-by-band array to
-        the private observation constructor.
+        the observation constructor.
 
         Oracle: The consuming test owns the arrays and hand-derived difference; this
         helper performs no subtraction, reduction, or tolerance decision.
@@ -115,7 +113,7 @@ class TestAlignedBandComparisonProbe:
         Requirement: The comparison requires exact common metadata and an inclusive
         ``0.25``-hartree eigenvalue tolerance.
 
-        Method: Construct the private specification from fixed literal policy values.
+        Method: Construct the specification from fixed literal policy values.
 
         Oracle: The consuming test independently derives ``0.25`` hartree from the input
         arrays; this helper performs no numerical comparison.
