@@ -32,7 +32,7 @@ conventions remain distinct.
 | Kind | Path or node | Responsibility |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/analysis/model_systems/periodic_1d/model.py` | Fourier potential DataObject |
-| Test | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__PeriodicFourierPotential1D.py::TestPeriodicFourierPotential1D` | Unit conversion, analytic evaluation, reciprocal period, paired inventory |
+| Tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic_1d/model/`; see the [component test map](PeriodicFourierPotential1D/index.md#code-and-evidence-mapping) | Unit conversion, analytic evaluation, reciprocal period, paired inventory |
 | Sphinx | `doc/sphinx/api/model-systems.rst` | Public API |
 
 ## Provenance and evidence

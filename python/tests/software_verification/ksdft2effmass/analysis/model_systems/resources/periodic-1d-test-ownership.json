@@ -2,7 +2,21 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__PeriodicFourierPotential1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/periodic_1d/model/test__PeriodicFourierPotential1D__constructor_normalizes_fourier_series.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "PeriodicFourierPotential1D"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/periodic_1d/model/test__PeriodicFourierPotential1D__constructor_converts_reciprocal_period.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "PeriodicFourierPotential1D"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/periodic_1d/model/test__PeriodicFourierPotential1D__constructor_rejects_unequal_inventories.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

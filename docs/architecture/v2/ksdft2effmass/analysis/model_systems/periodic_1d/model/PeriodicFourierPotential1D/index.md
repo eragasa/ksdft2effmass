@@ -40,9 +40,9 @@ component record but does not prove physical completeness.
 | Kind | Path or node | Established behavior |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/analysis/model_systems/periodic_1d/model.py:PeriodicFourierPotential1D` | Component state, unit canonicalization, evaluation |
-| Test | `TestPeriodicFourierPotential1D::test_constructor__fourier_series__normalizes_and_evaluates` | Unit normalization and analytic series values |
-| Test | `TestPeriodicFourierPotential1D::test_constructor__fourier_series__computes_reciprocal_period_in_requested_unit` | Analytic dimensionless reciprocal period |
-| Test | `TestPeriodicFourierPotential1D::test_constructor__fourier_series__rejects_unequal_inventories` | Explicit paired harmonic inventory |
+| Test | `TestPeriodicFourierPotential1D::test__PeriodicFourierPotential1D__constructor_normalizes_fourier_series` | Unit normalization and analytic series values |
+| Test | `TestPeriodicFourierPotential1D::test__PeriodicFourierPotential1D__constructor_converts_reciprocal_period` | Analytic dimensionless reciprocal period |
+| Test | `TestPeriodicFourierPotential1D::test__PeriodicFourierPotential1D__constructor_rejects_unequal_inventories` | Explicit paired harmonic inventory |
 | Sphinx | `doc/sphinx/api/model-systems.rst` | Supported public API |
 
 ## Provenance and evidence
