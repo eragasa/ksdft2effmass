@@ -6,9 +6,9 @@ Bounded artifact scope: the aligned synthetic band-comparison probe.
 
 Facet and represented meaning
 
-The probe compares two complete synthetic two-point, two-band spectra represented in
-hartree on one common synthetic grid. For left spectrum :math:`L` and right spectrum
-:math:`R`, the implemented scalar is
+The probe compares two synthetic two-point, two-band tables in hartree, paired
+by their declared common sample and band order. For left spectrum :math:`L`
+and right spectrum :math:`R`, the implemented scalar is
 
 .. math::
 
@@ -49,11 +49,12 @@ from ksdft2effmass.analysis.band_comparison import (
     DftBackend,
 )
 
-pytestmark = pytest.mark.numerical_verification
+pytestmark = [pytest.mark.unit, pytest.mark.numerical_verification]
+SUT = BandStructureComparator
 
 
-class TestAlignedBandComparisonProbe:
-    """Own the module's maintained collected test evidence."""
+class TestBandStructureComparator:
+    """Own the exact synthetic tolerance-boundary case."""
 
     @staticmethod
     def make_observation(
@@ -138,7 +139,7 @@ class TestAlignedBandComparisonProbe:
             0.25,
         )
 
-    def test_artifact__maximum_difference__agrees_with_exact_synthetic_oracle(
+    def test__BandStructureComparator__execute_accepts_exact_tolerance_boundary(
         self,
     ) -> None:
         r"""Evidence ID: NV-BAND-COMPARISON-001
