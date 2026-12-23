@@ -59,7 +59,7 @@ Artifact-owned integration evidence
 
 Package topology and specification-fixture orchestration are not class-owned.
 Five maintained integration modules under
-``python/tests/software_verification/ksdft2effmass/integration/`` own that
+``python/tests/ksdft2effmass/`` own that
 evidence:
 
 * ``test__workflow_cpn_python_public_api.py`` owns the public Python package
@@ -100,8 +100,8 @@ Workflow ownership follow the rules in :doc:`testing-and-evidence`.
 The current deterministic test command is::
 
   cd python
-  uv run pytest tests/software_verification/ksdft2effmass/petrinet/colored \
-    tests/software_verification/ksdft2effmass/integration/test__workflow_cpn_*.py
+  uv run pytest tests/ksdft2effmass/petrinet/colored \
+    tests/ksdft2effmass/workflows/cpn_adapter
 
 Historical reviews retain their original paths and counts in Git history; their
 combined-module inventories and predecessor filenames are not current replay

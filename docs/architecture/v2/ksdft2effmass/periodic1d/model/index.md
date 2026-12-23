@@ -28,8 +28,8 @@ The finite representation pages are completed with the row-023 dossier.
 | Kind | Path or node | Responsibility |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic1d/model.py` | Parent and finite representation owners |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic1d/test__Periodic1DFourierHamiltonianToyModel.py::TestPeriodic1DFourierHamiltonianToyModel` | Parent identity, units, and scale |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic1d/test__Periodic1DPlaneWaveParentRepresentation.py` | Finite-parent separation and correlation |
+| Test | `python/tests/ksdft2effmass/periodic1d/model/test__Periodic1DFourierHamiltonianToyModel.py::TestPeriodic1DFourierHamiltonianToyModel` | Parent identity, units, and scale |
+| Test | `python/tests/ksdft2effmass/periodic1d/model/test__Periodic1DPlaneWaveParentRepresentation.py` | Finite-parent separation and correlation |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic1d/model.rst` | Equation, parent/representation distinction, public API |
 
 ## Provenance, evidence, and limitations

@@ -2,7 +2,28 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__ParameterStudyObservationCollection.py",
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__ParameterStudyObservationCollection__constructor_preserves_source_order.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ParameterStudyObservationCollection"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__ParameterStudyObservationCollection__constructor_rejects_candidate_order.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ParameterStudyObservationCollection"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__ParameterStudyObservationCollection__constructor_rejects_role_order.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ParameterStudyObservationCollection"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__ParameterStudyObservationCollection__constructor_rejects_reused_result.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

@@ -10,4 +10,4 @@ calculation nor turns a passing tolerance comparison into a scientific acceptanc
 claim.
 
 Claim-bearing evidence:
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeVerifiedWorkflow.py::TestPeriodic1DCompositeVerifiedWorkflow`.
+`python/tests/ksdft2effmass/periodic1d/campaign/composite/verified_workflow/test__Periodic1DCompositeVerifiedWorkflow.py::TestPeriodic1DCompositeVerifiedWorkflow`.

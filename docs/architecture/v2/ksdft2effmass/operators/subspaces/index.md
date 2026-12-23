@@ -18,5 +18,5 @@ A separate scientific aggregate is required to identify a parent operator, retai
 space, basis/gauge, energy zero, invariance status, construction, and provenance.
 
 Source is `python/src/ksdft2effmass/operators/subspaces.py`; software evidence is
-`python/tests/software_verification/ksdft2effmass/operators/test__OperatorCompression.py`;
+`python/tests/ksdft2effmass/operators/subspaces/test__OperatorCompression.py`;
 Sphinx coverage is `doc/sphinx/api/operators.rst` and the scientific-retention concept.

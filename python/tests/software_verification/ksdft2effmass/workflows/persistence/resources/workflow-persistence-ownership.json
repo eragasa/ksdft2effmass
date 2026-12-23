@@ -1,97 +1,244 @@
 {
   "schema_version": 1,
   "modules": [
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/runs/aggregate/test__WorkflowRun.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "routine", "sut": "WorkflowRun"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunAtomicRepository__nested_history.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunAtomicRepository"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__nested_extension.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/runs/identities/test__NestedWorkflowInvocationIntentIdentity.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "NestedWorkflowInvocationIntentIdentity"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/runs/records/test__NestedWorkflowInvocationIntent.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "NestedWorkflowInvocationIntent"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/runs/records/test__NestedWorkflowTerminalObservation.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "NestedWorkflowTerminalObservation"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/runs/records/test__NestedWorkflowTerminalObservationKind.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "NestedWorkflowTerminalObservationKind"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__WorkflowRunDispatchEntryCommitter.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunDispatchEntryCommitter"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunAtomicRepository.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunAtomicRepository"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunTransactionValidator.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunTransactionValidator"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunValidationResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunValidationResult"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__results.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__history.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__authority.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__dispatch.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__task_decision_history.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__nested.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__provenance.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__task_model.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__codec_failures.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowEncodedRun.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowEncodedRun"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunEncodeResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunEncodeResult"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunDecodeResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunDecodeResult"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunTransaction.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunTransaction"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunSnapshot.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSnapshot"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunLoadResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunLoadResult"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunWriteResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunWriteResult"},
-    {"path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunClaimLoadResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunClaimLoadResult"},
+    {"path": "python/tests/ksdft2effmass/workflows/runs/aggregate/test__WorkflowRun.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "routine", "sut": "WorkflowRun"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunAtomicRepository__nested_history.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunAtomicRepository"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__nested_extension.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/runs/identities/test__NestedWorkflowInvocationIntentIdentity.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "NestedWorkflowInvocationIntentIdentity"},
+    {"path": "python/tests/ksdft2effmass/workflows/runs/records/test__NestedWorkflowInvocationIntent.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "NestedWorkflowInvocationIntent"},
+    {"path": "python/tests/ksdft2effmass/workflows/runs/records/test__NestedWorkflowTerminalObservation.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "NestedWorkflowTerminalObservation"},
+    {"path": "python/tests/ksdft2effmass/workflows/runs/records/test__NestedWorkflowTerminalObservationKind.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "NestedWorkflowTerminalObservationKind"},
+    {"path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__WorkflowRunDispatchEntryCommitter.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunDispatchEntryCommitter"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunAtomicRepository.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunAtomicRepository"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunTransactionValidator.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunTransactionValidator"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunValidationResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunValidationResult"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__results.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__history.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__authority.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__dispatch.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__task_decision_history.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__nested.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__provenance.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__task_model.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer__codec_failures.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSerializer.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSerializer"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowEncodedRun.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowEncodedRun"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunEncodeResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunEncodeResult"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunDecodeResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunDecodeResult"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunTransaction.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunTransaction"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunSnapshot.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunSnapshot"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunLoadResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunLoadResult"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunWriteResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunWriteResult"},
+    {"path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunClaimLoadResult.py", "mode": "class_owned", "evidence_class": "software_verification", "evidence_profile": "claim_bearing", "sut": "WorkflowRunClaimLoadResult"},
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowRunCommitBinding.py",
+      "path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowRunCommitBinding.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "WorkflowRunCommitBinding"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowEncodedResultValue.py",
+      "path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowEncodedResultValue.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "WorkflowEncodedResultValue"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowPersistenceFailure.py",
+      "path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowPersistenceFailure.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "WorkflowPersistenceFailure"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowResultValueEncodeResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowResultValueEncodeResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "WorkflowResultValueEncodeResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowResultValueDecodeResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowResultValueDecodeResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "WorkflowResultValueDecodeResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__QuantityOfInterestResultValueSerializer.py",
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__encode_matches_literal_wire.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "QuantityOfInterestResultValueSerializer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/integration/quantum_espresso/test__QuantumEspressoResultValueSerializer.py",
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_recovers_literal_wire.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_preserves_closed_failures.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_rejects_malformed_wire.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_rejects_trailing_bytes.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_rejects_detached_envelope.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__encode_rejects_lookalike.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__encode_distinguishes_signed_zero.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_keeps_optional_state.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_recovers_failure_wire.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_rejects_unknown_variant.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__codec_sanitizes_failures.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__codec_is_immutable_nominal.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/integration/quantum_espresso/result_values/test__QuantumEspressoResultValueSerializer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "QuantumEspressoResultValueSerializer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/persistence/test__WorkflowResultValueSerializer.py",
+      "path": "python/tests/ksdft2effmass/workflows/persistence/test__WorkflowResultValueSerializer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "WorkflowResultValueSerializer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/application/test__ApplicationResultValueSerializer.py",
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__codec_routes_literal_families.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__codec_keeps_nested_agreement.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__encode_distinguishes_content.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__decode_preserves_schema_failure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__decode_rejects_unknown_type.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__encode_rejects_lookalikes.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__constructor_binds_immutable_codecs.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__codec_rejects_wrong_direct_types.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__decode_preserves_owner_failure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/test__init__exports.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "artifact": "public application package surface"
     }
   ]
 }

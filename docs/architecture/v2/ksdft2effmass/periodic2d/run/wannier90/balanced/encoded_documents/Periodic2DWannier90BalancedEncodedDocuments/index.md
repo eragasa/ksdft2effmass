@@ -94,10 +94,10 @@ observation is correct, or that a scientific conclusion is accepted.
 
 | Test path | Exact pytest node | Evidence ownership | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/run/wannier90/balanced/test__Periodic2DWannier90BalancedEncodedDocuments.py` | `TestPeriodic2DWannier90BalancedEncodedDocuments::test_contract__owns_one_exact_result_payload` | Class-owned routine software verification | One exact field, defining owner, no-copy bytes, and no invented input field |
+| `python/tests/ksdft2effmass/periodic2d/run/wannier90/balanced/encoded_documents/test__Periodic2DWannier90BalancedEncodedDocuments.py` | `TestPeriodic2DWannier90BalancedEncodedDocuments::test_contract__owns_one_exact_result_payload` | Class-owned routine software verification | One exact field, defining owner, no-copy bytes, and no invented input field |
 | same | `TestPeriodic2DWannier90BalancedEncodedDocuments::test_construction__rejects_wrong_and_empty_payloads` | Class-owned routine software verification | Wrong, subtyped, and empty payloads fail closed |
 | same | `TestPeriodic2DWannier90BalancedEncodedDocuments::test_construction__is_frozen_and_slotted` | Class-owned routine software verification | Maintained state is frozen and slotted |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/run/wannier90/balanced/test__integration__periodic_2d_wannier90_balanced_encoded_document_artifact.py` | `TestPeriodic2DWannier90BalancedEncodedDocumentArtifact::test_retained_artifact__preserves_bytes_and_catalog_identity` | Artifact-owned claim-bearing integration evidence | Exact retained bytes and checksum-catalog identity, not scientific validation |
+| `python/tests/ksdft2effmass/periodic2d/run/wannier90/balanced/encoded_documents/test__integration__periodic_2d_wannier90_balanced_encoded_document_artifact.py` | `TestPeriodic2DWannier90BalancedEncodedDocumentArtifact::test_retained_artifact__preserves_bytes_and_catalog_identity` | Artifact-owned claim-bearing integration evidence | Exact retained bytes and checksum-catalog identity, not scientific validation |
 | same | `TestPeriodic2DWannier90BalancedEncodedDocumentArtifact::test_public_routes__share_implementation_without_retired_name` | Artifact-owned integration evidence | Three reviewed facades share one class and omit retired name/module routes |
 
 ## Sphinx mapping

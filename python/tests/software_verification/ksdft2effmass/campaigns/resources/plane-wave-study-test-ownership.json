@@ -2,49 +2,70 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/numerical_verification/ksdft2effmass/analysis/test__FiniteSequenceParameterStudyRefiner__stopping_rule.py",
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__FiniteSequenceParameterStudyRefiner__execute_stops_at_tolerance_equality.py",
       "mode": "class_owned",
       "evidence_class": "numerical_verification",
       "evidence_profile": "claim_bearing",
       "sut": "FiniteSequenceParameterStudyRefiner"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteSequenceParameterStudyRefiner.py",
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__FiniteSequenceParameterStudyRefiner__constructor_keeps_nominal_contract.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteSequenceParameterStudyRefiner"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__ParameterStudyRefinementProposalValidator.py",
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__FiniteSequenceParameterStudyRefiner__execute_proposes_next_candidate.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "FiniteSequenceParameterStudyRefiner"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__FiniteSequenceParameterStudyRefiner__execute_rejects_nonstrict_sequence.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "FiniteSequenceParameterStudyRefiner"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__ParameterStudyRefinementProposalValidator__execute_rejects_bad_lineage.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ParameterStudyRefinementProposalValidator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__ParameterStudyRevision.py",
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__ParameterStudyRefinementProposalValidator__execute_rejects_outside_domain.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ParameterStudyRefinementProposalValidator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/_parameter_study/test__ParameterStudyRevision__constructor_rejects_factor_kind_drift.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ParameterStudyRevision"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveBackendBinding.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveBackendBinding__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveBackendBinding"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/calculators/test__PlaneWaveEnergyCutoff.py",
+      "path": "python/tests/ksdft2effmass/calculators/dft/pw/_specification/test__PlaneWaveEnergyCutoff__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveEnergyCutoff"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/plane_wave_studies/test__package_exports.py",
+      "path": "python/tests/ksdft2effmass/integration/dependencies/test__package_exports.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

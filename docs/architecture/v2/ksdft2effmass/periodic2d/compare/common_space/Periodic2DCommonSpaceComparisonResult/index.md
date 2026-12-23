@@ -73,7 +73,7 @@ interpolation, and comparison errors remain separate.
 
 | Test path | Pytest node | Evidence class | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceComparisonResult.py` | `TestPeriodic2DCommonSpaceComparisonResult::test_construction__valid_result__retains_immutable_correlated_outputs` | Software verification | Shapes, immutability, and nonnegative diagnostics |
+| `python/tests/ksdft2effmass/periodic2d/compare/common_space/test__Periodic2DCommonSpaceComparisonResult.py` | `TestPeriodic2DCommonSpaceComparisonResult::test_construction__valid_result__retains_immutable_correlated_outputs` | Software verification | Shapes, immutability, and nonnegative diagnostics |
 | same | `TestPeriodic2DCommonSpaceComparisonResult::test_construction__forged_transport__raises_value_error` | Software verification | Transport cannot be forged behind self-consistent downstream values |
 | same | `TestPeriodic2DCommonSpaceComparisonResult::test_construction__forged_difference__raises_value_error` | Software verification | Signed subtraction correlation |
 | same | `TestPeriodic2DCommonSpaceComparisonResult::test_construction__forged_isometry_defect__raises_value_error` | Software verification | Sampling-map diagnostic correlation |

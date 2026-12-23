@@ -9,6 +9,6 @@ root and performs no implicit scientific transformation.
 facade and creates a fresh Workflow per invocation.
 
 Claim-bearing evidence:
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaignWorkflow.py::TestPeriodic1DCompositeCampaignWorkflow`.
+`python/tests/ksdft2effmass/periodic1d/campaign/composite/correlation_workflow/test__Periodic1DCompositeCampaignWorkflow.py::TestPeriodic1DCompositeCampaignWorkflow`.
 A pass establishes represented cross-document consistency only, not provenance,
 execution, convergence, validation, UQ, or acceptance.

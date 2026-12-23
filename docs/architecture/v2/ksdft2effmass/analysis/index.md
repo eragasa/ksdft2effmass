@@ -98,12 +98,12 @@ Frobenius values. This exact shell metric is not reused as hopping-support polic
 does not establish physical locality.
 
 `ksdft2effmass.analysis.finite_domain_spectra` owns explicit host-edge and thresholded
-below-edge classification for retained lowest complex-Hermitian eigenpairs with a
-correlated passing algebraic-residual result. A count is
-complete only when the selected window contains an unbound state or spans the complete
-represented dimension; an all-bound truncated window remains explicitly incomplete.
-Binding energies are host-edge referenced. The module does not solve eigensystems or
-identify a host edge from defect data.
+below-edge classification for supplied complex-Hermitian eigenpairs with a correlated
+passing algebraic-residual result. Only a record spanning the full represented
+dimension yields a complete count. Residual acceptance does not attest that a partial
+record contains the lowest states, even when some supplied values reach or exceed the
+cutoff. Binding energies are host-edge referenced. The module does not solve
+eigensystems or identify a host edge from defect data.
 
 `ksdft2effmass.analysis.bound_subspaces` requires complete below-edge spectral coverage
 before constructing the dense in-memory bound projector. Its normalized projector
@@ -125,21 +125,21 @@ parent-model-assessment, and numerical-error-assessment identities. It is not a 
 validation, UQ, or acceptance claim. See the public
 [QoI reference-target concept](../../../../../doc/sphinx/concepts/qoi-reference-targets.rst).
 
-## Initial private comparison slice
+## Caller-aligned band comparison
 
-The human-selected [DFT simulation CPN service decision](../workflows/dft-simulation-cpn-service-decision.md)
-introduces a private `_band_comparison` module. Its explicit specification owns
-comparison-grid, pseudopotential-alignment, energy-alignment, units, and tolerance
-policy. The comparator returns structured rejection when those prerequisites or
-complete spectra are absent. The first stabilization probe also supplies two complete
-aligned synthetic spectra whose four exact binary-fraction differences have a
-hand-derived maximum of `0.25 Ha`; numerical verification checks that the comparator
-returns that maximum and admits equality at the explicit `0.25 Ha` test tolerance.
-This large tolerance and all alignment identities are synthetic test policy, not
-physical evidence or production policy. The bounded private analysis-contract result
-is human-accepted and administratively closed. The comparison surface is not exported
-from the package root and makes no parent-model-equivalence or scientific-validation
-claim.
+The supported Python route is `ksdft2effmass.analysis.band_comparison`. It exposes
+its observation, policy, action and result types from that module, not the package
+root. The [caller-aligned comparison specification](../../../../../specification/ksdft2Effmass.caller-aligned-band-comparison.v1.md)
+defines the exact paired error and the floating-point diagnostic. The caller owns
+point, band, channel, and energy-reference correspondence. The comparator checks
+supplied declarations and evaluates the paired error; it does not establish alignment
+or certify the threshold decision in exact arithmetic.
+
+The [DFT simulation CPN decision](../workflows/dft-simulation-cpn-service-decision.md)
+records the original private slice. Its closed synthetic `0.25 Ha` case still checks
+one exact inclusive tolerance boundary. That fixture does not supply production
+policy, evidence of physical alignment, or validation of the public contract's
+scientific applicability.
 
 ## Deferred implementation details
 

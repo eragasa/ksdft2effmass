@@ -36,7 +36,7 @@ Wrong semantic types raise `TypeError`; empty identity or retained-rank mismatch
 | Kind | Path or node | Established behavior |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic1d/hopping.py:Periodic1DTruncatedHoppingEffectiveModelResult` | Effective-model identity and route binding |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic1d/test__hopping_construction_routes.py::TestPeriodic1DHoppingConstructionRoutes::test_artifact__truncation__constructs_effective_model` | Separate identity and exact truncated model exposure |
+| Test | `python/tests/ksdft2effmass/periodic1d/test__hopping_construction_routes.py::TestPeriodic1DHoppingConstructionRoutes::test_artifact__truncation__constructs_effective_model` | Separate identity and exact truncated model exposure |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic1d/hopping.rst` | Route distinction and exclusions |
 
 ## Provenance and evidence

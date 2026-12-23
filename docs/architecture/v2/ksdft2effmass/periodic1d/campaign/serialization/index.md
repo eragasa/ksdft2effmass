@@ -24,8 +24,8 @@ uncertainty, or acceptance policy.
 | Kind | Path |
 |---|---|
 | Implementation | `python/src/ksdft2effmass/periodic1d/campaign/serialization/decoding.py` |
-| Claim-bearing class-owned tests | `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__Periodic1DCampaignJsonDecoder.py` |
-| Route/artifact evidence | `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__integration__periodic_1d_encoded_result_document_artifacts.py` |
+| Claim-bearing class-owned tests | `python/tests/ksdft2effmass/periodic1d/campaign/serialization/decoding/test__Periodic1DCampaignJsonDecoder.py` |
+| Route/artifact evidence | `python/tests/ksdft2effmass/periodic1d/campaign/result_documents/test__integration__periodic_1d_encoded_result_document_artifacts.py` |
 | Sphinx | `doc/sphinx/api/research-monograph-campaigns.rst` |
 
 Original local work under the repository license. Passing decoder tests establish wire

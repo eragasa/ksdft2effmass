@@ -16,7 +16,7 @@ infer whether those matrices are parent, projected, retained, or reconstructed.
 ## Code and evidence
 
 Source: `python/src/ksdft2effmass/solid_state/hopping_transforms.py`.
-Tests: `python/tests/software_verification/ksdft2effmass/solid_state/test__ReciprocalOperatorSamples1D.py`, projection tests, and Fourier-transform tests.
+Tests: `python/tests/ksdft2effmass/solid_state/hopping_transforms/test__ReciprocalOperatorSamples1D.py`, projection tests, and Fourier-transform tests.
 Sphinx: `doc/sphinx/api/solid-state.rst` and the represented-operator API page.
 
 These are finite represented numerical operations. Passing does not establish a

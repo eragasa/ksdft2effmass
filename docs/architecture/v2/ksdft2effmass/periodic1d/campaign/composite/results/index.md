@@ -20,6 +20,6 @@ do not prove that an Action executed, authenticate authorship, reconstruct unava
 frames/projectors, establish parent convergence, or apply scientific acceptance.
 
 Claim-bearing serializer evidence is
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeResultJsonSerializer.py::TestPeriodic1DCompositeResultJsonSerializer`.
+`python/tests/ksdft2effmass/periodic1d/campaign/composite/results/test__Periodic1DCompositeResultJsonSerializer.py::TestPeriodic1DCompositeResultJsonSerializer`.
 Independent numerical evidence is owned separately by
-`python/tests/numerical_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeResultVerifier.py::TestPeriodic1DCompositeResultVerifier`.
+`python/tests/ksdft2effmass/periodic1d/campaign/composite/numerical_verification/test__Periodic1DCompositeResultVerifier.py::TestPeriodic1DCompositeResultVerifier`.

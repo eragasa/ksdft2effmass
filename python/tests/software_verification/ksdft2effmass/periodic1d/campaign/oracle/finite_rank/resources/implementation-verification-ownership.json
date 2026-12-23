@@ -2,35 +2,35 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/test__FiniteRankOracleCampaignResultDocument.py",
+      "path": "python/tests/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/result_documents/test__FiniteRankOracleCampaignResultDocument.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteRankOracleCampaignResultDocument"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/test__FiniteRankOracleEncodedDocuments.py",
+      "path": "python/tests/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/encoded_documents/test__FiniteRankOracleEncodedDocuments.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteRankOracleEncodedDocuments"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/test__integration__finite_rank_oracle_encoded_document_artifacts.py",
+      "path": "python/tests/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/test__integration__finite_rank_oracle_encoded_document_artifacts.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "artifact": "row-043 finite-rank-oracle encoded-document split, routes, and retained artifacts"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/test__integration__finite_rank_oracle_result_document_artifact.py",
+      "path": "python/tests/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/result_documents/test__integration__finite_rank_oracle_result_document_artifact.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "artifact": "row-057 finite-rank-oracle result.json and SHA256SUMS identity"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/test__canonical_finite_rank_oracle_family.py",
+      "path": "python/tests/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/test__canonical_finite_rank_oracle_family.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",

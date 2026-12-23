@@ -1,1 +1,1 @@
-../../../../../../../../../python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__FiniteDifferenceBlochHamiltonian2DResult__construction.py
+../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DResult__constructor_freezes_matrix.py

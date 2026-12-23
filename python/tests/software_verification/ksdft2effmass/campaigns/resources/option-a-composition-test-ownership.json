@@ -2,14 +2,14 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/test__PlaneWaveParameterStudyCompiler.py",
+      "path": "python/tests/ksdft2effmass/campaigns/_plane_wave_study/test__PlaneWaveParameterStudyCompiler.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PlaneWaveParameterStudyCompiler"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/test__bulk_silicon_option_a_descriptor.py",
+      "path": "python/tests/ksdft2effmass/campaigns/_bulk_silicon_production_convergence/test__bulk_silicon_option_a_descriptor.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

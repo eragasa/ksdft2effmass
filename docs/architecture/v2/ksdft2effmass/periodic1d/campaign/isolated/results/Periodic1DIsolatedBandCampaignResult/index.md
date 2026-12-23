@@ -32,7 +32,7 @@ claim, uncertainty result, or acceptance decision.
 
 `TestPeriodic1DIsolatedBandResultJsonSerializer::test_method__decode_encode__extracts_correlated_domain_results`
 in
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/isolated/test__Periodic1DIsolatedBandResultJsonSerializer.py`
+`python/tests/ksdft2effmass/periodic1d/campaign/isolated/results/test__Periodic1DIsolatedBandResultJsonSerializer.py`
 binds the defining module, source document, typed inventories, scalar representation,
 and canonical reconstruction. The maintained `result.json` SHA-256 is
 `37a4619e3a6ebf1c8ec9fac9f4c7cb5398ffe27254003529f736987c5f0bf71c`.

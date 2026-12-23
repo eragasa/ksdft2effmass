@@ -44,8 +44,8 @@ may consume concrete models, but this class imports no campaign policy.
 | Kind | Path or node | Established responsibility |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic/model.py:PeriodicModel` | Abstract nominal model root |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel::test_constructor__abstract_contract__requires_identity_and_role` | Missing identity and role prevent instantiation |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel::test_inheritance__dimensions__uses_nominal_branches` | Dimension branches retain root membership |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel::test_constructor__abstract_contract__requires_identity_and_role` | Missing identity and role prevent instantiation |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel::test_inheritance__dimensions__uses_nominal_branches` | Dimension branches retain root membership |
 
 ## Sphinx mapping
 

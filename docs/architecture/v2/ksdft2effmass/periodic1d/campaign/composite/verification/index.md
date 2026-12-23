@@ -12,6 +12,6 @@ Dense operations scale with retained mesh and matrix sizes and may raise `Memory
 nonrepresentable binary64/complex128 outcomes fail closed with `OverflowError`.
 
 Evidence:
-`python/tests/numerical_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeResultVerifier.py::TestPeriodic1DCompositeResultVerifier`.
+`python/tests/ksdft2effmass/periodic1d/campaign/composite/numerical_verification/test__Periodic1DCompositeResultVerifier.py::TestPeriodic1DCompositeResultVerifier`.
 Passing is bounded numerical consistency, not parent convergence, physical adequacy,
 scientific validation, UQ, or acceptance.

@@ -95,8 +95,7 @@ Executable evidence
 * ``ValueError`` for an invalid value and ``KeyError`` for an invalid name.
 
 The cohesive owner is
-``python/tests/software_verification/ksdft2effmass/operators/``
-``test__OperatorRecordDifferenceNumericalErrorCode.py``.  Differencer evidence
+``python/tests/ksdft2effmass/operators/difference/test__OperatorRecordDifferenceNumericalErrorCode.py``.  Differencer evidence
 that subtraction overflow produces ``NONFINITE_DIFFERENCE`` remains with
 ``OperatorRecordDifferencer`` and is not duplicated by the enum-contract tests.
 Direct exception evidence ``SV-ORDNE-001`` through ``SV-ORDNE-006`` verifies:
@@ -110,8 +109,7 @@ Direct exception evidence ``SV-ORDNE-001`` through ``SV-ORDNE-006`` verifies:
 * absence of independent exception serialization APIs.
 
 Its cohesive owner is
-``python/tests/software_verification/ksdft2effmass/operators/``
-``test__OperatorRecordDifferenceNumericalError.py``. Actual production emission
+``python/tests/ksdft2effmass/operators/difference/test__OperatorRecordDifferenceNumericalError.py``. Actual production emission
 of ``NONFINITE_DIFFERENCE`` remains with ``OperatorRecordDifferencer`` evidence
 and is not duplicated by direct exception tests.
 

@@ -11,6 +11,7 @@ see :doc:`model-systems`.
    :maxdepth: 1
 
    ksdft2effmass/analysis/spectral_dispersion
+   ksdft2effmass/analysis/band_comparison
 
 .. currentmodule:: ksdft2effmass.analysis
 
@@ -191,11 +192,14 @@ Frobenius decomposition. It does not assign physical locality or convergence sta
 Finite-domain spectral diagnostics
 ----------------------------------
 
-Host-edge diagnostics consume retained lowest complex-Hermitian eigenpairs only through
-a correlated passing algebraic-residual result. They retain an explicit energy
-threshold and distinguish a complete below-edge count from a
-truncated selected window. Algebraic eigenpair residual analysis belongs to
-:mod:`ksdft2effmass.operators`; neither surface solves an eigensystem.
+Host-edge diagnostics accept supplied complex-Hermitian eigenpairs only with a
+correlated passing algebraic-residual result. They select eigenvalues strictly below
+the host-edge energy minus the threshold. A passing residual and a ``LOWEST`` label
+do not rule out omitted lower states. Only a record spanning the full represented
+dimension yields a complete count; any proper subset reports only the observed
+selection. Completeness does not bound errors near the cutoff or establish physical
+binding. Eigensolvers and algebraic residual analysis belong to
+:mod:`ksdft2effmass.operators`.
 
 .. currentmodule:: ksdft2effmass.analysis.finite_domain_spectra
 

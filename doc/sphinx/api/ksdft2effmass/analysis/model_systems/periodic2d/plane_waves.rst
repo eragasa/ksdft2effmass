@@ -173,9 +173,9 @@ Implementation and evidence mapping
 
 * Source: ``python/src/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves.py``
 * Software verification:
-  ``python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/``
+  ``python/tests/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves/``
 * Numerical verification:
-  ``python/tests/numerical_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__PlaneWaveBlochHamiltonian2DConstructor.py``
+  ``python/tests/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves/test__PlaneWaveBlochHamiltonian2DConstructor__*.py``
 * Campaign adapter:
   ``python/src/ksdft2effmass/periodic2d/model/toy_models/cosine.py``
 

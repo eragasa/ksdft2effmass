@@ -76,7 +76,7 @@ shared PIAB1D source module and remains separate from numerical reconstruction.
 The owning protocol is
 ``calculations/research-monograph/particle-in-box/protocol.md``; the retained payload is
 ``result.json``; maintained evidence is
-``python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dResultsVerifier.py``;
+``python/tests/ksdft2effmass/campaigns/piab1d/verification/core/test__Piab1dResultsVerifier.py``;
 and scientific methodology is in
 ``docs/publications/research-monograph/appendices/D-particle-in-a-box-residuals.tex``.
 Appendix D provides verified citations for the finite-difference and boundary-domain

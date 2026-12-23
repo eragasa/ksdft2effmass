@@ -18,10 +18,10 @@ No unlisted structural implementation may remain accepted after migration.
 | Export | `python/src/ksdft2effmass/calculators/dft/pw/__init__.py` | Export only `AbstractPlaneWaveCalculator`; remove the retired name. |
 | Production consumers | Four calculator fields/checks in `integration/quantum_espresso/tasks.py`; calculator field/check in `integration/quantum_espresso/simulation.py` | Remove the Task fields, constructor parameters, checks, and direct invocation under the accepted simulation route. Change only the retained `QuantumEspressoSimulation` reference nominally; do not infer calculator membership from an executor method name. |
 | Production implementers | No maintained concrete source class has the exact generic calculator signature. `LocalQuantumEspressoExecutor.execute(SimulationDispatchEffectRequest)` is incompatible and is explicitly excluded. | Do not add the calculator ABC to `LocalQuantumEspressoExecutor`. |
-| Retained positive test doubles | `_FixturePlaneWaveCalculator` in `calculators/test__PlaneWaveCalculator.py`; local `Calculator` classes in `integration/quantum_espresso/test__QuantumEspressoSimulation.py` | Inherit `AbstractPlaneWaveCalculator` explicitly because these tests continue to exercise the retained calculator boundary. |
+| Retained positive test doubles | `_FixturePlaneWaveCalculator` in `python/tests/ksdft2effmass/calculators/dft/pw/calculator/test__AbstractPlaneWaveCalculator__execute.py`; local `Calculator` classes in `integration/quantum_espresso/test__QuantumEspressoSimulation.py` | Inherit `AbstractPlaneWaveCalculator` explicitly because these tests continue to exercise the retained calculator boundary. |
 | Removed/reworked Task-local fixtures | Local `PwCalculator`, `BandsCalculator`, `Calculator`, and `WrongCalculator` classes in `integration/quantum_espresso/test__quantum_espresso_task_contracts.py` | Do **not** migrate these obsolete direct-Task fixtures to the ABC. Rework constructor evidence around definition/input ownership; move relevant dispatch/result-shape and correlation behavior to engine/effect-route evidence; remove direct Task-delegation cases. `WrongCalculator` is currently a wrong-return-value fixture, not a nominal-membership negative. |
-| Nominal negative fixture | Add a separate method-matching non-inheriting lookalike in `calculators/test__PlaneWaveCalculator.py`. | Assert rejection specifically because nominal inheritance is absent, independently of wrong-result behavior. |
-| Public/evidence tests | `calculators/test__calculator_public_api.py`, `calculators/test__PlaneWaveCalculator.py`, QE Task and Simulation tests | Assert new export, retained nominal acceptance, distinct lookalike rejection, retired-name absence, and absence of direct calculator execution from QE Tasks. |
+| Nominal negative fixture | Method-matching non-inheriting lookalike in the same plane-wave ABC suite. | Assert rejection specifically because nominal inheritance is absent, independently of wrong-result behavior. |
+| Public/evidence tests | `python/tests/ksdft2effmass/calculators/test__init__exports.py`, `python/tests/ksdft2effmass/calculators/dft/pw/test__init__exports.py`, the plane-wave ABC suite, and QE Task and Simulation tests. | Assert new export, retained nominal acceptance, distinct lookalike rejection, retired-name absence, and absence of direct calculator execution from QE Tasks. |
 
 ## Operator representation ABCs
 
@@ -43,9 +43,9 @@ that every affected module already imports the ABC owner.
 | Declaration/export | `persistence/store.py:AtomicRevisionStore`; `persistence/__init__.py` | Rename/export nominal ABC only; make `read` and `commit` abstract. |
 | Production implementation | `persistence/sqlite.py:SQLiteAtomicRevisionStore` | Inherit explicitly. |
 | Production consumer | `workflows/persistence.py:WorkflowRunAtomicRepository.store` and constructor check | Annotate/check `AbstractAtomicRevisionStore`. |
-| Positive test doubles | `CompleteStore` in `persistence/test__store_contract.py`; `CountingStore` in `workflows/persistence/test__WorkflowRunAtomicRepository__nested_history.py`; `Store` in `test__WorkflowRunAtomicRepository.py` | Inherit explicitly. |
-| Negative test double | `ReadOnlyStore` in `persistence/test__store_contract.py` | Remain non-nominal and be rejected. |
-| Evidence | `persistence/test__SQLiteAtomicRevisionStore.py`, `test__store_contract.py`, and the two Workflow repository modules above | Replace structural-conformance assertions with nominal acceptance/lookalike rejection and retired-name absence. |
+| Positive test doubles | `CompleteStore` in `python/tests/ksdft2effmass/persistence/store/test__AbstractAtomicRevisionStore__requires_nominal_inheritance.py`; `CountingStore` in `workflows/persistence/test__WorkflowRunAtomicRepository__nested_history.py`; `Store` in `test__WorkflowRunAtomicRepository.py` | Inherit explicitly. |
+| Negative test double | `StoreLookalike` in the same nominal inheritance test | Remain non-nominal and be rejected. |
+| Evidence | SQLite tests in `python/tests/ksdft2effmass/persistence/sqlite/`, the export check in `python/tests/ksdft2effmass/persistence/test__init__exports.py`, backend-neutral tests in `python/tests/ksdft2effmass/persistence/store/`, and the two Workflow repository modules above | Replace structural-conformance assertions with nominal acceptance/lookalike rejection and retired-name absence. |
 
 ## Dispatch ABCs
 
@@ -175,13 +175,12 @@ checks.
 - Target action: explicit inheritance, abstract `load`, `commit`, and `load_claim`,
   nominal checks, structural-lookalike rejection, and retired-name absence.
 
-## Exact current symbol-use audit
+## Pre-migration symbol-use audit
 
-The following list records every current non-declaration Python file in which the
-retired symbol occurs as an AST name or attribute, rather than only in prose. The
-implementation run must rename or remove each use. Structural implementers that do not
-currently name their Protocol are listed in the sections above and must gain explicit
-inheritance.
+This snapshot preserves the pre-migration paths of non-declaration Python files in
+which a retired symbol occurred as an AST name or attribute, rather than only in prose.
+It records the uses the implementation had to rename or remove; it is not a list of
+current test paths.
 
 | Retired symbol | Maintained source direct uses | Test direct uses |
 |---|---|---|

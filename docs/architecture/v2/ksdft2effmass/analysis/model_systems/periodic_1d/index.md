@@ -27,7 +27,7 @@ form a complete nominal scientific parent.
 |---|---|---|
 | Package | `python/src/ksdft2effmass/analysis/model_systems/periodic_1d/__init__.py` | Internal dimension-specific exports |
 | Public route | `python/src/ksdft2effmass/analysis/model_systems/__init__.py` | Supported model-system imports |
-| Tests | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/` | Unit and invariant evidence |
+| Tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic_1d/` | Unit and invariant evidence |
 | Sphinx | `doc/sphinx/api/model-systems.rst` | Public model-system API |
 
 ## Provenance, evidence, and limitations

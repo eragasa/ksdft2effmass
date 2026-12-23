@@ -28,7 +28,7 @@ than inferred from a class name.
 | Kind | Path | Responsibility |
 |---|---|---|
 | Package | `python/src/ksdft2effmass/periodic2d/defects/__init__.py` | Deliberate public exports |
-| Tests | `python/tests/software_verification/ksdft2effmass/periodic2d/defects/` | Model, representation, extraction, and locality software evidence |
+| Tests | `python/tests/ksdft2effmass/periodic2d/defects/base/` | Model, representation, extraction, and locality software evidence |
 | Sphinx | `doc/sphinx/concepts/periodic2d-finite-extent-defects.rst` | Equations, data flow, test interpretation, and exclusions |
 
 ## Provenance and evidence

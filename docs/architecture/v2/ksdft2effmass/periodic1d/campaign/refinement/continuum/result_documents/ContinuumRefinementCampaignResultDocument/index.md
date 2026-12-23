@@ -56,7 +56,7 @@ No broader defect or periodic-1D facade is introduced before row 063.
 | Sphinx | `doc/sphinx/api/research-monograph-campaigns.rst` | User-facing campaign API and limitations |
 
 The test paths are rooted at
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/refinement/continuum/`
+`python/tests/ksdft2effmass/periodic1d/campaign/refinement/continuum/`
 and are registered in the periodic-1D implementation-verification ownership metadata.
 
 ## Scientific boundary

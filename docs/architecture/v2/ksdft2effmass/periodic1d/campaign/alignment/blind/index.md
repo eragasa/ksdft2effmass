@@ -115,7 +115,7 @@ The mirrored implementation and test root is
 modules exercise strict input and result contracts, authenticated baseline adaptation,
 observation construction, inference, post hoc evaluation, campaign composition, and
 independent reconstruction. Artifact and route evidence lives at
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/alignment/blind/`
+`python/tests/ksdft2effmass/periodic1d/campaign/alignment/blind/`
 and is declared by its `resources/implementation-verification-ownership.json`.
 
 Canonical migration nodes are:

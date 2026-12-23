@@ -56,7 +56,7 @@ does not authorize or rerun it.
 Canonical source:
 `python/src/ksdft2effmass/periodic1d/campaign/isolated/adoption.py`.
 Documented claim-bearing tests:
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/isolated/test__Periodic1DIsolatedBandScientificAdoption.py`.
+`python/tests/ksdft2effmass/periodic1d/campaign/isolated/adoption/test__Periodic1DIsolatedBandScientificAdoption.py`.
 Public Sphinx coverage: `doc/sphinx/api/research-monograph-campaigns.rst`.
 
 Original local work under the repository license. Passing establishes authenticated

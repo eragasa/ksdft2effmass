@@ -11,7 +11,7 @@ shape, select a retained space, establish interpolation convergence, or validate
 physical interpretation.
 
 Tests mirror the implementation namespace under
-`python/tests/software_verification/ksdft2effmass/solid_state/wignerseitz/` and import
+`python/tests/ksdft2effmass/solid_state/wignerseitz/interpolation/` and import
 from the implementation owner rather than the root `solid_state` facade.
 
 ## Scientific reference and claim boundary

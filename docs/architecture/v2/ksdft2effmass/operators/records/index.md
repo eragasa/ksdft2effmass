@@ -25,7 +25,7 @@ analysis, compatibility, differencing, alignment, and serialization in separate 
 - [`OperatorRecord`](OperatorRecord/index.md)
 
 Source is `python/src/ksdft2effmass/operators/records.py`. The extensive class-facet
-software suites under `python/tests/software_verification/ksdft2effmass/operators/`
+software suites under `python/tests/ksdft2effmass/operators/`
 document constructors, invariants, ownership, value semantics, compatibility, and
 serialization. Sphinx API and scientist-facing concepts are in
 `doc/sphinx/api/operators.rst` and `doc/sphinx/concepts/operator-records.rst`.

@@ -29,8 +29,8 @@ complete physical and numerical conventions there.
 | Kind | Path or node | Evidence |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic/model.py:Periodic1DModel` | Exact nominal 1D branch |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel::test_property__spatial_dimension__returns_exact_built_in_identity` | Exact built-in dimension |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel::test_class_definition__dimension_override__is_rejected` | Override rejection |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel::test_property__spatial_dimension__returns_exact_built_in_identity` | Exact built-in dimension |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel::test_class_definition__dimension_override__is_rejected` | Override rejection |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic/model.rst` | Supported API |
 
 ## Provenance, evidence, and limitations

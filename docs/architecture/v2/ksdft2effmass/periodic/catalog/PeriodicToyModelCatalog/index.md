@@ -78,7 +78,7 @@ explicitly.
 | `TestPeriodicToyModelCatalog::test_instance__catalog__is_immutable` | Tuple cannot be replaced |
 
 All nodes are under
-`python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicToyModelCatalog.py`
+`python/tests/ksdft2effmass/periodic/catalog/test__PeriodicToyModelCatalog.py`
 and use synthetic fixtures. They establish software behavior only.
 
 ## Sphinx mapping

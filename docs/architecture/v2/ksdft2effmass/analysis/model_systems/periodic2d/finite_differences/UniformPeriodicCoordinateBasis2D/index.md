@@ -28,20 +28,29 @@ an implicit quadrature-weighted basis.
 |---|---|
 | Class | `python/src/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.py::UniformPeriodicCoordinateBasis2D` |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.rst` |
-| Canonical test source | [`tests.py`](tests.py) |
+| First requirement | [`tests.py`](tests.py) |
 
 | Pytest node | Evidence established |
 |---|---|
-| `TestUniformPeriodicCoordinateBasis2DConstruction::test_construction_exposes_half_open_euclidean_site_basis` | Exact spacing, dimension, endpoint order, flattening, and normalization |
-| `...::test_construction_rejects_non_float_coordinate_periods` | Boolean, integer, and numeric-string rejection |
-| `...::test_construction_rejects_nonpositive_or_nonfinite_coordinate_periods` | Period value domain |
-| `...::test_construction_rejects_non_integer_or_invalid_grid_extents` | Strict odd-grid extent domain |
-| `...::test_construction_rejects_missing_or_mistyped_basis_identity` | Explicit identity boundary |
-| `...::test_construction_rejects_binary64_spacing_underflow` | Fail-closed spacing representability |
+| `TestUniformPeriodicCoordinateBasis2D::test__UniformPeriodicCoordinateBasis2D__constructor_declares_site_basis` | Exact spacing, dimension, endpoint order, flattening, and normalization |
+| `...::test__UniformPeriodicCoordinateBasis2D__constructor_rejects_nonfloat_period` | Boolean, integer, and numeric-string rejection |
+| `...::test__UniformPeriodicCoordinateBasis2D__constructor_rejects_invalid_period` | Period value domain |
+| `...::test__UniformPeriodicCoordinateBasis2D__constructor_rejects_invalid_grid` | Strict odd-grid extent domain |
+| `...::test__UniformPeriodicCoordinateBasis2D__constructor_requires_identity` | Explicit identity boundary |
+| `...::test__UniformPeriodicCoordinateBasis2D__constructor_rejects_spacing_underflow` | Fail-closed spacing representability |
 
-`tests.py` is a relative symlink to the single runnable pytest owner under
-`python/tests/software_verification`; the architecture tree does not duplicate test
-assertions.
+`tests.py` is a relative symlink to the first requirement.
+
+The class test files are:
+
+| Requirement | Test source |
+|---|---|
+| `test__UniformPeriodicCoordinateBasis2D__constructor_declares_site_basis` | [test__UniformPeriodicCoordinateBasis2D__constructor_declares_site_basis.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__UniformPeriodicCoordinateBasis2D__constructor_declares_site_basis.py) |
+| `test__UniformPeriodicCoordinateBasis2D__constructor_rejects_nonfloat_period` | [test__UniformPeriodicCoordinateBasis2D__constructor_rejects_nonfloat_period.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__UniformPeriodicCoordinateBasis2D__constructor_rejects_nonfloat_period.py) |
+| `test__UniformPeriodicCoordinateBasis2D__constructor_rejects_invalid_period` | [test__UniformPeriodicCoordinateBasis2D__constructor_rejects_invalid_period.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__UniformPeriodicCoordinateBasis2D__constructor_rejects_invalid_period.py) |
+| `test__UniformPeriodicCoordinateBasis2D__constructor_rejects_invalid_grid` | [test__UniformPeriodicCoordinateBasis2D__constructor_rejects_invalid_grid.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__UniformPeriodicCoordinateBasis2D__constructor_rejects_invalid_grid.py) |
+| `test__UniformPeriodicCoordinateBasis2D__constructor_requires_identity` | [test__UniformPeriodicCoordinateBasis2D__constructor_requires_identity.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__UniformPeriodicCoordinateBasis2D__constructor_requires_identity.py) |
+| `test__UniformPeriodicCoordinateBasis2D__constructor_rejects_spacing_underflow` | [test__UniformPeriodicCoordinateBasis2D__constructor_rejects_spacing_underflow.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__UniformPeriodicCoordinateBasis2D__constructor_rejects_spacing_underflow.py) |
 
 ## Evidence and limitations
 

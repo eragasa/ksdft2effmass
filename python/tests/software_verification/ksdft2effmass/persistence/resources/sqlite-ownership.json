@@ -2,11 +2,207 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/persistence/test__SQLiteAtomicRevisionStore.py",
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_reopens_exact_history.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_replays_original_after_head_advances.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_rejects_changed_idempotency.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_distinguishes_revision_and_cas.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_separates_streams_and_databases.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_serializes_competing_writers.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_reports_busy_without_retry.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_rolls_back_precommit_failure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_refuses_schema_triggers.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_survives_process_termination.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_reconciles_lost_acknowledgement.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_reports_only_conflicting_expectations.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_accepts_independent_sql_fixture.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_refuses_corrupt_closure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_retains_readable_corrupt_identities.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_refuses_unsupported_versions.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_preserves_existing_nonstore_content.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_preserves_full_identity_and_payload.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_rejects_over_cap_without_partial_write.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_distinguishes_setup_and_observation.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__read_reports_native_path_rejection.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__commit_keeps_confirmation_on_close_trouble.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__constructor_is_immutable_and_effect_free.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__constructor_rejects_noninteger_limits.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__constructor_rejects_out_of_range_limits.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__constructor_requires_absolute_path.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__operations_reject_wrong_types_before_io.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/sqlite/test__SQLiteAtomicRevisionStore__results_retain_immutable_correlations.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "SQLiteAtomicRevisionStore"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/persistence/test__init__exports.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "artifact": "public persistence package surface and SQLite dependency boundary"
     }
   ]
 }

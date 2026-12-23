@@ -27,7 +27,7 @@ The class remains abstract until all inherited identity properties and
 | Kind | Path or node | Evidence |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic/model.py:Periodic2DDefectModel` | Nominal 2D defect category |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel::test_inheritance__defect_models__remain_dimension_specific` | Defect/dimension inheritance |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel::test_inheritance__defect_models__remain_dimension_specific` | Defect/dimension inheritance |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic/model.rst` | Public parent-identity boundary |
 
 ## Dependencies, provenance, and evidence

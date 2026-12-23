@@ -38,7 +38,7 @@ effective model, execution record, provenance record, or acceptance result.
 
 `TestPeriodic1DIsolatedBandCampaignJsonSerializer::test_method__deserialize_serialize__preserves_retained_definition`
 in
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/isolated/test__Periodic1DIsolatedBandCampaignJsonSerializer.py`
+`python/tests/ksdft2effmass/periodic1d/campaign/isolated/definition/test__Periodic1DIsolatedBandCampaignJsonSerializer.py`
 binds the defining module and retained controls. Exact intrinsic validation nodes in
 `test__Periodic1DIsolatedBandCampaignDefinition.py` are:
 

@@ -28,8 +28,8 @@ from their finite represented Hamiltonians and campaigns.
 | Kind | Path or node | Evidence |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic/model.py:Periodic2DModel` | Exact nominal 2D branch |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel::test_inheritance__dimensions__uses_nominal_branches` | Nominal membership separation |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel::test_property__spatial_dimension__returns_exact_built_in_identity` | Exact built-in dimension |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel::test_inheritance__dimensions__uses_nominal_branches` | Nominal membership separation |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel::test_property__spatial_dimension__returns_exact_built_in_identity` | Exact built-in dimension |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic/model.rst` | Supported API |
 
 ## Provenance, evidence, and limitations

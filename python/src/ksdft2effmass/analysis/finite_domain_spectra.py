@@ -16,10 +16,19 @@ from ksdft2effmass.operators import (
 
 
 class BoundStateSelectionStatus(StrEnum):
-    """Whether the retained lowest-eigenpair window completes below-edge counting."""
+    """Whether the admitted record spans the full represented spectrum."""
 
     COMPLETE_BELOW_EDGE = "complete_below_edge"
     INCOMPLETE_SELECTED_WINDOW = "incomplete_selected_window"
+
+
+def _status_from_coverage(
+    eigenpairs: ComplexHermitianEigenpairResult,
+) -> BoundStateSelectionStatus:
+    # A passing residual and a LOWEST label do not rule out omitted lower states.
+    if eigenpairs.selected_count == eigenpairs.full_dimension:
+        return BoundStateSelectionStatus.COMPLETE_BELOW_EDGE
+    return BoundStateSelectionStatus.INCOMPLETE_SELECTED_WINDOW
 
 
 @dataclass(frozen=True, slots=True)
@@ -98,16 +107,7 @@ class HostEdgeBoundStateResult:
             raise ValueError("binding energies must be host-edge referenced")
         if type(self.selection_status) is not BoundStateSelectionStatus:
             raise TypeError("selection_status must be BoundStateSelectionStatus")
-        complete = (
-            self.eigenpairs.selected_count == self.eigenpairs.full_dimension
-            or len(self.selected_indices) < self.eigenpairs.selected_count
-        )
-        expected_status = (
-            BoundStateSelectionStatus.COMPLETE_BELOW_EDGE
-            if complete
-            else BoundStateSelectionStatus.INCOMPLETE_SELECTED_WINDOW
-        )
-        if self.selection_status is not expected_status:
+        if self.selection_status is not _status_from_coverage(self.eigenpairs):
             raise ValueError(
                 "selection_status must agree with retained spectral coverage"
             )
@@ -119,7 +119,7 @@ class HostEdgeBoundStateResult:
 
     @property
     def below_edge_state_count(self) -> int:
-        """Return retained count, exact only when spectral coverage is complete."""
+        """Count supplied values below the cutoff, not any omitted states."""
         return len(self.selected_indices)
 
     @property
@@ -134,7 +134,12 @@ class HostEdgeBoundStateResult:
 
 
 class HostEdgeBoundStateAnalyzer:
-    """Classify retained lowest eigenvalues relative to one explicit host edge."""
+    """Select supplied eigenvalues strictly below the host edge minus threshold.
+
+    A partial record reports only the observed selection, even when it contains
+    values at or above the cutoff. Completeness describes represented coverage;
+    it does not bound cutoff errors or establish physical binding.
+    """
 
     __slots__ = ()
 
@@ -175,20 +180,11 @@ class HostEdgeBoundStateAnalyzer:
                 np.asarray(selected_indices, dtype=np.int64)
             ]
         )
-        complete = (
-            eigenpairs.selected_count == eigenpairs.full_dimension
-            or len(selected_indices) < eigenpairs.selected_count
-        )
-        status = (
-            BoundStateSelectionStatus.COMPLETE_BELOW_EDGE
-            if complete
-            else BoundStateSelectionStatus.INCOMPLETE_SELECTED_WINDOW
-        )
         return HostEdgeBoundStateResult(
             eigenpair_residuals,
             host_edge,
             threshold,
             selected_indices,
             VectorQuantity(binding, host_edge.energy.unit),
-            status,
+            _status_from_coverage(eigenpairs),
         )

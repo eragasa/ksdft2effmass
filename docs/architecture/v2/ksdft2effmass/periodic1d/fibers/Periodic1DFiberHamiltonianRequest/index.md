@@ -20,6 +20,6 @@ The finite and untruncated state-space identities must differ.
 
 ## Evidence
 
-`python/tests/software_verification/ksdft2effmass/periodic1d/test__Periodic1DFiberHamiltonianRequest.py`
+`python/tests/ksdft2effmass/periodic1d/fibers/test__Periodic1DFiberHamiltonianRequest.py`
 checks positive identity retention and rejects mismatched parent and state-space
 identities. These are software checks, not scientific validation.

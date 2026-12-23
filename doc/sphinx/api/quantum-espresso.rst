@@ -15,24 +15,22 @@ The immutable
 classes represent four distinct reusable scientific operations.  Each retains one
 exact
 :class:`~ksdft2effmass.integration.quantum_espresso.QuantumEspressoExecutionInput`,
-uses a fixed Task-definition identity, validates its Workflow and predecessor-state
-correlations, and delegates through an explicitly injected backend-neutral
-:class:`~ksdft2effmass.calculators.dft.pw.AbstractPlaneWaveCalculator`.  SCF has no
-predecessor; NSCF requires ``scf_result``; band-path requires
-``predecessor_result``; and bands extraction requires ``band_path_result``.  A
-downstream predecessor must be a mechanically completed ``pw`` result with exact
-native-state manifest lineage.  These conditions establish continuation eligibility
-only, not numerical convergence or scientific acceptance.  DOS remains deferred.
+uses a fixed Task-definition identity, and validates operation-specific input
+requirements. These definition-only Tasks do not retain or invoke a calculator.
+SCF has no predecessor native-state reference. The other three Tasks each require
+one such reference in their execution input. This validation does not establish
+numerical convergence or scientific acceptance. DOS remains deferred.
 
 The immutable
 :class:`~ksdft2effmass.integration.quantum_espresso.QuantumEspressoSimulation`
-composition binds one of those Tasks, its equal exact execution input, the identical
-calculator object already injected into the Task, and a Workflow
-:class:`~ksdft2effmass.workflows.AbstractSimulationDispatchEffect`.  The implemented
+composition binds one of those Tasks and its equal execution input to a separately
+selected :class:`~ksdft2effmass.calculators.dft.pw.AbstractPlaneWaveCalculator`
+and a Workflow :class:`~ksdft2effmass.workflows.AbstractSimulationDispatchEffect`.
 :class:`~ksdft2effmass.integration.quantum_espresso.LocalQuantumEspressoExecutor`
-satisfies that effect port.  The composition records the two distinct structural
-boundaries and selected immutable result class but does not invoke either boundary,
-adapt their call signatures, retain output state, or create execution authority.
+implements the effect port, not the calculator ABC. The composition does not invoke
+either dependency, adapt their signatures, retain output state, or grant execution
+authority. See :ref:`plane-wave-calculator-migration` for the change from the old
+calculator Protocol.
 
 The local boundary provides read-only preparation, identity-rechecked no-replace
 input and private-executable staging, bounded deterministic workspace snapshots with

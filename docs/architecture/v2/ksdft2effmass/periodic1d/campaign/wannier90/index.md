@@ -58,15 +58,15 @@ classes at
 
 The canonical software evidence is owned by these exact pytest classes:
 
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__Periodic1DWannier90EncodedDocuments.py::TestPeriodic1DWannier90EncodedDocuments`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__Periodic1DWannier90ResultJsonSerializer.py::TestPeriodic1DWannier90ResultJsonSerializer`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__Periodic1DWannier90CampaignWorkflow.py::TestPeriodic1DWannier90CampaignWorkflow`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__Periodic1DWannier90NativeArtifactGroup.py::TestPeriodic1DWannier90NativeArtifactGroup`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__Periodic1DWannier90NativeArtifactWorkflow.py::TestPeriodic1DWannier90NativeArtifactWorkflow`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__Periodic1DWannier90WilsonVerifier.py::TestPeriodic1DWannier90WilsonVerifier`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__Periodic1DWannier90VerifiedNativeWorkflow.py::TestPeriodic1DWannier90VerifiedNativeWorkflow`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__Periodic1DWannier90Integration.py::TestPeriodic1DWannier90Integration`; and
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/test__integration__wannier90_encoded_document_artifacts.py::TestPeriodic1DWannier90EncodedDocumentArtifacts`.
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/encoded_documents/test__Periodic1DWannier90EncodedDocuments.py::TestPeriodic1DWannier90EncodedDocuments`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/results/test__Periodic1DWannier90ResultJsonSerializer.py::TestPeriodic1DWannier90ResultJsonSerializer`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/correlation/test__Periodic1DWannier90CampaignWorkflow.py::TestPeriodic1DWannier90CampaignWorkflow`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/native_artifacts/test__Periodic1DWannier90NativeArtifactGroup.py::TestPeriodic1DWannier90NativeArtifactGroup`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/native_artifacts/test__Periodic1DWannier90NativeArtifactWorkflow.py::TestPeriodic1DWannier90NativeArtifactWorkflow`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/verification/test__Periodic1DWannier90WilsonVerifier.py::TestPeriodic1DWannier90WilsonVerifier`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/verified_workflow/test__Periodic1DWannier90VerifiedNativeWorkflow.py::TestPeriodic1DWannier90VerifiedNativeWorkflow`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/integration/test__Periodic1DWannier90Integration.py::TestPeriodic1DWannier90Integration`; and
+- `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/encoded_documents/test__integration__wannier90_encoded_document_artifacts.py::TestPeriodic1DWannier90EncodedDocumentArtifacts`.
 
 The ownership manifest is
 `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/resources/implementation-verification-ownership.json`.

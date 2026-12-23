@@ -30,17 +30,25 @@ representability, not continuum convergence or scientific validity.
 |---|---|
 | Class | `python/src/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.py::FiniteDifferenceBlochHamiltonian2DModel` |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.rst` |
-| Canonical test source | [`tests.py`](tests.py) |
+| First requirement | [`tests.py`](tests.py) |
 
 | Pytest node | Evidence established |
 |---|---|
-| `TestFiniteDifferenceBlochHamiltonian2DModelConstruction::test_construction_retains_complete_finite_representation_metadata` | Complete metadata, fixed conventions, unit correlation, and immutability |
-| `...::test_construction_rejects_potential_shape_and_unit_contradictions` | Shape and unit failures |
-| `...::test_construction_rejects_unrepresentable_kinetic_stencils` | Squared-spacing, coefficient, and kinetic-diagonal range failures |
-| `...::test_construction_rejects_overflow_from_kinetic_and_potential_sum` | Composed diagonal overflow failure |
+| `TestFiniteDifferenceBlochHamiltonian2DModel::test__FiniteDifferenceBlochHamiltonian2DModel__constructor_retains_metadata` | Complete metadata, fixed conventions, unit correlation, and immutability |
+| `...::test__FiniteDifferenceBlochHamiltonian2DModel__constructor_checks_potential` | Shape and unit failures |
+| `...::test__FiniteDifferenceBlochHamiltonian2DModel__constructor_checks_stencil_range` | Squared-spacing, coefficient, and kinetic-diagonal range failures |
+| `...::test__FiniteDifferenceBlochHamiltonian2DModel__constructor_rejects_sum_overflow` | Composed diagonal overflow failure |
 
-`tests.py` is a relative symlink to the single runnable software-verification module;
-there is no second architecture-only test implementation.
+`tests.py` is a relative symlink to the first requirement.
+
+The class test files are:
+
+| Requirement | Test source |
+|---|---|
+| `test__FiniteDifferenceBlochHamiltonian2DModel__constructor_retains_metadata` | [test__FiniteDifferenceBlochHamiltonian2DModel__constructor_retains_metadata.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DModel__constructor_retains_metadata.py) |
+| `test__FiniteDifferenceBlochHamiltonian2DModel__constructor_checks_potential` | [test__FiniteDifferenceBlochHamiltonian2DModel__constructor_checks_potential.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DModel__constructor_checks_potential.py) |
+| `test__FiniteDifferenceBlochHamiltonian2DModel__constructor_checks_stencil_range` | [test__FiniteDifferenceBlochHamiltonian2DModel__constructor_checks_stencil_range.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DModel__constructor_checks_stencil_range.py) |
+| `test__FiniteDifferenceBlochHamiltonian2DModel__constructor_rejects_sum_overflow` | [test__FiniteDifferenceBlochHamiltonian2DModel__constructor_rejects_sum_overflow.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DModel__constructor_rejects_sum_overflow.py) |
 
 ## Evidence and limitations
 

@@ -47,9 +47,9 @@ and reverse dependencies from PhysKit are prohibited.
 
 | Test path | Pytest node | Evidence class | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceComparisonRequest.py` | `TestPeriodic2DCommonSpaceComparisonRequest` | Software verification | Compatibility and alias preconditions |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceComparisonResult.py` | `TestPeriodic2DCommonSpaceComparisonResult` | Software verification | Immutable structure and intrinsic algebra |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceOperatorComparator__execute.py` | `TestPeriodic2DCommonSpaceOperatorComparatorExecute` | Software verification | Fail-closed complex128 transport range |
+| `python/tests/ksdft2effmass/periodic2d/compare/common_space/test__Periodic2DCommonSpaceComparisonRequest.py` | `TestPeriodic2DCommonSpaceComparisonRequest` | Software verification | Compatibility and alias preconditions |
+| `python/tests/ksdft2effmass/periodic2d/compare/common_space/test__Periodic2DCommonSpaceComparisonResult.py` | `TestPeriodic2DCommonSpaceComparisonResult` | Software verification | Immutable structure and intrinsic algebra |
+| `python/tests/ksdft2effmass/periodic2d/compare/common_space/test__Periodic2DCommonSpaceOperatorComparator__execute.py` | `TestPeriodic2DCommonSpaceOperatorComparatorExecute` | Software verification | Fail-closed complex128 transport range |
 | `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__common_space_oracle_records.py` | `TestPeriodic2DCommonSpaceOracleRecords` | Software verification | Bounded record, exact-node, dependency-direction, lifecycle-chain, record-digest, and reviewed-revision structure |
 | `python/tests/numerical_verification/ksdft2effmass/periodic2d/compare/test__common_space_oracle_qualification.py` | `TestPeriodic2DCommonSpaceOracleQualification` | Qualification evidence | Independent finite DFT, stencil-action, cosine-transfer, and alias-boundary checks bound to reviewed revision `f37e5d722f8c9007d8ea55c06e808c9c73bf775d` |
 | `python/tests/numerical_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceOperatorComparator.py` | `TestPeriodic2DCommonSpaceOperatorComparator` | Bounded numerical verification after proposal acceptance | Consumers of qualified DFT isometry/unitarity, finite-difference dispersion, and resolved cosine-transfer records |

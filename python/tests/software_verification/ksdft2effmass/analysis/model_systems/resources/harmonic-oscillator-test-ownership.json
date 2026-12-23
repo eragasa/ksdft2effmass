@@ -2,168 +2,266 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/numerical_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorComparator__analytical_pullback.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/comparison/test__HarmonicOscillatorComparator__execute_matches_analytic_pullback.py",
       "mode": "class_owned",
       "evidence_class": "numerical_verification",
       "evidence_profile": "claim_bearing",
       "sut": "HarmonicOscillatorComparator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__DirichletBoundaryCondition.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/boundary_conditions/test__DirichletBoundaryCondition__is_homogeneous_checks_exact_zero.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "DirichletBoundaryCondition"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__DirichletInterval.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/intervals/test__DirichletInterval__constructor_preserves_grid_and_boundary.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "DirichletInterval"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorAnalytical.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorAnalytical__exports_analytical_model.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorAnalytical"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorComparator.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorAnalytical__number_state_samples_match_oracle.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorAnalytical"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorAnalytical__number_state_energies_keep_unit.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorAnalytical"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/comparison/test__HarmonicOscillatorComparator__exports_comparator.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorComparator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorComparisonRequest.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/comparison/test__HarmonicOscillatorComparator__execute_requires_bound_request.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorComparisonRequest__exports_comparison_request.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorComparisonRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorComparisonResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorComparisonRequest__constructor_rejects_model_mismatch.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorComparisonRequest"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorComparisonResult__exports_comparison_result.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorComparisonResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorFiniteDifference.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorComparisonResult__fields_store_immutable_arrays.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorComparisonResult"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorFiniteDifference__exports_finite_difference_model.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorFiniteDifference"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorLadderOperators.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorFiniteDifference__hamiltonian_uses_bound_interval.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorFiniteDifference"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorFiniteDifference__grid_spacing_converts_length.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorFiniteDifference"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorLadderOperators__exports_ladder_model.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorLadderOperators"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorNondimensionalizer.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorLadderOperators__hamiltonian_keeps_ladder_contract.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorLadderOperators"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorLadderOperators__hamiltonian_keeps_energy_unit.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorLadderOperators"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorNondimensionalizer__execute_attaches_unitless.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorNondimensionalizer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__HarmonicOscillatorParameters.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorParameters__exports_parameters.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorParameters"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__MatrixQuantity.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/harmonic_oscillator/model/test__HarmonicOscillatorParameters__constructor_checks_units.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "HarmonicOscillatorParameters"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__MatrixQuantity__constructor_copies_immutable_matrix.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "MatrixQuantity"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__PhysicalUnit.py",
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__PhysicalUnit__constructor_requires_physical_unit.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PhysicalUnit"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__PintUnitConverter.py",
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__PintUnitConverter__convert_scalar_checks_unit_and_scale.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PintUnitConverter"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__ScalarQuantity.py",
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__PintUnitConverter__convert_sparse_matrix_keeps_csr.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "PintUnitConverter"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__PintUnitConverter__convert_complex_matrix_keeps_values.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "PintUnitConverter"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__PintUnitConverter__convert_complex_sparse_matrix_keeps_values.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "PintUnitConverter"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__ScalarQuantity__constructor_checks_magnitude_and_unit.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ScalarQuantity"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__UniformCartesianGrid1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/cartesian_grids/test__UniformCartesianGrid1D__exports_grid.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "UniformCartesianGrid1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__UniformCartesianGrid2D.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/cartesian_grids/test__UniformCartesianGrid1D__interior_coordinates_keep_order_and_unit.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "UniformCartesianGrid1D"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/cartesian_grids/test__UniformCartesianGrid2D__shape_uses_ij_order.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "UniformCartesianGrid2D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__UniformCartesianGrid3D.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/cartesian_grids/test__UniformCartesianGrid3D__shape_uses_ij_order.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "UniformCartesianGrid3D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__Unitless.py",
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__Unitless__expression_is_dimensionless.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Unitless"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/test__VectorQuantity.py",
+      "path": "python/tests/ksdft2effmass/operators/quantities/test__VectorQuantity__constructor_copies_immutable_vector.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "VectorQuantity"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/qho1d/test__HarmonicOscillatorStudyEvaluator.py",
+      "path": "python/tests/ksdft2effmass/campaigns/qho1d/evaluation/test__HarmonicOscillatorStudyEvaluator.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorStudyEvaluator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/qho1d/test__HarmonicOscillatorStudyInputDeserializer.py",
+      "path": "python/tests/ksdft2effmass/campaigns/qho1d/input/test__HarmonicOscillatorStudyInputDeserializer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorStudyInputDeserializer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/qho1d/test__HarmonicOscillatorStudyResultSerializer.py",
+      "path": "python/tests/ksdft2effmass/campaigns/qho1d/serialization/test__HarmonicOscillatorStudyResultSerializer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HarmonicOscillatorStudyResultSerializer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/qho1d/test__qho1d_legacy_import.py",
+      "path": "python/tests/ksdft2effmass/campaigns/qho1d/test__qho1d_legacy_import.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

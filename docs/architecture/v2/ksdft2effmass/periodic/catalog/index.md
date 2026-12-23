@@ -60,7 +60,7 @@ DataObject.
 
 | Test path | Pytest node | Evidence class | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicToyModelCatalog.py` | `TestPeriodicToyModelCatalog` | Software verification | Order, immutability, role, identity, uniqueness, exact scalar types, and nominal membership |
+| `python/tests/ksdft2effmass/periodic/catalog/test__PeriodicToyModelCatalog.py` | `TestPeriodicToyModelCatalog` | Software verification | Order, immutability, role, identity, uniqueness, exact scalar types, and nominal membership |
 
 The test models are synthetic fixtures used only to establish software behavior.
 

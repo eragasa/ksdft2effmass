@@ -39,12 +39,12 @@ adequacy, retained-space selection, and campaign acceptance remain separate.
 | Kind | Path or node | Established behavior |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves.py:PlaneWaveBlochHamiltonian2DModel` | Finite representation definition |
-| Test | `TestPlaneWaveBlochHamiltonian2DModel::test_properties__square_cutoff__exposes_declared_basis_identity` | Ordering, dimension, spin, coefficients, exact zero, non-membership in `PeriodicModel` |
-| Test | `TestPlaneWaveBlochHamiltonian2DModel::test_construction__missing_conjugate_partner__raises_value_error` | Reality-condition rejection |
+| Test | `TestPlaneWaveBlochHamiltonian2DModel::test__PlaneWaveBlochHamiltonian2DModel__properties_expose_square_basis` | Ordering, dimension, spin, coefficients, exact zero, non-membership in `PeriodicModel` |
+| Test | `TestPlaneWaveBlochHamiltonian2DModel::test__PlaneWaveBlochHamiltonian2DModel__constructor_requires_conjugate_pair` | Reality-condition rejection |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves.rst` | Full mathematics, units, algorithm, and evidence |
 
 Tests reside under
-`python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/`.
+`python/tests/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves/`.
 
 ## Provenance and evidence
 

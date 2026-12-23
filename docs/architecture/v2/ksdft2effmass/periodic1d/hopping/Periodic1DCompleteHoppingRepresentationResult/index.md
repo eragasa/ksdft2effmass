@@ -35,7 +35,7 @@ operator or transform.
 | Kind | Path or node | Established behavior |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic1d/hopping.py:Periodic1DCompleteHoppingRepresentationResult` | Exact route binding and rank check |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic1d/test__hopping_construction_routes.py::TestPeriodic1DHoppingConstructionRoutes::test_artifact__complete_transform__is_operator_representation` | Exact operator/transform identity and type distinction |
+| Test | `python/tests/ksdft2effmass/periodic1d/test__hopping_construction_routes.py::TestPeriodic1DHoppingConstructionRoutes::test_artifact__complete_transform__is_operator_representation` | Exact operator/transform identity and type distinction |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic1d/hopping.rst` | Complete representation versus effective model |
 
 ## Provenance and evidence

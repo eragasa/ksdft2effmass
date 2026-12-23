@@ -33,7 +33,7 @@ error acceptance, or scientific validation.
 
 | Pytest node | Evidence class | Oracle and comparator |
 |---|---|---|
-| `TestFiniteDifferenceBlochHamiltonian2DConstructor::test_execute_matches_declared_stencil_and_directed_bloch_seams` | Numerical verification | Analytic selected entries; exact structural assertions and complex absolute tolerance `2e-15` |
+| `TestFiniteDifferenceBlochHamiltonian2DConstructor::test__FiniteDifferenceBlochHamiltonian2DConstructor__execute_matches_stencil` | Numerical verification | Analytic selected entries; exact structural assertions and complex absolute tolerance `2e-15` |
 
 The synthetic case uses a five-by-five Euclidean grid, unitless scale `1.7`, explicit
 real potential samples, and two nonzero seam phases. It checks diagonal and neighbor

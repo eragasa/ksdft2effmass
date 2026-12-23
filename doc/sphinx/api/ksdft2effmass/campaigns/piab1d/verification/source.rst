@@ -62,7 +62,7 @@ Implementation and evidence
 
 The implementation is
 ``python/src/ksdft2effmass/campaigns/piab1d/verification/source.py``. Tests are under
-``python/tests/software_verification/ksdft2effmass/campaigns/piab1d/``. Retained
+``python/tests/ksdft2effmass/campaigns/piab1d/``. Retained
 provenance is under ``calculations/research-monograph/particle-in-box/``.
 
 A digest match proves byte identity with the declared file. It does not prove that the

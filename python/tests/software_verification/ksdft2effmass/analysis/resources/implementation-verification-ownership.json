@@ -2,137 +2,242 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/numerical_verification/ksdft2effmass/analysis/test__aligned_band_comparison_probe.py",
-      "mode": "artifact_owned",
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_accepts_exact_tolerance_boundary.py",
+      "mode": "class_owned",
       "evidence_class": "numerical_verification",
       "evidence_profile": "claim_bearing",
-      "artifact": "the private aligned band-comparison probe"
+      "sut": "BandStructureComparator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__band_comparison_internal_slice.py",
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_reports_supplied_maximum.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_rejects_missing_prerequisites.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_orders_incompatibility_findings.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_includes_tolerance_boundary.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparisonResult__constructor_rejects_false_structure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparisonResult"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/test__init__exports.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
-      "artifact": "private normalized-band comparison contract"
+      "artifact": "analysis package-root export inventory and submodule boundaries"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundaryPhaseStudyResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__BandStructureComparator__execute_raises_on_overflow.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BandStructureComparator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/band_comparison/test__integration__band_comparison_exports.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "artifact": "supported band-comparison submodule exports"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__BoundaryPhaseStudyResult__constructor_keeps_absent_state_metrics.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundaryPhaseStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteDomainMeasureStudyResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__FiniteDomainMeasureStudyResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteDomainMeasureStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteDomainOrientationStudyResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__FiniteDomainOrientationStudyResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteDomainOrientationStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteDomainScalarMetric.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__FiniteDomainScalarMetric__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteDomainScalarMetric"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteDomainShapeStudyResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__FiniteDomainShapeStudyResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteDomainShapeStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundStateProjectorConstructor.py",
+      "path": "python/tests/ksdft2effmass/analysis/bound_subspaces/test__BoundStateProjectorConstructor__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundStateProjectorConstructor"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundStateProjectorResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/bound_subspaces/test__BoundStateProjectorResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundStateProjectorResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundSubspaceLocalizationAnalyzer.py",
+      "path": "python/tests/ksdft2effmass/analysis/bound_subspaces/test__BoundSubspaceLocalizationAnalyzer__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundSubspaceLocalizationAnalyzer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundSubspaceLocalizationResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/bound_subspaces/test__BoundSubspaceLocalizationResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundSubspaceLocalizationResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__HostEdgeBoundStateAnalyzer.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_spectra/test__HostEdgeBoundStateAnalyzer__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HostEdgeBoundStateAnalyzer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__HostEdgeBoundStateResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_spectra/test__HostEdgeBoundStateResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HostEdgeBoundStateResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__HostEdgeReference.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_spectra/test__HostEdgeReference__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HostEdgeReference"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__MinimumImageChebyshevPartition.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_locality/test__MinimumImageChebyshevPartition__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "MinimumImageChebyshevPartition"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__MinimumImageChebyshevPartitioner.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_locality/test__MinimumImageChebyshevPartitioner__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "MinimumImageChebyshevPartitioner"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__SparseLocalityResidualAnalyzer.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_locality/test__SparseLocalityResidualAnalyzer__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SparseLocalityResidualAnalyzer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__SparseLocalityResidualResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_locality/test__SparseLocalityResidualResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SparseLocalityResidualResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__qoi_reference_target_contract.py",
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__ScalarQuantityOfInterestDefinition__constructor_preserves_qoi_fields.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ScalarQuantityOfInterestDefinition"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__ScalarQuantityOfInterestDefinition__constructor_rejects_invalid_metadata.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ScalarQuantityOfInterestDefinition"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__DftScalarQuantityOfInterestReferenceTarget__constructor_binds_evidence.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "DftScalarQuantityOfInterestReferenceTarget"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__ScalarQuantityOfInterestEvaluationFailure__constructor_keeps_failure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ScalarQuantityOfInterestEvaluationFailure"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/qoi/test__integration__qoi_evaluation_and_target_admission.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
-      "artifact": "public scalar QoI and DFT reference target"
+      "artifact": "scalar evaluation and DFT reference-target admission"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/spectral_dispersion/test__SpectralDispersionContrast__properties_report_observed_contrast.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "SpectralDispersionContrast"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/spectral_dispersion/test__SpectralDispersionContrast__properties_keep_failed_high_mode.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "SpectralDispersionContrast"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/spectral_dispersion/test__SpectralDispersionContrast__constructor_rejects_nonfloat_errors.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "SpectralDispersionContrast"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/spectral_dispersion/test__SpectralDispersionContrast__constructor_rejects_overlap.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "SpectralDispersionContrast"
     }
   ]
 }

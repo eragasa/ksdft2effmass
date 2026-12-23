@@ -59,7 +59,7 @@ family and is not a generic operator-alignment proof.
 
 | Test path | Pytest node | Evidence class | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceComparisonRequest.py` | `TestPeriodic2DCommonSpaceComparisonRequest::test_construction__compatible_results__retains_common_dimension` | Software verification | Compatible pair and dimension |
+| `python/tests/ksdft2effmass/periodic2d/compare/common_space/test__Periodic2DCommonSpaceComparisonRequest.py` | `TestPeriodic2DCommonSpaceComparisonRequest::test_construction__compatible_results__retains_common_dimension` | Software verification | Compatible pair and dimension |
 | same | `TestPeriodic2DCommonSpaceComparisonRequest::test_construction__different_model__raises_value_error` | Software verification | Parent mismatch rejection |
 | same | `TestPeriodic2DCommonSpaceComparisonRequest::test_construction__different_momentum__raises_value_error` | Software verification | Bloch-fiber mismatch rejection |
 | same | `TestPeriodic2DCommonSpaceComparisonRequest::test_construction__aliased_basis__raises_value_error` | Software verification | Alias-precondition rejection |

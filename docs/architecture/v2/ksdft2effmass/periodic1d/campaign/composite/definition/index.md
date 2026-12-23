@@ -22,4 +22,4 @@ only. It does not establish historical execution, parent convergence, spectral
 isolation, retention adequacy, provenance, scientific validation, UQ, or acceptance.
 
 Routine class-owned evidence is
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaignDefinition.py::TestPeriodic1DCompositeCampaignDefinition`.
+`python/tests/ksdft2effmass/periodic1d/campaign/composite/definition/test__Periodic1DCompositeCampaignDefinition.py::TestPeriodic1DCompositeCampaignDefinition`.

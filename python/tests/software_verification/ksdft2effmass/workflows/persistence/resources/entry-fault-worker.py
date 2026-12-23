@@ -7,9 +7,10 @@ adaptation; process termination intentionally occurs before the fake effect.
 import sys
 from pathlib import Path
 
-# Match the test package's existing ``control`` module identity.
-sys.path.insert(0, str(Path(__file__).parents[2]))
-from control import (  # noqa: E402
+# Resolve the source-mirrored test package and its repository-path helper.
+test_root = Path(__file__).resolve().parents[5]
+sys.path[:0] = [str(test_root / "ksdft2effmass"), str(test_root)]
+from workflows.control.dispatch import (  # noqa: E402
     test__WorkflowRunDispatchEntryCommitter as entry_evidence,
 )
 

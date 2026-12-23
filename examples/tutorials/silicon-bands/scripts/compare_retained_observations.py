@@ -11,12 +11,10 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
-from ksdft2effmass.analysis._band_comparison import (
+from ksdft2effmass.analysis.band_comparison import (
     BandComparisonSpecification,
-    BandStructureComparator,
-)
-from ksdft2effmass.analysis._band_observations import (
     BandEnergyUnit,
+    BandStructureComparator,
     BandStructureObservation,
     BandStructureObservationIdentity,
     DftBackend,
@@ -60,7 +58,7 @@ class RetainedSiliconTutorialValues:
 
 
 class RetainedSiliconTutorialObservationAdapter:
-    """Adapt the two exact maintained observation shapes to the private slice."""
+    """Adapt the maintained observations for comparison and private CPN replay."""
 
     def execute(
         self,

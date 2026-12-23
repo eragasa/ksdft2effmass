@@ -60,7 +60,7 @@ The defining source is
 ``python/src/ksdft2effmass/campaigns/piab1d/verification/convergence.py``. The retained
 input and result, protocol, verifier CLI, and checksum catalog are under
 ``calculations/research-monograph/particle-in-box/``. Maintained software evidence is in
-``python/tests/software_verification/ksdft2effmass/campaigns/piab1d/``. Appendix D of the
+``python/tests/ksdft2effmass/campaigns/piab1d/``. Appendix D of the
 research monograph owns the scientific-methodology narrative and cites John C.
 Strikwerda, *Finite Difference Schemes and Partial Differential Equations*, second
 edition, SIAM, 2004, DOI `10.1137/1.9780898717938

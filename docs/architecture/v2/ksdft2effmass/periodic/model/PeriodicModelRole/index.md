@@ -35,8 +35,8 @@ not mutate it.
 | Kind | Path or node | Established responsibility |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic/model.py:PeriodicModelRole` | Closed role enum |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel` | Concrete nominal models return exact roles |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicToyModelCatalog.py::TestPeriodicToyModelCatalog::test_constructor__model_role__requires_exact_enum_type` | Role strings cannot substitute for enum members |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel` | Concrete nominal models return exact roles |
+| Test | `python/tests/ksdft2effmass/periodic/catalog/test__PeriodicToyModelCatalog.py::TestPeriodicToyModelCatalog::test_constructor__model_role__requires_exact_enum_type` | Role strings cannot substitute for enum members |
 
 ## Sphinx mapping
 

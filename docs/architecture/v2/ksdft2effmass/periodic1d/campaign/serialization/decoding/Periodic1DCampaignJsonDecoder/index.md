@@ -26,7 +26,7 @@ acceptance from names, shapes, paths, or payload content.
 
 ## Evidence
 
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__Periodic1DCampaignJsonDecoder.py`
+`python/tests/ksdft2effmass/periodic1d/campaign/serialization/decoding/test__Periodic1DCampaignJsonDecoder.py`
 contains claim-bearing class-owned tests for strict document and primitive adaptation.
 `test__integration__periodic_1d_encoded_result_document_artifacts.py` separately checks
 the canonical route and former-route absence. Exact test ownership is recorded in the

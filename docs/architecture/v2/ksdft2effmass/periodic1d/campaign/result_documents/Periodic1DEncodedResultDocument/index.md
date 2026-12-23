@@ -108,8 +108,8 @@ Shared immutable JSON evidence:
 - `SV-SERIALIZATION-IMMUTABLE-JSON-001` through
   `SV-SERIALIZATION-IMMUTABLE-JSON-004` verify exact recursive immutable containers,
   strict wire rejection, canonical round trips, defensive conversion, and explicit
-  binary64 overflow at
-  `python/tests/software_verification/ksdft2effmass/serialization/test__ImmutableJsonCodec.py`.
+  binary64 overflow under
+  `python/tests/ksdft2effmass/serialization/json/immutable/`.
 
 Row-specific routine class-owned evidence:
 
@@ -125,10 +125,10 @@ Row-specific routine class-owned evidence:
 Exact pytest nodes:
 
 ```text
-python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__Periodic1DEncodedResultJsonSerializer.py::TestPeriodic1DEncodedResultJsonSerializer::test_contract__defines_explicit_wire_kinds_and_document_fields
-python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__Periodic1DEncodedResultJsonSerializer.py::TestPeriodic1DEncodedResultJsonSerializer::test_methods__preserve_source_bytes_and_emit_canonical_json
-python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__Periodic1DEncodedResultJsonSerializer.py::TestPeriodic1DEncodedResultJsonSerializer::test_construction__rejects_unbound_or_mutable_source_identity
-python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__Periodic1DEncodedResultJsonSerializer.py::TestPeriodic1DEncodedResultJsonSerializer::test_methods__reject_wrong_or_mismatched_wire_kinds
+python/tests/ksdft2effmass/periodic1d/campaign/result_documents/test__Periodic1DEncodedResultJsonSerializer.py::TestPeriodic1DEncodedResultJsonSerializer::test_contract__defines_explicit_wire_kinds_and_document_fields
+python/tests/ksdft2effmass/periodic1d/campaign/result_documents/test__Periodic1DEncodedResultJsonSerializer.py::TestPeriodic1DEncodedResultJsonSerializer::test_methods__preserve_source_bytes_and_emit_canonical_json
+python/tests/ksdft2effmass/periodic1d/campaign/result_documents/test__Periodic1DEncodedResultJsonSerializer.py::TestPeriodic1DEncodedResultJsonSerializer::test_construction__rejects_unbound_or_mutable_source_identity
+python/tests/ksdft2effmass/periodic1d/campaign/result_documents/test__Periodic1DEncodedResultJsonSerializer.py::TestPeriodic1DEncodedResultJsonSerializer::test_methods__reject_wrong_or_mismatched_wire_kinds
 ```
 
 Artifact-owned integration evidence:
@@ -142,8 +142,8 @@ Artifact-owned integration evidence:
 Exact pytest nodes:
 
 ```text
-python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__integration__periodic_1d_encoded_result_document_artifacts.py::TestPeriodic1DEncodedResultDocumentArtifacts::test_retained_artifacts__preserve_exact_sources_and_catalog_identities
-python/tests/software_verification/ksdft2effmass/periodic1d/campaign/test__integration__periodic_1d_encoded_result_document_artifacts.py::TestPeriodic1DEncodedResultDocumentArtifacts::test_public_routes__share_defining_classes_without_retired_names
+python/tests/ksdft2effmass/periodic1d/campaign/result_documents/test__integration__periodic_1d_encoded_result_document_artifacts.py::TestPeriodic1DEncodedResultDocumentArtifacts::test_retained_artifacts__preserve_exact_sources_and_catalog_identities
+python/tests/ksdft2effmass/periodic1d/campaign/result_documents/test__integration__periodic_1d_encoded_result_document_artifacts.py::TestPeriodic1DEncodedResultDocumentArtifacts::test_public_routes__share_defining_classes_without_retired_names
 ```
 
 The first integration node is parameterized once per named wire.
