@@ -124,7 +124,8 @@ The coordinated implementation updates at least these maintained evidence surfac
 
 - the plane-wave ABC suite at `python/tests/ksdft2effmass/calculators/dft/pw/calculator/test__AbstractPlaneWaveCalculator__execute.py` and the calculator package export suites at `python/tests/ksdft2effmass/calculators/test__init__exports.py` and `python/tests/ksdft2effmass/calculators/dft/pw/test__init__exports.py`;
 - the three operator representation test modules and their ownership resource;
-- `persistence/test__SQLiteAtomicRevisionStore.py` and `test__store_contract.py`;
+- `persistence/test__SQLiteAtomicRevisionStore.py` and the backend-neutral store
+  contract tests under `python/tests/ksdft2effmass/persistence/store/`;
 - Workflow model, observation, control, persistence, public-API, and engine tests;
 - QE Task, Simulation, executor, observation-adapter, result-codec, execution-contract,
   and dependency-direction tests;

@@ -43,9 +43,9 @@ that every affected module already imports the ABC owner.
 | Declaration/export | `persistence/store.py:AtomicRevisionStore`; `persistence/__init__.py` | Rename/export nominal ABC only; make `read` and `commit` abstract. |
 | Production implementation | `persistence/sqlite.py:SQLiteAtomicRevisionStore` | Inherit explicitly. |
 | Production consumer | `workflows/persistence.py:WorkflowRunAtomicRepository.store` and constructor check | Annotate/check `AbstractAtomicRevisionStore`. |
-| Positive test doubles | `CompleteStore` in `persistence/test__store_contract.py`; `CountingStore` in `workflows/persistence/test__WorkflowRunAtomicRepository__nested_history.py`; `Store` in `test__WorkflowRunAtomicRepository.py` | Inherit explicitly. |
-| Negative test double | `ReadOnlyStore` in `persistence/test__store_contract.py` | Remain non-nominal and be rejected. |
-| Evidence | `persistence/test__SQLiteAtomicRevisionStore.py`, `test__store_contract.py`, and the two Workflow repository modules above | Replace structural-conformance assertions with nominal acceptance/lookalike rejection and retired-name absence. |
+| Positive test doubles | `CompleteStore` in `python/tests/ksdft2effmass/persistence/store/test__AbstractAtomicRevisionStore__requires_nominal_inheritance.py`; `CountingStore` in `workflows/persistence/test__WorkflowRunAtomicRepository__nested_history.py`; `Store` in `test__WorkflowRunAtomicRepository.py` | Inherit explicitly. |
+| Negative test double | `StoreLookalike` in the same nominal inheritance test | Remain non-nominal and be rejected. |
+| Evidence | `persistence/test__SQLiteAtomicRevisionStore.py`, the backend-neutral tests in `python/tests/ksdft2effmass/persistence/store/`, and the two Workflow repository modules above | Replace structural-conformance assertions with nominal acceptance/lookalike rejection and retired-name absence. |
 
 ## Dispatch ABCs
 
