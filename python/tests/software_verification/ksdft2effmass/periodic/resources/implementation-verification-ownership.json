@@ -2,28 +2,28 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic/test__periodic_contracts.py",
+      "path": "python/tests/ksdft2effmass/integration/periodic/test__periodic_contracts.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "artifact": "periodic public API, scientific retention, structures, and electronic sampling"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicRetainedSubspaceConstructor.py",
+      "path": "python/tests/ksdft2effmass/periodic/retention/test__PeriodicRetainedSubspaceConstructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PeriodicRetainedSubspaceConstructor"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicRetainedOperatorConstructor.py",
+      "path": "python/tests/ksdft2effmass/periodic/retention/test__PeriodicRetainedOperatorConstructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "PeriodicRetainedOperatorConstructor"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicRepresentedRetainedOperatorConstructor.py",
+      "path": "python/tests/ksdft2effmass/periodic/retention/test__PeriodicRepresentedRetainedOperatorConstructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

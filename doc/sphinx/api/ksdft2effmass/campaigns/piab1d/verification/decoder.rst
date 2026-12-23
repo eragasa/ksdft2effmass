@@ -27,7 +27,7 @@ run calculations, or establish numerical or scientific validity.
 The defining source is
 ``python/src/ksdft2effmass/campaigns/piab1d/verification/decoder.py``. Negative scalar-
 coercion evidence is maintained with ``Piab1dResultsVerifier`` tests under
-``python/tests/software_verification/ksdft2effmass/campaigns/piab1d/``. This wire policy
+``python/tests/ksdft2effmass/campaigns/piab1d/``. This wire policy
 is repository-derived and uses no external scientific reference.
 
 API

@@ -27,7 +27,7 @@ implemented.
 | Kind | Path or node | Evidence |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic/model.py:Periodic3DDefectModel` | Nominal 3D defect category |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py::TestPeriodicModel::test_inheritance__defect_models__remain_dimension_specific` | Defect/dimension inheritance and synthetic parent identity |
+| Test | `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py::TestPeriodicModel::test_inheritance__defect_models__remain_dimension_specific` | Defect/dimension inheritance and synthetic parent identity |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic/model.rst` | Public parent-identity boundary |
 
 ## Dependencies, provenance, and evidence

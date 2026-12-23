@@ -10,14 +10,14 @@
       "sut": "Periodic2DTopologicalPhaseSweepCampaign and calculation/correlation/verification operations"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic2d/run/topological/phase_sweep/test__Periodic2DTopologicalPhaseSweepEncodedDocuments.py",
+      "path": "python/tests/ksdft2effmass/periodic2d/run/topological/phase_sweep/encoded_documents/test__Periodic2DTopologicalPhaseSweepEncodedDocuments.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Periodic2DTopologicalPhaseSweepEncodedDocuments"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic2d/run/topological/phase_sweep/test__integration__periodic_2d_topological_phase_sweep_encoded_document_artifacts.py",
+      "path": "python/tests/ksdft2effmass/periodic2d/run/topological/phase_sweep/encoded_documents/test__integration__periodic_2d_topological_phase_sweep_encoded_document_artifacts.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",

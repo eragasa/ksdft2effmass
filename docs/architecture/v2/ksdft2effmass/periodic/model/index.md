@@ -73,8 +73,8 @@ this hierarchy; this module must not import campaign definitions or execution po
 
 | Test path | Pytest node | Evidence class | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicModel.py` | `TestPeriodicModel` | Software verification | Nominal membership, exact dimensions, abstract identity/role contract, defect parent identity, and override rejection |
-| `python/tests/software_verification/ksdft2effmass/periodic/test__PeriodicToyModelCatalog.py` | `TestPeriodicToyModelCatalog` | Software verification | Exact runtime role, identity, and dimension-membership use by the catalog |
+| `python/tests/ksdft2effmass/periodic/model/test__PeriodicModel.py` | `TestPeriodicModel` | Software verification | Nominal membership, exact dimensions, abstract identity/role contract, defect parent identity, and override rejection |
+| `python/tests/ksdft2effmass/periodic/catalog/test__PeriodicToyModelCatalog.py` | `TestPeriodicToyModelCatalog` | Software verification | Exact runtime role, identity, and dimension-membership use by the catalog |
 
 The fixtures are synthetic software examples. They are not material models or scientific
 validation data.

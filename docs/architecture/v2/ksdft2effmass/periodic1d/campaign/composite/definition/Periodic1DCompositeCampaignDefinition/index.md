@@ -35,8 +35,8 @@ unavailable frame/projector coordinates.
 - reviewed routes: `ksdft2effmass.periodic1d.campaign` and
   `ksdft2effmass.periodic1d.campaign.composite`;
 - routine evidence:
-  `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaignDefinition.py::TestPeriodic1DCompositeCampaignDefinition`;
+  `python/tests/ksdft2effmass/periodic1d/campaign/composite/definition/test__Periodic1DCompositeCampaignDefinition.py::TestPeriodic1DCompositeCampaignDefinition`;
 - serializer evidence:
-  `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaignJsonSerializer.py::TestPeriodic1DCompositeCampaignJsonSerializer`.
+  `python/tests/ksdft2effmass/periodic1d/campaign/composite/definition/test__Periodic1DCompositeCampaignJsonSerializer.py::TestPeriodic1DCompositeCampaignJsonSerializer`.
 
 Passing establishes the stated software invariants only.

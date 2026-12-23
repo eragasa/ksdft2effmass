@@ -62,7 +62,7 @@ filesystem access. Neither boundary derives provenance from a path or digest.
   changes no retained bytes and performs no calculator execution.
 - **Tests-as-evidence:** canonical facade, former-route removal, import independence,
   exact encoded-document identities, and result-document identity are bound by
-  `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/refinement/continuum/`.
+  `python/tests/ksdft2effmass/periodic1d/campaign/refinement/continuum/`.
   The mirrored ownership manifest is in that directory's `resources/` child.
 - **Claim boundary:** exact bytes and passing reconstructions establish bounded
   software/numerical consistency only. They do not prove asymptotic convergence,

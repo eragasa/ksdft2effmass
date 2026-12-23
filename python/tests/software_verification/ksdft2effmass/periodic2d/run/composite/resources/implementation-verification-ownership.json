@@ -10,14 +10,14 @@
       "sut": "Periodic2DCompositeCampaign and calculation/correlation/verification operations"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic2d/run/composite/test__Periodic2DCompositeEncodedDocuments.py",
+      "path": "python/tests/ksdft2effmass/periodic2d/run/composite/encoded_documents/test__Periodic2DCompositeEncodedDocuments.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Periodic2DCompositeEncodedDocuments"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic2d/run/composite/test__integration__periodic_2d_composite_encoded_document_artifacts.py",
+      "path": "python/tests/ksdft2effmass/periodic2d/run/composite/encoded_documents/test__integration__periodic_2d_composite_encoded_document_artifacts.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",

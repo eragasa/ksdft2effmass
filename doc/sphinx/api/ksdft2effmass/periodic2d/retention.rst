@@ -56,5 +56,5 @@ Mappings
 * Source:
   ``python/src/ksdft2effmass/periodic2d/retention.py``
 * Software verification:
-  ``python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py``
+  ``python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py``
 * General retention concept: :doc:`../../../concepts/scientific-retention`

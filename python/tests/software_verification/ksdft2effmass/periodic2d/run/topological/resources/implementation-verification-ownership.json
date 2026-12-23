@@ -10,14 +10,14 @@
       "sut": "Periodic2DTopologicalCampaign and calculation/correlation/verification operations"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic2d/run/topological/test__Periodic2DTopologicalEncodedDocuments.py",
+      "path": "python/tests/ksdft2effmass/periodic2d/run/topological/encoded_documents/test__Periodic2DTopologicalEncodedDocuments.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Periodic2DTopologicalEncodedDocuments"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic2d/run/topological/test__integration__periodic_2d_topological_encoded_document_artifacts.py",
+      "path": "python/tests/ksdft2effmass/periodic2d/run/topological/encoded_documents/test__integration__periodic_2d_topological_encoded_document_artifacts.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",

@@ -37,49 +37,49 @@
       "sut": "ParticleInBoxParameters"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dResidualStudyEvaluator.py",
+      "path": "python/tests/ksdft2effmass/campaigns/piab1d/residual_study/test__Piab1dResidualStudyEvaluator.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Piab1dResidualStudyEvaluator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dResidualStudyResult.py",
+      "path": "python/tests/ksdft2effmass/campaigns/piab1d/records/test__Piab1dResidualStudyResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Piab1dResidualStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dResultsVerifier.py",
+      "path": "python/tests/ksdft2effmass/campaigns/piab1d/verification/core/test__Piab1dResultsVerifier.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Piab1dResultsVerifier"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dStudyDefinition.py",
+      "path": "python/tests/ksdft2effmass/campaigns/piab1d/records/test__Piab1dStudyDefinition.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Piab1dStudyDefinition"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dStudyInputDeserializer.py",
+      "path": "python/tests/ksdft2effmass/campaigns/piab1d/input/test__Piab1dStudyInputDeserializer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Piab1dStudyInputDeserializer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dStudyResultSerializer.py",
+      "path": "python/tests/ksdft2effmass/campaigns/piab1d/serialization/test__Piab1dStudyResultSerializer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Piab1dStudyResultSerializer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dAuxiliaryCampaigns.py",
+      "path": "python/tests/ksdft2effmass/campaigns/piab1d/test__Piab1dAuxiliaryCampaigns.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

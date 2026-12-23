@@ -253,7 +253,7 @@ mismatch exception wire format or Rust conformance implementation is approved.
 ordered role retention, semantic diagnostic content, wrong-type rejection,
 empty-string rejection, equal-string rejection and case-sensitive mismatch,
 free-form-reason exclusion, and serialization exclusion. Their cohesive owner is
-``python/tests/software_verification/ksdft2effmass/operators/test__HermiticityUnitMismatchError.py``
+``python/tests/ksdft2effmass/operators/hermiticity/test__HermiticityUnitMismatchError.py``
 and carries only the ``software_verification`` marker. Analyzer detection and
 propagation remain in the Analyzer's own evidence surface.
 
@@ -303,7 +303,7 @@ Hermitian.
 no aliases, Python 3.14 ``StrEnum`` behavior, value and name lookup identity, and
 ``ValueError`` versus ``KeyError`` invalid-lookup taxonomy. Their cohesive owner
 is
-``python/tests/software_verification/ksdft2effmass/operators/test__HermiticityNumericalErrorCode.py``.
+``python/tests/ksdft2effmass/operators/hermiticity/test__HermiticityNumericalErrorCode.py``.
 These enum-contract tests are software verification. Analyzer emission remains
 Analyzer software-verification evidence, while residual accuracy belongs to
 numerical verification. Scientific validation and uncertainty quantification
@@ -343,7 +343,7 @@ conformance evidence exists.
 ``ValueError`` hierarchy, complete enum admission and exact reason identity,
 positional/keyword forms, semantic diagnostics, invalid-type rejection, extra-
 detail exclusion, and serialization exclusion. Their cohesive owner is
-``python/tests/software_verification/ksdft2effmass/operators/test__HermiticityNumericalError.py``.
+``python/tests/ksdft2effmass/operators/hermiticity/test__HermiticityNumericalError.py``.
 The enum vocabulary remains owned by ``SV-HNEC-001`` through ``SV-HNEC-006``;
 Analyzer emission remains Analyzer software-verification evidence, and residual
 accuracy/overflow behavior remain numerical-verification scope. Scientific
@@ -416,7 +416,7 @@ Executable evidence
 * absence of independent exception serialization APIs.
 
 The cohesive owner is
-``python/tests/software_verification/ksdft2effmass/operators/test__HermiticityRequirementError.py``
+``python/tests/ksdft2effmass/operators/hermiticity/test__HermiticityRequirementError.py``
 and carries only the ``software_verification`` marker. Analyzer execution,
 requirement propagation, matrix residual calculation, unit mismatch, and
 nonfinite numerical failures remain in their owning Hermiticity test surfaces.

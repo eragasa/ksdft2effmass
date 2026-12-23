@@ -12,4 +12,4 @@ Owns result-first authentication of composite input bytes and exact ordered corr
 
 ## Boundaries and evidence
 
-The defining source is `python/src/ksdft2effmass/periodic1d/campaign/wannier90/correlation.py`. Canonical tests are under `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/wannier90/`; the [family dossier](../index.md) lists exact pytest owners, supported imports, Sphinx mapping, retained identities, and claim limitations. Passing evidence establishes software behavior only, not execution provenance, physical adequacy, scientific validation, UQ, or acceptance.
+The defining source is `python/src/ksdft2effmass/periodic1d/campaign/wannier90/correlation.py`. Canonical tests are under `python/tests/ksdft2effmass/periodic1d/campaign/wannier90/`; the [family dossier](../index.md) lists exact pytest owners, supported imports, Sphinx mapping, retained identities, and claim limitations. Passing evidence establishes software behavior only, not execution provenance, physical adequacy, scientific validation, UQ, or acceptance.

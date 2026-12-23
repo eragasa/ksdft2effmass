@@ -15,4 +15,4 @@ execution, or makes a scientific acceptance decision.
 Implementation:
 `python/src/ksdft2effmass/periodic1d/campaign/composite/campaign.py`.
 Claim-bearing evidence:
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaign.py::TestPeriodic1DCompositeCampaign`.
+`python/tests/ksdft2effmass/periodic1d/campaign/composite/campaign/test__Periodic1DCompositeCampaign.py::TestPeriodic1DCompositeCampaign`.

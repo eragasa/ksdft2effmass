@@ -2,7 +2,7 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/numerical_verification/ksdft2effmass/periodic1d/campaign/reduction_challenge/test__Periodic1DReductionChallengeResultVerifier.py",
+      "path": "python/tests/ksdft2effmass/periodic1d/campaign/reduction_challenge/numerical_verification/test__Periodic1DReductionChallengeResultVerifier.py",
       "mode": "class_owned",
       "evidence_class": "numerical_verification",
       "evidence_profile": "claim_bearing",

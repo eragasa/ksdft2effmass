@@ -93,10 +93,10 @@ The former `definition` module has no result-document attribute.
 
 | Test path | Exact pytest node | Evidence ownership | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/campaign/nbands_1/test__Periodic2DIsolatedBandResultDocument.py` | `TestPeriodic2DIsolatedBandResultDocument::test_contract__retains_exact_bytes_and_derives_content_identity` | Class-owned routine | Exact field/module, byte identity, and fixed synthetic digest |
+| `python/tests/ksdft2effmass/periodic2d/campaign/nbands_1/result_documents/test__Periodic2DIsolatedBandResultDocument.py` | `TestPeriodic2DIsolatedBandResultDocument::test_contract__retains_exact_bytes_and_derives_content_identity` | Class-owned routine | Exact field/module, byte identity, and fixed synthetic digest |
 | same | `TestPeriodic2DIsolatedBandResultDocument::test_construction__rejects_nonexact_and_empty_payloads` | Class-owned routine | Strings, byte subclasses, and empty bytes fail closed |
 | same | `TestPeriodic2DIsolatedBandResultDocument::test_construction__is_frozen_and_slotted` | Class-owned routine | Frozen and slotted intrinsic state |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/campaign/nbands_1/test__integration__periodic_2d_isolated_band_result_document_artifact.py` | `TestPeriodic2DIsolatedBandResultDocumentArtifact::test_retained_result__preserves_exact_bytes_and_catalog_identity` | Artifact-owned claim-bearing integration | Exact retained bytes and checksum-catalog identity |
+| `python/tests/ksdft2effmass/periodic2d/campaign/nbands_1/result_documents/test__integration__periodic_2d_isolated_band_result_document_artifact.py` | `TestPeriodic2DIsolatedBandResultDocumentArtifact::test_retained_result__preserves_exact_bytes_and_catalog_identity` | Artifact-owned claim-bearing integration | Exact retained bytes and checksum-catalog identity |
 | same | `TestPeriodic2DIsolatedBandResultDocumentArtifact::test_public_routes__share_result_document_without_definition_alias` | Artifact-owned integration | Three facades share the defining class; former owner has no alias |
 
 ## Sphinx mapping

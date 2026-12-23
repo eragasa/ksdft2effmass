@@ -41,7 +41,7 @@ in the Sphinx concept page.
 | Kind | Path or node | Responsibility |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic2d/defects/base.py` | Model and represented composition routes |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic2d/defects/test__Periodic2DDefect.py::TestPeriodic2DDefect` | Nominal identity, exact represented composition/extraction, potential/operator distinction, and locality response |
+| Test | `python/tests/ksdft2effmass/periodic2d/defects/base/test__Periodic2DDefect.py::TestPeriodic2DDefect` | Nominal identity, exact represented composition/extraction, potential/operator distinction, and locality response |
 | Sphinx | `doc/sphinx/concepts/periodic2d-finite-extent-defects.rst` | Scientist-facing equations and claim boundaries |
 
 ## Dependencies and provenance

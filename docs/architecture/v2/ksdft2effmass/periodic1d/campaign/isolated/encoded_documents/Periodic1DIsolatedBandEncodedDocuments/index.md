@@ -58,7 +58,7 @@ Artifact-owned integration evidence:
 - `TestPeriodic1DIsolatedBandEncodedDocumentArtifacts::test_public_import__does_not_initialize_transitional_campaign_package`.
 
 Both modules are under
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/isolated/` and
+`python/tests/ksdft2effmass/periodic1d/campaign/isolated/` and
 are registered in the colocated ownership metadata. A pass establishes only the
 specified structural, route, and content-identity behavior. It does not establish
 decoded correctness, execution provenance, convergence, physical adequacy, scientific

@@ -24,7 +24,7 @@ verification into scientific acceptance.
 
 ## Evidence
 
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/isolated/test__Periodic1DIsolatedBandCampaign.py`
+`python/tests/ksdft2effmass/periodic1d/campaign/isolated/campaign/test__Periodic1DIsolatedBandCampaign.py`
 owns the following exact nodes:
 
 - `TestPeriodic1DIsolatedBandCampaign::test_method__correlate__uses_distinct_correlation_action`;
@@ -33,7 +33,7 @@ owns the following exact nodes:
 Artifact-owned route and content evidence resides in
 `test__integration__isolated_band_encoded_document_artifacts.py`. Numerical
 reconstruction evidence remains separately classified under
-`python/tests/numerical_verification/ksdft2effmass/periodic1d/campaign/isolated/`.
+`python/tests/ksdft2effmass/periodic1d/campaign/isolated/numerical_verification/`.
 
 A passing campaign result establishes only its documented software and numerical
 comparisons. It does not establish discretization or hopping-range convergence,

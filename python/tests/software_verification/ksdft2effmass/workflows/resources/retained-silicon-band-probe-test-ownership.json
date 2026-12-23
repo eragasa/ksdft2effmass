@@ -2,7 +2,7 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/test__retained_silicon_band_probe.py",
+      "path": "python/tests/ksdft2effmass/integration/quantum_espresso/retained_probes/test__retained_silicon_band_probe.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

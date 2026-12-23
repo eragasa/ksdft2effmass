@@ -111,7 +111,7 @@ its separate numerical reconstruction.
   changes no retained bytes and performs no calculator execution.
 - **Tests-as-evidence:** canonical facade, former-route removal, import independence,
   exact encoded-document identities, and result-document identity are bound by
-  `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/reconciliation/route/`.
+  `python/tests/ksdft2effmass/periodic1d/campaign/reconciliation/route/`.
   Its mirrored `resources/` manifest records ownership.
 - **Claim boundary:** route agreement establishes a finite algebraic commutativity
   result under authenticated synthetic inputs. It does not establish silicon behavior,

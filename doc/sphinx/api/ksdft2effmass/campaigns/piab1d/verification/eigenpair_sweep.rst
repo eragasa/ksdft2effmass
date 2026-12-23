@@ -251,7 +251,7 @@ Mappings and retained artifacts
    * - Producing Workflow, excluded from verifier imports
      - ``python/src/ksdft2effmass/campaigns/piab1d/eigenpair_sweep.py``
    * - Maintained software-verification evidence
-     - ``python/tests/software_verification/ksdft2effmass/campaigns/piab1d/test__Piab1dAuxiliaryCampaigns.py``
+     - ``python/tests/ksdft2effmass/campaigns/piab1d/test__Piab1dAuxiliaryCampaigns.py``
    * - Version-one protocol
      - ``calculations/research-monograph/particle-in-box/protocol.md``
    * - Retained input and result

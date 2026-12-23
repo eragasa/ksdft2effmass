@@ -80,21 +80,21 @@ calculation was invoked for this move.
 
 Routine intrinsic evidence includes:
 
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaignDefinition.py::TestPeriodic1DCompositeCampaignDefinition`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeEncodedDocuments.py::TestPeriodic1DCompositeEncodedDocuments`.
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/definition/test__Periodic1DCompositeCampaignDefinition.py::TestPeriodic1DCompositeCampaignDefinition`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/encoded_documents/test__Periodic1DCompositeEncodedDocuments.py::TestPeriodic1DCompositeEncodedDocuments`.
 
 Claim-bearing class-owned evidence includes the exact nodes rooted at:
 
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaign.py::TestPeriodic1DCompositeCampaign`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaignWorkflow.py::TestPeriodic1DCompositeCampaignWorkflow`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeCampaignJsonSerializer.py::TestPeriodic1DCompositeCampaignJsonSerializer`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeResultJsonSerializer.py::TestPeriodic1DCompositeResultJsonSerializer`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeVerifiedWorkflow.py::TestPeriodic1DCompositeVerifiedWorkflow`;
-- `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeScientificAdoption.py::TestPeriodic1DCompositeScientificAdoption`; and
-- `python/tests/numerical_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeResultVerifier.py::TestPeriodic1DCompositeResultVerifier`.
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/campaign/test__Periodic1DCompositeCampaign.py::TestPeriodic1DCompositeCampaign`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/correlation_workflow/test__Periodic1DCompositeCampaignWorkflow.py::TestPeriodic1DCompositeCampaignWorkflow`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/definition/test__Periodic1DCompositeCampaignJsonSerializer.py::TestPeriodic1DCompositeCampaignJsonSerializer`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/results/test__Periodic1DCompositeResultJsonSerializer.py::TestPeriodic1DCompositeResultJsonSerializer`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/verified_workflow/test__Periodic1DCompositeVerifiedWorkflow.py::TestPeriodic1DCompositeVerifiedWorkflow`;
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/adoption/test__Periodic1DCompositeScientificAdoption.py::TestPeriodic1DCompositeScientificAdoption`; and
+- `python/tests/ksdft2effmass/periodic1d/campaign/composite/numerical_verification/test__Periodic1DCompositeResultVerifier.py::TestPeriodic1DCompositeResultVerifier`.
 
 The artifact-owned integration node is
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__integration__composite_encoded_document_artifacts.py::TestPeriodic1DCompositeEncodedDocumentArtifacts`.
+`python/tests/ksdft2effmass/periodic1d/campaign/composite/encoded_documents/test__integration__composite_encoded_document_artifacts.py::TestPeriodic1DCompositeEncodedDocumentArtifacts`.
 It checks exact retained bytes/checksum identities, canonical class identity, removal of
 former routes, and fresh-interpreter canonical import independence. Ownership metadata
 is colocated under each canonical test tree's `resources/` directory.

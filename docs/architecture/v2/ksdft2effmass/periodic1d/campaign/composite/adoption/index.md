@@ -39,9 +39,9 @@ unavailable, so adoption cannot authenticate it against projector content.
 The exact historical source group retains isolation, Wilson, gauge, range, route, and
 artifact diagnostics. Adoption references rather than reclassifies them. Source and
 test paths are `python/src/ksdft2effmass/periodic1d/campaign/composite/adoption.py`
-and `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeScientificAdoption.py`; Sphinx coverage is in
+and `python/tests/ksdft2effmass/periodic1d/campaign/composite/adoption/test__Periodic1DCompositeScientificAdoption.py`; Sphinx coverage is in
 `doc/sphinx/api/research-monograph-campaigns.rst`. The exact claim-bearing pytest node
-is `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/composite/test__Periodic1DCompositeScientificAdoption.py::TestPeriodic1DCompositeScientificAdoption`.
+is `python/tests/ksdft2effmass/periodic1d/campaign/composite/adoption/test__Periodic1DCompositeScientificAdoption.py::TestPeriodic1DCompositeScientificAdoption`.
 
 Original local work under the repository license. Passing establishes source
 correlation, authentication of the retained matrix/hopping arrays, and software

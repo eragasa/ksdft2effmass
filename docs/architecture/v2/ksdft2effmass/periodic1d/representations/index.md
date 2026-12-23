@@ -31,7 +31,7 @@ construction route, source samples, reconstruction, and numerical diagnostics.
 | Kind | Path | Responsibility |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic1d/representations.py` | Intrinsic represented-operator bindings |
-| Tests | `python/tests/software_verification/ksdft2effmass/campaigns/periodic_1d/test__Periodic1DCompositeScientificAdoption.py` | Retained composite represented forms and negative metadata cases |
+| Tests | `python/tests/ksdft2effmass/periodic1d/campaign/composite/adoption/test__Periodic1DCompositeScientificAdoption.py` | Retained composite represented forms and negative metadata cases |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic1d/representations.rst` | Public API and exact-versus-route distinction |
 
 ## Provenance and claim boundary

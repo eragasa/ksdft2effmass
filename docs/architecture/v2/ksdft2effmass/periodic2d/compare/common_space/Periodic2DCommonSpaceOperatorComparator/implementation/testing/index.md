@@ -111,9 +111,9 @@ names.
 
 | Test path | Owner | Evidence class | Validity domain |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceComparisonRequest.py` | `Periodic2DCommonSpaceComparisonRequest` | Software verification | Exact synthetic compatibility partitions |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceComparisonResult.py` | `Periodic2DCommonSpaceComparisonResult` | Software verification | Intrinsic cutoff-one five-point Result |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceOperatorComparator__execute.py` | `Periodic2DCommonSpaceOperatorComparator` | Software verification | Synthetic complex128 overflow stress |
+| `python/tests/ksdft2effmass/periodic2d/compare/common_space/test__Periodic2DCommonSpaceComparisonRequest.py` | `Periodic2DCommonSpaceComparisonRequest` | Software verification | Exact synthetic compatibility partitions |
+| `python/tests/ksdft2effmass/periodic2d/compare/common_space/test__Periodic2DCommonSpaceComparisonResult.py` | `Periodic2DCommonSpaceComparisonResult` | Software verification | Intrinsic cutoff-one five-point Result |
+| `python/tests/ksdft2effmass/periodic2d/compare/common_space/test__Periodic2DCommonSpaceOperatorComparator__execute.py` | `Periodic2DCommonSpaceOperatorComparator` | Software verification | Synthetic complex128 overflow stress |
 | `python/tests/software_verification/ksdft2effmass/periodic2d/compare/test__common_space_oracle_records.py` | Row-036 oracle resources | Software verification | Explicit three-record schema/path/node/independence checks plus candidate-or-disposition lifecycle, record-digest, and reviewed-revision bindings |
 | `python/tests/numerical_verification/ksdft2effmass/periodic2d/compare/test__common_space_oracle_qualification.py` | Row-036 oracle qualification artifact | Qualification evidence | Fixed DFT, direct stencil-action, cosine-transfer, and alias-counterexample domains bound to reviewed revision `f37e5d722f8c9007d8ea55c06e808c9c73bf775d` |
 | `python/tests/numerical_verification/ksdft2effmass/periodic2d/compare/test__Periodic2DCommonSpaceOperatorComparator.py` | `Periodic2DCommonSpaceOperatorComparator` | Bounded numerical verification after proposal acceptance | Square-unitary boundary and declared free/cosine small-grid cases |

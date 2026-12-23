@@ -47,7 +47,7 @@ and pairwise Hermiticity. Boolean and string arrays are rejected rather than coe
 | Kind | Path or node | Responsibility |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic1d/hopping.py` | Defining module |
-| Test | `python/tests/software_verification/ksdft2effmass/periodic1d/test__Periodic1DFiniteHoppingToyModel.py::TestPeriodic1DFiniteHoppingToyModel` | Parent identity, block storage, exact scalar boundaries, Hermiticity, and retired routes |
+| Test | `python/tests/ksdft2effmass/periodic1d/hopping/test__Periodic1DFiniteHoppingToyModel.py::TestPeriodic1DFiniteHoppingToyModel` | Parent identity, block storage, exact scalar boundaries, Hermiticity, and retired routes |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic1d/hopping.rst` | Public equations, invariants, and route distinctions |
 
 ## Provenance and evidence

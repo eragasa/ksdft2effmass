@@ -50,7 +50,7 @@ dimension invariant families. No material-reference role can be supplied by call
 | Sphinx | `doc/sphinx/concepts/periodic2d-finite-extent-defects.rst` | Equations, representation flow, locality, and exclusions |
 
 The tests use authored synthetic scalar hopping and localized perturbations under
-`python/tests/software_verification/ksdft2effmass/periodic2d/defects/`.
+`python/tests/ksdft2effmass/periodic2d/defects/base/`.
 
 ## Dependencies, provenance, and evidence
 

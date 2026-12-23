@@ -2,252 +2,252 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__ScientificExecutionAuthorityGrant.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/authority/test__ScientificExecutionAuthorityGrant.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ScientificExecutionAuthorityGrant"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__ScientificExecutionAuthoritySnapshot.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/authority/test__ScientificExecutionAuthoritySnapshot.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ScientificExecutionAuthoritySnapshot"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__ScientificExecutionAuthorityVerificationKind.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/authority/test__ScientificExecutionAuthorityVerificationKind.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ScientificExecutionAuthorityVerificationKind"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__ScientificExecutionGrantState.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/authority/test__ScientificExecutionGrantState.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ScientificExecutionGrantState"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchAdapter.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__SimulationDispatchAdapter.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchAdapter"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchAdapterResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__SimulationDispatchAdapterResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchAdapterResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchAdapterResultKind.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__SimulationDispatchAdapterResultKind.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchAdapterResultKind"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchClaimOutcomeKind.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/claim/test__SimulationDispatchClaimOutcomeKind.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchClaimOutcomeKind"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchClaimPreparer.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/claim/test__SimulationDispatchClaimPreparer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchClaimPreparer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchClaimRequest.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/claim/test__SimulationDispatchClaimRequest.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchClaimRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchClaimResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/claim/test__SimulationDispatchClaimResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchClaimResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchEffect.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__SimulationDispatchEffect.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchEffect"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchEffectRequest.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__SimulationDispatchEffectRequest.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchEffectRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchEntryResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__SimulationDispatchEntryResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchEntryResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchOutcome.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/records/test__SimulationDispatchOutcome.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchOutcome"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchPreparationOutcomeKind.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/preparation/test__SimulationDispatchPreparationOutcomeKind.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchPreparationOutcomeKind"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchPreparationRequest.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/preparation/test__SimulationDispatchPreparationRequest.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchPreparationRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchPreparationResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/preparation/test__SimulationDispatchPreparationResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchPreparationResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchPreparer.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/preparation/test__SimulationDispatchPreparer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchPreparer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchReconciler.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/reconciliation/test__SimulationDispatchReconciler.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchReconciler"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchReconciliationOutcomeKind.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/reconciliation/test__SimulationDispatchReconciliationOutcomeKind.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchReconciliationOutcomeKind"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchReconciliationRequest.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/reconciliation/test__SimulationDispatchReconciliationRequest.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchReconciliationRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchReconciliationResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/reconciliation/test__SimulationDispatchReconciliationResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchReconciliationResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchRequest.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__SimulationDispatchRequest.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchResultIngressOutcomeKind.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/result_ingress/test__SimulationDispatchResultIngressOutcomeKind.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchResultIngressOutcomeKind"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchResultIngressPreparer.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/result_ingress/test__SimulationDispatchResultIngressPreparer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchResultIngressPreparer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchResultIngressRequest.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/result_ingress/test__SimulationDispatchResultIngressRequest.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchResultIngressRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationDispatchResultIngressResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/result_ingress/test__SimulationDispatchResultIngressResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationDispatchResultIngressResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationExecutionAuthorizationOutcomeKind.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/authority/test__SimulationExecutionAuthorizationOutcomeKind.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationExecutionAuthorizationOutcomeKind"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationExecutionAuthorizationPhase.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/authority/test__SimulationExecutionAuthorizationPhase.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationExecutionAuthorizationPhase"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationExecutionAuthorizationRequest.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/authority/test__SimulationExecutionAuthorizationRequest.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationExecutionAuthorizationRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationExecutionAuthorizationResult.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/authority/test__SimulationExecutionAuthorizationResult.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationExecutionAuthorizationResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationExecutionAuthorizer.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/authority/test__SimulationExecutionAuthorizer.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationExecutionAuthorizer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__SimulationExecutionRequest.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/dispatch/test__SimulationExecutionRequest.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SimulationExecutionRequest"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__dependency_direction.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/test__dependency_direction.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "artifact": "Workflow control-ingress dependency direction"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/control/test__public_api.py",
+      "path": "python/tests/ksdft2effmass/workflows/control/test__init__exports.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

@@ -35,7 +35,7 @@ or effective model.
 | Kind | Path | Responsibility |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/periodic1d/retention.py` | One-dimensional retention and representation bindings |
-| Tests | `python/tests/software_verification/ksdft2effmass/periodic1d/test__Periodic1D*Retained*.py` | Parent/rank/dimension/content evidence |
+| Tests | `python/tests/ksdft2effmass/periodic1d/retention/` | Parent/rank/dimension/content evidence |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic1d/retention.rst` | Public API and separation contract |
 | Concept | `doc/sphinx/concepts/scientific-retention.rst` | Scientist-facing retention hierarchy |
 

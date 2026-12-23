@@ -32,7 +32,7 @@ Hermiticity is not intrinsic to one directed block; it belongs to the containing
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic1d/hopping.rst` | Public API and `H_R` interpretation |
 
 The test nodes reside in
-`python/tests/software_verification/ksdft2effmass/periodic1d/test__Periodic1DFiniteHoppingToyModel.py`.
+`python/tests/ksdft2effmass/periodic1d/hopping/test__Periodic1DFiniteHoppingToyModel.py`.
 
 ## Dependencies, provenance, and evidence
 

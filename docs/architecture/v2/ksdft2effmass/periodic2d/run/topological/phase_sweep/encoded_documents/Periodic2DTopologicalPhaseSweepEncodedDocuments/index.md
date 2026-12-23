@@ -94,10 +94,10 @@ neighboring parameter points, names, dimensions, or expected trends.
 
 | Test path | Exact pytest node | Evidence ownership | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/run/topological/phase_sweep/test__Periodic2DTopologicalPhaseSweepEncodedDocuments.py` | `TestPeriodic2DTopologicalPhaseSweepEncodedDocuments::test_contract__owns_exact_ordered_payload_fields` | Class-owned routine software verification | Exact fields, defining owner, and no-copy synthetic bytes |
+| `python/tests/ksdft2effmass/periodic2d/run/topological/phase_sweep/encoded_documents/test__Periodic2DTopologicalPhaseSweepEncodedDocuments.py` | `TestPeriodic2DTopologicalPhaseSweepEncodedDocuments::test_contract__owns_exact_ordered_payload_fields` | Class-owned routine software verification | Exact fields, defining owner, and no-copy synthetic bytes |
 | same | `TestPeriodic2DTopologicalPhaseSweepEncodedDocuments::test_construction__rejects_wrong_and_empty_payloads` | Class-owned routine software verification | Wrong, subtyped, and empty payloads fail closed |
 | same | `TestPeriodic2DTopologicalPhaseSweepEncodedDocuments::test_construction__is_frozen_and_slotted` | Class-owned routine software verification | Maintained state is frozen and slotted |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/run/topological/phase_sweep/test__integration__periodic_2d_topological_phase_sweep_encoded_document_artifacts.py` | `TestPeriodic2DTopologicalPhaseSweepEncodedDocumentArtifacts::test_retained_artifacts__preserve_bytes_and_catalog_identities` | Artifact-owned claim-bearing integration evidence | Exact retained bytes and checksum-catalog identities, not oracle qualification |
+| `python/tests/ksdft2effmass/periodic2d/run/topological/phase_sweep/encoded_documents/test__integration__periodic_2d_topological_phase_sweep_encoded_document_artifacts.py` | `TestPeriodic2DTopologicalPhaseSweepEncodedDocumentArtifacts::test_retained_artifacts__preserve_bytes_and_catalog_identities` | Artifact-owned claim-bearing integration evidence | Exact retained bytes and checksum-catalog identities, not oracle qualification |
 | same | `TestPeriodic2DTopologicalPhaseSweepEncodedDocumentArtifacts::test_public_routes__share_implementation_without_retired_name` | Artifact-owned integration evidence | Reviewed facades share one class and omit retired name/module routes |
 
 ## Sphinx mapping

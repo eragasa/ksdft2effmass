@@ -39,7 +39,7 @@ encoded documents.
 |---|---|---|
 | Canonical family packages | `python/src/ksdft2effmass/periodic1d/campaign/` | Row-058 through row-066 campaign families and reviewed parent facades |
 | Canonical shared wire modules | `python/src/ksdft2effmass/periodic1d/campaign/{result_documents.py,serialization/}` | Exact result documents and strict field adaptation consumed by canonical families |
-| Canonical shared-wire tests | `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/` | Routine and artifact-owned row-045/058 evidence |
+| Canonical shared-wire tests | `python/tests/ksdft2effmass/periodic1d/campaign/` | Routine and artifact-owned row-045/058 evidence |
 | Canonical family tests | `python/tests/{software_verification,numerical_verification}/ksdft2effmass/periodic1d/campaign/` | Row-058 through row-066 software, numerical, and artifact evidence |
 | Sphinx | `doc/sphinx/api/research-monograph-campaigns.rst` | Canonical campaign APIs |
 

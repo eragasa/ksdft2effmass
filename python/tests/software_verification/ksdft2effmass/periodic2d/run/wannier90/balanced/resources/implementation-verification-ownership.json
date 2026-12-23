@@ -10,14 +10,14 @@
       "sut": "Periodic2DWannier90BalancedCampaign and portable verification operation"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic2d/run/wannier90/balanced/test__Periodic2DWannier90BalancedEncodedDocuments.py",
+      "path": "python/tests/ksdft2effmass/periodic2d/run/wannier90/balanced/encoded_documents/test__Periodic2DWannier90BalancedEncodedDocuments.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "Periodic2DWannier90BalancedEncodedDocuments"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/periodic2d/run/wannier90/balanced/test__integration__periodic_2d_wannier90_balanced_encoded_document_artifact.py",
+      "path": "python/tests/ksdft2effmass/periodic2d/run/wannier90/balanced/encoded_documents/test__integration__periodic_2d_wannier90_balanced_encoded_document_artifact.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",

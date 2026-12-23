@@ -43,9 +43,9 @@ only the four campaign records and their exact encoded-document owners. Detailed
 requests, Results, and Actions remain in defining modules. Exact campaign nodes are:
 
 - `python/tests/ksdft2effmass/periodic2d/run/wannier90/optimizer_basin/test__Periodic2DOptimizerBasinCampaign.py`;
-- `python/tests/software_verification/ksdft2effmass/periodic2d/run/wannier90/optimizer_basin/reanalysis/test__Periodic2DOptimizerReanalysisCampaignContracts.py`;
-- `python/tests/software_verification/ksdft2effmass/periodic2d/run/wannier90/optimizer_basin/standalone/test__Periodic2DOptimizerStandaloneCampaignContracts.py`; and
-- `python/tests/software_verification/ksdft2effmass/periodic2d/run/wannier90/optimizer_basin/convergence_regression/test__Periodic2DOptimizerRegressionCampaignContracts.py`.
+- `python/tests/ksdft2effmass/periodic2d/run/wannier90/optimizer_basin/reanalysis/test__Periodic2DOptimizerReanalysisCampaignContracts.py`;
+- `python/tests/ksdft2effmass/periodic2d/run/wannier90/optimizer_basin/standalone/test__Periodic2DOptimizerStandaloneCampaignContracts.py`; and
+- `python/tests/ksdft2effmass/periodic2d/run/wannier90/optimizer_basin/convergence_regression/test__Periodic2DOptimizerRegressionCampaignContracts.py`.
 
 All four mirrored `resources/implementation-verification-ownership.json` manifests bind
 class-owned and artifact-owned nodes. Sphinx maps the family in

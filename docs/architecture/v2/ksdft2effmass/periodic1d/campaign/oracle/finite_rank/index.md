@@ -141,7 +141,7 @@ quantification, or acceptance.
   changes no retained bytes and performs no calculator execution.
 - **Tests-as-evidence:** canonical facade, former-route removal, import independence,
   exact encoded-document identities, and result-document identity are bound by
-  `python/tests/software_verification/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/`.
+  `python/tests/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/`.
   Its mirrored `resources/` manifest records ownership.
 - **Claim boundary:** the resolvent route is qualified only for this finite synthetic
   evidence class and validity domain. Agreement does not establish an infinite-volume

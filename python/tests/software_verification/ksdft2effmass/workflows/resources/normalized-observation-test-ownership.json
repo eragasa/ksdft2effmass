@@ -2,14 +2,14 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/test__NormalizedObservationAssembler.py",
+      "path": "python/tests/ksdft2effmass/workflows/observations/test__NormalizedObservationAssembler.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "NormalizedObservationAssembler"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/workflows/runs/test__public_api.py",
+      "path": "python/tests/ksdft2effmass/workflows/runs/test__init__exports.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

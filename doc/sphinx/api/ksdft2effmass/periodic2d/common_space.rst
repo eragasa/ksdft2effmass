@@ -159,9 +159,9 @@ Implementation and evidence mapping
 * Source:
   ``python/src/ksdft2effmass/periodic2d/compare/common_space.py``
 * Software verification:
-  ``python/tests/software_verification/ksdft2effmass/periodic2d/compare/``
+  ``python/tests/ksdft2effmass/periodic2d/compare/``
 * Bounded numerical-verification and qualification tests:
-  ``python/tests/numerical_verification/ksdft2effmass/periodic2d/compare/``
+  ``python/tests/ksdft2effmass/periodic2d/compare/``
 * Oracle-qualification policy:
   :doc:`/development/numerical-oracle-qualification`
 * Represented operators:

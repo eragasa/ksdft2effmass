@@ -55,7 +55,7 @@ campaign, payload decoder, filesystem location, represented matrix, or execution
 
 | Test path | Pytest node | Evidence class | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition` | Software verification | Exact types, parent dimension, kind, rank, ordering, immutability, and export behavior |
+| `python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition` | Software verification | Exact types, parent dimension, kind, rank, ordering, immutability, and export behavior |
 
 ## Sphinx mapping
 

@@ -65,7 +65,7 @@
       "sut": "PlaneWaveEnergyCutoff"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/plane_wave_studies/test__package_exports.py",
+      "path": "python/tests/ksdft2effmass/integration/dependencies/test__package_exports.py",
       "mode": "artifact_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

@@ -17,9 +17,9 @@ Maintained evidence
 
 Stable ``SV-PROV`` identifiers declared by the maintained modules cover the
 surface under
-``python/tests/software_verification/ksdft2effmass/provenance`` and the
+``python/tests/ksdft2effmass/provenance`` and the
 artifact/boundary modules under
-``python/tests/software_verification/ksdft2effmass/integration``.  For the
+``python/tests/ksdft2effmass``.  For the
 external-tool decomposition specifically, the durable tools-decomposition
 boundary inventory recorded 13 class-owned software-verification modules, 85
 test functions with 85 unique evidence owners, and 145 collected cases.  Of

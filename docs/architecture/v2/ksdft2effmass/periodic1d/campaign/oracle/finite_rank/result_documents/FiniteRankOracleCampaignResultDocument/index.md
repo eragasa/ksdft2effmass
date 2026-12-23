@@ -58,7 +58,7 @@ is introduced before row 064.
 | Sphinx | `doc/sphinx/api/research-monograph-campaigns.rst` | User-facing campaign API and limitations |
 
 The test paths are rooted at
-`python/tests/software_verification/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/`
+`python/tests/ksdft2effmass/periodic1d/campaign/oracle/finite_rank/`
 and are registered in the periodic-1D implementation-verification ownership metadata.
 
 ## Scientific boundary

@@ -45,7 +45,7 @@ owners but not reverse that dependency.
 | Kind | Path | Responsibility |
 |---|---|---|
 | Package | `python/src/ksdft2effmass/periodic1d/__init__.py` | Supported one-dimensional API |
-| Tests | `python/tests/software_verification/ksdft2effmass/periodic1d/` | Model, retention, representation, and public-route software evidence |
+| Tests | `python/tests/ksdft2effmass/periodic1d/` | Model, retention, representation, and public-route software evidence |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/periodic1d/` | User-facing public API |
 
 ## Provenance and evidence

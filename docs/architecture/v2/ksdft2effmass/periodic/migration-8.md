@@ -37,7 +37,7 @@ methods. Their direct base is now exactly `object`. No operation used inherited 
 the removed base supplied only a constant spatial-dimension property. Facade imports
 load without cycles, and the former defining module fails to import.
 
-`python/tests/software_verification/ksdft2effmass/periodic2d/campaign/test__Periodic2DCampaign.py`
+`python/tests/ksdft2effmass/periodic2d/campaign/base/test__Periodic2DCampaign.py`
 checks both facade absences, defining-module absence, and direct bases for all ten
 concrete campaign classes. No compatibility alias, empty replacement base, 1D/3D
 counterpart, protocol, registry, or generic Workflow remains.

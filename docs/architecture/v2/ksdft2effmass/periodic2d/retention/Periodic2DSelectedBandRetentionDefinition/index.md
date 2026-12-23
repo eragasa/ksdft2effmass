@@ -95,13 +95,13 @@ verification, physical adequacy, scientific validation, or uncertainty quantific
 
 | Test path | Pytest node | Evidence class | Established behavior |
 |---|---|---|---|
-| `python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__fields__binds_parent_selection_and_order` | Software verification | Exact fields and index-to-label ordering |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__types__rejects_semantic_substitutes` | Software verification | Exact semantic type boundary |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__parent__rejects_non_two_dimensional_reference` | Software verification | Exact two-dimensional parent requirement |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__kind__rejects_non_band_retention` | Software verification | Selected-band construction kind |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__rank__rejects_selection_count_mismatch` | Software verification | Rank and selected-count agreement |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_data_object__mutation__is_rejected` | Software verification | Frozen field behavior |
-| `python/tests/software_verification/ksdft2effmass/periodic2d/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_public_api__package__exports_supported_definition` | Software verification | Deliberate public export |
+| `python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__fields__binds_parent_selection_and_order` | Software verification | Exact fields and index-to-label ordering |
+| `python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__types__rejects_semantic_substitutes` | Software verification | Exact semantic type boundary |
+| `python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__parent__rejects_non_two_dimensional_reference` | Software verification | Exact two-dimensional parent requirement |
+| `python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__kind__rejects_non_band_retention` | Software verification | Selected-band construction kind |
+| `python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_construction__rank__rejects_selection_count_mismatch` | Software verification | Rank and selected-count agreement |
+| `python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_data_object__mutation__is_rejected` | Software verification | Frozen field behavior |
+| `python/tests/ksdft2effmass/periodic2d/retention/test__Periodic2DSelectedBandRetentionDefinition.py` | `TestPeriodic2DSelectedBandRetentionDefinition::test_public_api__package__exports_supported_definition` | Software verification | Deliberate public export |
 
 ## Sphinx mapping
 

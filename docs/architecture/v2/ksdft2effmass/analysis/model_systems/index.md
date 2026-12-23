@@ -26,8 +26,7 @@ here.
 | Kind | Path | Responsibility |
 |---|---|---|
 | Package | `python/src/ksdft2effmass/analysis/model_systems/__init__.py` | Deliberate public model-system exports |
-| Tests | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/` | Software contracts |
-| Tests | `python/tests/numerical_verification/ksdft2effmass/analysis/model_systems/` | Analytic and manufactured numerical checks |
+| Tests | `python/tests/ksdft2effmass/analysis/model_systems/` | Software contracts and analytic or manufactured numerical checks, distinguished by pytest markers |
 | Sphinx | `doc/sphinx/api/model-systems.rst` | Public API |
 
 ## Provenance, evidence, and limitations

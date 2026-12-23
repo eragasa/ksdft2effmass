@@ -12,5 +12,5 @@ canonical complex CSR quantity with finite lattice shape/order, twist fiber and 
 scalar basis identity, energy reference, and provenance.
 
 Source: `python/src/ksdft2effmass/solid_state/represented_operators.py`.
-Tests: `python/tests/software_verification/ksdft2effmass/solid_state/test__ScalarFiniteLatticeOperator.py` and separate compatibility/composition suites.
+Tests: `python/tests/ksdft2effmass/solid_state/represented_operators/test__ScalarFiniteLatticeOperator.py` and separate compatibility/composition suites.
 Sphinx: `doc/sphinx/api/solid-state.rst`.
