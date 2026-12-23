@@ -90,7 +90,7 @@ class TestCanonicalMatchedExtractionFamily:
         assert (
             python_root
             / "tests"
-            / "software_verification"
             / relative
+            / "workflow"
             / "test__MatchedDefectExtractionWorkflow.py"
         ).is_file()

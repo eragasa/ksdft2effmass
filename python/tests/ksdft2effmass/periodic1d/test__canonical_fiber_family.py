@@ -49,13 +49,7 @@ class TestCanonicalPeriodic1DFiberFamily:
         """Evidence ID: SV-PERIODIC-ONE-D-FIBER-ROUTE-003."""
         python_root = repository_root_for_test(__file__) / "python"
         source = python_root / "src" / "ksdft2effmass" / "periodic1d"
-        tests = (
-            python_root
-            / "tests"
-            / "software_verification"
-            / "ksdft2effmass"
-            / "periodic1d"
-        )
+        tests = python_root / "tests" / "ksdft2effmass" / "periodic1d" / "fibers"
         assert (source / "fibers.py").is_file()
         assert (source / "plane_waves.py").is_file()
         assert (source / "finite_differences.py").is_file()
