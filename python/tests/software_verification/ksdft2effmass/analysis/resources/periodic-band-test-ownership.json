@@ -79,14 +79,14 @@
       "sut": "BlockHoppingModelComparisonResult1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BornVonKarmanLocalizationAnalyzer1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/wannier_localization/test__BornVonKarmanLocalizationAnalyzer1D__execute_matches_closed_form_density.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BornVonKarmanLocalizationAnalyzer1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BornVonKarmanLocalizationResult1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/wannier_localization/test__BornVonKarmanLocalizationResult1D__constructor_rejects_nonunit_integral.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

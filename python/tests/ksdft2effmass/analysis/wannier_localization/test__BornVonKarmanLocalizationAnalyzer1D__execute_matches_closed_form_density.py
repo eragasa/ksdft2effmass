@@ -33,14 +33,14 @@ from ksdft2effmass.solid_state import (
     ReciprocalBandFramePath1D,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BornVonKarmanLocalizationAnalyzer1D
 
 
 class TestBornVonKarmanLocalizationAnalyzer1D:
     """Own software evidence for ``BornVonKarmanLocalizationAnalyzer1D``."""
 
-    def test_method__execute__matches_closed_form_constant_periodic_parts(
+    def test__BornVonKarmanLocalizationAnalyzer1D__execute_matches_closed_form_density(
         self,
     ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-011
@@ -52,11 +52,13 @@ class TestBornVonKarmanLocalizationAnalyzer1D:
         authenticates the retained little-endian density bytes.
         """
         mesh = CenteredUniformReciprocalMesh1D(ScalarQuantity(1.0, Unitless()), 2)
-        frame = ComplexMatrixQuantity(np.asarray([[1.0]]), Unitless())
+        frame = ComplexMatrixQuantity(
+            np.asarray([[1.0]], dtype=np.complex128), Unitless()
+        )
         path = ReciprocalBandFramePath1D(
             mesh,
             (frame, frame),
-            ComplexMatrixQuantity(np.zeros((1, 1)), Unitless()),
+            ComplexMatrixQuantity(np.zeros((1, 1), dtype=np.complex128), Unitless()),
             1.0e-14,
         )
 

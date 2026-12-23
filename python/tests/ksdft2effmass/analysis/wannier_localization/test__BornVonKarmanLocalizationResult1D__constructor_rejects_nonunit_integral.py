@@ -37,14 +37,16 @@ from ksdft2effmass.solid_state import (
     ReciprocalBandFramePath1D,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BornVonKarmanLocalizationResult1D
 
 
 class TestBornVonKarmanLocalizationResult1D:
     """Own software evidence for ``BornVonKarmanLocalizationResult1D``."""
 
-    def test_constructor__normalization__rejects_unnormalized_density(self) -> None:
+    def test__BornVonKarmanLocalizationResult1D__constructor_rejects_nonunit_integral(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-012
 
         Requirement: Retained density integrates to one under the declared quadrature.
@@ -52,11 +54,13 @@ class TestBornVonKarmanLocalizationResult1D:
         Acceptance: Doubling a valid density raises ``ValueError``.
         """
         mesh = CenteredUniformReciprocalMesh1D(ScalarQuantity(1.0, Unitless()), 2)
-        frame = ComplexMatrixQuantity(np.asarray([[1.0]]), Unitless())
+        frame = ComplexMatrixQuantity(
+            np.asarray([[1.0]], dtype=np.complex128), Unitless()
+        )
         path = ReciprocalBandFramePath1D(
             mesh,
             (frame, frame),
-            ComplexMatrixQuantity(np.zeros((1, 1)), Unitless()),
+            ComplexMatrixQuantity(np.zeros((1, 1), dtype=np.complex128), Unitless()),
             1.0e-14,
         )
         valid = BornVonKarmanLocalizationAnalyzer1D().execute(
