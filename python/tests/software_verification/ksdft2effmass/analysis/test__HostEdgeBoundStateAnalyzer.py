@@ -7,8 +7,8 @@ Hermitian eigenvalues.
 
 Facet and represented meaning
 
-The ActionObject distinguishes a complete below-edge count from a selected window whose
-highest retained state remains below the thresholded edge.
+The ActionObject distinguishes a complete represented below-edge count from the
+observed count in any partial window.
 
 Intrinsic and cross-object scope
 
@@ -42,7 +42,7 @@ from ksdft2effmass.operators import (
     VectorQuantity,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = HostEdgeBoundStateAnalyzer
 
 
@@ -54,8 +54,8 @@ class TestHostEdgeBoundStateAnalyzer:
     ) -> None:
         """Evidence ID: SV-ANALYSIS-BOUND-STATE-001
 
-        Requirement: A below-edge count is complete only when the retained window
-        includes an unbound state or the complete represented spectrum.
+        Requirement: A below-edge count is complete only for the full represented
+        spectrum.
 
         Acceptance: Full values -2, -1, 1 produce two complete bound states; retaining
         only -2 and -1 reports the same lower bound with incomplete coverage.
@@ -102,3 +102,45 @@ class TestHostEdgeBoundStateAnalyzer:
             is BoundStateSelectionStatus.INCOMPLETE_SELECTED_WINDOW
         )
         assert not incomplete.count_is_complete
+
+    def test_method__execute__exact_nonlowest_pair_does_not_complete_count(
+        self,
+    ) -> None:
+        """Evidence ID: SV-ANALYSIS-BOUND-STATE-003
+
+        Requirement: Passing residuals and a LOWEST label do not attest coverage.
+
+        Acceptance: The exact +1 eV pair passes its residual check but cannot
+        establish a complete empty selection when -2 and -1 eV were omitted.
+        """
+        unit = PhysicalUnit("electron_volt")
+        operator = ComplexSparseMatrixQuantity.from_csr(
+            sparse.diags([-2.0, -1.0, 1.0], format="csr"), unit
+        )
+        eigenpairs = ComplexHermitianEigenpairResult(
+            operator,
+            ComplexSparseHermiticityAnalyzer().execute(
+                operator, absolute_tolerance=0.0
+            ),
+            VectorQuantity(np.array([1.0]), unit),
+            ComplexMatrixQuantity(np.array([[0.0], [0.0], [1.0j]]), Unitless()),
+            HermitianEigenpairSelection.LOWEST,
+        )
+        residuals = ComplexHermitianEigenpairResidualAnalyzer().execute(
+            eigenpairs, absolute_tolerance=0.0
+        )
+        assert residuals.passes
+
+        result = SUT().execute(
+            residuals,
+            HostEdgeReference("host_edge", ScalarQuantity(0.0, unit)),
+            ScalarQuantity(0.1, unit),
+        )
+
+        assert result.below_edge_state_count == 0
+        assert (
+            result.selection_status
+            is BoundStateSelectionStatus.INCOMPLETE_SELECTED_WINDOW
+        )
+        assert not result.count_is_complete
+        assert not result.no_bound_state

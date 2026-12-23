@@ -41,7 +41,7 @@ from ksdft2effmass.operators import (
     VectorQuantity,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 SUT = BoundStateProjectorConstructor
 
 
@@ -108,3 +108,36 @@ class TestBoundStateProjectorConstructor:
         empty = BoundStateProjectorConstructor().execute(no_bound)
         assert not empty.available
         assert empty.projector is None
+
+    def test_method__execute__rejects_empty_selection_from_partial_spectrum(
+        self,
+    ) -> None:
+        """Evidence ID: SV-ANALYSIS-BOUND-PROJECTOR-003
+
+        Requirement: An incomplete empty selection cannot enter projection.
+
+        Acceptance: Supplying only +1 for a spectrum of -1 and +1 raises
+        ``ValueError`` instead of returning a complete empty projector result.
+        """
+        operator = ComplexSparseMatrixQuantity.from_csr(
+            sparse.diags([-1.0, 1.0], format="csr"), Unitless()
+        )
+        eigenpairs = ComplexHermitianEigenpairResult(
+            operator,
+            ComplexSparseHermiticityAnalyzer().execute(
+                operator, absolute_tolerance=0.0
+            ),
+            VectorQuantity(np.array([1.0]), Unitless()),
+            ComplexMatrixQuantity(np.array([[0.0], [1.0j]]), Unitless()),
+            HermitianEigenpairSelection.LOWEST,
+        )
+        bound = HostEdgeBoundStateAnalyzer().execute(
+            ComplexHermitianEigenpairResidualAnalyzer().execute(
+                eigenpairs, absolute_tolerance=0.0
+            ),
+            HostEdgeReference("edge", ScalarQuantity(0.0, Unitless())),
+            ScalarQuantity(0.0, Unitless()),
+        )
+
+        with pytest.raises(ValueError, match="spectral coverage must be complete"):
+            SUT().execute(bound)

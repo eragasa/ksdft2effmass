@@ -7,13 +7,12 @@ window completeness.
 
 Facet and represented meaning
 
-The AbstractResultObject prevents a truncated all-bound selected window from claiming a
-complete below-edge count or no-bound-state outcome.
+The result prevents any partial window from claiming a complete below-edge count
+or no-bound-state outcome.
 
 Intrinsic and cross-object scope
 
-A two-of-three synthetic selected window and contradictory complete-status edit are
-included.
+Two synthetic partial windows are tested with contradictory complete statuses.
 
 VVUQ and scientific exclusions
 
@@ -29,7 +28,6 @@ from scipy import sparse  # type: ignore[import-untyped]
 
 from ksdft2effmass.analysis.finite_domain_spectra import (
     BoundStateSelectionStatus,
-    HostEdgeBoundStateAnalyzer,
     HostEdgeBoundStateResult,
     HostEdgeReference,
 )
@@ -45,40 +43,59 @@ from ksdft2effmass.operators import (
     VectorQuantity,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = HostEdgeBoundStateResult
 
 
 class TestHostEdgeBoundStateResult:
     """Own software evidence for bound-state result completeness."""
 
-    def test_constructor__selection_status__must_match_spectral_coverage(self) -> None:
+    @pytest.mark.parametrize(
+        ("indices", "selected_indices", "binding_energies"),
+        [
+            pytest.param((0, 1), (0, 1), (2.0, 1.0), id="all_below"),
+            pytest.param((2,), (), (), id="all_above"),
+        ],
+    )
+    def test_constructor__selection_status__must_match_spectral_coverage(
+        self,
+        indices: tuple[int, ...],
+        selected_indices: tuple[int, ...],
+        binding_energies: tuple[float, ...],
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-BOUND-STATE-002
 
-        Requirement: Completeness is derived from retained spectral coverage.
+        Requirement: Every proper subset is incomplete, including a window
+        with only eigenvalues above the cutoff.
 
-        Acceptance: Two retained bound states from a three-state operator are
-        incomplete; replacing the status by complete raises ``ValueError``.
+        Acceptance: The expected incomplete result can be constructed; an
+        otherwise identical complete status raises ``ValueError``.
         """
+        spectrum = np.array([-2.0, -1.0, 1.0])
         operator = ComplexSparseMatrixQuantity.from_csr(
-            sparse.diags([-2.0, -1.0, 1.0], format="csr"), Unitless()
+            sparse.diags(spectrum, format="csr"), Unitless()
         )
         eigenpairs = ComplexHermitianEigenpairResult(
             operator,
             ComplexSparseHermiticityAnalyzer().execute(
                 operator, absolute_tolerance=0.0
             ),
-            VectorQuantity(np.array([-2.0, -1.0]), Unitless()),
-            ComplexMatrixQuantity(np.eye(3, 2, dtype=np.complex128), Unitless()),
+            VectorQuantity(spectrum[list(indices)], Unitless()),
+            ComplexMatrixQuantity(
+                np.eye(3, dtype=np.complex128)[:, list(indices)], Unitless()
+            ),
             HermitianEigenpairSelection.LOWEST,
         )
         residuals = ComplexHermitianEigenpairResidualAnalyzer().execute(
             eigenpairs, absolute_tolerance=0.0
         )
-        result = HostEdgeBoundStateAnalyzer().execute(
+        result = SUT(
             residuals,
             HostEdgeReference("edge", ScalarQuantity(0.0, Unitless())),
             ScalarQuantity(0.0, Unitless()),
+            selected_indices,
+            VectorQuantity(np.array(binding_energies, dtype=np.float64), Unitless()),
+            BoundStateSelectionStatus.INCOMPLETE_SELECTED_WINDOW,
         )
 
         assert not result.count_is_complete

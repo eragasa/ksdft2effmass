@@ -98,12 +98,12 @@ Frobenius values. This exact shell metric is not reused as hopping-support polic
 does not establish physical locality.
 
 `ksdft2effmass.analysis.finite_domain_spectra` owns explicit host-edge and thresholded
-below-edge classification for retained lowest complex-Hermitian eigenpairs with a
-correlated passing algebraic-residual result. A count is
-complete only when the selected window contains an unbound state or spans the complete
-represented dimension; an all-bound truncated window remains explicitly incomplete.
-Binding energies are host-edge referenced. The module does not solve eigensystems or
-identify a host edge from defect data.
+below-edge classification for supplied complex-Hermitian eigenpairs with a correlated
+passing algebraic-residual result. Only a record spanning the full represented
+dimension yields a complete count. Residual acceptance does not attest that a partial
+record contains the lowest states, even when some supplied values reach or exceed the
+cutoff. Binding energies are host-edge referenced. The module does not solve
+eigensystems or identify a host edge from defect data.
 
 `ksdft2effmass.analysis.bound_subspaces` requires complete below-edge spectral coverage
 before constructing the dense in-memory bound projector. Its normalized projector
