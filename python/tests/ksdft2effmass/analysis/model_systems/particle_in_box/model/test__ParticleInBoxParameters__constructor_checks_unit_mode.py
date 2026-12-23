@@ -27,14 +27,14 @@ from ksdft2effmass.analysis.model_systems import (
     Unitless,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = ParticleInBoxParameters
 
 
 class TestParticleInBoxParameters:
     """Own software evidence for ``ParticleInBoxParameters``."""
 
-    def test_constructor__unit_mode__accepts_coherent_physical_and_unitless_values(
+    def test__ParticleInBoxParameters__constructor_checks_unit_mode(
         self,
     ) -> None:
         """Evidence ID: SV-MODEL-SYSTEM-PIB-001

@@ -34,14 +34,16 @@ from ksdft2effmass.analysis.model_systems import (
     Unitless,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 SUT = ParticleInBoxFiniteDifference
 
 
 class TestParticleInBoxFiniteDifference:
     """Own software evidence for ``ParticleInBoxFiniteDifference``."""
 
-    def test_method__hamiltonian__composes_zero_potential_dirichlet_box(self) -> None:
+    def test__ParticleInBoxFiniteDifference__hamiltonian_composes_dirichlet_box(
+        self,
+    ) -> None:
         """Evidence ID: SV-MODEL-SYSTEM-PIB-003
 
         Requirement: The model composes a homogeneous interval spanning ``[0,L]``

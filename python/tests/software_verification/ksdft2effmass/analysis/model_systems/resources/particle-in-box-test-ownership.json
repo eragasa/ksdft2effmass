@@ -2,28 +2,35 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/particle_in_box/test__ParticleInBoxAnalytical.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/particle_in_box/model/test__ParticleInBoxAnalytical__energy_levels_orders_modes.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ParticleInBoxAnalytical"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/particle_in_box/test__ParticleInBoxFiniteDifference.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/particle_in_box/model/test__ParticleInBoxFiniteDifference__hamiltonian_composes_dirichlet_box.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ParticleInBoxFiniteDifference"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/particle_in_box/test__ParticleInBoxGridEvaluator.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/particle_in_box/evaluation/test__ParticleInBoxGridEvaluator__execute_retains_sparse_eigensystem.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ParticleInBoxGridEvaluator"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/model_systems/particle_in_box/test__ParticleInBoxParameters.py",
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/particle_in_box/evaluation/test__ParticleInBoxGridEvaluator__execute_preserves_physical_units.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ParticleInBoxGridEvaluator"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/model_systems/particle_in_box/model/test__ParticleInBoxParameters__constructor_checks_unit_mode.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

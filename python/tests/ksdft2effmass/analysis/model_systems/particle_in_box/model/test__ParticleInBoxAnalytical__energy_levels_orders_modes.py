@@ -28,14 +28,14 @@ from ksdft2effmass.analysis.model_systems import (
     Unitless,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = ParticleInBoxAnalytical
 
 
 class TestParticleInBoxAnalytical:
     """Own software evidence for ``ParticleInBoxAnalytical``."""
 
-    def test_method__energy_levels__returns_ordered_continuum_spectrum(self) -> None:
+    def test__ParticleInBoxAnalytical__energy_levels_orders_modes(self) -> None:
         """Evidence ID: SV-MODEL-SYSTEM-PIB-002
 
         Requirement: Unitless ``L=m=hbar=1`` energies are ``pi**2*n**2/2`` for
