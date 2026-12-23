@@ -33,7 +33,7 @@ from ksdft2effmass.solid_state import (
     ReciprocalOperatorSamples1D,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = HoppingParsevalResult1D
 
 
@@ -48,7 +48,9 @@ class TestHoppingParsevalResult1D:
         Acceptance: Replacing a passing disposition with false raises ``ValueError``.
         """
         mesh = CenteredUniformReciprocalMesh1D(ScalarQuantity(1.0, Unitless()), 2)
-        block = ComplexMatrixQuantity(np.asarray([[1.0]]), Unitless())
+        block = ComplexMatrixQuantity(
+            np.asarray([[1.0]], dtype=np.complex128), Unitless()
+        )
         source = ReciprocalOperatorSamples1D(
             mesh.coordinates, mesh.reciprocal_period, (block, block)
         )

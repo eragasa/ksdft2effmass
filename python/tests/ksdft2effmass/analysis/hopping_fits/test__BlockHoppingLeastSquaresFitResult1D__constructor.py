@@ -33,7 +33,7 @@ from ksdft2effmass.operators import (
 )
 from ksdft2effmass.solid_state import ReciprocalOperatorSamples1D
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BlockHoppingLeastSquaresFitResult1D
 
 
@@ -54,8 +54,12 @@ class TestBlockHoppingLeastSquaresFitResult1D:
             coordinates,
             ScalarQuantity(1.0, Unitless()),
             (
-                ComplexMatrixQuantity(np.asarray([[1.0]]), Unitless()),
-                ComplexMatrixQuantity(np.asarray([[2.0]]), Unitless()),
+                ComplexMatrixQuantity(
+                    np.asarray([[1.0]], dtype=np.complex128), Unitless()
+                ),
+                ComplexMatrixQuantity(
+                    np.asarray([[2.0]], dtype=np.complex128), Unitless()
+                ),
             ),
         )
         valid = BlockHoppingLeastSquaresFitter1D().execute(

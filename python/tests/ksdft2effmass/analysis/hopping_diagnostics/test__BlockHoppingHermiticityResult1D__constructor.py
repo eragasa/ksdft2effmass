@@ -27,7 +27,7 @@ from ksdft2effmass.analysis.hopping_diagnostics import (
 from ksdft2effmass.operators import ComplexMatrixQuantity, ScalarQuantity, Unitless
 from ksdft2effmass.solid_state import BlockHoppingModel1D
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BlockHoppingHermiticityResult1D
 
 
@@ -44,7 +44,9 @@ class TestBlockHoppingHermiticityResult1D:
         Acceptance: Replacing the calculated false disposition with true raises an
         error.
         """
-        block = ComplexMatrixQuantity(np.asarray([[1.0]]), Unitless())
+        block = ComplexMatrixQuantity(
+            np.asarray([[1.0]], dtype=np.complex128), Unitless()
+        )
         model = BlockHoppingModel1D(
             ScalarQuantity(1.0, Unitless()), (-1, 0), (block, block)
         )

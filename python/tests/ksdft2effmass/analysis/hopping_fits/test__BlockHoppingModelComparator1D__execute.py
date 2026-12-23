@@ -30,7 +30,7 @@ from ksdft2effmass.operators import (
 )
 from ksdft2effmass.solid_state import BlockHoppingModel1D
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BlockHoppingModelComparator1D
 
 
@@ -50,7 +50,8 @@ class TestBlockHoppingModelComparator1D:
             (0,),
             (
                 ComplexMatrixQuantity(
-                    np.asarray([[1.0]]), PhysicalUnit("electron_volt")
+                    np.asarray([[1.0]], dtype=np.complex128),
+                    PhysicalUnit("electron_volt"),
                 ),
             ),
         )
@@ -59,7 +60,8 @@ class TestBlockHoppingModelComparator1D:
             (0,),
             (
                 ComplexMatrixQuantity(
-                    np.asarray([[1100.0]]), PhysicalUnit("millielectron_volt")
+                    np.asarray([[1100.0]], dtype=np.complex128),
+                    PhysicalUnit("millielectron_volt"),
                 ),
             ),
         )

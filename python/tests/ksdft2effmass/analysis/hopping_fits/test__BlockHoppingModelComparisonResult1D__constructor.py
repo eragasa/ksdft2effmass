@@ -29,7 +29,7 @@ from ksdft2effmass.operators import (
 )
 from ksdft2effmass.solid_state import BlockHoppingModel1D
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BlockHoppingModelComparisonResult1D
 
 
@@ -43,7 +43,9 @@ class TestBlockHoppingModelComparisonResult1D:
 
         Acceptance: A negative coefficient defect raises ``ValueError``.
         """
-        block = ComplexMatrixQuantity(np.asarray([[1.0]]), Unitless())
+        block = ComplexMatrixQuantity(
+            np.asarray([[1.0]], dtype=np.complex128), Unitless()
+        )
         model = BlockHoppingModel1D(ScalarQuantity(1.0, Unitless()), (0,), (block,))
 
         with pytest.raises(ValueError, match="must be nonnegative"):

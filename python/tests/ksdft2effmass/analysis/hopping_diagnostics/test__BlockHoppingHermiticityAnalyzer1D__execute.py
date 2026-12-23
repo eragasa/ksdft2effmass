@@ -26,7 +26,7 @@ from ksdft2effmass.analysis.hopping_diagnostics import (
 from ksdft2effmass.operators import ComplexMatrixQuantity, ScalarQuantity, Unitless
 from ksdft2effmass.solid_state import BlockHoppingModel1D
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BlockHoppingHermiticityAnalyzer1D
 
 
@@ -44,9 +44,13 @@ class TestBlockHoppingHermiticityAnalyzer1D:
             ScalarQuantity(1.0, Unitless()),
             (-2, -1, 0, 1),
             (
-                ComplexMatrixQuantity(np.asarray([[0.2]]), Unitless()),
+                ComplexMatrixQuantity(
+                    np.asarray([[0.2]], dtype=np.complex128), Unitless()
+                ),
                 ComplexMatrixQuantity(np.asarray([[0.5 + 0.1j]]), Unitless()),
-                ComplexMatrixQuantity(np.asarray([[2.0]]), Unitless()),
+                ComplexMatrixQuantity(
+                    np.asarray([[2.0]], dtype=np.complex128), Unitless()
+                ),
                 ComplexMatrixQuantity(np.asarray([[0.5 - 0.1j]]), Unitless()),
             ),
         )
@@ -69,7 +73,9 @@ class TestBlockHoppingHermiticityAnalyzer1D:
 
         Acceptance: The centered even-mesh Nyquist representative remains unpaired.
         """
-        block = ComplexMatrixQuantity(np.asarray([[1.0]]), Unitless())
+        block = ComplexMatrixQuantity(
+            np.asarray([[1.0]], dtype=np.complex128), Unitless()
+        )
         model = BlockHoppingModel1D(
             ScalarQuantity(1.0, Unitless()), (-2, -1, 0, 1), (block,) * 4
         )

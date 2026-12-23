@@ -37,42 +37,42 @@
       "sut": "BandSpectrumSamples1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BlockHoppingHermiticityAnalyzer1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__BlockHoppingHermiticityAnalyzer1D__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingHermiticityAnalyzer1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BlockHoppingHermiticityResult1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__BlockHoppingHermiticityResult1D__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingHermiticityResult1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BlockHoppingLeastSquaresFitter1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingLeastSquaresFitter1D__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingLeastSquaresFitter1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BlockHoppingLeastSquaresFitResult1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingLeastSquaresFitResult1D__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingLeastSquaresFitResult1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BlockHoppingModelComparator1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingModelComparator1D__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingModelComparator1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BlockHoppingModelComparisonResult1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingModelComparisonResult1D__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
@@ -93,28 +93,28 @@
       "sut": "BornVonKarmanLocalizationResult1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__ScalarHoppingBandShapeAnalyzer1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__ScalarHoppingBandShapeAnalyzer1D__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ScalarHoppingBandShapeAnalyzer1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__ScalarHoppingBandShapeResult1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__ScalarHoppingBandShapeResult1D__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ScalarHoppingBandShapeResult1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__HoppingParsevalAnalyzer1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__HoppingParsevalAnalyzer1D__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HoppingParsevalAnalyzer1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__HoppingParsevalResult1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__HoppingParsevalResult1D__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

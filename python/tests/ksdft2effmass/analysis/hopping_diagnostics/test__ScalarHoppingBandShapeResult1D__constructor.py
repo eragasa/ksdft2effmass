@@ -33,7 +33,7 @@ from ksdft2effmass.operators import (
 )
 from ksdft2effmass.solid_state import BlockHoppingModel1D
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = ScalarHoppingBandShapeResult1D
 
 
@@ -50,7 +50,11 @@ class TestScalarHoppingBandShapeResult1D:
         model = BlockHoppingModel1D(
             ScalarQuantity(1.0, Unitless()),
             (0,),
-            (ComplexMatrixQuantity(np.asarray([[1.0]]), Unitless()),),
+            (
+                ComplexMatrixQuantity(
+                    np.asarray([[1.0]], dtype=np.complex128), Unitless()
+                ),
+            ),
         )
         coordinates = VectorQuantity(np.asarray([0.0]), Unitless())
         valid = ScalarHoppingBandShapeAnalyzer1D().execute(
