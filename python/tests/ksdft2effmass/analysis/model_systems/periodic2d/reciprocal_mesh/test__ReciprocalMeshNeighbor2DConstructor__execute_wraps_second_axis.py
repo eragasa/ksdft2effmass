@@ -13,22 +13,11 @@ pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 
 
 class TestReciprocalMeshNeighbor2DConstructor:
-    """Own ordinary-neighbor and independent boundary-wrap evidence."""
+    """Verify this ReciprocalMeshNeighbor2DConstructor requirement."""
 
-    def test_execute__ordinary_first_step__does_not_require_sewing(self) -> None:
-        """An interior first-direction step advances without reciprocal translation."""
-        mesh = CenteredUniformReciprocalMesh2D((4, 2), "mesh")
-        request = ReciprocalMeshNeighbor2DRequest(
-            mesh, (1, 0), PositiveReciprocalDirection2D.FIRST
-        )
-
-        result = ReciprocalMeshNeighbor2DConstructor().execute(request)
-
-        assert result.neighbor_index == (2, 0)
-        assert result.reciprocal_translation == (0, 0)
-        assert not result.sewing_required
-
-    def test_execute__second_boundary__wraps_only_second_direction(self) -> None:
+    def test__ReciprocalMeshNeighbor2DConstructor__execute_wraps_second_axis(
+        self,
+    ) -> None:
         """A final second index wraps with translation ``(0, 1)``."""
         mesh = CenteredUniformReciprocalMesh2D((4, 2), "mesh")
         request = ReciprocalMeshNeighbor2DRequest(

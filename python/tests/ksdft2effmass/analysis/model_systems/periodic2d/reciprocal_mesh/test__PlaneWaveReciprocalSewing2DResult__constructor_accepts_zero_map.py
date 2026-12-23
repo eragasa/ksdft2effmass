@@ -19,7 +19,7 @@ pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 
 
 class TestPlaneWaveReciprocalSewing2DResult:
-    """Own coefficient-map shape, unit, and exact-shift invariant evidence."""
+    """Verify this PlaneWaveReciprocalSewing2DResult requirement."""
 
     @staticmethod
     def request() -> PlaneWaveReciprocalSewing2DRequest:
@@ -42,7 +42,9 @@ class TestPlaneWaveReciprocalSewing2DResult:
             model, PositiveReciprocalDirection2D.FIRST
         )
 
-    def test_construction__cutoff_zero_zero_map__is_valid(self) -> None:
+    def test__PlaneWaveReciprocalSewing2DResult__constructor_accepts_zero_map(
+        self,
+    ) -> None:
         """A one-mode basis loses its only coefficient under a positive shift."""
         result = PlaneWaveReciprocalSewing2DResult(
             self.request(),
@@ -51,11 +53,3 @@ class TestPlaneWaveReciprocalSewing2DResult:
 
         assert np.array_equal(result.coefficient_map.magnitude, np.zeros((1, 1)))
         assert not result.coefficient_map.magnitude.flags.writeable
-
-    def test_construction__wrapped_permutation__raises_value_error(self) -> None:
-        """Finite plane-wave sewing must truncate rather than wrap coefficients."""
-        with pytest.raises(ValueError, match="declared reciprocal shift"):
-            PlaneWaveReciprocalSewing2DResult(
-                self.request(),
-                ComplexMatrixQuantity(np.ones((1, 1), dtype=np.complex128), Unitless()),
-            )

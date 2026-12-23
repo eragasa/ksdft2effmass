@@ -29,15 +29,23 @@ acceptance decision.
 |---|---|
 | Class | `python/src/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.py::FiniteDifferenceBlochHamiltonian2DRequest` |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.rst` |
-| Canonical test source | [`tests.py`](tests.py) |
+| First requirement | [`tests.py`](tests.py) |
 
 | Pytest node | Evidence established |
 |---|---|
-| `TestFiniteDifferenceBlochHamiltonian2DRequestConstruction::test_construction_exposes_declared_conjugate_seam_phases` | Exact request correlation and phase convention |
-| `...::test_construction_rejects_mistyped_or_nonfinite_momentum` | Strict tuple/component and finite-value boundary |
-| `...::test_construction_rejects_binary64_seam_argument_overflow` | Fail-closed phase-argument representability |
+| `TestFiniteDifferenceBlochHamiltonian2DRequest::test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_keeps_phases` | Exact request correlation and phase convention |
+| `...::test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_checks_k` | Strict tuple/component and finite-value boundary |
+| `...::test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_checks_phase_range` | Fail-closed phase-argument representability |
 
-`tests.py` is a relative symlink to the single runnable software-verification module.
+`tests.py` is a relative symlink to the first requirement.
+
+The class test files are:
+
+| Requirement | Test source |
+|---|---|
+| `test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_keeps_phases` | [test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_keeps_phases.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_keeps_phases.py) |
+| `test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_checks_k` | [test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_checks_k.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_checks_k.py) |
+| `test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_checks_phase_range` | [test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_checks_phase_range.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DRequest__constructor_checks_phase_range.py) |
 
 ## Evidence and limitations
 

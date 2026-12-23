@@ -27,14 +27,21 @@ eigensystem, convergence result, or acceptance decision.
 |---|---|
 | Class | `python/src/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.py::FiniteDifferenceBlochHamiltonian2DResult` |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.rst` |
-| Canonical test source | [`tests.py`](tests.py) |
+| First requirement | [`tests.py`](tests.py) |
 
 | Pytest node | Evidence established |
 |---|---|
-| `TestFiniteDifferenceBlochHamiltonian2DResultConstruction::test_construction_retains_exact_request_and_immutable_matrix` | Request identity, declared shape, and immutable storage |
-| `...::test_construction_rejects_wrong_dimension_unit_and_hermiticity` | Shape, unit, and exact-Hermiticity failures |
+| `TestFiniteDifferenceBlochHamiltonian2DResult::test__FiniteDifferenceBlochHamiltonian2DResult__constructor_freezes_matrix` | Request identity, declared shape, and immutable storage |
+| `...::test__FiniteDifferenceBlochHamiltonian2DResult__constructor_checks_matrix` | Shape, unit, and exact-Hermiticity failures |
 
-`tests.py` is a relative symlink to the single runnable software-verification module.
+`tests.py` is a relative symlink to the first requirement.
+
+The class test files are:
+
+| Requirement | Test source |
+|---|---|
+| `test__FiniteDifferenceBlochHamiltonian2DResult__constructor_freezes_matrix` | [test__FiniteDifferenceBlochHamiltonian2DResult__constructor_freezes_matrix.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DResult__constructor_freezes_matrix.py) |
+| `test__FiniteDifferenceBlochHamiltonian2DResult__constructor_checks_matrix` | [test__FiniteDifferenceBlochHamiltonian2DResult__constructor_checks_matrix.py](../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DResult__constructor_checks_matrix.py) |
 
 ## Evidence and limitations
 

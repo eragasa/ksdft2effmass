@@ -17,7 +17,7 @@ pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 
 
 class TestPlaneWaveBlochHamiltonian2DRequest:
-    """Own reduced-momentum and duality-tolerance input evidence."""
+    """Verify this PlaneWaveBlochHamiltonian2DRequest requirement."""
 
     @staticmethod
     def model() -> PlaneWaveBlochHamiltonian2DModel:
@@ -38,7 +38,7 @@ class TestPlaneWaveBlochHamiltonian2DRequest:
             "zero",
         )
 
-    def test_fields__finite_reduced_momentum__retains_primitive_coordinates(
+    def test__PlaneWaveBlochHamiltonian2DRequest__constructor_keeps_reduced_k(
         self,
     ) -> None:
         """Finite reduced coordinates and tolerance are retained without conversion."""
@@ -48,18 +48,3 @@ class TestPlaneWaveBlochHamiltonian2DRequest:
 
         assert request.reduced_momentum == (0.25, -0.2)
         assert request.duality_absolute_tolerance == 1.0e-14
-
-    def test_construction__coercible_wrong_types__raises_type_error(self) -> None:
-        """Boolean and NumPy scalar momentum components are not coerced."""
-        with pytest.raises(TypeError, match="components"):
-            PlaneWaveBlochHamiltonian2DRequest(
-                self.model(),
-                (True, 0.0),
-                1.0e-14,  # type: ignore[arg-type]
-            )
-        with pytest.raises(TypeError, match="components"):
-            PlaneWaveBlochHamiltonian2DRequest(
-                self.model(),
-                (np.float64(0.0), 0.0),
-                1.0e-14,  # type: ignore[arg-type]
-            )

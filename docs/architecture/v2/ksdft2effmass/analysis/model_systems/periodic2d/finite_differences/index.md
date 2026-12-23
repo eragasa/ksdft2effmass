@@ -38,10 +38,10 @@ scientific validation, uncertainty quantification, or acceptance.
 | Kind | Path |
 |---|---|
 | Source | `python/src/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.py` |
-| Basis software tests | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__UniformPeriodicCoordinateBasis2D__construction.py` |
-| Model software tests | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__FiniteDifferenceBlochHamiltonian2DModel__construction.py` |
-| Request software tests | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__FiniteDifferenceBlochHamiltonian2DRequest__construction.py` |
-| Result software tests | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__FiniteDifferenceBlochHamiltonian2DResult__construction.py` |
-| Constructor numerical tests | `python/tests/numerical_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__FiniteDifferenceBlochHamiltonian2DConstructor__execute.py` |
+| Basis software tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__UniformPeriodicCoordinateBasis2D__*.py` |
+| Model software tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DModel__*.py` |
+| Request software tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DRequest__*.py` |
+| Result software tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DResult__*.py` |
+| Constructor numerical tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__FiniteDifferenceBlochHamiltonian2DConstructor__execute_matches_stencil.py` |
 | Adapter | `python/src/ksdft2effmass/periodic2d/model/toy_models/cosine.py` |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.rst` |

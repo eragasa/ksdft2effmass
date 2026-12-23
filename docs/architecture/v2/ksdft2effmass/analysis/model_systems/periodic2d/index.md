@@ -27,8 +27,7 @@ explicit.
 | Kind | Path | Responsibility |
 |---|---|---|
 | Package | `python/src/ksdft2effmass/analysis/model_systems/periodic2d/__init__.py` | Public reusable 2D numerical API |
-| Tests | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/` | Invariant evidence |
-| Tests | `python/tests/numerical_verification/ksdft2effmass/analysis/model_systems/periodic2d/` | Analytic matrix evidence |
+| Tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic2d/` | Software invariants and analytic matrix evidence, distinguished by pytest markers |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/analysis/model_systems/periodic2d/` | User-facing API and mathematics |
 
 Original local work under the repository license. No material validation or uncertainty

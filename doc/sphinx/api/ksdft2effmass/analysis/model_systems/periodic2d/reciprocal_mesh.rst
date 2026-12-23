@@ -139,7 +139,7 @@ Implementation and evidence mapping
 * Mesh software verification:
   ``python/tests/software_verification/ksdft2effmass/solid_state/test__reciprocal_meshes.py``
 * Neighbor and sewing software verification:
-  ``python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/``
+  ``python/tests/ksdft2effmass/analysis/model_systems/periodic2d/reciprocal_mesh/``
 * Plane-wave model contract:
   :doc:`plane_waves`
 

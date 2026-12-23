@@ -76,21 +76,20 @@ request with the represented matrix, preserving grid order and seam direction.
 Evidence and claim boundary
 ---------------------------
 
-Software tests are split by public evidence owner using
-``test__ClassName__construction.py``. They cover strict scalar types, positive finite
+Software tests are split by source owner and requirement. They cover strict scalar types, positive finite
 periods, odd grid extent, explicit identity, spacing underflow, potential/grid shape,
 energy-unit correlation, squared-spacing and stencil range failures, composed-diagonal
 overflow, finite seam arguments, result dimension, exact Hermiticity, and immutable
 storage. Numerical constructor evidence uses
-``test__FiniteDifferenceBlochHamiltonian2DConstructor__execute.py`` and analytic
+``test__FiniteDifferenceBlochHamiltonian2DConstructor__execute_matches_stencil.py`` and analytic
 stencil entries to check kinetic scaling, ``x_outer_y_inner`` flattening, directed
 Bloch seams, structural zeros, exact Hermiticity, request identity, and immutable
 storage with complex absolute tolerance ``2e-15`` where roundoff applies. Existing
 cosine adapter tests additionally check exact request retention, seam entries, and
 bitwise equality to the established matrix formula.
 
-The class architecture pages link ``tests.py`` to these single canonical pytest
-sources by relative symlink; no assertions are duplicated under documentation. These
+The class architecture pages link to the requirement files and retain a relative
+``tests.py`` symlink to the first requirement. Assertions live only in the test tree. These
 tests establish bounded software and numerical behavior only. They do not establish
 finite-difference convergence, continuum accuracy, physical adequacy, scientific
 validation, uncertainty quantification, or acceptance.
@@ -100,8 +99,7 @@ Implementation and evidence paths
 
 * Source: ``python/src/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences.py``
 * Adapter: ``python/src/ksdft2effmass/periodic2d/model/toy_models/cosine.py``
-* Software tests: ``python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/``
-* Numerical tests: ``python/tests/numerical_verification/ksdft2effmass/analysis/model_systems/periodic2d/``
+* Software and numerical tests: ``python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/``
 * Campaign adapter tests: ``python/tests/ksdft2effmass/periodic2d/model/toy_models/``
 
 Public API

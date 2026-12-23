@@ -6,13 +6,13 @@ import ksdft2effmass.analysis.model_systems as model_systems
 import ksdft2effmass.analysis.model_systems.periodic2d as periodic2d
 from ksdft2effmass.analysis.model_systems.periodic2d import reciprocal_mesh
 
-pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 
 
-class TestCenteredUniformReciprocalMesh2DAnalysisRoute:
+class TestRetiredReciprocalMeshImports:
     """Keep the moved mesh out of its former analysis import routes."""
 
-    def test_public_api__moved_mesh__has_no_compatibility_alias(self) -> None:
+    def test__integration__retired_reciprocal_mesh_imports(self) -> None:
         """The old module and package routes do not re-export the moved DataObject."""
         name = "CenteredUniformReciprocalMesh2D"
 

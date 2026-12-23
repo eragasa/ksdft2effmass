@@ -39,7 +39,9 @@ class TestPlaneWaveReciprocalSewing2DConstructor:
             "zero",
         )
 
-    def test_execute__cutoff_one__matches_independent_kronecker_shifts(self) -> None:
+    def test__PlaneWaveReciprocalSewing2DConstructor__execute_matches_kronecker_shift(
+        self,
+    ) -> None:
         """The two maps shift only their declared reciprocal-index component."""
         model = self.model()
         constructor = PlaneWaveReciprocalSewing2DConstructor()

@@ -43,8 +43,8 @@ documented by the module Sphinx page.
 | Kind | Path | Evidence |
 |---|---|---|
 | Code | `python/src/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves.py` | Representation definition and construction |
-| Software tests | `python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/` | Types, ordering, correlation, units, immutability |
-| Numerical test | `python/tests/numerical_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__PlaneWaveBlochHamiltonian2DConstructor.py` | Analytic lattice and Fourier cases |
+| Software tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves/` | Types, ordering, correlation, units, immutability |
+| Numerical tests | `python/tests/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves/test__PlaneWaveBlochHamiltonian2DConstructor__*.py` | Analytic lattice and Fourier cases |
 | Sphinx | `doc/sphinx/api/ksdft2effmass/analysis/model_systems/periodic2d/plane_waves.rst` | Full equations, units, algorithm, evidence, and references |
 
 Original local work under the repository license, with literature provenance recorded in

@@ -28,7 +28,9 @@ pytestmark = [pytest.mark.unit, pytest.mark.numerical_verification]
 class TestFiniteDifferenceBlochHamiltonian2DConstructor:
     """Own analytic stencil, flattening, phase, and immutability evidence."""
 
-    def test_execute_matches_declared_stencil_and_directed_bloch_seams(self) -> None:
+    def test__FiniteDifferenceBlochHamiltonian2DConstructor__execute_matches_stencil(
+        self,
+    ) -> None:
         """Selected entries match an analytic centered-stencil oracle to roundoff."""
         points = 5
         period = 2.0 * np.pi

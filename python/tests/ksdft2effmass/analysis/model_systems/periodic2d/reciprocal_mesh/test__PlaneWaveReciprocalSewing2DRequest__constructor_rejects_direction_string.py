@@ -10,7 +10,6 @@ from projectkoios.physkit.periodic.lattice import (
 from ksdft2effmass.analysis.model_systems import (
     PlaneWaveBlochHamiltonian2DModel,
     PlaneWaveReciprocalSewing2DRequest,
-    PositiveReciprocalDirection2D,
 )
 from ksdft2effmass.operators import ScalarQuantity, Unitless
 
@@ -18,7 +17,7 @@ pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 
 
 class TestPlaneWaveReciprocalSewing2DRequest:
-    """Own exact plane-wave model and direction request evidence."""
+    """Verify this PlaneWaveReciprocalSewing2DRequest requirement."""
 
     @staticmethod
     def model() -> PlaneWaveBlochHamiltonian2DModel:
@@ -38,17 +37,9 @@ class TestPlaneWaveReciprocalSewing2DRequest:
             "zero",
         )
 
-    def test_construction__enum_direction__retains_exact_model(self) -> None:
-        """The request retains the complete model and exact direction enum."""
-        model = self.model()
-        request = PlaneWaveReciprocalSewing2DRequest(
-            model, PositiveReciprocalDirection2D.FIRST
-        )
-
-        assert request.model is model
-        assert request.direction is PositiveReciprocalDirection2D.FIRST
-
-    def test_construction__string_direction__raises_type_error(self) -> None:
+    def test__PlaneWaveReciprocalSewing2DRequest__constructor_rejects_direction_string(
+        self,
+    ) -> None:
         """An enum-like string is not coerced into a sewing direction."""
         with pytest.raises(TypeError, match="direction"):
             PlaneWaveReciprocalSewing2DRequest(

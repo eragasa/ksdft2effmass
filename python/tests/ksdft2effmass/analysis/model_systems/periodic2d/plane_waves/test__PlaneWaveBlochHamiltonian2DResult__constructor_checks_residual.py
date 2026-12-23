@@ -18,7 +18,7 @@ pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 
 
 class TestPlaneWaveBlochHamiltonian2DResult:
-    """Own result correlation, dimension, unit, and residual evidence."""
+    """Verify this PlaneWaveBlochHamiltonian2DResult requirement."""
 
     @staticmethod
     def request() -> PlaneWaveBlochHamiltonian2DRequest:
@@ -40,19 +40,9 @@ class TestPlaneWaveBlochHamiltonian2DResult:
         )
         return PlaneWaveBlochHamiltonian2DRequest(model, (0.0, 0.0), 1.0e-14)
 
-    def test_construction__incompatible_matrix_shape__raises_value_error(self) -> None:
-        """A represented matrix must match the request's ordered basis dimension."""
-        with pytest.raises(ValueError, match="shape"):
-            PlaneWaveBlochHamiltonian2DResult(
-                self.request(),
-                0.0,
-                ComplexMatrixQuantity(
-                    np.eye(2, dtype=np.complex128),
-                    Unitless(),
-                ),
-            )
-
-    def test_construction__residual_above_tolerance__raises_value_error(self) -> None:
+    def test__PlaneWaveBlochHamiltonian2DResult__constructor_checks_residual(
+        self,
+    ) -> None:
         """A result cannot retain a duality residual rejected by its request."""
         with pytest.raises(ValueError, match="exceeds"):
             PlaneWaveBlochHamiltonian2DResult(

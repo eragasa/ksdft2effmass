@@ -1,1 +1,1 @@
-../../../../../../../../../python/tests/software_verification/ksdft2effmass/analysis/model_systems/periodic2d/test__UniformPeriodicCoordinateBasis2D__construction.py
+../../../../../../../../../python/tests/ksdft2effmass/analysis/model_systems/periodic2d/finite_differences/test__UniformPeriodicCoordinateBasis2D__constructor_declares_site_basis.py
