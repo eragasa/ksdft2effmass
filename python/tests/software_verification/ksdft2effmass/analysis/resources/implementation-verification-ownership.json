@@ -23,28 +23,28 @@
       "sut": "BoundaryPhaseStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteDomainMeasureStudyResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__FiniteDomainMeasureStudyResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteDomainMeasureStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteDomainOrientationStudyResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__FiniteDomainOrientationStudyResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteDomainOrientationStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteDomainScalarMetric.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__FiniteDomainScalarMetric__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "FiniteDomainScalarMetric"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__FiniteDomainShapeStudyResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__FiniteDomainShapeStudyResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
@@ -100,28 +100,28 @@
       "sut": "HostEdgeReference"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__MinimumImageChebyshevPartition.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_locality/test__MinimumImageChebyshevPartition__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "MinimumImageChebyshevPartition"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__MinimumImageChebyshevPartitioner.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_locality/test__MinimumImageChebyshevPartitioner__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "MinimumImageChebyshevPartitioner"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__SparseLocalityResidualAnalyzer.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_locality/test__SparseLocalityResidualAnalyzer__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "SparseLocalityResidualAnalyzer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__SparseLocalityResidualResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_locality/test__SparseLocalityResidualResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
