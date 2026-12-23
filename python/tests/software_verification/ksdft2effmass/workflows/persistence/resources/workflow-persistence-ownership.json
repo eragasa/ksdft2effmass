@@ -171,11 +171,74 @@
       "sut": "WorkflowResultValueSerializer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/application/test__ApplicationResultValueSerializer.py",
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__codec_routes_literal_families.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",
       "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__codec_keeps_nested_agreement.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__encode_distinguishes_content.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__decode_preserves_schema_failure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__decode_rejects_unknown_type.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__encode_rejects_lookalikes.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__constructor_binds_immutable_codecs.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__codec_rejects_wrong_direct_types.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/result_values/test__ApplicationResultValueSerializer__decode_preserves_owner_failure.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "ApplicationResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/application/test__init__exports.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "artifact": "public application package surface"
     }
   ]
 }

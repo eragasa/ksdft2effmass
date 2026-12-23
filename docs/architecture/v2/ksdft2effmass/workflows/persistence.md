@@ -133,8 +133,12 @@ and every nested envelope field. Nested incompatible/error statuses and complete
 failure diagnostics propagate; invalid encoding maps to corrupt on decode. Known
 malformed representations never reconstruct a partial source set. Actual seven-family
 routing tests retain independent literal wires and nested/standalone repeated-identity
-agreement. Cross-occurrence conflict rejection in a whole run remains an aggregate
-codec obligation, not an ambient identity cache in these stateless value codecs.
+agreement. The application codec tests live under
+`python/tests/ksdft2effmass/application/result_values/`, with the package export check
+in `python/tests/ksdft2effmass/application/test__init__exports.py`. Their shared wire
+manifest and its payloads remain at the original verification resource paths.
+Cross-occurrence conflict rejection in a whole run remains an aggregate codec
+obligation, not an ambient identity cache in these stateless value codecs.
 
 The implemented QE codec uses `qe-result-value:1` with explicit complete records,
 nominal/enum tags, tagged canonical signed hexadecimal integers and ordered tuples.
