@@ -22,13 +22,13 @@ import pytest
 
 import ksdft2effmass.units as units
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 
 
 class TestUnitsPublicApi:
     """Own structural evidence for documented package exports."""
 
-    def test_public_api__package__exports_documented_contract(self) -> None:
+    def test__init__exports(self) -> None:
         """Evidence ID: SV-UNITS-PUBLIC-API-001
 
         Requirement: The package exposes every documented class and catalog through

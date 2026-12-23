@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "modules": [
+    {
+      "path": "python/tests/ksdft2effmass/units/_conversion/test__MetalQuantityConverter__convert_matches_decimal_scale.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalQuantityConverter"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_conversion/test__MetalQuantityConverter__convert_retains_source_correlation.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalQuantityConverter"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_conversion/test__MetalQuantityConverter__convert_reports_unsupported_pair.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalQuantityConverter"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_conversion/test__MetalQuantityConverter__convert_reports_overflow.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalQuantityConverter"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__MetalUnitConversionFailure__constructor_rejects_pair_mismatch.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalUnitConversionFailure"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__MetalUnitConversionSuccess__constructor_rejects_unit_mismatch.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalUnitConversionSuccess"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__MetalUnitConversionSuccess__constructor_distinguishes_outcomes.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalUnitConversionSuccess"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__MetalUnitConversionCatalog__definition_for_returns_pinned_values.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalUnitConversionCatalog"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__MetalUnitConversionCatalog__definition_for_retains_authority.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalUnitConversionCatalog"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__MetalUnitConversionCatalog__definition_for_returns_none.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalUnitConversionCatalog"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__MetalUnitInventory__canonical_roles_match_metal.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalUnitInventory"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__MetalUnitInventory__constructor_preserves_pinned_inventory.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "MetalUnitInventory"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__UnitScalar__constructor_rejects_nonfloat.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "UnitScalar"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__UnitScalar__constructor_rejects_nonfinite.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "UnitScalar"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/_model/test__UnitScalar__dimension_follows_unit.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "UnitScalar"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/units/test__init__exports.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "artifact": "public units package surface"
+    }
+  ]
+}

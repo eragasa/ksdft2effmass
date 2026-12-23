@@ -26,7 +26,6 @@ import pytest
 
 from ksdft2effmass.units import (
     MetalQuantityConverter,
-    MetalUnitConversionOutcome,
     MetalUnitConversionRequest,
     MetalUnitConversionSuccess,
     PhysicalDimension,
@@ -34,7 +33,7 @@ from ksdft2effmass.units import (
     UnitScalar,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 SUT = MetalUnitConversionSuccess
 
 
@@ -53,7 +52,7 @@ class TestMetalUnitConversionSuccess:
         assert type(result) is MetalUnitConversionSuccess
         return result
 
-    def test_constructor__pair_correlation__rejects_contradictory_provenance(
+    def test__MetalUnitConversionSuccess__constructor_rejects_unit_mismatch(
         self,
     ) -> None:
         """Evidence ID: SV-UNITS-CONVERSION-SUCCESS-001
@@ -84,19 +83,3 @@ class TestMetalUnitConversionSuccess:
             replace(
                 result, output=UnitScalar(result.output.value, UnitIdentity.ANGSTROM)
             )
-
-    def test_constructor__outcome__distinguishes_type_from_closed_value(self) -> None:
-        """Evidence ID: SV-UNITS-CONVERSION-SUCCESS-002
-
-        Requirement: Outcome type errors remain distinct from a valid enum member that
-        represents the wrong result kind.
-
-        Acceptance: Text raises ``TypeError`` and a non-success enum member raises
-        ``ValueError``.
-        """
-        result = self.success()
-
-        with pytest.raises(TypeError, match="MetalUnitConversionOutcome"):
-            replace(result, outcome="converted")  # type: ignore[arg-type]
-        with pytest.raises(ValueError, match="CONVERTED"):
-            replace(result, outcome=MetalUnitConversionOutcome.OVERFLOW)

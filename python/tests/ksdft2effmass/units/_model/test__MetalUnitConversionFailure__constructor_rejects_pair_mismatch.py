@@ -34,7 +34,7 @@ from ksdft2effmass.units import (
     UnitScalar,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 SUT = MetalUnitConversionFailure
 
 
@@ -54,7 +54,7 @@ class TestMetalUnitConversionFailure:
         assert result.definition is not None
         return result
 
-    def test_constructor__numeric_pair_correlation__rejects_contradictory_provenance(
+    def test__MetalUnitConversionFailure__constructor_rejects_pair_mismatch(
         self,
     ) -> None:
         """Evidence ID: SV-UNITS-CONVERSION-FAILURE-001
