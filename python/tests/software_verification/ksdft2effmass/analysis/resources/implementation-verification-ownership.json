@@ -51,49 +51,49 @@
       "sut": "FiniteDomainShapeStudyResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundStateProjectorConstructor.py",
+      "path": "python/tests/ksdft2effmass/analysis/bound_subspaces/test__BoundStateProjectorConstructor__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundStateProjectorConstructor"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundStateProjectorResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/bound_subspaces/test__BoundStateProjectorResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundStateProjectorResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundSubspaceLocalizationAnalyzer.py",
+      "path": "python/tests/ksdft2effmass/analysis/bound_subspaces/test__BoundSubspaceLocalizationAnalyzer__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundSubspaceLocalizationAnalyzer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundSubspaceLocalizationResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/bound_subspaces/test__BoundSubspaceLocalizationResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BoundSubspaceLocalizationResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__HostEdgeBoundStateAnalyzer.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_spectra/test__HostEdgeBoundStateAnalyzer__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HostEdgeBoundStateAnalyzer"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__HostEdgeBoundStateResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_spectra/test__HostEdgeBoundStateResult__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "HostEdgeBoundStateResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__HostEdgeReference.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domain_spectra/test__HostEdgeReference__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
