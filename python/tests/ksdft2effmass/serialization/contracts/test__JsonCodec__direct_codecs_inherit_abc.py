@@ -36,7 +36,7 @@ from ksdft2effmass.periodic1d.campaign import (
 from ksdft2effmass.provenance import ProvenanceJsonSerializer
 from ksdft2effmass.serialization import JsonCodec
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 SUT = JsonCodec
 
 type CodecClass = (
@@ -94,7 +94,7 @@ class TestJsonCodec:
     """Own structural evidence for the shared public JSON codec ABC."""
 
     @pytest.mark.parametrize("codec_class", CODEC_CLASSES)
-    def test_method__subclass_contract__covers_direct_json_codecs(
+    def test__JsonCodec__direct_codecs_inherit_abc(
         self, codec_class: CodecClass
     ) -> None:
         """Evidence ID: SV-SERIALIZATION-001

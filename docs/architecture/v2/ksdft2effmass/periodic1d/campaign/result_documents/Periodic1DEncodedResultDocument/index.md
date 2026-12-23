@@ -108,8 +108,8 @@ Shared immutable JSON evidence:
 - `SV-SERIALIZATION-IMMUTABLE-JSON-001` through
   `SV-SERIALIZATION-IMMUTABLE-JSON-004` verify exact recursive immutable containers,
   strict wire rejection, canonical round trips, defensive conversion, and explicit
-  binary64 overflow at
-  `python/tests/software_verification/ksdft2effmass/serialization/test__ImmutableJsonCodec.py`.
+  binary64 overflow under
+  `python/tests/ksdft2effmass/serialization/json/immutable/`.
 
 Row-specific routine class-owned evidence:
 

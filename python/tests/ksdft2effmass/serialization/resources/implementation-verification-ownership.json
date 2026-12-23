@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "scope": "public JSON serialization contracts and immutable JSON wires",
+  "modules": [
+    {
+      "path": "python/tests/ksdft2effmass/serialization/contracts/test__JsonCodec__direct_codecs_inherit_abc.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "JsonCodec"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/serialization/json/immutable/test__integration__immutable_json_containers.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "artifact": "recursive immutable JSON containers and import boundary"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/serialization/json/immutable/test__ImmutableJsonCodec__deserialize_rejects_invalid_wire.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ImmutableJsonCodec"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/serialization/json/immutable/test__ImmutableJsonCodec__codec_round_trips_canonically.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ImmutableJsonCodec"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/serialization/json/immutable/test__integration__immutable_json_binary64_boundary.py",
+      "mode": "artifact_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "artifact": "exact JSON integer and explicit binary64 conversion"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/serialization/json/immutable/test__ImmutableJsonCodec__deserialize_validates_once.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ImmutableJsonCodec"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/serialization/json/immutable/test__ImmutableJsonCodec__adapts_validated_tree.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "ImmutableJsonCodec"
+    }
+  ]
+}

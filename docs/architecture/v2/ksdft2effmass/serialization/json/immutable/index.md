@@ -67,11 +67,10 @@ encoded-document owner when byte identity matters.
 
 ## Evidence
 
-Routine class-owned evidence resides at:
-
-```text
-python/tests/software_verification/ksdft2effmass/serialization/test__ImmutableJsonCodec.py
-```
+Routine software-verification evidence resides under
+`python/tests/ksdft2effmass/serialization/json/immutable/`. The container/import
+boundary and integer-to-binary64 boundary remain cross-owner checks; the other
+files mirror the codec's own requirements.
 
 Evidence IDs:
 
