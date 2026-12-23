@@ -1,23 +1,8 @@
-r"""Software verification of ``ParameterStudyRevision``.
+"""Software verification of ParameterStudyRevision.
 
 Evidence profile: routine
 
-Bounded artifact scope: immutable parameter-study revision kind and candidate closure.
-
-Facet and represented meaning
-
-The module verifies that one numerical-convergence revision cannot cross modeled
-physical branches.
-
-Intrinsic and cross-object scope
-
-``ParameterStudyRevision`` is the sole system under test. Refinement, calculator
-binding, execution, and scientific acceptance are excluded.
-
-VVUQ and scientific exclusions
-
-This is software verification with synthetic identities. It establishes no physical
-convergence, scientific validation, uncertainty quantification, or accepted setting.
+Scope: constructor rejects factor kind drift.
 """
 
 import pytest
@@ -31,16 +16,18 @@ from ksdft2effmass.analysis._parameter_study import (
     ParameterStudyRevision,
     ParameterStudyRevisionIdentity,
     ParameterStudySubjectIdentity,
-    QuantityOfInterestIdentity,
     ScalarQuantityOfInterestCriterion,
 )
+from ksdft2effmass.analysis.qoi import (
+    QuantityOfInterestIdentity,
+)
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = ParameterStudyRevision
 
 
 class TestParameterStudyRevision:
-    """Own software evidence for immutable study-revision semantics."""
+    """Own this ParameterStudyRevision requirement."""
 
     @staticmethod
     def candidates(
@@ -60,7 +47,9 @@ class TestParameterStudyRevision:
             for index, (value, subject) in enumerate(zip(values, subjects, strict=True))
         )
 
-    def test_constructor__study_kind__rejects_numerical_branch_drift(self) -> None:
+    def test__ParameterStudyRevision__constructor_rejects_factor_kind_drift(
+        self,
+    ) -> None:
         """Evidence ID: SV-PLANE-WAVE-STUDY-001
 
         Requirement: Numerical-convergence candidates vary a numerical factor under

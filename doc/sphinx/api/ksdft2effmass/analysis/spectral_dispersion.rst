@@ -91,8 +91,10 @@ Provenance and evidence
 
 The implementation is
 ``python/src/ksdft2effmass/analysis/spectral_dispersion.py``. Software-verification
-evidence is maintained in
-``python/tests/software_verification/ksdft2effmass/analysis/test__SpectralDispersionContrast.py``.
+evidence is maintained under
+``python/tests/ksdft2effmass/analysis/spectral_dispersion/``, with the observed
+contrast, unsatisfied high-mode condition, and constructor rejections named
+separately in the test files.
 The historical 2%/50% example originated as an explicitly bounded PIAB1D exploratory
 diagnostic. This page introduces no external literature value.
 

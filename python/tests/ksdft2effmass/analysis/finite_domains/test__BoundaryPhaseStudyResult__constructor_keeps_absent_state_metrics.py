@@ -1,25 +1,8 @@
-r"""Software verification of ``BoundaryPhaseStudyResult``.
+"""Software verification of BoundaryPhaseStudyResult.
 
 Evidence profile: routine
 
-Bounded artifact scope: one scalar metric and below-edge counts over an explicit twist
-set for one finite geometry.
-
-Facet and represented meaning
-
-The AbstractResultObject retains no-bound-state outcomes and excludes unavailable
-state-only
-values from band summaries without treating them as process failures or zeros.
-
-Intrinsic and cross-object scope
-
-A synthetic 2D twist set with one no-bound-state outcome and invalid unavailable value
-correlation are included.
-
-VVUQ and scientific exclusions
-
-Values are synthetic test data. This is not numerical or scientific validation, UQ,
-campaign execution, or human acceptance.
+Scope: constructor keeps absent state metrics.
 """
 
 import pytest
@@ -35,14 +18,14 @@ from ksdft2effmass.solid_state import (
     LatticeDimension,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BoundaryPhaseStudyResult
 
 
 class TestBoundaryPhaseStudyResult:
-    """Own software evidence for the boundary-phase AbstractResultObject."""
+    """Own this BoundaryPhaseStudyResult requirement."""
 
-    def test_constructor__no_bound_state__retains_absence_without_zero_imputation(
+    def test__BoundaryPhaseStudyResult__constructor_keeps_absent_state_metrics(
         self,
     ) -> None:
         """Evidence ID: SV-ANALYSIS-BOUNDARY-PHASE-001

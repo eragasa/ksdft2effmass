@@ -66,7 +66,91 @@
       "sut": "WorkflowResultValueDecodeResult"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__QuantityOfInterestResultValueSerializer.py",
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__encode_matches_literal_wire.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_recovers_literal_wire.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_preserves_closed_failures.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_rejects_malformed_wire.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_rejects_trailing_bytes.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_rejects_detached_envelope.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__encode_rejects_lookalike.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__encode_distinguishes_signed_zero.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_keeps_optional_state.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_recovers_failure_wire.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__decode_rejects_unknown_variant.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__codec_sanitizes_failures.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "claim_bearing",
+      "sut": "QuantityOfInterestResultValueSerializer"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/result_values/test__QuantityOfInterestResultValueSerializer__codec_is_immutable_nominal.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "claim_bearing",

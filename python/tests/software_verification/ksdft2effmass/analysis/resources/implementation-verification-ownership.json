@@ -65,7 +65,7 @@
       "artifact": "supported band-comparison submodule exports"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BoundaryPhaseStudyResult.py",
+      "path": "python/tests/ksdft2effmass/analysis/finite_domains/test__BoundaryPhaseStudyResult__constructor_keeps_absent_state_metrics.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
@@ -210,6 +210,34 @@
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "artifact": "scalar evaluation and DFT reference-target admission"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/spectral_dispersion/test__SpectralDispersionContrast__properties_report_observed_contrast.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "SpectralDispersionContrast"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/spectral_dispersion/test__SpectralDispersionContrast__properties_keep_failed_high_mode.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "SpectralDispersionContrast"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/spectral_dispersion/test__SpectralDispersionContrast__constructor_rejects_nonfloat_errors.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "SpectralDispersionContrast"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/spectral_dispersion/test__SpectralDispersionContrast__constructor_rejects_overlap.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "SpectralDispersionContrast"
     }
   ]
 }

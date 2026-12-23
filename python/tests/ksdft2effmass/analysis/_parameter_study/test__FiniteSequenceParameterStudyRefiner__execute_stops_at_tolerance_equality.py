@@ -1,32 +1,14 @@
-r"""Numerical verification of ``FiniteSequenceParameterStudyRefiner``.
+"""Numerical verification of FiniteSequenceParameterStudyRefiner.
 
 Evidence profile: claim_bearing
 
-Bounded artifact scope: stopping and successor behavior for one synthetic
-scalar-QoI sequence.
-
-Facet and represented meaning
-
-The artifact represents exact absolute changes between adjacent synthetic scalar
-QoI values and the inclusive stopping rule for one fixed-subject numerical study.
-
-Intrinsic and cross-object scope
-
-The test fixes immutable candidates, one criterion, normalized observation
-requirements, exact algorithm/configuration identities, evaluations, and state.
-
-VVUQ and scientific exclusions
-
-The values are synthetic exact binary fractions. This establishes numerical
-agreement with the documented stopping rule only; it is not a DFT result, production
-cutoff, scientific validation, uncertainty quantification, or acceptance decision.
+Scope: execute stops at tolerance equality.
 """
 
 import pytest
 
 from ksdft2effmass.analysis._parameter_study import (
     FiniteSequenceParameterStudyRefiner,
-    NormalizedObservationRequirementIdentity,
     ParameterFactorKind,
     ParameterStudyCandidate,
     ParameterStudyCandidateIdentity,
@@ -43,19 +25,22 @@ from ksdft2effmass.analysis._parameter_study import (
     ParameterStudyRevision,
     ParameterStudyRevisionIdentity,
     ParameterStudySubjectIdentity,
-    QuantityOfInterestCompleteness,
     QuantityOfInterestDefinition,
-    QuantityOfInterestIdentity,
     ScalarQuantityOfInterestCriterion,
     ScalarQuantityOfInterestEvaluation,
 )
+from ksdft2effmass.analysis.qoi import (
+    NormalizedObservationRequirementIdentity,
+    QuantityOfInterestCompleteness,
+    QuantityOfInterestIdentity,
+)
 
-pytestmark = pytest.mark.numerical_verification
+pytestmark = [pytest.mark.unit, pytest.mark.numerical_verification]
 SUT = FiniteSequenceParameterStudyRefiner
 
 
 class TestFiniteSequenceParameterStudyRefiner:
-    """Own synthetic stopping-rule verification for the private refiner."""
+    """Own this FiniteSequenceParameterStudyRefiner requirement."""
 
     @staticmethod
     def make_revision() -> ParameterStudyRevision:
@@ -140,7 +125,9 @@ class TestFiniteSequenceParameterStudyRefiner:
             budget,
         )
 
-    def test_artifact__inclusive_tolerance__stops_at_equal_change(self) -> None:
+    def test__FiniteSequenceParameterStudyRefiner__execute_stops_at_tolerance_equality(
+        self,
+    ) -> None:
         """Evidence ID: NV-PLANE-WAVE-REFINEMENT-001
 
         Requirement: For the finite-sequence algorithm, adjacent absolute change
