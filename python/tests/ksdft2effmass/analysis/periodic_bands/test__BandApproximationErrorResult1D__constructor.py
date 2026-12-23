@@ -34,7 +34,7 @@ from ksdft2effmass.operators import (
 )
 from ksdft2effmass.solid_state import ReciprocalOperatorSamples1D
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BandApproximationErrorResult1D
 
 
@@ -57,7 +57,7 @@ class TestBandApproximationErrorResult1D:
         candidate = ReciprocalOperatorSamples1D(
             coordinates,
             ScalarQuantity(1.0, Unitless()),
-            (ComplexMatrixQuantity(np.eye(2), Unitless()),),
+            (ComplexMatrixQuantity(np.eye(2, dtype=np.complex128), Unitless()),),
         )
 
         with pytest.raises(ValueError, match="dimension must equal"):

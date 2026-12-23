@@ -2,35 +2,35 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BandApproximationErrorAnalyzer1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandApproximationErrorAnalyzer1D__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BandApproximationErrorAnalyzer1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BandApproximationErrorResult1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandApproximationErrorResult1D__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BandApproximationErrorResult1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BandGapAnalyzer1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandGapAnalyzer1D__execute.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BandGapAnalyzer1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BandGapResult1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandGapResult1D__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BandGapResult1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__BandSpectrumSamples1D.py",
+      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandSpectrumSamples1D__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
@@ -121,7 +121,7 @@
       "sut": "HoppingParsevalResult1D"
     },
     {
-      "path": "python/tests/software_verification/ksdft2effmass/analysis/test__ContiguousBandSelection.py",
+      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__ContiguousBandSelection__constructor.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

@@ -34,7 +34,7 @@ from ksdft2effmass.operators import (
 )
 from ksdft2effmass.solid_state import ReciprocalOperatorSamples1D
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = BandApproximationErrorAnalyzer1D
 
 
@@ -62,10 +62,12 @@ class TestBandApproximationErrorAnalyzer1D:
             ScalarQuantity(1.0, Unitless()),
             (
                 ComplexMatrixQuantity(
-                    np.asarray([[900.0]]), PhysicalUnit("millielectron_volt")
+                    np.asarray([[900.0]], dtype=np.complex128),
+                    PhysicalUnit("millielectron_volt"),
                 ),
                 ComplexMatrixQuantity(
-                    np.asarray([[2050.0]]), PhysicalUnit("millielectron_volt")
+                    np.asarray([[2050.0]], dtype=np.complex128),
+                    PhysicalUnit("millielectron_volt"),
                 ),
             ),
         )
