@@ -36,7 +36,9 @@ SUT = BlockHoppingModelComparisonResult1D
 class TestBlockHoppingModelComparisonResult1D:
     """Own software evidence for ``BlockHoppingModelComparisonResult1D``."""
 
-    def test_constructor__defects__rejects_negative_magnitude(self) -> None:
+    def test__BlockHoppingModelComparisonResult1D__constructor_rejects_negative_defect(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-016
 
         Requirement: Every retained route defect is nonnegative.

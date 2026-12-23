@@ -1,20 +1,9 @@
-r"""Software verification of ``BlockHoppingLeastSquaresFitter1D``.
+"""Software verification of BlockHoppingLeastSquaresFitter1D.
 
 Evidence profile: routine
 
-Bounded artifact scope: weighted periodic-1D block-hopping least-squares fits.
-
-Facet and represented meaning
-
-The ActionObject fits a declared Fourier class to reciprocal operator samples.
-
-Intrinsic and cross-object scope
-
-Uniform positive weights, complex coefficients, rank, and residuals are included.
-
-VVUQ and scientific exclusions
-
-A least-squares fit is not scientific validation or an uncertainty estimate.
+Recover a synthetic nearest-neighbor Fourier series on its sample mesh.
+The synthetic represented result does not establish physical validity.
 """
 
 import numpy as np
@@ -39,7 +28,9 @@ SUT = BlockHoppingLeastSquaresFitter1D
 class TestBlockHoppingLeastSquaresFitter1D:
     """Own software evidence for ``BlockHoppingLeastSquaresFitter1D``."""
 
-    def test_method__execute__recovers_nearest_neighbor_coefficients(self) -> None:
+    def test__BlockHoppingLeastSquaresFitter1D__execute_recovers_nearest_neighbors(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-013
 
         Requirement: Complete uniform least squares recovers an exactly represented
@@ -80,30 +71,3 @@ class TestBlockHoppingLeastSquaresFitter1D:
         assert result.design_rank == 3
         assert result.is_identified
         assert result.training_maximum_frobenius_residual <= 1.0e-14
-
-    def test_method__execute__retains_rank_deficiency_without_failure(self) -> None:
-        """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-024
-
-        Requirement: An underdetermined fit remains a result with explicit failed
-        identification rather than inventing a finite condition number.
-
-        Acceptance: One sample for two representatives has rank one, ``None``
-        condition number, and ``is_identified`` false.
-        """
-        source = ReciprocalOperatorSamples1D(
-            VectorQuantity(np.asarray([0.0]), Unitless()),
-            ScalarQuantity(1.0, Unitless()),
-            (
-                ComplexMatrixQuantity(
-                    np.asarray([[2.0]], dtype=np.complex128), Unitless()
-                ),
-            ),
-        )
-
-        result = BlockHoppingLeastSquaresFitter1D().execute(
-            source, (0, 1), VectorQuantity(np.ones(1), Unitless())
-        )
-
-        assert result.design_rank == 1
-        assert result.design_condition_number is None
-        assert not result.is_identified

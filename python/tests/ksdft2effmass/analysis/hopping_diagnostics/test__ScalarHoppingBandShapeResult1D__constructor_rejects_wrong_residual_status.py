@@ -40,7 +40,9 @@ SUT = ScalarHoppingBandShapeResult1D
 class TestScalarHoppingBandShapeResult1D:
     """Own software evidence for ``ScalarHoppingBandShapeResult1D``."""
 
-    def test_constructor__passes__rejects_imaginary_disposition_mismatch(self) -> None:
+    def test__ScalarHoppingBandShapeResult1D__constructor_rejects_wrong_residual_status(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-023
 
         Requirement: Pass disposition follows imaginary residual and tolerance.

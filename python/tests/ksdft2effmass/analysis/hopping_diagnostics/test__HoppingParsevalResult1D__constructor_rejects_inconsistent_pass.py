@@ -40,7 +40,9 @@ SUT = HoppingParsevalResult1D
 class TestHoppingParsevalResult1D:
     """Own software evidence for ``HoppingParsevalResult1D``."""
 
-    def test_constructor__passes__rejects_disposition_mismatch(self) -> None:
+    def test__HoppingParsevalResult1D__constructor_rejects_inconsistent_pass(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-021
 
         Requirement: Parseval disposition follows retained residual and tolerance.

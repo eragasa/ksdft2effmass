@@ -41,7 +41,9 @@ SUT = BandApproximationErrorResult1D
 class TestBandApproximationErrorResult1D:
     """Own software evidence for ``BandApproximationErrorResult1D``."""
 
-    def test_constructor__matrix_dimension__rejects_target_rank_mismatch(self) -> None:
+    def test__BandApproximationErrorResult1D__constructor_rejects_dimension_mismatch(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-009
 
         Requirement: Candidate matrix dimension equals the target band count.

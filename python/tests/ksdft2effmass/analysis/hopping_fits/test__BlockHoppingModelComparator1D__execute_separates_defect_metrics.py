@@ -37,7 +37,9 @@ SUT = BlockHoppingModelComparator1D
 class TestBlockHoppingModelComparator1D:
     """Own software evidence for ``BlockHoppingModelComparator1D``."""
 
-    def test_method__execute__separates_coefficient_and_sampled_defects(self) -> None:
+    def test__BlockHoppingModelComparator1D__execute_separates_defect_metrics(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-015
 
         Requirement: Coefficient and reciprocal-space defects remain separate metrics.

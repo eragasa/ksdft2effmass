@@ -2,14 +2,14 @@
   "schema_version": 1,
   "modules": [
     {
-      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandApproximationErrorAnalyzer1D__execute.py",
+      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandApproximationErrorAnalyzer1D__execute_compares_converted_energies.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BandApproximationErrorAnalyzer1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandApproximationErrorResult1D__constructor.py",
+      "path": "python/tests/ksdft2effmass/analysis/periodic_bands/test__BandApproximationErrorResult1D__constructor_rejects_dimension_mismatch.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
@@ -37,42 +37,56 @@
       "sut": "BandSpectrumSamples1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__BlockHoppingHermiticityAnalyzer1D__execute.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__BlockHoppingHermiticityAnalyzer1D__execute_pairs_nyquist_with_modulus.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingHermiticityAnalyzer1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__BlockHoppingHermiticityResult1D__constructor.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__BlockHoppingHermiticityAnalyzer1D__execute_reports_unpaired_nyquist.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BlockHoppingHermiticityAnalyzer1D"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__BlockHoppingHermiticityResult1D__constructor_rejects_inconsistent_pass.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingHermiticityResult1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingLeastSquaresFitter1D__execute.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingLeastSquaresFitter1D__execute_recovers_nearest_neighbors.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingLeastSquaresFitter1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingLeastSquaresFitResult1D__constructor.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingLeastSquaresFitter1D__execute_reports_rank_deficiency.py",
+      "mode": "class_owned",
+      "evidence_class": "software_verification",
+      "evidence_profile": "routine",
+      "sut": "BlockHoppingLeastSquaresFitter1D"
+    },
+    {
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingLeastSquaresFitResult1D__constructor_rejects_wrong_rank_flag.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingLeastSquaresFitResult1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingModelComparator1D__execute.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingModelComparator1D__execute_separates_defect_metrics.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "BlockHoppingModelComparator1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingModelComparisonResult1D__constructor.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_fits/test__BlockHoppingModelComparisonResult1D__constructor_rejects_negative_defect.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
@@ -93,14 +107,14 @@
       "sut": "BornVonKarmanLocalizationResult1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__ScalarHoppingBandShapeAnalyzer1D__execute.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__ScalarHoppingBandShapeAnalyzer1D__execute_reports_cosine_band_shape.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
       "sut": "ScalarHoppingBandShapeAnalyzer1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__ScalarHoppingBandShapeResult1D__constructor.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__ScalarHoppingBandShapeResult1D__constructor_rejects_wrong_residual_status.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",
@@ -114,7 +128,7 @@
       "sut": "HoppingParsevalAnalyzer1D"
     },
     {
-      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__HoppingParsevalResult1D__constructor.py",
+      "path": "python/tests/ksdft2effmass/analysis/hopping_diagnostics/test__HoppingParsevalResult1D__constructor_rejects_inconsistent_pass.py",
       "mode": "class_owned",
       "evidence_class": "software_verification",
       "evidence_profile": "routine",

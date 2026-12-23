@@ -1,20 +1,9 @@
-r"""Software verification of ``BlockHoppingHermiticityAnalyzer1D``.
+"""Software verification of BlockHoppingHermiticityAnalyzer1D.
 
 Evidence profile: routine
 
-Bounded artifact scope: conjugate block pairing for periodic-1D hopping models.
-
-Facet and represented meaning
-
-The ActionObject checks ``T[-R] = T[R]^dagger`` with explicit modular semantics.
-
-Intrinsic and cross-object scope
-
-Exact finite-range and Born--von Karman representative pairing are included.
-
-VVUQ and scientific exclusions
-
-Represented Hermiticity does not establish physical model validity.
+Pair the Nyquist representative with itself under the declared modulus.
+The synthetic represented result does not establish physical validity.
 """
 
 import numpy as np
@@ -33,7 +22,9 @@ SUT = BlockHoppingHermiticityAnalyzer1D
 class TestBlockHoppingHermiticityAnalyzer1D:
     """Own software evidence for ``BlockHoppingHermiticityAnalyzer1D``."""
 
-    def test_method__execute__pairs_even_mesh_nyquist_representative(self) -> None:
+    def test__BlockHoppingHermiticityAnalyzer1D__execute_pairs_nyquist_with_modulus(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-017
 
         Requirement: Under modulus four, representative ``-2`` is its own opposite.
@@ -63,26 +54,3 @@ class TestBlockHoppingHermiticityAnalyzer1D:
         assert result.missing_opposite_representatives == ()
         assert result.maximum_frobenius_defect.magnitude == 0.0
         assert result.passes
-
-    def test_method__execute__reports_missing_exact_opposite_without_modulus(
-        self,
-    ) -> None:
-        """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-018
-
-        Requirement: Modular equivalence is never inferred when no modulus is declared.
-
-        Acceptance: The centered even-mesh Nyquist representative remains unpaired.
-        """
-        block = ComplexMatrixQuantity(
-            np.asarray([[1.0]], dtype=np.complex128), Unitless()
-        )
-        model = BlockHoppingModel1D(
-            ScalarQuantity(1.0, Unitless()), (-2, -1, 0, 1), (block,) * 4
-        )
-
-        result = BlockHoppingHermiticityAnalyzer1D().execute(
-            model, ScalarQuantity(0.0, Unitless()), None
-        )
-
-        assert result.missing_opposite_representatives == (-2,)
-        assert not result.passes

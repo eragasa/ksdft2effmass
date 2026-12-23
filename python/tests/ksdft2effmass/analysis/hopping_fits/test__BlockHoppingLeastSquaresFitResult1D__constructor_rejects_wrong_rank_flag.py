@@ -40,7 +40,7 @@ SUT = BlockHoppingLeastSquaresFitResult1D
 class TestBlockHoppingLeastSquaresFitResult1D:
     """Own software evidence for ``BlockHoppingLeastSquaresFitResult1D``."""
 
-    def test_constructor__identification__rejects_rank_disposition_mismatch(
+    def test__BlockHoppingLeastSquaresFitResult1D__constructor_rejects_wrong_rank_flag(
         self,
     ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-014

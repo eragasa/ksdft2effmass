@@ -38,7 +38,9 @@ SUT = ScalarHoppingBandShapeAnalyzer1D
 class TestScalarHoppingBandShapeAnalyzer1D:
     """Own software evidence for ``ScalarHoppingBandShapeAnalyzer1D``."""
 
-    def test_method__execute__evaluates_cosine_bandwidth_and_curvature(self) -> None:
+    def test__ScalarHoppingBandShapeAnalyzer1D__execute_reports_cosine_band_shape(
+        self,
+    ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-022
 
         Requirement: ``T[-1]=T[1]=0.5`` and ``T[0]=2`` represent

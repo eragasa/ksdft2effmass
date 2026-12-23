@@ -34,7 +34,7 @@ SUT = BlockHoppingHermiticityResult1D
 class TestBlockHoppingHermiticityResult1D:
     """Own software evidence for ``BlockHoppingHermiticityResult1D``."""
 
-    def test_constructor__passes__rejects_disposition_ignoring_missing_pair(
+    def test__BlockHoppingHermiticityResult1D__constructor_rejects_inconsistent_pass(
         self,
     ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-019

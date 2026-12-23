@@ -41,7 +41,7 @@ SUT = BandApproximationErrorAnalyzer1D
 class TestBandApproximationErrorAnalyzer1D:
     """Own software evidence for ``BandApproximationErrorAnalyzer1D``."""
 
-    def test_method__execute__compares_ordered_eigenvalues_across_energy_units(
+    def test__BandApproximationErrorAnalyzer1D__execute_compares_converted_energies(
         self,
     ) -> None:
         """Evidence ID: SV-ANALYSIS-PERIODIC-ONE-D-008
