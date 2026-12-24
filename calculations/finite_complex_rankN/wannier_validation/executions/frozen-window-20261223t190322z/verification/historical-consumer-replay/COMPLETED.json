@@ -1,0 +1,215 @@
+{
+  "task": "Authorized read-only replay of KSD-saved Stage 2 selector outputs, not Formal-capture substitution",
+  "completed_UTC": "2026-12-24T01:55:06.305147+00:00",
+  "outcome": "NO_BLOCKING_FINDINGS",
+  "operator_request": "NONE",
+  "review_kind": "AI author engineering rereview; not independent/scientific/publication acceptance",
+  "repository_changes": [],
+  "input_manifests": {
+    "/Users/eugene/.local/share/ksdft2effmass/outer-window-capture-readiness.q9GeMR/packet": 20,
+    "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81": 27
+  },
+  "source_identity": {
+    "repository": "/Users/eugene/repos/projectkoios-formal",
+    "branch": "main",
+    "HEAD": "67450dc36f6e1f6635a177624056456e4bb89a09",
+    "dirty_files": 97,
+    "owned_Lean_files": 269,
+    "owned_source_digest": "5e8687d131cf75e9390baf54103a6131a4890e699b068ba543b78f2067d2aecb",
+    "inventory_artifact": "owned-Lean-inventory.json",
+    "digest_method": "sorted UTF8 path + NUL + file-SHA256 + newline",
+    "checker_SHA256": "48db0d2863bb62f403fd1a3f7ce9f69fd533e3e0a1a9156f7c35fc1f4a53f39d",
+    "Lean": "4.36.0, 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "Lake": "5.0.0-src+611c117",
+    "pins": {
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lakefile.toml": "af37f36271abeccaa2d753e2b7ce5f4faf3e8855213eccd9e192ca2038833847",
+      "lake-manifest.json": "fff35edf49c676528d86bf7de2b6a3f8825d2f9d751e887a3ebb4ed1ceb5b194",
+      "requirements-authoring.txt": "83d739d9c993d1df5c3782710320c8b4d34f8e533ff1aeb0fe06eb0e578ac2ca"
+    },
+    "uncommitted_checker_not_reconstructed_by_HEAD": true
+  },
+  "input_identity": {
+    "inputs": [
+      {
+        "case": "gapped",
+        "original_payload_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81/run/gapped.coefficients.bin",
+        "original_payload_sha256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+        "case_receipt_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81/run/gapped.case.json",
+        "case_receipt_sha256": "c78f3b8fa70627861d24172ba05374aed01f452a3b71a2db879e67efc9fe7945",
+        "input_JSON_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-capture-readiness.q9GeMR/packet/inputs/cases.json",
+        "projection_candidate_matches_original": true,
+        "projected_input_origin": "Exact expansion of KSD caller JSON; no zero-sign prescription for absent zero entries. backend-operand is IDEAL RECOMPUTATION, not a recorded numerical backend operand.",
+        "weights": [
+          "3/4",
+          "1/4"
+        ]
+      },
+      {
+        "case": "tied_cutoff",
+        "original_payload_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81/run/tied_cutoff.coefficients.bin",
+        "original_payload_sha256": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d",
+        "case_receipt_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81/run/tied_cutoff.case.json",
+        "case_receipt_sha256": "d551a467c3ed6a952a3accfb1c662c407f49304258c96ee353dd808e64ec7837",
+        "input_JSON_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-capture-readiness.q9GeMR/packet/inputs/cases.json",
+        "projection_candidate_matches_original": true,
+        "projected_input_origin": "Exact expansion of KSD caller JSON; no zero-sign prescription for absent zero entries. backend-operand is IDEAL RECOMPUTATION, not a recorded numerical backend operand.",
+        "weights": [
+          "1/2",
+          "1/2"
+        ]
+      }
+    ],
+    "KSD_capture_summary_sha256": "a953a09cb9d744a86cbda881ec302f45d90636d21b976c57e8bfc267ed5dc1e8",
+    "KSD_plan_sha256": "8ac15af19045f98ef9100e18f7d02fa8da865497ab08accce2ce336b8e55494b",
+    "KSD_fixture_sha256": "10925dfe6b58e9b1482bfc8463dffee5c46080fab89575a952aae86c12dd8852",
+    "difference_from_Formal_capture": "Original source identity/receipts are KSD-owned. Payload equality alone does not transfer execution provenance.",
+    "additional_score_bridge": "For these instances selected=dualUpper=oracle score. Therefore the checked combined budget gives the separate absolute raw-score criterion; replay supplies direct fixture-specific named claims.",
+    "gapped_metric": "Raw C C\u2020 minus KSD coefficient-space reference B\u2020N_u B, not auxiliary exact range P.",
+    "tied_reference_comparison": "NOT APPLICABLE"
+  },
+  "metrics": {
+    "cases": [
+      {
+        "case": "gapped",
+        "payload_sha256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+        "gram_squared": "202063538470986548067739141009/6427752177035961102167848369364650410088811975131171341205504",
+        "raw_trace_score": "26620662604792816082886423867387/10141204801825835211973625643008",
+        "absolute_score_error": "1348544343445509/10141204801825835211973625643008",
+        "raw_product_squared": "202063538470986548067739141009/6427752177035961102167848369364650410088811975131171341205504",
+        "reference_comparison": "passed",
+        "all_applicable_original_thresholds_met": true,
+        "recorded_exact_metrics_freshly_kernel_checked": true
+      },
+      {
+        "case": "tied_cutoff",
+        "payload_sha256": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d",
+        "gram_squared": "0",
+        "raw_trace_score": "9/4",
+        "absolute_score_error": "0",
+        "raw_product_squared": null,
+        "reference_comparison": "not_applicable",
+        "all_applicable_original_thresholds_met": true,
+        "recorded_exact_metrics_freshly_kernel_checked": true
+      }
+    ],
+    "original_tolerances": {
+      "coefficient_frame_shape": [
+        4,
+        3
+      ],
+      "gram_defect_frobenius_max": "1/68719476736",
+      "trace_score_absolute_error_max": "1/68719476736",
+      "gapped_projector_frobenius_error_max": "1/68719476736",
+      "tied_cutoff_reference_projector_comparison": false
+    },
+    "combined_metric_correspondence": "Instance proofs L=U=oracle; separate real absolute-score bounds proved.",
+    "raw_product_correspondence": "Explicit C C\u2020 - B\u2020N_uB power and real norm, not P.",
+    "new_numerical_calls": 0
+  },
+  "validation": {
+    "strict_checker_leaf_build_jobs": 6425,
+    "strict_private_client": "ReplayKSD.lean",
+    "named_claims": [
+      "KSDSelectorConsumer.gapped_accepted",
+      "KSDSelectorConsumer.gapped_sound",
+      "KSDSelectorConsumer.tied_accepted",
+      "KSDSelectorConsumer.tied_sound",
+      "KSDSelectorConsumer.gapped_matches_authored_projector",
+      "KSDSelectorConsumer.gapped_not_exact_raw_gram",
+      "KSDSelectorConsumer.gapped_zero_gram_budget_rejected",
+      "KSDSelectorConsumer.forged_inverse_rejected",
+      "KSDSelectorConsumer.invalid_candidate_rejected",
+      "KSDSelectorConsumer.tied_other_range_accepted",
+      "KSDSelectorConsumer.tied_ranges_differ",
+      "KSDSelectorConsumer.gapped_wrong_range_rejected",
+      "KSDSelectorConsumer.ksd_gapped_gram_norm",
+      "KSDSelectorConsumer.ksd_tied_gram_norm",
+      "KSDSelectorConsumer.ksd_gapped_oracle_enclosed",
+      "KSDSelectorConsumer.ksd_tied_oracle_enclosed",
+      "KSDSelectorConsumer.ksd_gapped_absolute_score",
+      "KSDSelectorConsumer.ksd_tied_absolute_score",
+      "KSDSelectorConsumer.ksd_gapped_raw_product_squared",
+      "KSDSelectorConsumer.ksd_gapped_raw_product_norm",
+      "KSDSelectorConsumer.ksd_gapped_recorded_metrics",
+      "KSDSelectorConsumer.ksd_tied_recorded_metrics"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "default_heartbeat_and_linter_settings": true,
+    "direct_original_byte_readback": true,
+    "pins": "12 immutable resolved revisions verified",
+    "final_source_inputs_repositories_preserved": true,
+    "whole_build": false,
+    "new_full_audit": false,
+    "new_Python_suite": false,
+    "document_render": false,
+    "prior_audit_evidence": "Unchanged source inventory from AUD-VAL-239; separately identified, not replayed here"
+  },
+  "actions": {
+    "numerical_calls": 0,
+    "capture_calls": 0,
+    "owner_edits": false,
+    "repository_edits": false,
+    "stage": false,
+    "commit": false,
+    "push": false,
+    "fetch": false,
+    "dependency_or_pin_change": false,
+    "installation": false,
+    "new_worktree": false,
+    "cleanup": false,
+    "retained_KSD_delivery": false,
+    "physical_scientific_validation": false,
+    "publication": false
+  },
+  "deferred": [
+    "General backend refinement and producer authentication",
+    "Physical basis/window identity",
+    "General gap uniqueness",
+    "Reviewed source commit and retained-evidence integration"
+  ],
+  "artifacts": {
+    "README.md": "e7a95e40d3ab5f30d2dc4adaaa35a99fd2e96de8690eba6c22ce844b39b53abf",
+    "ReplayKSD.lean": "b5911d745dfe9f5ef64512349bb0acb35fe336339d5652dfdec465816bbf7349",
+    "baseline.json": "dd3c8270be91d0360d90035a904b2375db2935ca53d0d88f43fc2a037db7b3ac",
+    "bindings.json": "f388bc267229ba6a0f083a282f986753b3cc300fd6b79f5dbff95abfe8eed53e",
+    "checker-build.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "checker-build.log": "f3758de9fb1d99d55875817c50fbe11543e6a0352e2cf63b7773e9ea818d8c01",
+    "compose.log": "5ad0646e1ccbb4f9f4433b79bd95e1ffd848026f7becf7d99d2bb25264043f10",
+    "compose.py": "46a24ed98dbab3db6f3279dd5bbfecb5c504fe135ab87b3ed72c66e86df2fe2d",
+    "consumer-claims.lean.txt": "d5320d42657ea83e412069ee5f187020e41d801bf609f831a642fbc63f8c1190",
+    "finish.py": "a07f4e2c44c23f8df9e886ea0bcb50ca5d6bbb350544107c29bbde644f061022",
+    "logical-word-projection/capture.json": "1f4b0b1b8d2b389248e9fe0a7171a5034ae894da6cdfe22ccf6f6bf78be23bcd",
+    "logical-word-projection/gapped/backend-operand.bin": "e77c76537abaea504e6e2a10bafe035fe02d33fa14df11768703fb37af6338df",
+    "logical-word-projection/gapped/candidate.bin": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+    "logical-word-projection/gapped/neighbor-u.bin": "86e3f41dc91698fbbb1ef95ce26adbe5c899b3cbbd4720836bf966c4c4d8b5ee",
+    "logical-word-projection/gapped/neighbor-v.bin": "04b7ff3ca990ffd17b12e214598155446513b1788c68067ea07ce6b34908e53f",
+    "logical-word-projection/gapped/outer.bin": "7a03cefa0a831e97d37d83f01efd9c2e9acb69550dfbdc4fb8868b1a63cbe36f",
+    "logical-word-projection/gapped/weights.bin": "4ac3a7515e44098b83d9e643fb6cd10cd03103a5931f5ebffd6af20efb3830a1",
+    "logical-word-projection/tied_cutoff/backend-operand.bin": "4a2f75a50fa491d9616d269fe0dc4d462b9c691bbfb1c7e34a9ed46b574778da",
+    "logical-word-projection/tied_cutoff/candidate.bin": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d",
+    "logical-word-projection/tied_cutoff/neighbor-u.bin": "86e3f41dc91698fbbb1ef95ce26adbe5c899b3cbbd4720836bf966c4c4d8b5ee",
+    "logical-word-projection/tied_cutoff/neighbor-v.bin": "04b7ff3ca990ffd17b12e214598155446513b1788c68067ea07ce6b34908e53f",
+    "logical-word-projection/tied_cutoff/outer.bin": "7a03cefa0a831e97d37d83f01efd9c2e9acb69550dfbdc4fb8868b1a63cbe36f",
+    "logical-word-projection/tied_cutoff/weights.bin": "fcb1c05c13217367c002412ab22c281f7a4921fa7d419735a0e819ec76333d52",
+    "metrics-summary.json": "8cd95770c4f318c4f6cb910c4384f86b7c519caf86636aad74aa315af1304586",
+    "owned-Lean-inventory.json": "3db1cb57a86050d3c79bd4536674110f554cb0154df2a90133cbe720c61bff35",
+    "pins.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "pins.log": "8d8753a548bda5bbc43cd692e653e62f172bfa03dddcfd24bf374f697b9bcabf",
+    "prepare.log": "9fd4de632874b45a48924d4dc0df9182623843646a50e395b66f5da6545010c5",
+    "prepare.py": "5ed6d90c0081acf0a947af96e89ce996a1b1086eace199c4dc81e476993c837e",
+    "proposal.log": "c3127e6258292e48e0a571fa67471cab59493e8f30e7cc24572d339272a7aed8",
+    "recorded-metrics.lean.txt": "df9902feca72c007c9f2daaf85a9be6d4160537a054e0c7ad4c5917554dd0a1c",
+    "replay/Replay.lean": "d0f95a8d31f905f256c8515c65b59953bd3bdfc0f3c33815812e3991665ed0ac",
+    "replay/proposed-witnesses.json": "c3127e6258292e48e0a571fa67471cab59493e8f30e7cc24572d339272a7aed8",
+    "replay-development.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "replay-development.log": "69491872a152dbddc7a5a10e19186d14ab6e1ec5fa52f73d6a64ab435b8b5079",
+    "replay-final.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "replay-final.log": "2152b22731949024642cd4e08f624c2f4bbe85edd02e32e51ec7ee3b1b1a1b2a",
+    "word-readback.json": "8feac14818ea624cdcd27bb7546fa2bd0ed61a308274c41dc62abc8a0c06bf71"
+  }
+}

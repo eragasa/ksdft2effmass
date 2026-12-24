@@ -1,0 +1,54 @@
+{
+  "repository": "projectkoios-formal",
+  "commit": "caac171e3ce2876e43cd9c2f15b2c3e51182ff1c",
+  "tree": "4dd2230cfd939b57e4709a929342a2bb3f1e24f3",
+  "parent": "6af285c4203f5da5debe14a69c7996626ee7f32b",
+  "branch": "work/frozen-window-checkpoint",
+  "local_worktree": "/Users/eugene/worktrees/projectkoios-formal-frozen-window-checkpoint",
+  "audit_record": "AUD-VAL-241",
+  "validation_receipt": "/private/tmp/koios-replay-tool-fixes.jw9mTY/COMPLETED.json",
+  "validation_receipt_SHA256": "94ecef097d7f2ccfaad5f53f38e7525b06a55b3983220705dd1dc3d8cdb93764",
+  "prior_validation_not_rerun": true,
+  "owned_Lean_source_files": 269,
+  "owned_source_digest": "5e8687d131cf75e9390baf54103a6131a4890e699b068ba543b78f2067d2aecb",
+  "principal_theorem": "ProjectKoios.Numerics.Certificates.FrozenSelection.Certificate.check_sound",
+  "checker_SHA256": "48db0d2863bb62f403fd1a3f7ce9f69fd533e3e0a1a9156f7c35fc1f4a53f39d",
+  "committed_corrected_files": {
+    "docs/audit/trusted-base-audit.md": {
+      "SHA256": "8ee68df55c14c519841309067d6c23f616becd87215a5a60a817900c3768841a",
+      "mode": "0o644",
+      "bytes": 502048
+    },
+    "scripts/audit.sh": {
+      "SHA256": "4f2720b628faac5277e6debc536fdf38774f2cf60d9cfa8f5deaf3a942f0d455",
+      "mode": "0o755",
+      "bytes": 6840
+    },
+    "tests/native/frozen-selection/README.md": {
+      "SHA256": "d0b2cbdb14165b76958591190e3ee74b4de60d6d74f6ed0bffb6fa88b5a26b00",
+      "mode": "0o644",
+      "bytes": 5878
+    },
+    "tests/native/frozen-selection/render_replay.py": {
+      "SHA256": "c08e9c37f78e82856ceacc8af8616a0660f6e0bb68bd78d8aa0dc16459fc2300",
+      "mode": "0o644",
+      "bytes": 14622
+    },
+    "tests/native/frozen-selection/test_replay.py": {
+      "SHA256": "1cf5d42cb4b07c193f6ad507421ecc695e9c416e3c61af25ea480cda63d235f2",
+      "mode": "0o644",
+      "bytes": 17119
+    }
+  },
+  "local_retrieval_example": [
+    "git",
+    "--no-replace-objects",
+    "-C",
+    "/Users/eugene/repos/projectkoios-formal",
+    "show",
+    "caac171e3ce2876e43cd9c2f15b2c3e51182ff1c:tests/native/frozen-selection/render_replay.py"
+  ],
+  "remote_availability": "Not established; no push or remote lookup.",
+  "KSD_retention_or_pin_adoption": "Not performed or authorized.",
+  "scientific_validation_or_publication": false
+}

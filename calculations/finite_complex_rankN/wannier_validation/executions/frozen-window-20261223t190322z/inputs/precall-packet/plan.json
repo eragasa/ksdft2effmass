@@ -1,0 +1,44 @@
+{
+  "callable": "projectkoios.operators.reduction.outer_window.selection.FrozenOuterWindowSelector.execute",
+  "caller_inputs": {
+    "filename": "inputs/cases.json",
+    "sha256": "4ee609a835e710c4f8cb55a8139ec63f6c6e775c4e147c4c69e3cc14cf177693"
+  },
+  "capture_layout": "4x3 row-major little-endian binary64 pairs real then imaginary, 192 bytes",
+  "case_order": [
+    "gapped",
+    "tied_cutoff"
+  ],
+  "fixture_oracle": {
+    "filename": "oracle/fixture.json",
+    "sha256": "10925dfe6b58e9b1482bfc8463dffee5c46080fab89575a952aae86c12dd8852"
+  },
+  "fixture_replay_sha256": "ea7b0884efc54c2f39fe008620fc9e6fbced8816fc7472080d30e39465abc98b",
+  "formal_fixture_commit": "cab1641f4295c5dfad03cbe69fbc662005311946",
+  "owner_commit": "8d0ef5ee92f703685b7093ac5feee654a5be5711",
+  "parent_plan_sha256": "bf25553b94ce1ef98e4732e4174f7aec4a5f69789b32b1554697568af7a212f0",
+  "runtime": {
+    "array_extension_sha256": "08cc79db709635a4e0a8d59f227b566d322a561dc9f45ab5ddc335419bfa85fc",
+    "backend_linkage_sha256": "aa1680634c2605b81df39ecde49bf19106f9af8a74fe59d6b4a05e6557b5ec37",
+    "byte_order": "little",
+    "eigh_extension_sha256": "b2ee60582c2d764477125b59838b732659a2b373a0d22f2f743890ce1032ad65",
+    "environment": {
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "machine": "arm64",
+    "macos": "26.5.1",
+    "macos_build": "25F80",
+    "numpy": "2.5.1",
+    "python": "3.14.6",
+    "python_executable_sha256": "01328ad249b1c29f731960419d4145c427b4e3456378d0a53645c4586ae081f9"
+  },
+  "schema": 1,
+  "sources": {
+    "capture_window.py": "232d749b1ff4fb10c808d132d5add6f87972b27ba591ae9271ea1322084387ee",
+    "numpy_outer_window_eigensolver.py": "6559ed3702650e89450c81463c5614dc2f7ee6a3e2e37f4d70ab0610e22abab2",
+    "protocol.tex": "aec19bdef8717090e38dac6d7601f02cd975c8ad67f7438ca47551773655be8d",
+    "verify_window.py": "7a206ae184330a032bb1f3642bd72fa42c251773872b19baf2103084bf554100",
+    "window_packet.py": "68151ead6f300e22751a18f49a75fa8e1380d9937b6b5651f483128dc42e54e4"
+  },
+  "status": "pre-call; execution not authorized by this packet"
+}

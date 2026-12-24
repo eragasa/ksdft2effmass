@@ -1,0 +1,49 @@
+{
+  "repository": "projectkoios-formal",
+  "lake_package": "ProjectKoiosFormal",
+  "local_repository": "/Users/eugene/repos/projectkoios-formal",
+  "validated_worktree": "/Users/eugene/worktrees/projectkoios-formal-frozen-window-checkpoint",
+  "branch": "work/frozen-window-checkpoint",
+  "commit": "6af285c4203f5da5debe14a69c7996626ee7f32b",
+  "tree": "ec888e25bb1ac414a9460da182b6d0ce231bc71a",
+  "parent": "67450dc36f6e1f6635a177624056456e4bb89a09",
+  "source_module": "ProjectKoios/Numerics/Certificates/FrozenSelection.lean",
+  "checker_SHA256": "48db0d2863bb62f403fd1a3f7ce9f69fd533e3e0a1a9156f7c35fc1f4a53f39d",
+  "principal_theorem": "ProjectKoios.Numerics.Certificates.FrozenSelection.Certificate.check_sound",
+  "stable_ID": "NUMERICS-FROZEN-SELECTION-THM-001",
+  "audit_record": "AUD-VAL-240",
+  "Lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "Lake": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+  "committed_pins": {
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lakefile.toml": "af37f36271abeccaa2d753e2b7ce5f4faf3e8855213eccd9e192ca2038833847",
+    "lake-manifest.json": "fff35edf49c676528d86bf7de2b6a3f8825d2f9d751e887a3ebb4ed1ceb5b194"
+  },
+  "owned_Lean_files": 269,
+  "owned_source_digest": "5e8687d131cf75e9390baf54103a6131a4890e699b068ba543b78f2067d2aecb",
+  "inventory_method": "sorted UTF8 path + NUL + file-SHA256 + newline; includes ProjectKoios.lean",
+  "historical_and_committed_owned_Lean_inventories_identical": true,
+  "original_KSD_replay": "/private/tmp/koios-ksd-selector-replay.gfsTdS/ReplayKSD.lean",
+  "replay_SHA256": "b5911d745dfe9f5ef64512349bb0acb35fe336339d5652dfdec465816bbf7349",
+  "new_checkpoint_replay_log": "/private/tmp/koios-selector-checkpoint.kvks2P/ksd-replay.log",
+  "new_checkpoint_replay_log_SHA256": "2152b22731949024642cd4e08f624c2f4bbe85edd02e32e51ec7ee3b1b1a1b2a",
+  "new_checkpoint_replay_start_UTC": "2026-12-24T02:25:24Z",
+  "new_checkpoint_replay_end_UTC": "2026-12-24T02:25:46Z",
+  "named_KSD_claims": 22,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "local_retrieval_example": [
+    "git",
+    "--no-replace-objects",
+    "-C",
+    "/Users/eugene/repos/projectkoios-formal",
+    "show",
+    "6af285c4203f5da5debe14a69c7996626ee7f32b:ProjectKoios/Numerics/Certificates/FrozenSelection.lean"
+  ],
+  "remote_availability": "Not established; no push or remote lookup. Do not represent an unpublished local revision as available from a public URL.",
+  "KSD_retention": "Not performed or authorized here; requires separate owner authorization.",
+  "no_scientific_validation_or_publication": true
+}

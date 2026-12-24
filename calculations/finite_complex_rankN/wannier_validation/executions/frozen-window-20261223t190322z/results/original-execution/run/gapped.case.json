@@ -1,0 +1,23 @@
+{
+  "caller_input_sha256": "4ee609a835e710c4f8cb55a8139ec63f6c6e775c4e147c4c69e3cc14cf177693",
+  "case": {
+    "coefficient_file": "gapped.coefficients.bin",
+    "coefficient_sha256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+    "cutoff_gap_hex": "0x1.0000000000000p-1",
+    "eigenvalues_hex": [
+      "0x1.0000000000000p+0",
+      "0x1.c000000000000p-1",
+      "0x1.8000000000000p-1",
+      "0x1.0000000000000p-2"
+    ],
+    "name": "gapped"
+  },
+  "kind": "numerical-capture",
+  "owner_commit": "8d0ef5ee92f703685b7093ac5feee654a5be5711",
+  "plan_sha256": "8ac15af19045f98ef9100e18f7d02fa8da865497ab08accce2ce336b8e55494b",
+  "runtime_checks": {
+    "backend_linkage_sha256": "aa1680634c2605b81df39ecde49bf19106f9af8a74fe59d6b4a05e6557b5ec37",
+    "macos_build": "25F80"
+  },
+  "schema": 2
+}

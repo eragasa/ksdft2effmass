@@ -1,0 +1,62 @@
+[
+  {
+    "name": "LeanCert",
+    "revision": "9a8e32901dc4606b6cfc5769fc35a6801a5662a6",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "floatlib",
+    "revision": "7835e85cafd3cc9af7ebfe194fa36c51f5e7a97c",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "Physlib",
+    "revision": "101e93cf91f0304f5ab9bfbfdec6cebcc031f7cd",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "mathlib",
+    "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "plausible",
+    "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "LeanSearchClient",
+    "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "importGraph",
+    "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "proofwidgets",
+    "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "aesop",
+    "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "Qq",
+    "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "batteries",
+    "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+    "tracked_source_clean": true
+  },
+  {
+    "name": "Cli",
+    "revision": "50810f72af7618bee62fe9800dc26e806c188703",
+    "tracked_source_clean": true
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "cases": [
+    {
+      "name": "gapped",
+      "weights": {
+        "neighbor_u": "3/4",
+        "neighbor_v": "1/4"
+      }
+    },
+    {
+      "name": "tied_cutoff",
+      "weights": {
+        "neighbor_u": "1/2",
+        "neighbor_v": "1/2"
+      }
+    }
+  ],
+  "coordinates": {
+    "ambient_basis": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5"
+    ],
+    "basis_metric": "identity",
+    "index_origin": 0,
+    "neighbor_comparison_maps": {
+      "neighbor_u": "identity",
+      "neighbor_v": "identity"
+    },
+    "retained_rank": 3,
+    "window_columns": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "neighbor_projectors": {
+    "denominator": 2,
+    "entry_order": [
+      "row",
+      "column",
+      "real_numerator",
+      "imaginary_numerator"
+    ],
+    "neighbor_u": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        -1
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        3,
+        3,
+        1,
+        0
+      ]
+    ],
+    "neighbor_v": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        2,
+        0,
+        -1
+      ],
+      [
+        3,
+        3,
+        1,
+        0
+      ],
+      [
+        4,
+        0,
+        1,
+        0
+      ],
+      [
+        4,
+        4,
+        1,
+        0
+      ]
+    ],
+    "unlisted_entries": "zero"
+  }
+}

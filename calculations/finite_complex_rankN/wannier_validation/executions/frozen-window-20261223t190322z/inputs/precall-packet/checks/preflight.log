@@ -1,0 +1,2 @@
+{'macos_build': '25F80', 'backend_linkage_sha256': 'aa1680634c2605b81df39ecde49bf19106f9af8a74fe59d6b4a05e6557b5ec37'}
+Pinned owner, Python/NumPy extensions, macOS build and Mach-O declared linkage checked; no eigensolver or owner call.

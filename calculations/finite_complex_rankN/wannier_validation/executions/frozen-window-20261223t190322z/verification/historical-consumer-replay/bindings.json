@@ -1,0 +1,39 @@
+{
+  "inputs": [
+    {
+      "case": "gapped",
+      "original_payload_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81/run/gapped.coefficients.bin",
+      "original_payload_sha256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+      "case_receipt_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81/run/gapped.case.json",
+      "case_receipt_sha256": "c78f3b8fa70627861d24172ba05374aed01f452a3b71a2db879e67efc9fe7945",
+      "input_JSON_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-capture-readiness.q9GeMR/packet/inputs/cases.json",
+      "projection_candidate_matches_original": true,
+      "projected_input_origin": "Exact expansion of KSD caller JSON; no zero-sign prescription for absent zero entries. backend-operand is IDEAL RECOMPUTATION, not a recorded numerical backend operand.",
+      "weights": [
+        "3/4",
+        "1/4"
+      ]
+    },
+    {
+      "case": "tied_cutoff",
+      "original_payload_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81/run/tied_cutoff.coefficients.bin",
+      "original_payload_sha256": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d",
+      "case_receipt_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-numerical-result.qWzh81/run/tied_cutoff.case.json",
+      "case_receipt_sha256": "d551a467c3ed6a952a3accfb1c662c407f49304258c96ee353dd808e64ec7837",
+      "input_JSON_path": "/Users/eugene/.local/share/ksdft2effmass/outer-window-capture-readiness.q9GeMR/packet/inputs/cases.json",
+      "projection_candidate_matches_original": true,
+      "projected_input_origin": "Exact expansion of KSD caller JSON; no zero-sign prescription for absent zero entries. backend-operand is IDEAL RECOMPUTATION, not a recorded numerical backend operand.",
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  ],
+  "KSD_capture_summary_sha256": "a953a09cb9d744a86cbda881ec302f45d90636d21b976c57e8bfc267ed5dc1e8",
+  "KSD_plan_sha256": "8ac15af19045f98ef9100e18f7d02fa8da865497ab08accce2ce336b8e55494b",
+  "KSD_fixture_sha256": "10925dfe6b58e9b1482bfc8463dffee5c46080fab89575a952aae86c12dd8852",
+  "difference_from_Formal_capture": "Original source identity/receipts are KSD-owned. Payload equality alone does not transfer execution provenance.",
+  "additional_score_bridge": "For these instances selected=dualUpper=oracle score. Therefore the checked combined budget gives the separate absolute raw-score criterion; replay supplies direct fixture-specific named claims.",
+  "gapped_metric": "Raw C C\u2020 minus KSD coefficient-space reference B\u2020N_u B, not auxiliary exact range P.",
+  "tied_reference_comparison": "NOT APPLICABLE"
+}

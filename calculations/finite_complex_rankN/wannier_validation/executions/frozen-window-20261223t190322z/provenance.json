@@ -1,0 +1,112 @@
+{
+  "execution_id": "frozen-window-20261223t190322z",
+  "selector": {
+    "repository": "projectkoios-operator-reduction",
+    "commit": "8d0ef5ee92f703685b7093ac5feee654a5be5711",
+    "tree": "61514598de078081d1dc3f91e842f1237244a09c",
+    "callable": "projectkoios.operators.reduction.outer_window.selection.FrozenOuterWindowSelector.execute",
+    "adapter_sha256": "6559ed3702650e89450c81463c5614dc2f7ee6a3e2e37f4d70ab0610e22abab2"
+  },
+  "runtime": {
+    "array_extension_sha256": "08cc79db709635a4e0a8d59f227b566d322a561dc9f45ab5ddc335419bfa85fc",
+    "backend_linkage_sha256": "aa1680634c2605b81df39ecde49bf19106f9af8a74fe59d6b4a05e6557b5ec37",
+    "byte_order": "little",
+    "eigh_extension_sha256": "b2ee60582c2d764477125b59838b732659a2b373a0d22f2f743890ce1032ad65",
+    "environment": {
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "machine": "arm64",
+    "macos": "26.5.1",
+    "macos_build": "25F80",
+    "numpy": "2.5.1",
+    "python": "3.14.6",
+    "python_executable_sha256": "01328ad249b1c29f731960419d4145c427b4e3456378d0a53645c4586ae081f9",
+    "linkage_scope": "declared Mach-O dependency report, not a live loaded-image or thread-use measurement",
+    "network": "denied during capture and rational verification"
+  },
+  "formal": {
+    "repository": "projectkoios-formal",
+    "commit": "6af285c4203f5da5debe14a69c7996626ee7f32b",
+    "tree": "ec888e25bb1ac414a9460da182b6d0ce231bc71a",
+    "original_checkpoint_branch": "work/frozen-window-checkpoint",
+    "source_module": "ProjectKoios/Numerics/Certificates/FrozenSelection.lean",
+    "checker_sha256": "48db0d2863bb62f403fd1a3f7ce9f69fd533e3e0a1a9156f7c35fc1f4a53f39d",
+    "soundness_theorem": "ProjectKoios.Numerics.Certificates.FrozenSelection.Certificate.check_sound",
+    "theorem_id": "NUMERICS-FROZEN-SELECTION-THM-001",
+    "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lake": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+    "committed_pins": {
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lakefile.toml": "af37f36271abeccaa2d753e2b7ce5f4faf3e8855213eccd9e192ca2038833847",
+      "lake-manifest.json": "fff35edf49c676528d86bf7de2b6a3f8825d2f9d751e887a3ebb4ed1ceb5b194"
+    },
+    "owned_lean_files": 269,
+    "owned_source_digest": "5e8687d131cf75e9390baf54103a6131a4890e699b068ba543b78f2067d2aecb",
+    "availability": "locally reachable Git commit; public or remote availability not established"
+  },
+  "binding": {
+    "precall_manifest": {
+      "path": "inputs/precall-packet/SHA256SUMS",
+      "sha256": "bd4c727b5cd3531940b79407d95610d4716aef52780181863aa06f42be9ca85f"
+    },
+    "plan": {
+      "path": "inputs/precall-packet/plan.json",
+      "sha256": "8ac15af19045f98ef9100e18f7d02fa8da865497ab08accce2ce336b8e55494b"
+    },
+    "caller_input": {
+      "path": "inputs/precall-packet/inputs/cases.json",
+      "sha256": "4ee609a835e710c4f8cb55a8139ec63f6c6e775c4e147c4c69e3cc14cf177693"
+    },
+    "fixture": {
+      "path": "inputs/precall-packet/oracle/fixture.json",
+      "sha256": "10925dfe6b58e9b1482bfc8463dffee5c46080fab89575a952aae86c12dd8852"
+    },
+    "original_execution_manifest": {
+      "path": "results/original-execution/SHA256SUMS",
+      "sha256": "2a715fb790a3097c7d6efade5ad9b7e93ad4ffb83e574adf4dedc327b7f0ecad"
+    },
+    "capture": {
+      "path": "results/original-execution/run/capture.json",
+      "sha256": "a953a09cb9d744a86cbda881ec302f45d90636d21b976c57e8bfc267ed5dc1e8"
+    },
+    "rational_pair_report": {
+      "path": "results/original-execution/verification/pair.json",
+      "sha256": "a67f4278f72a1610bca434f72157f80f32ef12b0d156e3d35285a7718e42c9e1"
+    },
+    "lean_replay": {
+      "path": "verification/historical-consumer-replay/ReplayKSD.lean",
+      "sha256": "b5911d745dfe9f5ef64512349bb0acb35fe336339d5652dfdec465816bbf7349"
+    },
+    "historical_replay_log": {
+      "path": "verification/historical-consumer-replay/replay-final.log",
+      "sha256": "2152b22731949024642cd4e08f624c2f4bbe85edd02e32e51ec7ee3b1b1a1b2a"
+    },
+    "historical_source_inventory": {
+      "path": "verification/historical-consumer-replay/owned-Lean-inventory.json",
+      "sha256": "3db1cb57a86050d3c79bd4536674110f554cb0154df2a90133cbe720c61bff35"
+    },
+    "checkpoint_replay_log": {
+      "path": "verification/clean-checkpoint/ksd-replay.log",
+      "sha256": "2152b22731949024642cd4e08f624c2f4bbe85edd02e32e51ec7ee3b1b1a1b2a"
+    },
+    "checkpoint_citation": {
+      "path": "verification/clean-checkpoint/checkpoint-citation.json",
+      "sha256": "c73440166ae86b6e788403f4380cab140fb0be8b592d35c1cf4113e9aed50715"
+    },
+    "checkpoint_dependency_revisions": {
+      "path": "verification/clean-checkpoint/dependency-sources.json",
+      "sha256": "76a605febb4edde4126c01a0fc93ccc97b231a33bead5a34d2803bc2f847d408"
+    }
+  },
+  "upstream_receipts": {
+    "historical_replay": {
+      "path": "verification/historical-consumer-replay/COMPLETED.json",
+      "sha256": "0c73f20f9cd3fea28f4ac058241517f00326a0e3136a011cd85e384bc0a14c5a",
+      "scope": "historical upstream receipt; some files it lists are not copied"
+    },
+    "isolated_checkpoint": {
+      "sha256": "7bdd6def941643a3aa15c78918aef1feaa767640b7e1ce591e71428c3e127a55",
+      "scope": "upstream receipt not copied; selected citation, dependency revisions, log, exit and times retained"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "calculation_family": "rankN_wannier_validation",
+  "execution_id": "frozen-window-20261223t190322z",
+  "execution_kind": "local synthetic frozen outer-window selector capture",
+  "outcome": "completed",
+  "requested_stages": [
+    "gapped selector call",
+    "tied-cutoff selector call",
+    "independent rational verification"
+  ],
+  "execution_boundary": "local only, network denied; no mesh or external calculator",
+  "original_capture": {
+    "started_utc": "2026-12-23T19:03:22Z",
+    "finished_utc": "2026-12-23T19:03:23Z",
+    "case_order": [
+      "gapped",
+      "tied_cutoff"
+    ],
+    "one_call_per_case": true,
+    "retries": 0
+  },
+  "original_rational_verification_finished_utc": "2026-12-23T19:03:49Z",
+  "historical_lean_receipt_completed_utc": "2026-12-24T01:55:06.305147+00:00",
+  "isolated_formal_replay": {
+    "started_utc": "2026-12-24T02:25:24Z",
+    "finished_utc": "2026-12-24T02:25:46Z",
+    "named_claims": 22,
+    "outcome": "passed"
+  },
+  "retention": {
+    "materialization_started_utc": "2026-12-24T04:09:53Z",
+    "scope": "compact pilot; not an Architecture v3 final seal",
+    "new_numerical_calls": 0,
+    "new_lean_runs": 0
+  },
+  "input_plan": {
+    "path": "inputs/precall-packet/plan.json",
+    "sha256": "8ac15af19045f98ef9100e18f7d02fa8da865497ab08accce2ce336b8e55494b"
+  },
+  "schema_authority": {
+    "plan": 1,
+    "capture_receipt": 2,
+    "rational_report": 3,
+    "scope": "original packet contracts only; no shared KSD schema adopted"
+  },
+  "claim_boundary": "Two frozen synthetic instances; no generic eigensolver correctness, mesh integration, Wannier90 comparison, or physical validation."
+}

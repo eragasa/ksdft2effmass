@@ -1,0 +1,39 @@
+{
+  "all_frames_meet_fixture_tolerances": true,
+  "cases": [
+    {
+      "backend_cutoff_gap_estimate_hex": "0x1.0000000000000p-1",
+      "coefficient_sha256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+      "exact_fixture_cutoff_gap": "1/2",
+      "frame_product_deviation_squared": "202063538470986548067739141009/6427752177035961102167848369364650410088811975131171341205504",
+      "gram_defect_squared": "202063538470986548067739141009/6427752177035961102167848369364650410088811975131171341205504",
+      "gram_pass": true,
+      "meets_fixture_tolerances": true,
+      "name": "gapped",
+      "reference_projector_check": "passed",
+      "score_pass": true,
+      "trace_score": "26620662604792816082886423867387/10141204801825835211973625643008",
+      "trace_score_absolute_error": "1348544343445509/10141204801825835211973625643008"
+    },
+    {
+      "backend_cutoff_gap_estimate_hex": "0x0.0p+0",
+      "coefficient_sha256": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d",
+      "exact_fixture_cutoff_gap": "0",
+      "frame_product_deviation_squared": null,
+      "gram_defect_squared": "0",
+      "gram_pass": true,
+      "meets_fixture_tolerances": true,
+      "name": "tied_cutoff",
+      "reference_projector_check": "not_applicable",
+      "score_pass": true,
+      "trace_score": "9/4",
+      "trace_score_absolute_error": "0"
+    }
+  ],
+  "conclusion": "Both captured frames met this fixture's tolerances.",
+  "method": "exact rational arithmetic on decoded binary64 words",
+  "plan_sha256": "8ac15af19045f98ef9100e18f7d02fa8da865497ab08accce2ce336b8e55494b",
+  "receipt_sha256": "a953a09cb9d744a86cbda881ec302f45d90636d21b976c57e8bfc267ed5dc1e8",
+  "schema": 3,
+  "scope": "two_cases"
+}

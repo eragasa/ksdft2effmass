@@ -1,0 +1,90 @@
+{
+  "execution_id": "frozen-window-20261223t190322z",
+  "authorities": {
+    "precall_manifest": {
+      "path": "inputs/precall-packet/SHA256SUMS",
+      "sha256": "bd4c727b5cd3531940b79407d95610d4716aef52780181863aa06f42be9ca85f"
+    },
+    "plan": {
+      "path": "inputs/precall-packet/plan.json",
+      "sha256": "8ac15af19045f98ef9100e18f7d02fa8da865497ab08accce2ce336b8e55494b"
+    },
+    "caller_input": {
+      "path": "inputs/precall-packet/inputs/cases.json",
+      "sha256": "4ee609a835e710c4f8cb55a8139ec63f6c6e775c4e147c4c69e3cc14cf177693"
+    },
+    "fixture": {
+      "path": "inputs/precall-packet/oracle/fixture.json",
+      "sha256": "10925dfe6b58e9b1482bfc8463dffee5c46080fab89575a952aae86c12dd8852"
+    },
+    "original_execution_manifest": {
+      "path": "results/original-execution/SHA256SUMS",
+      "sha256": "2a715fb790a3097c7d6efade5ad9b7e93ad4ffb83e574adf4dedc327b7f0ecad"
+    },
+    "capture": {
+      "path": "results/original-execution/run/capture.json",
+      "sha256": "a953a09cb9d744a86cbda881ec302f45d90636d21b976c57e8bfc267ed5dc1e8"
+    },
+    "rational_pair_report": {
+      "path": "results/original-execution/verification/pair.json",
+      "sha256": "a67f4278f72a1610bca434f72157f80f32ef12b0d156e3d35285a7718e42c9e1"
+    },
+    "lean_replay": {
+      "path": "verification/historical-consumer-replay/ReplayKSD.lean",
+      "sha256": "b5911d745dfe9f5ef64512349bb0acb35fe336339d5652dfdec465816bbf7349"
+    },
+    "historical_replay_log": {
+      "path": "verification/historical-consumer-replay/replay-final.log",
+      "sha256": "2152b22731949024642cd4e08f624c2f4bbe85edd02e32e51ec7ee3b1b1a1b2a"
+    },
+    "historical_source_inventory": {
+      "path": "verification/historical-consumer-replay/owned-Lean-inventory.json",
+      "sha256": "3db1cb57a86050d3c79bd4536674110f554cb0154df2a90133cbe720c61bff35"
+    },
+    "checkpoint_replay_log": {
+      "path": "verification/clean-checkpoint/ksd-replay.log",
+      "sha256": "2152b22731949024642cd4e08f624c2f4bbe85edd02e32e51ec7ee3b1b1a1b2a"
+    },
+    "checkpoint_citation": {
+      "path": "verification/clean-checkpoint/checkpoint-citation.json",
+      "sha256": "c73440166ae86b6e788403f4380cab140fb0be8b592d35c1cf4113e9aed50715"
+    },
+    "checkpoint_dependency_revisions": {
+      "path": "verification/clean-checkpoint/dependency-sources.json",
+      "sha256": "76a605febb4edde4126c01a0fc93ccc97b231a33bead5a34d2803bc2f847d408"
+    }
+  },
+  "byte_binding_method": "Read the two actual Lean candidate literals as little-endian uint64 pairs and compared them to the saved frames; independently expanded the sealed caller JSON into the outer and neighbor words and exact weights. No producer or checker invoked.",
+  "cases": [
+    {
+      "case": "gapped",
+      "lean_definition": "KSDSelectorConsumer.gapped",
+      "payload": {
+        "path": "results/original-execution/run/gapped.coefficients.bin",
+        "sha256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+        "bytes": 192
+      },
+      "case_receipt": {
+        "path": "results/original-execution/run/gapped.case.json",
+        "sha256": "c78f3b8fa70627861d24172ba05374aed01f452a3b71a2db879e67efc9fe7945"
+      },
+      "literal_readback_matches_original_bytes": true,
+      "caller_matrices_and_weights_match_exact_inputs": true
+    },
+    {
+      "case": "tied_cutoff",
+      "lean_definition": "KSDSelectorConsumer.tied",
+      "payload": {
+        "path": "results/original-execution/run/tied_cutoff.coefficients.bin",
+        "sha256": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d",
+        "bytes": 192
+      },
+      "case_receipt": {
+        "path": "results/original-execution/run/tied_cutoff.case.json",
+        "sha256": "d551a467c3ed6a952a3accfb1c662c407f49304258c96ee353dd808e64ec7837"
+      },
+      "literal_readback_matches_original_bytes": true,
+      "caller_matrices_and_weights_match_exact_inputs": true
+    }
+  ]
+}
