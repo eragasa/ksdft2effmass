@@ -1,0 +1,34 @@
+{
+  "execution_id": "pointwise-rank-three-20261223t155837z",
+  "owner": {
+    "repository": "projectkoios-operator-reduction",
+    "commit": "9c124e4bce98e8d5ea3f3d6bb30e184f3f6a1b73",
+    "tree": "b0c223daf4122e60c06f0bb595fb8580746588cf",
+    "availability": "local Git commit; no release or published repository identity asserted",
+    "callable": "projectkoios.operators.reduction.projected_trial.initialization.ProjectedTrialInitializer.execute"
+  },
+  "formal": {
+    "repository": "projectkoios-formal",
+    "commit": "cab1641f4295c5dfad03cbe69fbc662005311946",
+    "lean_version": "4.36.0",
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "checker": "ProjectKoios.Numerics.Certificates.SMVInitialization.Certificate.check",
+    "soundness": "NUMERICS-SMV-INIT-THM-001"
+  },
+  "runtime": {
+    "python": "3.14.6",
+    "numpy": "2.5.1",
+    "machine": "arm64",
+    "os": "macOS 26.5.1",
+    "linked_linear_algebra_backend": "Apple Accelerate",
+    "environment": {"VECLIB_MAXIMUM_THREADS": "1"},
+    "network": "denied during capture and replay"
+  },
+  "binding": {
+    "packet_manifest": {"path": "inputs/packet/SHA256SUMS", "sha256": "bf65e701d7aaa3b59c3d4d5d7ac142f88270923b96e2363a2f3e5aac06883a35"},
+    "capture": {"path": "results/capture.json", "sha256": "968c53851f99c1aa9f2ff4d9ba79319c0c915756d2f25c438647a941edf63cd6"},
+    "return": {"path": "results/returned.bin", "sha256": "482e1496fd21535318c1c367962614960400f5a1272243fd4f3108a613c8b122", "bytes": 192},
+    "replay": {"path": "verification/Replay.lean", "sha256": "577852e3acdb8b478fec5e34a86a3468f3258300dc6ae87c0cb99c0aa2ec873b"},
+    "lean_log": {"path": "verification/lean.log", "sha256": "88d5513019f90f5e57a7283c30d44e23a306ad7bea221a2402602db6df8b87ef"}
+  }
+}

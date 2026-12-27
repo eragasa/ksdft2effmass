@@ -1,0 +1,11 @@
+{
+  "actual_frame_sha256": "482e1496fd21535318c1c367962614960400f5a1272243fd4f3108a613c8b122",
+  "full_rank_minimum_hex": "0x1.fffffffffffffp-1",
+  "full_rank_outcome": "success",
+  "kind": "numerical-capture",
+  "owner_commit": "9c124e4bce98e8d5ea3f3d6bb30e184f3f6a1b73",
+  "plan_sha256": "c3990d4e034589a4e92f3e2020f37af1c825edab3c11f3b2b1267130c9b43c46",
+  "rank_loss_minimum_hex": "0x0.0p+0",
+  "rank_loss_outcome": "projected_rank_loss",
+  "schema_version": 1
+}

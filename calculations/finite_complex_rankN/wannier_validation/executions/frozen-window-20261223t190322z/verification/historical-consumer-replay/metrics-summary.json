@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "case": "gapped",
+      "payload_sha256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+      "gram_squared": "202063538470986548067739141009/6427752177035961102167848369364650410088811975131171341205504",
+      "raw_trace_score": "26620662604792816082886423867387/10141204801825835211973625643008",
+      "absolute_score_error": "1348544343445509/10141204801825835211973625643008",
+      "raw_product_squared": "202063538470986548067739141009/6427752177035961102167848369364650410088811975131171341205504",
+      "reference_comparison": "passed",
+      "all_applicable_original_thresholds_met": true,
+      "recorded_exact_metrics_freshly_kernel_checked": true
+    },
+    {
+      "case": "tied_cutoff",
+      "payload_sha256": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d",
+      "gram_squared": "0",
+      "raw_trace_score": "9/4",
+      "absolute_score_error": "0",
+      "raw_product_squared": null,
+      "reference_comparison": "not_applicable",
+      "all_applicable_original_thresholds_met": true,
+      "recorded_exact_metrics_freshly_kernel_checked": true
+    }
+  ],
+  "original_tolerances": {
+    "coefficient_frame_shape": [
+      4,
+      3
+    ],
+    "gram_defect_frobenius_max": "1/68719476736",
+    "trace_score_absolute_error_max": "1/68719476736",
+    "gapped_projector_frobenius_error_max": "1/68719476736",
+    "tied_cutoff_reference_projector_comparison": false
+  },
+  "combined_metric_correspondence": "Instance proofs L=U=oracle; separate real absolute-score bounds proved.",
+  "raw_product_correspondence": "Explicit C C\u2020 - B\u2020N_uB power and real norm, not P.",
+  "new_numerical_calls": 0
+}

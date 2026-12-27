@@ -1,0 +1,81 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{fontspec,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={One frozen outer-window selection: rank-three fixture}}
+\setlength{\emergencystretch}{2em}
+
+\title{One frozen outer-window selection: rank-three fixture}
+\author{KSD reduced-Hamiltonian research program}
+\date{Draft protocol --- unexecuted}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We specify two synthetic tests for selecting three directions in a four-dimensional current window. In the first test, a spectral gap fixes a unique retained projector. In the second, a tie at the cutoff gives distinct projectors with the same maximum trace score. One neighbor extends outside the current window in both tests, so the relevant eigenproblem is the compression into the window, not the ambient eigenproblem. The values below are exact fixture oracles; no numerical selector has been run.
+\end{abstract}
+
+\section{A single constrained selection}
+
+Let $(e_1,\ldots,e_5)$ be an ordered orthonormal basis of a dimensionless complex ambient space. The current outer-window frame is $B=[e_1,e_2,e_3,e_4]$. To select three retained directions, choose a coefficient matrix $C\in\mathbb C^{4\times3}$ with $C^\dagger C=I_3$. Then $F=BC$ is an orthonormal frame in the window. Its projector in window coordinates is $Q=CC^\dagger$; the lifted projector is $BQB^\dagger$.
+
+Define the normalized directions and ambient neighbor projectors by
+\begin{align}
+ u &= (e_3+ie_4)/\sqrt{2}, & v &= (e_3-ie_4)/\sqrt{2}, & w &= (e_1+e_5)/\sqrt{2},\label{eq:stage-two-frozen-directions}\\
+ P_u &= e_1e_1^\dagger+e_2e_2^\dagger+uu^\dagger,
+ & P_v &= ww^\dagger+e_2e_2^\dagger+vv^\dagger.\label{eq:stage-two-frozen-projectors}
+\end{align}
+Each projector has rank three. Both neighbors are already represented in the declared ambient coordinates, so both comparison maps are the identity. There is no momentum mesh, physical window, energy reference, or Bloch sewing in this fixture. The neighbor projectors remain fixed. The exact dyadic matrix entries and case weights are given in \path{fixture.json}; the normalized directions above explain their construction but are not rounded inputs to a numerical run.
+
+For nonnegative weights $a,b$ with $a+b=1$, form the ambient score operator $K=aP_u+bP_v$ and its compression $Z=B^\dagger KB$. The trace score to maximize is $s(C)=\operatorname{Re}\operatorname{tr}(C^\dagger ZC)$. For an exactly feasible frame, the weighted spillage is $3-s(C)$, since the spillage to a neighbor $P$ is $3-\operatorname{tr}(F^\dagger PF)$ and the weights sum to one. The leading three eigenvalues of $Z$ give the maximum trace score. This is one frozen, unmixed current-window step.\footnote{I. Souza, N. Marzari, and D. Vanderbilt, \emph{Phys. Rev. B} \textbf{65}, 035109, \href{https://doi.org/10.1103/PhysRevB.65.035109}{doi:10.1103/PhysRevB.65.035109}; arXiv \path{cond-mat/0108084v1}, \S III.C, eq.~(21). The constrained finite statement is \texttt{SMV2001-OUTERWINDOW-THM-001}; \texttt{SMV2001-OUTERWINDOW-LEM-005} gives the optimal value. See \path{ProjectKoios/Papers/SouzaMarzariVanderbilt2001/OuterWindow.lean} at Formal revision \path{e64189e15e2c2387b11350015b404b06cf20a669}. The declarations do not verify a numerical return or coupled iteration.}
+
+\section{Exact oracles}
+
+In the ordered ambient directions $(e_1,e_2,u,v)$ spanning the current window, the compressed operator acts diagonally with entries $(a+b/2,1,a,b)$. Indeed, compression sends $w$ to $e_1/\sqrt{2}$ and leaves $e_2$, $u$ and $v$ in the window. In the ambient space $(I_5-BB^\dagger)Ke_1=(b/2)e_5$ in both cases. Thus even a selected direction of the compressed problem need not be an ambient eigenvector (or belong to an invariant ambient retained subspace).
+
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & Gapped cutoff & Tied cutoff \\
+\midrule
+Weights $(a,b)$ & $(3/4,1/4)$ & $(1/2,1/2)$ \\
+Decreasing compressed spectrum & $(1,7/8,3/4,1/4)$ & $(1,3/4,1/2,1/2)$ \\
+Cutoff gap $\lambda_3-\lambda_4$ & $1/2$ & $0$ \\
+Maximum trace score $s_*$ & $21/8$ & $9/4$ \\
+Minimum weighted spillage $3-s_*$ & $3/8$ & $3/4$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In the gapped case, the unique maximizing ambient projector is $P_u$, with coefficient-space reference $Q_*=B^\dagger P_u B$. Changing the selected line from $u$ to $v$ while retaining $e_1,e_2$ gives an admissible competitor with score $17/8$. Its score deficit is $1/2$ and its squared Frobenius projector distance from the maximizer is $2$. Right multiplication of $C$ by a unitary keeps $Q$ unchanged, so no ordered eigenvector comparison is required.
+
+In the tied case, an optimal subspace contains $e_1,e_2$ and any line in $\operatorname{span}\{u,v\}$. To see why, let $q_j$ be the diagonal of the rank-three projector in the ordered directions $(e_2,e_1,u,v)$, with $0\le q_j\le1$ and $\sum_j q_j=3$. Then $s=3/2+q_1/2+q_2/4$, so attaining $9/4$ forces $q_1=q_2=1$. The choices $u$ and $v$ both attain the maximum while producing projectors at squared Frobenius distance $2$ from one another. Neither is a privileged oracle at the tie.
+
+More generally for an \emph{exactly feasible} rank-three projector $Q$, a positive cutoff gap $\gamma=\lambda_3-\lambda_4$ links the score deficit to projector error. In a decreasing eigenbasis of $Z$, write $q_j=Q_{jj}$ and $d=\sum_{j>3}q_j=\sum_{j\le3}(1-q_j)$. Then
+\begin{equation}
+ s_*-s(C)=\sum_{j\le3}\lambda_j(1-q_j)-\sum_{j>3}\lambda_jq_j
+ \ \geq\ \gamma d=\frac{\gamma}{2}\lVert Q-Q_*\rVert_{\mathrm F}^2.
+ \label{eq:stage-two-score-deficit}
+\end{equation}
+The last equality uses equal ranks and $\operatorname{tr}(QQ_*)=3-d$. This yields uniqueness of the maximizing projector when $\gamma>0$. At a tie it cannot distinguish equally good projectors. It is an exact argument, not an error bound for a rounded frame whose Gram matrix differs from the identity.
+
+The exact fixture replay checks both compressed spectra, the feasible candidate projectors and their scores, the scalar upper bounds on admissible diagonals, and the exterior component of $Ke_1$. The receipt in \path{README.md} binds that replay to \path{fixture.json} and the pinned Formal revision. It does not evaluate the numerical acceptance thresholds below.
+
+\section{Proposed numerical acceptance}
+
+A future pointwise selector should return coefficient columns $\widehat C$ in the declared four-coordinate window basis. Require shape $4\times3$, finite entries, and unchanged case identity. A lifted frame must use $B\widehat C$, which gives window containment by construction. The independent verifier recomputes $Z$ from the exact fixture projectors and weights and does not use the candidate's reported score. Define
+\begin{align*}
+ g &= \lVert\widehat C^\dagger\widehat C-I_3\rVert_{\mathrm F}, \\
+ \widehat s &= \operatorname{Re}\operatorname{tr}(\widehat C^\dagger Z\widehat C), \\
+ p &= \lVert\widehat C\widehat C^\dagger-Q_*\rVert_{\mathrm F}\qquad\text{(gapped case only)}.
+\end{align*}
+For each case propose $g\leq 2^{-36}$ and $|\widehat s-s_*|\leq 2^{-36}$; in the gapped case also require $p\leq 2^{-36}$. These are separate dimensionless tolerances for the fixture, to be reviewed and fixed before execution. They are not an error model or general defaults. The score check is two-sided because approximate orthonormality can cause a rounded frame to score above the exact constrained maximum. Use exact arithmetic on the decoded finite entries, or checked error enclosures, for the final comparison. A residual enclosure that straddles a threshold is inconclusive; a verified value above it fails.
+
+At the tied cutoff, report that no unique maximizing projector is selected by the fixture. Test that both explicit maximizing lines pass the exact score and feasibility controls. Do not compare a numerical return to either tied reference projector. In the gapped case, the opposite-line competitor must fail the score and projector checks, while a right unitary gauge of the maximizing frame should remain admissible.
+
+The selector, capture procedure, numerical results and independent numerical acceptance are pending. These tests do not update neighbors, enforce an inner window, introduce mixing, establish convergence, or compare with Wannier90.
+
+\end{document}

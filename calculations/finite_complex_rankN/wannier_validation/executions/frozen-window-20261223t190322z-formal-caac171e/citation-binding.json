@@ -1,0 +1,94 @@
+{
+  "record_id": "frozen-window-20261223t190322z-formal-caac171e",
+  "record_kind": "execution-free source-citation addendum to existing compact pilot evidence",
+  "created_utc": "2026-12-24T04:13:57Z",
+  "calculation_family": "rankN_wannier_validation",
+  "original_execution_id": "frozen-window-20261223t190322z",
+  "original_capture": {
+    "started_utc": "2026-12-23T19:03:22Z",
+    "finished_utc": "2026-12-23T19:03:23Z",
+    "case_order": [
+      "gapped",
+      "tied_cutoff"
+    ],
+    "one_call_per_case": true,
+    "retries": 0
+  },
+  "original_rational_verification_finished_utc": "2026-12-23T19:03:49Z",
+  "historical_lean_receipt_completed_utc": "2026-12-24T01:55:06.305147+00:00",
+  "original_bundle_materialization_started_utc": "2026-12-24T04:09:53Z",
+  "prior_isolated_formal_replay": {
+    "checkpoint_commit": "6af285c4203f5da5debe14a69c7996626ee7f32b",
+    "started_utc": "2026-12-24T02:25:24Z",
+    "finished_utc": "2026-12-24T02:25:46Z",
+    "named_claims": 22,
+    "outcome": "passed",
+    "replay": {
+      "path": "../frozen-window-20261223t190322z/verification/historical-consumer-replay/ReplayKSD.lean",
+      "sha256": "b5911d745dfe9f5ef64512349bb0acb35fe336339d5652dfdec465816bbf7349"
+    },
+    "log": {
+      "path": "../frozen-window-20261223t190322z/verification/clean-checkpoint/ksd-replay.log",
+      "sha256": "2152b22731949024642cd4e08f624c2f4bbe85edd02e32e51ec7ee3b1b1a1b2a"
+    }
+  },
+  "base_bundle": {
+    "manifest": {
+      "path": "../frozen-window-20261223t190322z/SHA256SUMS",
+      "sha256": "366c437145ba36470985a81a400578aef8e49d6f220adda1b629b492a0d6081c"
+    },
+    "execution_record": {
+      "path": "../frozen-window-20261223t190322z/execution.json",
+      "sha256": "cfc72c43bf387c927a327df698442d04e524db96facab45195e28fe6e0c016f9"
+    },
+    "capture": {
+      "path": "../frozen-window-20261223t190322z/results/original-execution/run/capture.json",
+      "sha256": "a953a09cb9d744a86cbda881ec302f45d90636d21b976c57e8bfc267ed5dc1e8"
+    },
+    "gapped_frame": {
+      "path": "../frozen-window-20261223t190322z/results/original-execution/run/gapped.coefficients.bin",
+      "sha256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599"
+    },
+    "tied_frame": {
+      "path": "../frozen-window-20261223t190322z/results/original-execution/run/tied_cutoff.coefficients.bin",
+      "sha256": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d"
+    }
+  },
+  "corrected_formal_checkpoint": {
+    "repository": "projectkoios-formal",
+    "commit": "caac171e3ce2876e43cd9c2f15b2c3e51182ff1c",
+    "tree": "4dd2230cfd939b57e4709a929342a2bb3f1e24f3",
+    "parent": "6af285c4203f5da5debe14a69c7996626ee7f32b",
+    "checker_path": "ProjectKoios/Numerics/Certificates/FrozenSelection.lean",
+    "checker_sha256": "48db0d2863bb62f403fd1a3f7ce9f69fd533e3e0a1a9156f7c35fc1f4a53f39d",
+    "soundness_theorem": "ProjectKoios.Numerics.Certificates.FrozenSelection.Certificate.check_sound",
+    "theorem_id": "NUMERICS-FROZEN-SELECTION-THM-001",
+    "owned_lean_source_files": 269,
+    "owned_source_digest": "5e8687d131cf75e9390baf54103a6131a4890e699b068ba543b78f2067d2aecb",
+    "committed_pins": {
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "lakefile.toml": "af37f36271abeccaa2d753e2b7ce5f4faf3e8855213eccd9e192ca2038833847",
+      "lake-manifest.json": "fff35edf49c676528d86bf7de2b6a3f8825d2f9d751e887a3ebb4ed1ceb5b194"
+    },
+    "binding_method": "Compared the complete committed ProjectKoios.lean and ProjectKoios trees and pin blobs against the prior checkpoint; exact identity. The prior checkpoint inventory was independently matched to all committed Lean blobs.",
+    "fresh_ksd_replay_at_corrected_checkpoint": false,
+    "availability": "local Git only; public remote retrieval not established"
+  },
+  "local_sources": {
+    "citation": {
+      "path": "checkpoint-citation.json",
+      "sha256": "776ccc9269e3fca47e1cbcb7da292681f873f45c66d69416597f845f72d7acdb"
+    },
+    "tool_validation_summary": {
+      "path": "validation-summary.json",
+      "sha256": "81651d7d61d07450d17a45b60b82823c62c193db6edb25fd8b931ef3d1b840d6"
+    }
+  },
+  "upstream_receipts_not_copied": {
+    "corrected_commit_sha256": "3e9a38119c34d013e43372fb72552df5b2e2de8ccdb03b622a668fa7860701ff",
+    "correction_validation_sha256": "94ecef097d7f2ccfaad5f53f38e7525b06a55b3983220705dd1dc3d8cdb93764"
+  },
+  "new_numerical_calls": 0,
+  "new_lean_replays": 0,
+  "scope": "No new run, no dependency or pin adoption, no Architecture v3 final seal, and no physical validation or publication."
+}

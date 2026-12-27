@@ -1,0 +1,8 @@
+'KSD.WannierValidation.CallerReplay.payloadAccepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KSD.WannierValidation.CallerReplay.payloadFrameErrorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KSD.WannierValidation.CallerReplay.deficientInputIsRejectedByExactGate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.CallerReplay.signFlippedOracleIsRejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

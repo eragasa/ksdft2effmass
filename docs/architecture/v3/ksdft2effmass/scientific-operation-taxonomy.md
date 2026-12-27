@@ -117,6 +117,23 @@ directly. The Periodic-1D rank-$N$ analysis request inherits
 remains the operator-trivial $U(1)$ boundary and does not acquire fabricated numerical
 alignment channels.
 
+### Gauge transformation
+
+`ksdft2effmass.gauge_transformation.SampledFiniteRankGaugeTransformation` holds an
+already selected unitary at each ordered sample. It applies $F\mapsto FU$ to frames
+and $H\mapsto U^\dagger H U$ to represented operators. The same namespace constructs
+sampled transformations from finite-rank Givens circuits. Periodic 1D Fourier angle
+fields and periodic 2D/3D rank-N synthetic transformations consume those mechanics.
+They do not solve for an alignment or propagate a frame along a route.
+
+`ksdft2effmass.solidstate.GaugeTransformation` takes a `GaugeRotation` and evaluates
+it at caller-supplied coordinates. It applies the same operator conjugation but admits
+rotations with a caller-supplied absolute unitarity tolerance. The sampled type stores
+validated matrices and uses its own fixed tolerance. Rank-two 1D locality and support
+truncation analyses still use the coordinate-evaluated action. The two surfaces
+share the conjugation, not the input or validation contract. Any consolidation should
+first compare those contracts and the consumers' expectations.
+
 ### Frame transport
 
 `ksdft2effmass.frame_transport.base.FrameTransport` identifies analysis of represented
@@ -126,7 +143,10 @@ transport composes link actions and may assess closure, sewing, or plaquette evi
 Membership does not imply band equivalence, hopping locality, support truncation, or a
 unique global gauge. PhysKit remains the owner of reusable physical frame-transport
 primitives; KSD owns only its study-specific requests, analyses, typed outcomes, and
-evidence policy.
+evidence policy. The concrete `solidstate.PolarBandFrameTransporter1D` is still used
+by the 1D rank-two transport analysis; the 1D rank-N analysis instead wraps
+PhysKit's `ClosedLoopPolarFrameTransporter`. `solidstate.BandFrameAligner1D` fits two
+existing paths pointwise and does not propagate one path sequentially.
 
 The analysis roles follow the full domain-to-periodic-to-dimension-to-rank chain:
 `FrameTransportAnalysisRequest`, `FrameTransportAnalysis`, and

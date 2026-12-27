@@ -6,7 +6,10 @@ inner-product conventions, and the common request--analysis--analyzer roles.  Gr
 family and inner-product convention are separate: a future metric-unitary formulation
 would remain unitary while supplying a different metric contract and numerical
 objective. Frame orthonormality is validated by concrete frame and request types; it is
-not encoded into the Euclidean inner-product label.
+not encoded into the Euclidean inner-product label. Alignment chooses or assesses
+an action between frames. Applying a given action belongs to the finite-rank
+transformation API below; propagating frames along an ordered path belongs to
+:doc:`frame-transport`.
 
 Shared scientific identities
 ----------------------------
@@ -34,6 +37,9 @@ Finite-rank gauge transformations
 Generic Givens-circuit mechanics own only the ordered rotation structure, supplied
 angle samples, and explicit right actions. Periodic one-dimensional Fourier angle
 fields supply coefficients independently of any validation-study inventory.
+Use ``SampledFiniteRankGaugeTransformation`` when the unitary matrices are
+already sampled. For a coordinate-evaluated ``GaugeRotation`` with a caller-set
+unitarity tolerance, see :doc:`solid-state`.
 
 .. currentmodule:: ksdft2effmass.gauge_transformation
 

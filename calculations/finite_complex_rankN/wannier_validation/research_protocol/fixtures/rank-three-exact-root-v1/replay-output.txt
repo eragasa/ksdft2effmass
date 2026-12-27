@@ -1,0 +1,28 @@
+'KSD.WannierValidation.RankThreeExactRootV1.exactReferenceAccepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.exactReferenceEqualsLowdinFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.deficientTrialsHaveNonzeroAmbientMinor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.deficientProjectedGramHasNullVector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.projectedRankLossRejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.signFlipPreservesGramAndProjector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.signFlipRejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.perturbationResidualSquared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.perturbationAcceptedAtBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.RankThreeExactRootV1.perturbationRejectedBelowBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

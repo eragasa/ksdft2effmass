@@ -1,0 +1,18 @@
+{
+  "calculation_family": "rankN_wannier_validation",
+  "execution_id": "pointwise-rank-three-20261223t155837z",
+  "execution_kind": "local synthetic pointwise initialization and independent Lean verification",
+  "created_utc": "2026-12-23T15:58:37Z",
+  "completed_utc": "2026-12-23T15:59:45Z",
+  "requested_stages": ["full-rank numerical call", "rank-loss numerical call", "independent replay of the captured full-rank bytes"],
+  "outcome": "completed",
+  "execution_boundary": "local only, network denied, no mesh or external calculator",
+  "input_plan": {
+    "path": "inputs/packet/plan.json",
+    "sha256": "c3990d4e034589a4e92f3e2020f37af1c825edab3c11f3b2b1267130c9b43c46",
+    "plan_schema_version": 1,
+    "capture_record_schema_version": 1,
+    "schema_authority": "the preserved packet sources define the local plan and receipt shapes; no shared KSD schema is adopted"
+  },
+  "claim_boundary": "One bounded numerical return and one observed projected-rank-loss decision on authored synthetic inputs. This does not validate the production mesh caller, establish Wannier90 agreement, or imply physical validation."
+}

@@ -1,15 +1,19 @@
 # Publications
 
-This section indexes publication planning, conference material, paper working
-files, and the research monograph. These records do not by themselves establish
-submission, acceptance, publication, scientific validation, or release status.
+Start here to browse the publication records in this checkout. Each linked
+record states its own status; inclusion here does not imply submission,
+acceptance, publication, scientific validation, or software release.
 
-## Start here
+## Manuscript sources
 
-- [Publication program](https://github.com/eragasa/ksdft2effmass/blob/dev/docs/publications/ksdft2effmass.publications.00.md)
-- [Paper pipeline](https://github.com/eragasa/ksdft2effmass/blob/dev/docs/publications/papers/ksdft2effmass.papers.00.md)
-- [Research monograph](https://github.com/eragasa/ksdft2effmass/blob/dev/docs/publications/research-monograph/README.md)
-- [ICMSEP 2026 material](https://github.com/eragasa/ksdft2effmass/tree/dev/docs/publications/conferences/ICMSEP2026)
+- [Research monograph](research-monograph/README.md) — the long-form working manuscript and its source layout.
+- [Ragasa2026a–Ragasa2026g paper packages](papers/README.md) — the canonical author–year manuscript identities and their current source versions.
 
-Detailed publication records remain repository-first and retain the status stated
-by their owning files.
+## Conference material
+
+- [ICMSEP 2026](conferences/ICMSEP2026/ICMSEP2026.00.md) — abstract, roadmap, and historical paper-split record.
+
+## Publication planning
+
+- [Publication program](ksdft2effmass.publications.00.md) — the wider programme and its working records.
+- [Paper pipeline](papers/ksdft2effmass.papers.00.md) — claim prerequisites and prospective paper states. The `ksdft2effmass.PNN` planning IDs are distinct from the `Ragasa2026*` manuscript identities.

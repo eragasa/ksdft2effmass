@@ -1,0 +1,63 @@
+{
+  "fixture": "rankN_wannier_validation.stage2.frozen_window_rank_three",
+  "status": "proposed_unexecuted",
+  "coordinates": {
+    "ambient_basis": ["e1", "e2", "e3", "e4", "e5"],
+    "basis_metric": "identity",
+    "index_origin": 0,
+    "window_columns": [0, 1, 2, 3],
+    "retained_rank": 3,
+    "neighbor_comparison_maps": {
+      "neighbor_u": "identity",
+      "neighbor_v": "identity"
+    }
+  },
+  "neighbor_projectors": {
+    "entry_order": ["row", "column", "real_numerator", "imaginary_numerator"],
+    "denominator": 2,
+    "unlisted_entries": "zero",
+    "neighbor_u": [
+      [0, 0, 2, 0], [1, 1, 2, 0], [2, 2, 1, 0],
+      [2, 3, 0, -1], [3, 2, 0, 1], [3, 3, 1, 0]
+    ],
+    "neighbor_v": [
+      [0, 0, 1, 0], [0, 4, 1, 0], [1, 1, 2, 0], [2, 2, 1, 0],
+      [2, 3, 0, 1], [3, 2, 0, -1], [3, 3, 1, 0], [4, 0, 1, 0], [4, 4, 1, 0]
+    ]
+  },
+  "cases": [
+    {
+      "name": "gapped",
+      "weights": {"neighbor_u": "3/4", "neighbor_v": "1/4"},
+      "compressed_eigenvalues_descending": ["1", "7/8", "3/4", "1/4"],
+      "cutoff_gap": "1/2",
+      "maximum_trace_score": "21/8",
+      "minimum_weighted_spillage": "3/8",
+      "outside_window_component_of_K_e1_along_e5": "1/8",
+      "unique_ambient_maximizing_projector": "neighbor_u",
+      "opposite_cutoff_line_trace_score": "17/8",
+      "opposite_cutoff_line_projector_squared_frobenius_difference": "2"
+    },
+    {
+      "name": "tied_cutoff",
+      "weights": {"neighbor_u": "1/2", "neighbor_v": "1/2"},
+      "compressed_eigenvalues_descending": ["1", "3/4", "1/2", "1/2"],
+      "cutoff_gap": "0",
+      "maximum_trace_score": "9/4",
+      "minimum_weighted_spillage": "3/4",
+      "outside_window_component_of_K_e1_along_e5": "1/4",
+      "unique_ambient_maximizing_projector": null,
+      "always_retained_ambient_coordinates": [0, 1],
+      "cutoff_plane_ambient_coordinates": [2, 3],
+      "opposite_cutoff_line_trace_score": "9/4",
+      "opposite_cutoff_line_projector_squared_frobenius_difference": "2"
+    }
+  ],
+  "proposed_numerical_acceptance": {
+    "coefficient_frame_shape": [4, 3],
+    "gram_defect_frobenius_max": "1/68719476736",
+    "trace_score_absolute_error_max": "1/68719476736",
+    "gapped_projector_frobenius_error_max": "1/68719476736",
+    "tied_cutoff_reference_projector_comparison": false
+  }
+}

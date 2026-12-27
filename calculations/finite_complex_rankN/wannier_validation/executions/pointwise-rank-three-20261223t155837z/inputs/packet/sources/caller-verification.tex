@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fontspec,microtype}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Caller-level verification of projected-trial initialization}}
+\setlength{\emergencystretch}{2em}
+
+\title{Caller-level verification of projected-trial initialization}
+\author{KSD reduced-Hamiltonian research program}
+\date{Draft protocol --- unexecuted}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The version~1 Lean replay checked fixed synthetic matrices. This protocol asks whether the actual pointwise initializer returns the intended frame for a full-rank input and rejects a second input that loses rank on projection. We propose to check the unaltered return against a fixed error budget and to observe the rank-loss decision at the same entry point. The protocol does not implement the initializer, authorize a run, or change a retained campaign setting.
+\end{abstract}
+
+\section{Callable and ownership}
+
+The target is \path{ProjectedTrialInitializer.execute(request)} in \path{projectkoios.operators.reduction.projected_trial.initialization}. A local, unpinned implementation takes an ordered outer-window frame and ordered trials, computes their overlap, and asks a supplied backend for its thin singular-value decomposition. It returns an initialized frame only when the rank decision admits the trials. The implementation owner is \path{projectkoios-operator-reduction}; no numerical backend is bundled and no initializer revision has been pinned. KSD owns the experiment and its acceptance criteria. Project Koios Formal owns the proof and checker.
+
+The current KSD mesh calculator is not a substitute for that operation. \path{Periodic2DCompositeCalculator.execute} constructs the parent operator and computes the outer frame and trials inside its mesh loop. For cutoff $c$ the ambient dimension is $(2c+1)^2$. The method checks the minimum projection singular value after the loop and returns a serialized mesh result. It neither accepts the frozen $4\times3$ matrices nor returns the untouched pointwise frame. An earlier pilot ran three statements extracted from the method: the overlap, singular-value decomposition and lift. It did not call the mesh method or test its rank check.\footnote{KSD revision \path{31b2f6fefff0bdff3fb16fecc181aafdf0918411}, \path{python/src/ksdft2effmass/periodic2d/run/composite/calculate.py}, SHA-256 \path{bf0065a07179ddc58016f3d8b9295d8218d53563cd2436a71535cdcca4be6889}. The earlier pilot is recorded in Project Koios Formal at \path{cab1641f4295c5dfad03cbe69fbc662005311946}, \path{docs/audit/wannier-isolated-history.md#wannier-val-205}.} Checking the mesh integration requires a separate experiment; substituting test data into that method would not exercise its ordinary input path.
+
+\section{Inputs and acceptance criteria}
+
+Use the dimensionless matrix pairs $(B,T_+)$ and $(B,T_-)$ in \path{fixtures/rank-three-exact-root-v1/RankThreeExactRoot.lean}. Keep the order of the four orthonormal ambient coordinates and three trial columns. For either case define $A=B^\dagger T$, $X=BA$ and $S=A^\dagger A$. For the full-rank case the reference frame is $F_0=BU$, where $U=\operatorname{diag}(i,1,-i)$. The replay uses the fixture's independent exact root $R$ with $R^2=S$ and $R-I=G^\dagger G$ for $G=[1,i,0]$, certifying the floor $\rho=1$. The initializer receives neither the reference frame nor the checker witness or error budget.
+
+\begin{description}[style=nextline]
+\item[Projected rank.] Supply the dimensionless minimum singular-value floor $1/2$ as an exact binary64 value. The proposed operation accepts numerical estimates at or above the floor and reports projected rank loss below it. The exact fixture minima are $\sigma_{\min}(B^\dagger T_+)=1$ and $\sigma_{\min}(B^\dagger T_-)=0$. This proposed floor separates those two cases. It is not a campaign setting and does not test behavior near the threshold.
+
+\item[Frame error.] Set the dimensionless squared Frobenius budget to the exact rational $b=2^{-80}$, corresponding to $\lVert\widehat F-F_0\rVert_{\mathrm F}\leq2^{-40}$ for the returned frame $\widehat F$. This is a proposed accuracy requirement for the synthetic case, fixed independently of the future return. It is not a floating-point error estimate, the earlier pilot's budget, the zero budget of the literal replay, or a material tolerance. Review it before execution.
+
+\item[Full-rank case.] Invoke the identified operation once on $(B,T_+)$. Require a success result with the ordered $4\times3$ frame and the finite estimated minimum singular value used by the rank decision. Check that the diagnostic is consistent with admission, and check the actual frame against the independent reference under the specified budget.
+
+\item[Rank-loss case.] Invoke the same operation once on $(B,T_-)$. Require a distinct projected-rank-loss outcome with no returned frame and a finite, nonnegative estimated minimum below the floor. An unrelated exception, generic failure, fallback frame or frame discarded by the capture process does not count as a rank-loss result. The fixture independently checks a null vector of the projected Gram matrix and a nonzero ambient minor.
+\end{description}
+
+Use immutable request and result records that preserve coordinate and column order. The backend may use private work buffers. For this pilot, the supported representation is an immutable payload containing the owner's unchanged row-major \path{complex128} values. On the supported little-endian host each $4\times3$ payload contains 192 bytes, with a real binary64 word followed by an imaginary binary64 word per entry; the corresponding array byte strides are $(48,16)$. At the return boundary, copy the matching native bytes into the immutable payload without dtype conversion, byte swapping, stride repacking, normalization or alignment. Treat a different layout as outside this protocol. Reject boolean, numeric-string and nonfinite settings and any out-of-contract input before either call.
+
+\section{Capture and independent replay}
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Record the plan before execution.} Identify the reviewed implementation revision, callable, request and result types, and capture/replay sources. Record the runtime versions and linked linear-algebra backend where applicable. Bind the fixture bytes and its existing receipt, the Formal checker revision, case order, request payloads, floor, expected outcomes, root and factor, error budget and supported layout. Cross-check the encoded inputs against the frozen Lean words. Stop on missing pins, a fixture mismatch or an unsupported runtime. Neither capture nor replay may take an expected value or budget from the returned result.
+
+\item \textbf{Capture both outcomes.} In fresh local scratch, call the real initializer once per case with the sealed immutable inputs. Verify the input bytes again after the call. For success, preserve the frame payload before any downstream use and record its length, digest, success result and rank diagnostic. For rank loss, record the rejection and its diagnostic without a frame payload. Record the harness, runtime and call count. Verify artifact digests before and after replay. Do not retry, change the budget or witness, or substitute or alter returned values.
+
+\item \textbf{Replay the success payload.} Verify the lengths, layout and identities against the plan and capture. Parse the retained bytes into logical words, check $B^\dagger B=I$, recompute $A$, $X$ and $S$, and check the root identity and floor in \path{Certificate.check}. The gate requires
+\begin{equation}
+  \lVert\widehat F R-X\rVert_{\mathrm F}^2\leq\rho^2 b.
+  \label{eq:caller-exact-root-gate}
+\end{equation}
+Apply the soundness theorem to those parsed words. The generated replay identifies its embedded bytes and never calls the initializer again. For a distinct negative control, negate one column of the exact reference; that change gives squared frame error $4$ and must reject at the fixed budget. A modified copy of a captured artifact must fail its digest check before replay. Neither control replaces the captured payload.\footnote{Formal checker at \path{cab1641f4295c5dfad03cbe69fbc662005311946}, \path{ProjectKoios/Numerics/Certificates/SMVInitialization.lean}, \path{Certificate.check_sound}. The KSD fixture and existing literal replay receipt are under \path{fixtures/rank-three-exact-root-v1/}.}
+
+\item \textbf{Report the outcomes separately.} The positive case needs both observed success and a passing Lean bound. The negative case needs an observed rank-loss decision with no frame; Lean rejection of a constructed candidate cannot substitute for it. Missing or mismatched evidence leaves the claim unverified. An observed wrong outcome or a failed verified gate does not pass. Retain the compact plan, payloads, outcomes and replay records only after scope-specific review.
+\end{enumerate}
+
+\section{Scope and review gate}
+
+A successful experiment would establish a bound for one identified initializer return and an observed rank-loss rejection on one other input. The proof applies to supplied words; the capture records provide separate evidence linking those words to a local invocation. This experiment would not qualify the rank diagnostic on nearby inputs, establish exact orthonormality at nonzero tolerance, test the production mesh policy, compare against Wannier90, or establish physical fidelity.
+
+The local pointwise operation has only been tested with prescribed factors. Before authorizing a run, review and pin the implementation, a numerical backend, and the capture bridge, along with the synthetic-only settings. Execution requires a separate decision. No dependency, campaign, dispatch route or external calculator changes are authorized by this draft.
+
+\end{document}

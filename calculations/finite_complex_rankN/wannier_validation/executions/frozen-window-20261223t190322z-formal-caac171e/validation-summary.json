@@ -1,0 +1,96 @@
+{
+  "base_commit": "6af285c4203f5da5debe14a69c7996626ee7f32b",
+  "owned_Lean_source_digest": "5e8687d131cf75e9390baf54103a6131a4890e699b068ba543b78f2067d2aecb",
+  "owned_Lean_files_unchanged": 269,
+  "review_001": "Resolved: independent opposite-line foil; generated geometry and exact half-unit deficit examples; premise-correct projector/Gram observations. Original review tied/phase controls now each pass 12 reports.",
+  "review_002": "Resolved: required unique cases/six matrix records/strict extents/identity metadata; duplicate JSON keys rejected; verified bounded immutable buffers used for decode and literals. Original missing-record control rejects before output.",
+  "suite": {
+    "test_methods": 15,
+    "synthetic_full_kernel_replays": 5,
+    "named_reports_per_replay": 12,
+    "extra_geometry_deficit_examples_per_replay": 2,
+    "numerical_calls": 0,
+    "ordinary_audit_integrated": true
+  },
+  "root_reports": {
+    "proved_rows": 2017,
+    "named_reports": 2087,
+    "nonempty_standard_only": 2070,
+    "axiom_free": 17
+  },
+  "audit": {
+    "start_UTC": "2026-12-24T03:16:33Z",
+    "end_UTC": "2026-12-24T03:22:55Z",
+    "log_SHA256": "3cd02e2af6ce446d0420bacc7e6e3b23c61186c61cc32c244c4e23603a07f65b",
+    "exit": 0,
+    "existing_warnings_unsuppressed": true
+  },
+  "additional_replays": {
+    "original-replay": {
+      "named_claims": 12,
+      "standard_axioms_only": true,
+      "log_SHA256": "3ecdca63b6f310eca198616e73f5be45f8252ad16cecb4fc750911ded8dc1274"
+    },
+    "review-tie-replay": {
+      "named_claims": 12,
+      "standard_axioms_only": true,
+      "log_SHA256": "3ecdca63b6f310eca198616e73f5be45f8252ad16cecb4fc750911ded8dc1274"
+    },
+    "review-phase-replay": {
+      "named_claims": 12,
+      "standard_axioms_only": true,
+      "log_SHA256": "bc8be99ef7e2a9ab626c656dc11b790e66ad997228770d7448b9772f0dc22b32"
+    }
+  },
+  "original_named_claim_set_preserved": true,
+  "original_literal_readback": [
+    {
+      "case": "gapped",
+      "field": "outerFrame",
+      "bytes": 320,
+      "SHA256": "7a03cefa0a831e97d37d83f01efd9c2e9acb69550dfbdc4fb8868b1a63cbe36f",
+      "matches_original": true
+    },
+    {
+      "case": "gapped",
+      "field": "neighbor",
+      "bytes": 800,
+      "SHA256": "8f1c7b865f89ac2cfb24c69d3695f571c913e95578309c5eab1068a41be3c083",
+      "matches_original": true
+    },
+    {
+      "case": "gapped",
+      "field": "candidate",
+      "bytes": 192,
+      "SHA256": "cfed9554e7270770aa7a2bef15105895fd9920ab5e127cc3329bfd8e61faf599",
+      "matches_original": true
+    },
+    {
+      "case": "tied_cutoff",
+      "field": "outerFrame",
+      "bytes": 320,
+      "SHA256": "7a03cefa0a831e97d37d83f01efd9c2e9acb69550dfbdc4fb8868b1a63cbe36f",
+      "matches_original": true
+    },
+    {
+      "case": "tied_cutoff",
+      "field": "neighbor",
+      "bytes": 800,
+      "SHA256": "8f1c7b865f89ac2cfb24c69d3695f571c913e95578309c5eab1068a41be3c083",
+      "matches_original": true
+    },
+    {
+      "case": "tied_cutoff",
+      "field": "candidate",
+      "bytes": 192,
+      "SHA256": "0ebe8961d8bb27823166f9c59189600b60728172784c064786d292d0f804ea9d",
+      "matches_original": true
+    }
+  ],
+  "original_render_source_and_historical_receipts_unchanged": true,
+  "Lean_module_or_declaration_or_pin_changes": false,
+  "strict_typing_claim": false,
+  "whole_repository_build_claim": false,
+  "whole_Python_discovery_claim": false,
+  "no_commit_authorized": true
+}
