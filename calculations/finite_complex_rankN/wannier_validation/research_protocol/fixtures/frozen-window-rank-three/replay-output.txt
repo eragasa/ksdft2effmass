@@ -1,0 +1,29 @@
+'KSD.WannierValidation.FrozenWindowRankThree.windowAndNeighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.feasibleDistinctCandidates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.spectralBasisInvertible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.gappedSpectrumAndOptimalValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.tiedSpectrumAndOptimalValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.gappedScores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.tiedScores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.ambientExteriorComponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.weightsNonnegativeAndNormalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.gappedUpperBoundOnAdmissibleDiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KSD.WannierValidation.FrozenWindowRankThree.tiedUpperBoundOnAdmissibleDiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,146 @@
+import ProjectKoios.Numerics.Certificates.ComplexBinary64
+
+open scoped Matrix
+open Matrix
+
+namespace KSD.WannierValidation.FrozenWindowRankThree
+
+open ProjectKoios.Numerics.Certificates.ComplexBinary64 (Exact)
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 2000000
+
+private def q (re im : ℚ) : Exact := ⟨re, im⟩
+
+private structure Case where
+  weightU : ℚ
+  weightV : ℚ
+  cutoffGap : ℚ
+  maximumScore : ℚ
+  minimumSpillage : ℚ
+  oppositeScore : ℚ
+  oppositeDistanceSq : ℚ
+  outsideE1 : ℚ
+  spectrum : Fin 4 → ℚ
+
+@DATA@
+
+-- The fixture specifies identity comparison maps and the first four ambient columns.
+private def outer : Matrix (Fin 5) (Fin 4) Exact := fun i j => if i.val = j.val then 1 else 0
+private def ambientScore (c : Case) : Matrix (Fin 5) (Fin 5) Exact :=
+  q c.weightU 0 • neighborU + q c.weightV 0 • neighborV
+private def compressedScore (c : Case) : Matrix (Fin 4) (Fin 4) Exact :=
+  outerᴴ * ambientScore c * outer
+
+-- Spectral columns e₂, e₁, e₃ + i e₄, e₃ - i e₄ in current-window coordinates.
+-- No square roots are needed to check the eigenrelations or invertibility.
+private def basis : Matrix (Fin 4) (Fin 4) Exact :=
+  !![0, 1, 0, 0; 1, 0, 0, 0; 0, 0, 1, 1; 0, 0, q 0 1, q 0 (-1)]
+private def basisInverse : Matrix (Fin 4) (Fin 4) Exact :=
+  Matrix.diagonal ![1, 1, q (1/2) 0, q (1/2) 0] * basisᴴ
+private def spectralDiagonal (c : Case) : Matrix (Fin 4) (Fin 4) Exact :=
+  Matrix.diagonal (fun i => q (c.spectrum i) 0)
+
+private def intended : Matrix (Fin 4) (Fin 4) Exact :=
+  !![1, 0, 0, 0;
+    0, 1, 0, 0;
+    0, 0, q (1/2) 0, q 0 (-1/2);
+    0, 0, q 0 (1/2), q (1/2) 0]
+private def opposite : Matrix (Fin 4) (Fin 4) Exact :=
+  1 + Matrix.diagonal ![1, 1, 0, 0] - intended
+
+private def isRankThreeProjector {n : ℕ} (P : Matrix (Fin n) (Fin n) Exact) : Prop :=
+  Pᴴ = P ∧ P * P = P ∧ Matrix.trace P = 3
+
+private def score (c : Case) (P : Matrix (Fin 4) (Fin 4) Exact) : Exact :=
+  Matrix.trace (compressedScore c * P)
+
+-- For Hermitian projectors the trace below is the squared Frobenius distance.
+private def distanceSq : Exact := Matrix.trace ((intended - opposite)ᴴ * (intended - opposite))
+
+private def isRecordedSpectrum (c : Case) : Prop :=
+  compressedScore c * basis = basis * spectralDiagonal c ∧
+  c.spectrum 0 ≥ c.spectrum 1 ∧ c.spectrum 1 ≥ c.spectrum 2 ∧ c.spectrum 2 ≥ c.spectrum 3 ∧
+  c.spectrum 2 - c.spectrum 3 = c.cutoffGap ∧
+  c.spectrum 0 + c.spectrum 1 + c.spectrum 2 = c.maximumScore ∧
+  3 - c.maximumScore = c.minimumSpillage
+
+-- Use the concrete conjunctions in the kernel decisions rather than a
+-- decidability instance for a user-defined proposition.
+theorem windowAndNeighbors :
+    outerᴴ * outer = 1 ∧ isRankThreeProjector neighborU ∧ isRankThreeProjector neighborV := by
+  unfold isRankThreeProjector
+  decide +kernel
+
+theorem feasibleDistinctCandidates :
+    isRankThreeProjector intended ∧ isRankThreeProjector opposite ∧
+    intended ≠ opposite ∧ outer * intended * outerᴴ = neighborU := by
+  unfold isRankThreeProjector
+  decide +kernel
+
+theorem spectralBasisInvertible : basisInverse * basis = 1 ∧ basis * basisInverse = 1 := by
+  decide +kernel
+
+theorem gappedSpectrumAndOptimalValue :
+    isRecordedSpectrum gapped ∧ gapped.cutoffGap = 1/2 := by
+  unfold isRecordedSpectrum
+  decide +kernel
+
+theorem tiedSpectrumAndOptimalValue :
+    isRecordedSpectrum tied_cutoff ∧ tied_cutoff.cutoffGap = 0 := by
+  unfold isRecordedSpectrum
+  decide +kernel
+
+theorem gappedScores :
+    score gapped intended = q gapped.maximumScore 0 ∧
+    score gapped opposite = q gapped.oppositeScore 0 ∧
+    score gapped intended - score gapped opposite = q (1/2) 0 ∧
+    distanceSq = q gapped.oppositeDistanceSq 0 := by
+  decide +kernel
+
+theorem tiedScores :
+    score tied_cutoff intended = q tied_cutoff.maximumScore 0 ∧
+    score tied_cutoff opposite = q tied_cutoff.oppositeScore 0 ∧
+    tied_cutoff.oppositeScore = tied_cutoff.maximumScore ∧
+    distanceSq = q tied_cutoff.oppositeDistanceSq 0 ∧ distanceSq = 2 := by
+  decide +kernel
+
+theorem ambientExteriorComponents :
+    (ambientScore gapped * outer) 4 0 = q gapped.outsideE1 0 ∧
+    (ambientScore tied_cutoff * outer) 4 0 = q tied_cutoff.outsideE1 0 ∧
+    (outer * compressedScore gapped) 4 0 = 0 ∧
+    (outer * compressedScore tied_cutoff) 4 0 = 0 ∧
+    gapped.outsideE1 > 0 ∧ tied_cutoff.outsideE1 > 0 := by
+  decide +kernel
+
+theorem weightsNonnegativeAndNormalized :
+    0 ≤ gapped.weightU ∧ 0 ≤ gapped.weightV ∧ gapped.weightU + gapped.weightV = 1 ∧
+    0 ≤ tied_cutoff.weightU ∧ 0 ≤ tied_cutoff.weightV ∧
+    tied_cutoff.weightU + tied_cutoff.weightV = 1 := by
+  decide +kernel
+
+-- A rank-three orthogonal projector has real spectral diagonal in [0,1]
+-- summing to three. These scalar bounds apply under those diagonal hypotheses.
+theorem gappedUpperBoundOnAdmissibleDiagonal (x₁ x₂ x₃ x₄ : ℝ)
+    (h₁ : x₁ ≤ 1) (h₂ : x₂ ≤ 1) (h₄ : 0 ≤ x₄) (hsum : x₁ + x₂ + x₃ + x₄ = 3) :
+    x₁ + (7 / 8) * x₂ + (3 / 4) * x₃ + (1 / 4) * x₄ ≤ 21 / 8 := by
+  linarith
+
+theorem tiedUpperBoundOnAdmissibleDiagonal (x₁ x₂ x₃ x₄ : ℝ)
+    (h₁ : x₁ ≤ 1) (h₂ : x₂ ≤ 1) (hsum : x₁ + x₂ + x₃ + x₄ = 3) :
+    x₁ + (3 / 4) * x₂ + (1 / 2) * x₃ + (1 / 2) * x₄ ≤ 9 / 4 := by
+  linarith
+
+#print axioms windowAndNeighbors
+#print axioms feasibleDistinctCandidates
+#print axioms spectralBasisInvertible
+#print axioms gappedSpectrumAndOptimalValue
+#print axioms tiedSpectrumAndOptimalValue
+#print axioms gappedScores
+#print axioms tiedScores
+#print axioms ambientExteriorComponents
+#print axioms weightsNonnegativeAndNormalized
+#print axioms gappedUpperBoundOnAdmissibleDiagonal
+#print axioms tiedUpperBoundOnAdmissibleDiagonal
+
+end KSD.WannierValidation.FrozenWindowRankThree
