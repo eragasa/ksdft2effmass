@@ -47,6 +47,12 @@ jobs:
           uv python install 3.15.3 --no-bin
           --python-downloads-json-url https://raw.githubusercontent.com/astral-sh/uv/26bb5c78b06c26b55bf29f766eeb5ab703ad0f1d/crates/uv-python-managed/download-metadata.json
 
+      - name: Install OpenBLAS for the SciPy source build
+        if: matrix.python == '3.15.3'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libopenblas-dev
+
       - name: Synchronize locked development and documentation environment
         working-directory: python
         run: uv sync --locked --extra dev --extra docs --extra certificates
