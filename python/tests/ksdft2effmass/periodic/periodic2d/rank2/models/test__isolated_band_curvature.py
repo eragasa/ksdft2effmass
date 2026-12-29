@@ -309,3 +309,93 @@ class TestIsolatedBandCurvature:
         tolerance: float = 2 * 3.0e-9
         assert change == pytest.approx(expected=expected_change, rel=0, abs=tolerance)
         assert abs(change) <= bound + tolerance
+
+    @pytest.mark.parametrize(
+        ("w", "expected_full", "expected_change"),
+        (
+            pytest.param(1 / 8, -9 / 4, 5 / 9, id="reinforcing-slopes"),
+            pytest.param(-1 / 8, -1 / 4, -3.0, id="opposing-slopes"),
+            pytest.param(-15 / 64, -1 / 256, -255.0, id="near-cancellation"),
+        ),
+    )
+    def test__lower_band__reciprocal_curvature__respects_slope_margin(
+        self, *, w: float, expected_full: float, expected_change: float
+    ) -> None:
+        """Bound the signed change of scalar reciprocal curvature at zero.
+
+        For d = 1 and f(t) = sin(2t)/2 + w sin(4t), the lower root gives
+        κ_F = -(1 + 4w)² and κ_S = -1 after removing the second pair.
+        Compare the two inverted five-point estimates with the signed oracle
+        and the absolute bound, propagating each curvature error separately.
+        This line derivative is not a mass or a tensor inverse.
+
+        Parameters
+        ----------
+        w : float
+            Signed second-pair amplitude in hartree.
+        expected_full : float
+            Analytic full curvature in hartree bohr².
+        expected_change : float
+            Analytic 1/κ_F - 1/κ_S in hartree⁻¹ bohr⁻².
+        """
+        d: float = 1.0
+        s: float = 0.5 * 2  # retained slope in hartree bohr
+        slope_budget: float = abs(4 * w)
+        assert slope_budget < abs(s)
+        full: BlockHoppingBandEvaluation
+        retained: BlockHoppingBandEvaluation
+        weights: NDArray[np.float64]
+        full, retained, weights = self._stencil(d=d, amplitudes=(0.5, w), h=2.0**-9)
+        lower: NDArray[np.float64] = full.band_energies.magnitude[:, 0]
+        kept: NDArray[np.float64] = retained.band_energies.magnitude[:, 0]
+        k_full: float = float(weights @ (lower - lower[2]))
+        k_kept: float = float(weights @ (kept - kept[2]))
+
+        # The same 3e-9 hartree bohr² stencil allowance applies: the t^6
+        # coefficient magnitude stays below 7.9 for these three lower roots.
+        eps: float = 3.0e-9
+        assert k_full == pytest.approx(expected=expected_full, rel=0, abs=eps)
+        assert k_kept == pytest.approx(expected=-1.0, rel=0, abs=eps)
+        # Both numerical curvature intervals must exclude zero before inversion.
+        assert abs(k_full) > eps and abs(k_kept) > eps
+        change: float = 1 / k_full - 1 / k_kept
+
+        # |1/κ̂ - 1/κ| ≤ eps / (|κ| (|κ| - eps)). Near cancellation the
+        # full term amplifies eps by about 256². Allow also for binary64
+        # division, subtraction and rounding the rational oracle.
+        magnitude: float = abs(expected_full)
+        assert eps < magnitude and eps < 1.0
+        tolerance: float = (
+            eps / (magnitude * (magnitude - eps))
+            + eps / (1 - eps)
+            + 4 * math.ulp(max(1.0, abs(expected_change)))
+        )
+        bound: float = d * (1 / (abs(s) - slope_budget) ** 2 - 1 / abs(s) ** 2)
+        assert change == pytest.approx(expected=expected_change, rel=0, abs=tolerance)
+        assert abs(change) <= bound + tolerance
+
+    def test__lower_band__slope_cancellation__leaves_gap_but_no_reciprocal(
+        self,
+    ) -> None:
+        """Check that a gapped lower band can have zero curvature at the origin.
+
+        At w = -1/4 the coupling is sin(2t) sin²(t), so the slope vanishes
+        despite a nonzero coupling away from zero. Check the gap and coupling
+        within 1e-14 hartree and curvature within 3e-9 hartree bohr². The
+        analytic reciprocal is undefined; never invert the stencil residual.
+        """
+        h: float = 2.0**-9
+        full: BlockHoppingBandEvaluation
+        weights: NDArray[np.float64]
+        full, _, weights = self._stencil(d=1.0, amplitudes=(0.5, -0.25), h=h)
+        energies: NDArray[np.float64] = full.band_energies.magnitude
+        assert energies[2, 1] - energies[2, 0] == pytest.approx(
+            expected=2.0, rel=0, abs=1.0e-14
+        )
+        assert full.bloch_evaluation.bloch_matrices[3].magnitude[0, 1] == pytest.approx(
+            expected=math.sin(2 * h) * math.sin(h) ** 2, rel=0, abs=1.0e-14
+        )
+        # E_-(t) = -1 - 2t^6 + O(t^8): leading stencil error is 16h^4,
+        # below 2.4e-10 hartree bohr² before binary64 cancellation.
+        curvature: float = float(weights @ (energies[:, 0] - energies[2, 0]))
+        assert curvature == pytest.approx(expected=0.0, rel=0, abs=3.0e-9)
