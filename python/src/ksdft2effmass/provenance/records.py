@@ -351,6 +351,15 @@ class ArtifactLocation:
 
     def __post_init__(self) -> None:
         """Validate this location's artifact identity and selected representation."""
+        self._check_args_artifact_id()
+        self._check_args_kind()
+        if self.kind is ArtifactLocationKind.ROOT_RELATIVE:
+            self._check_args_root_relative_location()
+        else:
+            self._check_args_external_descriptor_location()
+
+    def _check_args_artifact_id(self) -> None:
+        """Check the stable identity of the located artifact."""
         if type(self.artifact_id) is not str:
             raise TypeError("artifact_id must be a built-in str")
         if not self.artifact_id:
@@ -363,79 +372,81 @@ class ArtifactLocation:
             raise ValueError("artifact_id must be Unicode NFC")
         if _ID_PATTERN.fullmatch(self.artifact_id) is None:
             raise ValueError("artifact_id must match [A-Za-z0-9][A-Za-z0-9._:-]{0,127}")
+
+    def _check_args_kind(self) -> None:
+        """Check the location representation discriminator."""
         if not isinstance(self.kind, ArtifactLocationKind):
             raise TypeError("kind must be an ArtifactLocationKind")
 
-        if self.kind is ArtifactLocationKind.ROOT_RELATIVE:
-            if type(self.root_id) is not str:
-                raise TypeError("root_id must be a built-in str")
-            if not self.root_id:
-                raise ValueError("root_id must not be empty")
-            if any(0xD800 <= ord(character) <= 0xDFFF for character in self.root_id):
-                raise ValueError(
-                    "root_id must not contain Unicode surrogate code points"
-                )
-            if unicodedata.normalize("NFC", self.root_id) != self.root_id:
-                raise ValueError("root_id must be Unicode NFC")
-            if _ID_PATTERN.fullmatch(self.root_id) is None:
-                raise ValueError("root_id must match [A-Za-z0-9][A-Za-z0-9._:-]{0,127}")
+    def _check_args_root_relative_location(self) -> None:
+        """Check the root identity and confined relative POSIX path."""
+        if type(self.root_id) is not str:
+            raise TypeError("root_id must be a built-in str")
+        if not self.root_id:
+            raise ValueError("root_id must not be empty")
+        if any(0xD800 <= ord(character) <= 0xDFFF for character in self.root_id):
+            raise ValueError("root_id must not contain Unicode surrogate code points")
+        if unicodedata.normalize("NFC", self.root_id) != self.root_id:
+            raise ValueError("root_id must be Unicode NFC")
+        if _ID_PATTERN.fullmatch(self.root_id) is None:
+            raise ValueError("root_id must match [A-Za-z0-9][A-Za-z0-9._:-]{0,127}")
 
-            if type(self.path) is not str:
-                raise TypeError("path must be a built-in str")
-            if not self.path:
-                raise ValueError("path must not be empty")
-            if any(0xD800 <= ord(character) <= 0xDFFF for character in self.path):
-                raise ValueError("path must not contain Unicode surrogate code points")
-            if unicodedata.normalize("NFC", self.path) != self.path:
-                raise ValueError("path must be Unicode NFC")
-            if self.path.startswith("/") or _DRIVE_PATTERN.match(self.path):
-                raise ValueError("path must not use absolute or Windows drive syntax")
-            if "\\" in self.path or self.path.endswith("/") or "//" in self.path:
-                raise ValueError("path must be a root-relative POSIX lexical path")
-            path_parts = self.path.split("/")
-            if any(part in {"", ".", ".."} for part in path_parts):
-                raise ValueError("path must not contain empty, '.' or '..' components")
-            for part in path_parts:
-                if part.split(".", 1)[0].upper() in _WINDOWS_DEVICE_NAMES:
-                    raise ValueError("path must not contain a Windows device name")
-            if any(
-                ord(character) < 0x20
-                or 0x7F <= ord(character) <= 0x9F
-                or ord(character) in {0x2028, 0x2029}
-                for character in self.path
-            ):
-                raise ValueError("path must not contain C0/C1 or line controls")
-            if self.external_descriptor_id is not None:
-                raise ValueError(
-                    "external_descriptor_id must be absent for a root-relative location"
-                )
-        else:
-            if type(self.external_descriptor_id) is not str:
-                raise TypeError("external_descriptor_id must be a built-in str")
-            if not self.external_descriptor_id:
-                raise ValueError("external_descriptor_id must not be empty")
-            if any(
-                0xD800 <= ord(character) <= 0xDFFF
-                for character in self.external_descriptor_id
-            ):
-                raise ValueError(
-                    "external_descriptor_id must not contain Unicode surrogate "
-                    "code points"
-                )
-            if (
-                unicodedata.normalize("NFC", self.external_descriptor_id)
-                != self.external_descriptor_id
-            ):
-                raise ValueError("external_descriptor_id must be Unicode NFC")
-            if _ID_PATTERN.fullmatch(self.external_descriptor_id) is None:
-                raise ValueError(
-                    "external_descriptor_id must match "
-                    "[A-Za-z0-9][A-Za-z0-9._:-]{0,127}"
-                )
-            if self.root_id is not None or self.path is not None:
-                raise ValueError(
-                    "root_id and path must be absent for an external descriptor"
-                )
+        if type(self.path) is not str:
+            raise TypeError("path must be a built-in str")
+        if not self.path:
+            raise ValueError("path must not be empty")
+        if any(0xD800 <= ord(character) <= 0xDFFF for character in self.path):
+            raise ValueError("path must not contain Unicode surrogate code points")
+        if unicodedata.normalize("NFC", self.path) != self.path:
+            raise ValueError("path must be Unicode NFC")
+        if self.path.startswith("/") or _DRIVE_PATTERN.match(self.path):
+            raise ValueError("path must not use absolute or Windows drive syntax")
+        if "\\" in self.path or self.path.endswith("/") or "//" in self.path:
+            raise ValueError("path must be a root-relative POSIX lexical path")
+        path_parts = self.path.split("/")
+        if any(part in {"", ".", ".."} for part in path_parts):
+            raise ValueError("path must not contain empty, '.' or '..' components")
+        for part in path_parts:
+            if part.split(".", 1)[0].upper() in _WINDOWS_DEVICE_NAMES:
+                raise ValueError("path must not contain a Windows device name")
+        if any(
+            ord(character) < 0x20
+            or 0x7F <= ord(character) <= 0x9F
+            or ord(character) in {0x2028, 0x2029}
+            for character in self.path
+        ):
+            raise ValueError("path must not contain C0/C1 or line controls")
+        if self.external_descriptor_id is not None:
+            raise ValueError(
+                "external_descriptor_id must be absent for a root-relative location"
+            )
+
+    def _check_args_external_descriptor_location(self) -> None:
+        """Check the external descriptor and reject root-relative fields."""
+        if type(self.external_descriptor_id) is not str:
+            raise TypeError("external_descriptor_id must be a built-in str")
+        if not self.external_descriptor_id:
+            raise ValueError("external_descriptor_id must not be empty")
+        if any(
+            0xD800 <= ord(character) <= 0xDFFF
+            for character in self.external_descriptor_id
+        ):
+            raise ValueError(
+                "external_descriptor_id must not contain Unicode surrogate code points"
+            )
+        if (
+            unicodedata.normalize("NFC", self.external_descriptor_id)
+            != self.external_descriptor_id
+        ):
+            raise ValueError("external_descriptor_id must be Unicode NFC")
+        if _ID_PATTERN.fullmatch(self.external_descriptor_id) is None:
+            raise ValueError(
+                "external_descriptor_id must match [A-Za-z0-9][A-Za-z0-9._:-]{0,127}"
+            )
+        if self.root_id is not None or self.path is not None:
+            raise ValueError(
+                "root_id and path must be absent for an external descriptor"
+            )
 
 
 @dataclass(frozen=True, slots=True)
