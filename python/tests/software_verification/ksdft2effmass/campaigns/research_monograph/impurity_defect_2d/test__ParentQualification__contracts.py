@@ -16,6 +16,7 @@ import platform
 import subprocess
 import sys
 from dataclasses import replace
+from importlib.metadata import version
 from pathlib import Path
 from typing import cast
 
@@ -137,9 +138,10 @@ class TestParentQualification:
         Requirement: The retained request projection is authenticated against exact
         historical Git objects and implementation identities are additively bound.
 
-        Acceptance: A fresh read-only audit is byte-identical to both retained
-        amendment records, every added artifact authenticates, and overwrite is
-        refused.
+        Acceptance: The fresh audit and amendment match the canonical retained
+        records except for installed versions and the corresponding audit digest
+        and size. Every retained artifact authenticates and overwrite is refused.
+        CI separately runs the pre-upgrade exact-byte test with its pinned lock.
         """
         retained = self.execution_root()
         generated = tmp_path / "parent-qualification-v1"
@@ -161,13 +163,32 @@ class TestParentQualification:
             str(generated),
         )
         subprocess.run(command, check=True, capture_output=True, text=True)
-        for name in (
-            "source-projection-audit.json",
-            "manifest-amendment-v1.json",
-        ):
-            assert (generated / name).read_bytes() == (retained / name).read_bytes()
+        audit_name = "source-projection-audit.json"
+        amendment_name = "manifest-amendment-v1.json"
+        expected_audit = self.read_object(retained / audit_name)
+        expected_audit["software_versions"] = {
+            "ksdft2effmass": version("ksdft2effmass"),
+            "projectkoios_physkit": version("projectkoios-physkit"),
+            "numpy": version("numpy"),
+            "scipy": version("scipy"),
+            "matplotlib": version("matplotlib"),
+        }
+        audit_bytes = self.canonical_bytes(expected_audit)
+        assert (generated / audit_name).read_bytes() == audit_bytes
 
-        amendment = self.read_object(retained / "manifest-amendment-v1.json")
+        expected_amendment = self.read_object(retained / amendment_name)
+        artifacts = cast(
+            list[dict[str, JsonValue]], expected_amendment["added_artifacts"]
+        )
+        (audit_entry,) = [entry for entry in artifacts if entry["path"] == audit_name]
+        audit_entry.update(
+            bytes=len(audit_bytes), sha256=hashlib.sha256(audit_bytes).hexdigest()
+        )
+        assert (generated / amendment_name).read_bytes() == self.canonical_bytes(
+            expected_amendment
+        )
+
+        amendment = self.read_object(retained / amendment_name)
         assert amendment["additive_only"] is True
         assert (
             amendment["original_manifest_sha256"]
@@ -334,6 +355,13 @@ class TestParentQualification:
             ),
         )
         return serializer.serialize(platform_definition)
+
+    @staticmethod
+    def canonical_bytes(record: dict[str, JsonValue]) -> bytes:
+        """Encode the expected sorted, indented JSON record with its final newline."""
+        return (
+            json.dumps(record, sort_keys=True, indent=2, allow_nan=False) + "\n"
+        ).encode()
 
     @staticmethod
     def read_object(path: Path) -> dict[str, JsonValue]:

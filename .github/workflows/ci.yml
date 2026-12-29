@@ -17,7 +17,11 @@ concurrency:
 
 jobs:
   python:
-    name: Python 3.14
+    name: Python ${{ matrix.python }}
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.14", "3.15.3"]
     runs-on: ubuntu-24.04
     timeout-minutes: 30
 
@@ -32,9 +36,22 @@ jobs:
         uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
         with:
           version: "0.11.25"
-          python-version: "3.14"
+          python-version: ${{ matrix.python }}
           working-directory: python
           enable-cache: false
+
+      # uv 0.11.25's bundled interpreter catalog predates Python 3.15.3.
+      - name: Install the compatibility interpreter using a pinned uv catalog
+        if: matrix.python == '3.15.3'
+        run: >-
+          uv python install 3.15.3 --no-bin
+          --python-downloads-json-url https://raw.githubusercontent.com/astral-sh/uv/26bb5c78b06c26b55bf29f766eeb5ab703ad0f1d/crates/uv-python-managed/download-metadata.json
+
+      - name: Install OpenBLAS for the SciPy source build
+        if: matrix.python == '3.15.3'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libopenblas-dev
 
       - name: Synchronize locked development and documentation environment
         working-directory: python
@@ -98,8 +115,23 @@ jobs:
           -W --keep-going -b html
           doc/sphinx /tmp/ksdft2effmass-docs
 
+      - name: Replay retained parent audit with the pre-upgrade lock and exact-byte test
+        if: matrix.python == '3.14'
+        env:
+          REPLAY_REV: ed319f2cf36198c1a93466771daf30b110b48edd
+          UV_PYTHON: '3.14.6'
+        run: |
+          evidence=calculations/periodic2d_rank_defect/executions/parent-qualification-v1
+          git diff --exit-code "$REPLAY_REV" HEAD -- \
+            "$evidence/source-projection-audit.json" "$evidence/manifest-amendment-v1.json"
+          git worktree add --detach "$RUNNER_TEMP/parent-audit-replay" "$REPLAY_REV"
+          cd "$RUNNER_TEMP/parent-audit-replay/python"
+          module=tests/software_verification/ksdft2effmass/campaigns/research_monograph/impurity_defect_2d/test__ParentQualification__contracts.py
+          uv run --locked --extra dev python -m pytest -q \
+            "$module::TestParentQualification::test__ParentQualification__artifact__source_audit__replays_and_refuses_overwrite"
+
       - name: Run changed bounded library tests
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && matrix.python == '3.14'
         working-directory: python
         run: |
           test_modules=()
@@ -117,8 +149,8 @@ jobs:
             --with wheel==0.48.0 \
             python -m pytest -m "not expensive" "${test_modules[@]}"
 
-      - name: Run bounded library tests after integration
-        if: github.event_name != 'pull_request'
+      - name: Run bounded library suite
+        if: github.event_name != 'pull_request' || matrix.python == '3.15.3'
         working-directory: python
         run: >-
           uv run --locked --extra dev --extra docs --extra certificates
