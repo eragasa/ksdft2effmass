@@ -115,6 +115,21 @@ jobs:
           -W --keep-going -b html
           doc/sphinx /tmp/ksdft2effmass-docs
 
+      - name: Replay retained parent audit with the pre-upgrade lock and exact-byte test
+        if: matrix.python == '3.14'
+        env:
+          REPLAY_REV: ed319f2cf36198c1a93466771daf30b110b48edd
+          UV_PYTHON: '3.14.6'
+        run: |
+          evidence=calculations/periodic2d_rank_defect/executions/parent-qualification-v1
+          git diff --exit-code "$REPLAY_REV" HEAD -- \
+            "$evidence/source-projection-audit.json" "$evidence/manifest-amendment-v1.json"
+          git worktree add --detach "$RUNNER_TEMP/parent-audit-replay" "$REPLAY_REV"
+          cd "$RUNNER_TEMP/parent-audit-replay/python"
+          module=tests/software_verification/ksdft2effmass/campaigns/research_monograph/impurity_defect_2d/test__ParentQualification__contracts.py
+          uv run --locked --extra dev python -m pytest -q \
+            "$module::TestParentQualification::test__ParentQualification__artifact__source_audit__replays_and_refuses_overwrite"
+
       - name: Run changed bounded library tests
         if: github.event_name == 'pull_request' && matrix.python == '3.14'
         working-directory: python
