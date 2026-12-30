@@ -52,9 +52,12 @@ pytestmark: list[pytest.MarkDecorator] = [
 class TestIsolatedBandCurvature:
     """Compare full and support-truncated lower bands with a two-level oracle."""
 
-    @staticmethod
     def _model(
-        *, geometry: Periodic2DLatticeGeometry, d: float, amplitudes: tuple[float, ...]
+        self,
+        *,
+        geometry: Periodic2DLatticeGeometry,
+        d: float,
+        amplitudes: tuple[float, ...],
     ) -> DenseBlockHoppingModel:
         """Build Hermitian sine pairs around the fixed onsite block.
 
@@ -89,7 +92,7 @@ class TestIsolatedBandCurvature:
                 ),
                 coefficient=ComplexMatrixQuantity(
                     magnitude=np.array(
-                        [[-d, 0], [0, d]] if n == 0 else [[0, c], [c, 0]],
+                        object=[[-d, 0], [0, d]] if n == 0 else [[0, c], [c, 0]],
                         dtype=np.complex128,
                     ),
                     unit=unit,
@@ -148,10 +151,10 @@ class TestIsolatedBandCurvature:
             lattice_unit=PhysicalUnit(expression="bohr"),
         )
         points: NDArray[np.float64] = np.asarray(
-            [
+            a=[
                 geometry.reduced_coordinates(
                     bloch_wavevector=VectorQuantity(
-                        magnitude=np.array([j * h, 0.0]),
+                        magnitude=np.array(object=[j * h, 0.0]),
                         unit=PhysicalUnit(expression="1 / bohr"),
                     )
                 )
@@ -176,11 +179,17 @@ class TestIsolatedBandCurvature:
                 hermiticity_relative=0.0,
             ),
         )
-        weights: NDArray[np.float64] = np.array([-1, 16, -30, 16, -1]) / (12 * h**2)
+        weights: NDArray[np.float64] = np.array(object=[-1, 16, -30, 16, -1]) / (
+            12 * h**2
+        )
         return full, retained, weights
 
     @pytest.mark.parametrize(
-        "d", (pytest.param(0.5, id="unit-gap"), pytest.param(1.0, id="double-gap"))
+        argnames="d",
+        argvalues=(
+            pytest.param(0.5, id="unit-gap"),
+            pytest.param(1.0, id="double-gap"),
+        ),
     )
     def test__lower_band__sine_coupling__curves_band_but_not_entries(
         self, *, d: float
@@ -213,7 +222,7 @@ class TestIsolatedBandCurvature:
             expected=2 * d, rel=0, abs=1.0e-14
         )
         matrices: NDArray[np.complex128] = np.stack(
-            [block.magnitude for block in full.bloch_evaluation.bloch_matrices]
+            arrays=[block.magnitude for block in full.bloch_evaluation.bloch_matrices]
         )
         # Eigenvalues alone would not detect a reversed sine coupling.
         assert matrices[3, 0, 1] == pytest.approx(
@@ -226,8 +235,8 @@ class TestIsolatedBandCurvature:
         # Allow also for binary64 spectral noise amplified by h^-2, in hartree bohr².
         atol: float = 3.0e-9
         np.testing.assert_allclose(
-            np.einsum("i,ijk->jk", weights, matrices - matrices[2]),
-            np.zeros((2, 2)),
+            actual=np.einsum("i,ijk->jk", weights, matrices - matrices[2]),
+            desired=np.zeros(shape=(2, 2)),
             rtol=0,
             atol=atol,
         )
@@ -238,8 +247,8 @@ class TestIsolatedBandCurvature:
         assert weights @ (flat - flat[2]) == pytest.approx(expected=0, rel=0, abs=atol)
 
     @pytest.mark.parametrize(
-        ("d", "w", "expected_change"),
-        (
+        argnames=("d", "w", "expected_change"),
+        argvalues=(
             pytest.param(1.0, 0.125, -1.25, id="reinforcing-slopes"),
             pytest.param(1.0, -0.125, 0.75, id="opposing-slopes"),
             pytest.param(2.0, 0.125, -0.625, id="double-gap"),
@@ -280,8 +289,8 @@ class TestIsolatedBandCurvature:
         # The same onsite splitting and zero coupling at t=0 are essential.
         for sample in (full, retained):
             np.testing.assert_allclose(
-                sample.bloch_evaluation.bloch_matrices[2].magnitude,
-                [[-d, 0], [0, d]],
+                actual=sample.bloch_evaluation.bloch_matrices[2].magnitude,
+                desired=[[-d, 0], [0, d]],
                 rtol=0,
                 atol=1.0e-14,
             )
@@ -311,8 +320,8 @@ class TestIsolatedBandCurvature:
         assert abs(change) <= bound + tolerance
 
     @pytest.mark.parametrize(
-        ("w", "expected_full", "expected_change"),
-        (
+        argnames=("w", "expected_full", "expected_change"),
+        argvalues=(
             pytest.param(1 / 8, -9 / 4, 5 / 9, id="reinforcing-slopes"),
             pytest.param(-1 / 8, -1 / 4, -3.0, id="opposing-slopes"),
             pytest.param(-15 / 64, -1 / 256, -255.0, id="near-cancellation"),

@@ -51,9 +51,8 @@ pytestmark: list[pytest.MarkDecorator] = [
 class TestCartesianMixedHoppingHessian:
     """Compare the KSD model's evaluated (0, 1) entry with a two-pair oracle."""
 
-    @staticmethod
     def _term(
-        *, n: tuple[int, int], upper: complex, lower: complex
+        self, *, n: tuple[int, int], upper: complex, lower: complex
     ) -> DenseBlockHoppingTerm:
         """Build one fixed off-diagonal block for the mixed stencil.
 
@@ -74,13 +73,14 @@ class TestCartesianMixedHoppingHessian:
                 dimension=LatticeDimension.TWO, components=n
             ),
             coefficient=ComplexMatrixQuantity(
-                magnitude=np.array([[0, upper], [lower, 0]], dtype=np.complex128),
+                magnitude=np.array(
+                    object=[[0, upper], [lower, 0]], dtype=np.complex128
+                ),
                 unit=PhysicalUnit(expression="hartree"),
             ),
         )
 
-    @staticmethod
-    def _mixed_entry(*, terms: tuple[DenseBlockHoppingTerm, ...]) -> complex:
+    def _mixed_entry(self, *, terms: tuple[DenseBlockHoppingTerm, ...]) -> complex:
         """Sample one support at the four Cartesian corners around (π/6, -π/18).
 
         Parameters
@@ -122,10 +122,12 @@ class TestCartesianMixedHoppingHessian:
         # Shift physical axes before conversion: the reduced axes are not Cartesian.
         h: float = 2.0**-12  # inverse bohr
         points: NDArray[np.float64] = np.asarray(
-            [
+            a=[
                 model.lattice_geometry.reduced_coordinates(
                     bloch_wavevector=VectorQuantity(
-                        magnitude=np.array([math.pi / 6 + dx, -math.pi / 18 + dy]),
+                        magnitude=np.array(
+                            object=[math.pi / 6 + dx, -math.pi / 18 + dy]
+                        ),
                         unit=PhysicalUnit(expression="1 / bohr"),
                     )
                 )
