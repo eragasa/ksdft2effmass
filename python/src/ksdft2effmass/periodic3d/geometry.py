@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from typing import Self
 
 import numpy as np
+from numpy.typing import NDArray
 from projectkoios.physkit.periodic.lattice import (
     DirectLattice3D,
     DirectLatticeMetric,
@@ -43,9 +44,27 @@ class Periodic3DLatticeGeometry:
     lattice_unit: PhysicalUnit
 
     def __post_init__(self) -> None:
-        _primitive_basis(self.primitive_basis_rows)
-        _length_unit(self.lattice_unit)
+        """Check the snapshot and let PhysKit validate the primitive vectors."""
+        self._validate_primitive_basis()
+        if type(self.lattice_unit) is not PhysicalUnit:
+            raise TypeError("lattice_unit must be PhysicalUnit")
+        if not ModelSystemUnitConverter.compatible(
+            left=self.lattice_unit, right=PhysicalUnit(expression="meter")
+        ):
+            raise ValueError("lattice_unit must have length dimensionality")
         _ = self.direct_lattice
+
+    def _validate_primitive_basis(self) -> None:
+        """Require an immutable three-by-three snapshot of finite built-in floats."""
+        rows: PrimitiveBasis3D = self.primitive_basis_rows
+        if type(rows) is not tuple or len(rows) != 3:
+            raise TypeError("primitive_basis_rows must be a three-row tuple")
+        if any(type(row) is not tuple or len(row) != 3 for row in rows):
+            raise TypeError("primitive_basis_rows must contain three-component tuples")
+        if any(type(component) is not float for row in rows for component in row):
+            raise TypeError("primitive_basis_rows must contain built-in floats")
+        if any(not math.isfinite(component) for row in rows for component in row):
+            raise ValueError("primitive_basis_rows must be finite")
 
     @classmethod
     def from_direct_lattice(
@@ -105,76 +124,92 @@ class Periodic3DLatticeGeometry:
         reduced_coordinates: tuple[float, float, float],
     ) -> VectorQuantity:
         """Return ``k = B q`` with the physical reciprocal-length unit."""
-        coordinates = _reduced_coordinates(reduced_coordinates)
+        if type(reduced_coordinates) is not tuple or len(reduced_coordinates) != 3:
+            raise TypeError("reduced_coordinates must be a three-component tuple")
+        if any(type(component) is not float for component in reduced_coordinates):
+            raise TypeError("reduced_coordinates must contain built-in floats")
+        if any(not math.isfinite(component) for component in reduced_coordinates):
+            raise ValueError("reduced_coordinates must be finite")
+        coordinates: NDArray[np.float64] = np.asarray(
+            a=reduced_coordinates, dtype=np.float64
+        )
         return VectorQuantity(
-            self.direct_metric.reciprocal_basis @ coordinates,
-            self.reciprocal_lattice_unit,
+            magnitude=self.direct_metric.reciprocal_basis @ coordinates,
+            unit=self.reciprocal_lattice_unit,
         )
 
     def reduced_coordinates(
         self,
         bloch_wavevector: VectorQuantity,
     ) -> tuple[float, float, float]:
-        """Convert a physical reciprocal-length vector to reduced coordinates."""
-        vector = _converted_wavevector(
-            bloch_wavevector,
-            self.reciprocal_lattice_unit,
-            expected_dimension=3,
+        """Solve ``B q = k`` for the physical reciprocal basis ``B``.
+
+        Parameters
+        ----------
+        bloch_wavevector : VectorQuantity
+            Three Cartesian binary64 components in a physical inverse-length unit.
+
+        Returns
+        -------
+        tuple[float, float, float]
+            Finite dimensionless coordinates in primitive-vector order, without
+            folding into a cell.
+
+        Raises
+        ------
+        TypeError
+            If the input is not a vector quantity with a physical unit.
+        ValueError
+            If the unit is not inverse length or the vector has the wrong shape.
+        FloatingPointError
+            If any solved coordinate is nonfinite, including binary64 overflow.
+        """
+        vector: NDArray[np.float64] = self._converted_wavevector(value=bloch_wavevector)
+        coordinates: NDArray[np.float64] = np.linalg.solve(
+            a=self.direct_metric.reciprocal_basis, b=vector
         )
-        coordinates = np.linalg.solve(self.direct_metric.reciprocal_basis, vector)
+        # One overflowing component can also introduce NaNs elsewhere in the solve.
+        if not np.isfinite(coordinates).all():
+            raise FloatingPointError("reduced coordinates must remain finite")
         return (
             float(coordinates[0]),
             float(coordinates[1]),
             float(coordinates[2]),
         )
 
+    def _converted_wavevector(self, *, value: VectorQuantity) -> NDArray[np.float64]:
+        """Return three Cartesian components in this geometry's inverse length unit.
 
-def _primitive_basis(value: PrimitiveBasis3D) -> PrimitiveBasis3D:
-    if type(value) is not tuple or len(value) != 3:
-        raise TypeError("primitive_basis_rows must be a three-row tuple")
-    if any(type(row) is not tuple or len(row) != 3 for row in value):
-        raise TypeError("primitive_basis_rows must contain three-component tuples")
-    if any(type(component) is not float for row in value for component in row):
-        raise TypeError("primitive_basis_rows must contain built-in floats")
-    if any(not math.isfinite(component) for row in value for component in row):
-        raise ValueError("primitive_basis_rows must be finite")
-    return value
+        Parameters
+        ----------
+        value : VectorQuantity
+            Physical wavevector before unit conversion.
 
+        Returns
+        -------
+        NDArray[np.float64]
+            Shape ``(3,)`` input to the reciprocal-basis solve.
 
-def _length_unit(value: PhysicalUnit) -> PhysicalUnit:
-    if type(value) is not PhysicalUnit:
-        raise TypeError("lattice_unit must be PhysicalUnit")
-    if not ModelSystemUnitConverter.compatible(value, PhysicalUnit("meter")):
-        raise ValueError("lattice_unit must have length dimensionality")
-    return value
-
-
-def _reduced_coordinates(value: tuple[float, float, float]) -> np.ndarray:
-    if type(value) is not tuple or len(value) != 3:
-        raise TypeError("reduced_coordinates must be a three-component tuple")
-    if any(type(component) is not float for component in value):
-        raise TypeError("reduced_coordinates must contain built-in floats")
-    if any(not math.isfinite(component) for component in value):
-        raise ValueError("reduced_coordinates must be finite")
-    return np.asarray(value, dtype=np.float64)
-
-
-def _converted_wavevector(
-    value: VectorQuantity,
-    target_unit: PhysicalUnit,
-    *,
-    expected_dimension: int,
-) -> np.ndarray:
-    if type(value) is not VectorQuantity:
-        raise TypeError("bloch_wavevector must be VectorQuantity")
-    if type(value.unit) is not PhysicalUnit:
-        raise TypeError("bloch_wavevector must use PhysicalUnit")
-    if not ModelSystemUnitConverter.compatible(value.unit, target_unit):
-        raise ValueError("bloch_wavevector must have inverse-length dimensions")
-    converted = ModelSystemUnitConverter.convert_vector(value, target_unit)
-    if converted.magnitude.shape != (expected_dimension,):
-        raise ValueError("bloch_wavevector dimension must match the direct lattice")
-    return converted.magnitude
+        Raises
+        ------
+        TypeError
+            If the input is not a vector quantity with a physical unit.
+        ValueError
+            If the unit is not inverse length or the vector has the wrong shape.
+        """
+        if type(value) is not VectorQuantity:
+            raise TypeError("bloch_wavevector must be VectorQuantity")
+        if type(value.unit) is not PhysicalUnit:
+            raise TypeError("bloch_wavevector must use PhysicalUnit")
+        target: PhysicalUnit = self.reciprocal_lattice_unit
+        if not ModelSystemUnitConverter.compatible(left=value.unit, right=target):
+            raise ValueError("bloch_wavevector must have inverse-length dimensions")
+        converted: VectorQuantity = ModelSystemUnitConverter.convert_vector(
+            quantity=value, target=target
+        )
+        if converted.magnitude.shape != (3,):
+            raise ValueError("bloch_wavevector dimension must match the direct lattice")
+        return converted.magnitude
 
 
 __all__ = ["Periodic3DLatticeGeometry"]
