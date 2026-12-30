@@ -51,8 +51,7 @@ class TestCartesianHoppingHessian:
     # scales the order-one result by 1/4 or (2π)², far outside this allowance.
     atol: float = 1.0e-9
 
-    @staticmethod
-    def _entry_hessian(*, k: float, full: bool) -> complex:
+    def _entry_hessian(self, *, k: float, full: bool) -> complex:
         """Sample the same basis and energy zero on a centered reduced stencil.
 
         Parameters
@@ -89,7 +88,7 @@ class TestCartesianHoppingHessian:
             )
         )
         h: float = 2.0**-10
-        points: NDArray[np.float64] = q + h * np.arange(-2.0, 3.0)[:, None]
+        points: NDArray[np.float64] = q + h * np.arange(-2.0, stop=3.0)[:, None]
         evaluation: DenseBlockHoppingBlochEvaluation = (
             DenseBlockHoppingBlochEvaluator().evaluate(
                 model=model.block_hopping_model,
@@ -99,10 +98,12 @@ class TestCartesianHoppingHessian:
             )
         )
         entries: NDArray[np.complex128] = np.asarray(
-            [block.magnitude[0, 0] for block in evaluation.bloch_matrices],
+            a=[block.magnitude[0, 0] for block in evaluation.bloch_matrices],
             dtype=np.complex128,
         )
-        d2_q: complex = complex(np.dot([-1, 16, -30, 16, -1], entries) / (12 * h**2))
+        d2_q: complex = complex(
+            np.dot(a=[-1, 16, -30, 16, -1], b=entries) / (12 * h**2)
+        )
         return (geometry.lattice_period / math.tau) ** 2 * d2_q
 
     def test__cartesian_hessian__positive_phase__preserves_sine_sign(self) -> None:
@@ -120,8 +121,8 @@ class TestCartesianHoppingHessian:
         assert actual == pytest.approx(expected=expected, rel=0.0, abs=self.atol)
 
     @pytest.mark.parametrize(
-        ("k", "expected_tail"),
-        (
+        argnames=("k", "expected_tail"),
+        argvalues=(
             pytest.param(-math.pi / 8, -2.0, id="saturates-bound"),
             pytest.param(math.pi / 24, 1.0, id="partial-cancellation"),
         ),
