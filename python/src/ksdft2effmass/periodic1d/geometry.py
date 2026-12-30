@@ -100,23 +100,46 @@ class Periodic1DLatticeGeometry:
         )
 
     def reduced_coordinate(self, bloch_wavenumber: ScalarQuantity) -> float:
-        """Convert a physical reciprocal-length quantity to reduced ``q = k/G``."""
+        """Convert a physical wavenumber to the reduced coordinate ``q = k/G``.
+
+        Parameters
+        ----------
+        bloch_wavenumber : ScalarQuantity
+            Finite binary64 wavenumber in a physical inverse-length unit.
+
+        Returns
+        -------
+        float
+            Finite dimensionless coordinate, without folding into a cell.
+
+        Raises
+        ------
+        TypeError
+            If the input is not a scalar quantity with a physical unit.
+        ValueError
+            If the unit is not inverse length or the converted input is nonfinite.
+        FloatingPointError
+            If division by the reciprocal period overflows binary64.
+        """
         if type(bloch_wavenumber) is not ScalarQuantity:
             raise TypeError("bloch_wavenumber must be ScalarQuantity")
         if type(bloch_wavenumber.unit) is not PhysicalUnit:
             raise TypeError("bloch_wavenumber must use PhysicalUnit")
         if not ModelSystemUnitConverter.compatible(
-            bloch_wavenumber.unit,
-            self.reciprocal_lattice_unit,
+            left=bloch_wavenumber.unit,
+            right=self.reciprocal_lattice_unit,
         ):
             raise ValueError("bloch_wavenumber must have inverse-length dimensions")
-        converted = ModelSystemUnitConverter.convert_scalar(
-            bloch_wavenumber,
-            self.reciprocal_lattice_unit,
+        converted: ScalarQuantity = ModelSystemUnitConverter.convert_scalar(
+            quantity=bloch_wavenumber, target=self.reciprocal_lattice_unit
         )
         if not math.isfinite(converted.magnitude):
             raise ValueError("bloch_wavenumber must be finite")
-        return converted.magnitude / self.reciprocal_lattice.b1
+        # A finite k can still overflow when the reciprocal period is below one.
+        coordinate: float = converted.magnitude / self.reciprocal_lattice.b1
+        if not math.isfinite(coordinate):
+            raise FloatingPointError("reduced coordinate must remain finite")
+        return coordinate
 
 
 class Periodic1DReducedCoordinateConvention(  # noqa: B024 - nominal convention marker
