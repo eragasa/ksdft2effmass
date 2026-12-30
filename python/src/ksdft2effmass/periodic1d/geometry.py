@@ -89,7 +89,26 @@ class Periodic1DLatticeGeometry:
         )
 
     def bloch_wavenumber(self, reduced_coordinate: float) -> ScalarQuantity:
-        """Return ``k = G q`` with the physical reciprocal-length unit."""
+        """Return the physical wavenumber ``k = (2π/a) q``.
+
+        Parameters
+        ----------
+        reduced_coordinate : float
+            Finite dimensionless built-in float, not folded into a cell.
+
+        Returns
+        -------
+        ScalarQuantity
+            Finite binary64 wavenumber in the inverse of the lattice length unit.
+
+        Raises
+        ------
+        TypeError
+            If the coordinate is not a built-in float.
+        ValueError
+            If the coordinate is nonfinite or the product overflows to a
+            nonfinite magnitude, which PhysKit rejects at quantity construction.
+        """
         if type(reduced_coordinate) is not float:
             raise TypeError("reduced_coordinate must be a built-in float")
         if not math.isfinite(reduced_coordinate):

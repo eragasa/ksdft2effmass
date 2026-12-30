@@ -123,7 +123,30 @@ class Periodic3DLatticeGeometry:
         self,
         reduced_coordinates: tuple[float, float, float],
     ) -> VectorQuantity:
-        """Return ``k = B q`` with the physical reciprocal-length unit."""
+        """Compute the Cartesian wavevector ``k = B q`` using reciprocal basis ``B``.
+
+        Parameters
+        ----------
+        reduced_coordinates : tuple[float, float, float]
+            Three finite dimensionless built-in floats in primitive-vector order,
+            not folded into a cell.
+
+        Returns
+        -------
+        VectorQuantity
+            Three finite binary64 components in the inverse of the lattice length unit.
+
+        Raises
+        ------
+        TypeError
+            If the input is not a three-component tuple of built-in floats.
+        ValueError
+            If an input component is nonfinite or the product contains a
+            nonfinite component, which PhysKit rejects at quantity construction.
+        FloatingPointError
+            If NumPy raises on overflow or invalid arithmetic before the
+            product reaches the quantity constructor.
+        """
         if type(reduced_coordinates) is not tuple or len(reduced_coordinates) != 3:
             raise TypeError("reduced_coordinates must be a three-component tuple")
         if any(type(component) is not float for component in reduced_coordinates):
