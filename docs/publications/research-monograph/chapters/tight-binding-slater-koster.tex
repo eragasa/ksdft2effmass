@@ -204,6 +204,122 @@ The full-center matrix is therefore reciprocal covariant rather than
 entrywise periodic. Its spectrum remains periodic. This sewing relation must
 not be confused with a change in the physical operator.
 
+\subsection{Cartesian curvature of a hopping entry}
+\label{sec:sk-cartesian-entry-curvature}
+\index{hopping coefficient!Cartesian derivatives}
+\index{truncation!mixed derivative bound}
+
+Can a hopping with third cell index zero contribute to a mixed derivative
+with respect to $k_z$? In a skew cell it can. The phase in
+Eq.~\eqref{eq:sk-cell-bloch} depends on the physical translation
+$\mathbf r_{\mathbf R}=A\mathbf R$ when we vary the Cartesian wavevector
+$\mathbf k$. Indeed, $\mathbf q=A^{\mathsf T}\mathbf k/(2\pi)$ gives
+$2\pi\mathbf q\cdot\mathbf R=\mathbf k\cdot\mathbf r_{\mathbf R}$ by
+Eq.~\eqref{eq:training-direct-reciprocal-pairing}.
+
+Fix the cell gauge and an ordered orthonormal basis. Let $F\subset\mathbb Z^3$
+be a finite hopping support and let $f_F(\mathbf k)$ denote entry $(a,b)$ of
+Eq.~\eqref{eq:sk-cell-bloch} restricted to $F$. Each derivative of a phase
+with respect to $k_\alpha$ supplies a factor $i r_{\mathbf R,\alpha}$.
+For Cartesian axes $\alpha,\beta\in\{x,y,z\}$, termwise differentiation
+therefore gives the following identity.\footnote{The finite entry identity is
+\href{https://github.com/eragasa/projectkoios-formal/blob/207ec22c82b8d550a66fc272617f1487dc418bf3/ProjectKoios/CondensedMatter/Bloch/CartesianHoppingDerivatives.lean\#L118}{ProjectKoios Formal, \texttt{CM-BLOCH-JET-THM-001}},
+\path{deriv_cartesianHoppingSymbol_mixed_entry}. Its displacement argument
+is the Cartesian translation $A\mathbf R$.}
+\begin{equation}
+  \partial_{k_\alpha}\partial_{k_\beta} f_F(\mathbf k)
+  =-\sum_{\mathbf R\in F} r_{\mathbf R,\alpha}r_{\mathbf R,\beta}
+    (H_{\mathbf R})_{ab}\,e^{i\mathbf k\cdot\mathbf r_{\mathbf R}}.
+  \label{eq:sk-cartesian-entry-curvature}
+\end{equation}
+The derivative has units of energy times length squared. In the full-center
+representation of Eq.~\eqref{eq:sk-full-center}, the phase instead contains
+$A(\mathbf R+\boldsymbol\tau_b-\boldsymbol\tau_a)$. Thus two gauges with the
+same spectrum can give different entry derivatives. In general, a single
+entry derivative does not determine the curvature of an eigenvalue.
+
+Retain a subset $S\subseteq F$ without changing its blocks, geometry, basis,
+or energy reference. Define the omitted contribution $D_{\alpha\beta}$ as the
+mixed derivative of $f_F-f_S$. The retained terms cancel. Since each remaining
+phase has unit modulus, the triangle inequality gives, at every $\mathbf k$,
+\begin{equation}
+  |D_{\alpha\beta}(\mathbf k)|\leq B_{\alpha\beta},\qquad
+  B_{\alpha\beta}=\sum_{\mathbf R\in F\setminus S}
+  |r_{\mathbf R,\alpha}r_{\mathbf R,\beta}|\,|(H_{\mathbf R})_{ab}|.
+  \label{eq:sk-cartesian-entry-tail}
+\end{equation}
+A small hopping can therefore matter more for a mixed derivative than a
+larger hopping with a short projection along either axis.
+
+\paragraph{A synthetic skew cell.}
+For two basis states, we use bohr and hartree as our units of length and
+energy. Choose the primitive basis and integer labels
+\begin{equation}
+  A=\begin{pmatrix}3&0&1\\0&2&1\\0&-1&1\end{pmatrix},\qquad
+  \mathbf s=(0,0,1)^{\mathsf T},\qquad
+  \mathbf t=(1,-1,0)^{\mathsf T}.
+  \label{eq:sk-skew-cell-labels}
+\end{equation}
+Set $F=\{\pm\mathbf s,\pm\mathbf t\}$ and $S=\{\pm\mathbf s\}$. We specify
+\begin{equation}
+  H_{\mathbf s}=\frac18\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+  H_{\mathbf t}=\frac18\begin{pmatrix}0&2(1-i)\\-(1+i)&0\end{pmatrix}
+  \label{eq:sk-skew-cell-blocks}
+\end{equation}
+and take the adjoints for the reverse labels as in
+Eq.~\eqref{eq:sk-hermitian-support}. The two translations are
+$A\mathbf s=(1,1,1)^{\mathsf T}$ and $A\mathbf t=(3,-2,1)^{\mathsf T}$.
+The latter has a nonzero $z$ component because the second primitive vector
+points partly along $-z$.
+
+For entry $(0,1)$ write $\theta=\mathbf k\cdot A\mathbf t$. The coefficient
+at $-\mathbf t$ is the conjugate of entry $(1,0)$ at $\mathbf t$. Hence
+\begin{equation}
+  (D_{xy},D_{xz},D_{yz})
+  =(6,-3,2)\,\frac{1-i}{8}\bigl(2e^{i\theta}-e^{-i\theta}\bigr).
+  \label{eq:sk-skew-cell-signed-tail}
+\end{equation}
+At $\mathbf k_\ast=\pi(1/8,-1/12,-1/24)^{\mathsf T}$ in inverse bohr,
+$\theta=\pi/2$. The two omitted terms add in phase, so all three moduli
+attain their bounds $(6,3,2)\,3\sqrt{2}/8$ in hartree bohr squared.
+At the origin the same terms oppose each other and each modulus falls to
+one third of its bound. The retained pair contributes $-1/4$ to each mixed
+derivative at both points because $\mathbf k_\ast\cdot A\mathbf s=0$.
+
+\paragraph{What the four corners measure.}
+We apply the stencil of Eq.~\eqref{eq:training-mixed-second-difference} to
+Cartesian wavevectors, converting each corner separately to $\mathbf q$.
+For distinct axes and step $h$, a centered first difference replaces
+$i r_{\mathbf R,\alpha}$ by $i\sin(h r_{\mathbf R,\alpha})/h$.
+Both omitted translations therefore give the same attenuation factor.
+Writing $\operatorname{sinc}(u)=\sin(u)/u$ with value one at zero, the
+exact finite-step difference between the two support stencils is
+\begin{equation}
+  D^{(h)}_{\alpha\beta}=D_{\alpha\beta}
+  \operatorname{sinc}(h r_{\mathbf t,\alpha})
+  \operatorname{sinc}(h r_{\mathbf t,\beta}).
+  \label{eq:sk-skew-cell-stencil}
+\end{equation}
+We use $h=2^{-10}$ inverse bohr. For the resulting arguments,
+$0\leq 1-\operatorname{sinc}(u)\leq u^2/6$, so the absolute stencil bias
+in Eq.~\eqref{eq:sk-skew-cell-stencil} is at most
+$|D_{\alpha\beta}|h^2(r_{\mathbf t,\alpha}^2+r_{\mathbf t,\beta}^2)/6$.
+In particular, at $\mathbf k_\ast$ the finite-step modulus lies slightly
+below the bound that the derivative attains.
+
+For each of the three axis pairs at both wavevectors, we compare the
+retained stencil with $-\operatorname{sinc}^2(h\,\mathrm{bohr})/4$ in
+hartree bohr squared and the complete stencil with this value plus
+$D^{(h)}_{\alpha\beta}$. In one binary64 evaluation, the largest absolute
+discrepancy across the twelve comparisons was $3.98\times10^{-11}$ hartree
+bohr squared, for the complete $xz$ stencil at $\mathbf k_\ast$.\footnote{Synthetic
+control: \path{python/tests/ksdft2effmass/periodic/periodic3d/rank2/models/test__skew_cell_mixed_hopping_hessian.py}.
+The local evaluation used Python 3.14.6, NumPy 2.5.1 and PhysKit revision
+\texttt{de47fb7b895c}.}
+This discrepancy measures agreement with the finite-step prediction.
+Equation~\eqref{eq:sk-skew-cell-signed-tail} gives the derivative contribution
+removed by truncation, with the sign convention complete minus retained.
+
 \section{Directed bonds and physical geometry}
 \index{bond!directed}
 \index{direction cosine}
