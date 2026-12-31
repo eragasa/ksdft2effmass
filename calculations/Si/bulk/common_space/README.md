@@ -41,6 +41,11 @@ check is independent of the CSD producer and verifier; it writes no evidence.
   Its [retained checkpoint](../reduction/common-space/rank-diagnosis/) includes the complete
   216-point field and an exhaustive geometric construction-index inventory.
 
+- [Synthetic diamond symmetry reconstruction](diagnostics/symmetry/README.md)
+  tests the plane-wave action, metric and subspace closure. Two synthetic overlaps
+  of rank one illustrate why the rank alone does not identify a sector mismatch.
+  This method has not been applied to the native silicon wavefunctions.
+
 - [`verification/`](verification/) contains declared native-byte correlation through
   shared provider parsers, independently reconstructed exact overlaps, rational
   Gram-rank enclosures, conditional native/parse error propagation, direction and
