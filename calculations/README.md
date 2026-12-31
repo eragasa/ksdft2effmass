@@ -145,6 +145,12 @@ successors remain unexecuted.
 | [`hopping-shell-hierarchy/`](ICMSEP2026/conference/paper_1/hopping-shell-hierarchy/README.md) | Planned; draft HSH-1 | Unfrozen and unexecuted two-dimensional nested hopping-shell adequacy study. No result or certificate exists. |
 | [`silicon-wannier-kinetic-preview/`](ICMSEP2026/conference/paper_1/silicon-wannier-kinetic-preview/README.md) | Extraction | Preliminary publication extraction from an external read-only analysis of the official Wannier90 silicon tutorial setting; not a production silicon calculation or validation result. |
 
+## Finite-rank Wannier method controls
+
+The [rank-three controls](finite_complex_rankN/wannier_validation/README.md) cover
+projected-trial initialization and one frozen outer-window selection step on
+synthetic inputs. They do not test a periodic mesh or compare against Wannier90.
+
 ## Periodic model systems
 
 These publication-independent packages retain controlled finite calculations organized
