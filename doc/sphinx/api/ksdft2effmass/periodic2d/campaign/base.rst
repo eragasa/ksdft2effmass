@@ -64,7 +64,7 @@ Implementation and evidence mapping
 * Source:
   ``python/src/ksdft2effmass/periodic2d/campaign/base.py``
 * Software verification:
-  ``python/tests/software_verification/ksdft2effmass/periodic2d/campaign/test__Periodic2DCampaign.py``
+  ``python/tests/ksdft2effmass/periodic2d/campaign/base/test__Periodic2DCampaign__contract.py``
 * Concrete one-band campaign:
   ``python/src/ksdft2effmass/periodic2d/campaign/nbands_1/``
 

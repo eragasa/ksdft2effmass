@@ -100,10 +100,10 @@ Implementation and evidence mapping
 
 * Source:
   ``python/src/ksdft2effmass/periodic2d/compare/common_space.py``
-* Software verification:
-  ``python/tests/software_verification/ksdft2effmass/periodic2d/compare/``
-* Numerical verification:
-  ``python/tests/numerical_verification/ksdft2effmass/periodic2d/compare/``
+* Source-mirrored tests:
+  ``python/tests/ksdft2effmass/periodic2d/compare/common_space/``
+* Evidence selection: ``software_verification`` marks the request and result
+  contracts; ``numerical_verification`` marks the independent comparator oracles.
 * Represented operators:
   :doc:`/api/ksdft2effmass/periodic/periodic2d/models/plane_waves`
 

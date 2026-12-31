@@ -46,6 +46,8 @@ from ksdft2effmass.periodic2d.run.wannier90.study.data import (
     Periodic2DWannier90StudyCampaign,
 )
 
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
+
 CAMPAIGN_TYPES = (
     pytest.param(Periodic2DIsolatedBandCampaign, id="isolated_band"),
     pytest.param(Periodic2DCompositeCampaign, id="composite_band"),
