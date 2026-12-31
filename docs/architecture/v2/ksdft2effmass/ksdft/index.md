@@ -16,3 +16,7 @@ flowchart LR
 No page in this package identifies Kohn–Sham eigenvalues with a complete
 many-body excitation spectrum. Architecture v2 does not yet select exact
 internal modules or public wire exports.
+
+[Magnetic evidence at the Quantum ESPRESSO boundary](magnetic-evidence.md)
+proposes a separate observation contract and explains which interpretations
+require additional provider evidence.

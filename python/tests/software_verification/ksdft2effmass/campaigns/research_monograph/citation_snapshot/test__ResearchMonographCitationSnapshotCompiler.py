@@ -181,8 +181,9 @@ class TestResearchMonographCitationSnapshotCompiler:
 
         Acceptance: Chapter 9 is consumed and Appendix N is retired into existing
         domain chapters/supporting Appendix B; the composition has 50 TeX files,
-        258 calls, 330 occurrences, and the same 138 bibliography
-        entries, with no missing, duplicate, or uncited keys.
+        259 calls, 331 occurrences, and the same 138 bibliography entries,
+        with no missing, duplicate, or uncited keys. The magnetic extension
+        cites the QE input manual directly in the bulk-parent chapter.
 
         Limitations: The local fixture HEAD authenticates copied working bytes,
         not a committed research revision, claim support, or publication status.
@@ -198,9 +199,18 @@ class TestResearchMonographCitationSnapshotCompiler:
         )
         assert len(snapshot.source_files) == 50
         assert len(snapshot.include_instances) == 50
-        assert len(snapshot.calls) == 258
-        assert len(snapshot.occurrences) == 330
+        assert len(snapshot.calls) == 259
+        assert len(snapshot.occurrences) == 331
         assert len(snapshot.bibliography_entries) == 138
+        # The existing cutoff citation note is not the new spin-input citation.
+        assert tuple(
+            occurrence.locator.source_path
+            for occurrence in snapshot.occurrences
+            if occurrence.key == "quantumEspressoPwInput"
+            and occurrence.origin is ManuscriptCitationOrigin.DIRECT
+        ) == (
+            "docs/publications/research-monograph/chapters/first-principles-bulk-parent.tex",
+        )
         paths = {source.source_path for source in snapshot.source_files}
         prefix = "docs/publications/research-monograph/"
         assert (
