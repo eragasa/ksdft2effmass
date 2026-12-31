@@ -656,6 +656,256 @@ of one shell. Two band energies do not supply these entries, and other
 opposite-sublattice shells can contribute to the same entries of the full
 operator.
 
+\subsection{Which additional hoppings can the same observations distinguish?}
+\label{sec:sk-pp-two-shell-identification}
+\index{identifiability!diamond second-neighbor hopping}
+
+The first two diamond shells occupy different sublattice blocks. This fact
+allows us to add two second-neighbor strengths without losing the inverse in
+Eq.~\eqref{eq:sk-pp-inversion}. To see where this argument fails, we also
+construct an interaction that contributes to the same block as the first
+shell.\footnote{The synthetic
+\href{https://github.com/eragasa/ksdft2effmass/blob/e937fd96ce1861a4cfbd02837d04f9ddd595c78a/calculations/Si/bulk/controls/diamond-pp-identifiability.md}{diamond hopping controls}
+give the observation sets and link the numerical tests. The examples use
+prescribed energies, not parameters inferred from silicon data.}
+
+Keep the real Cartesian frames and call the two centers A and B, at the
+origin and $\mathbf r_0$, respectively. Write $H^{AB}_{yz}$ for the cell-gauge
+entry from $p_y$ on A to $p_z$ on B, and likewise for AA. For shell
+$\ell=1,2$, let $u_\ell$ and $v_\ell$ denote the $pp\sigma$ and $pp\pi$
+energies in eV. Set all other terms, including the onsite energies, to zero.
+The first shell contributes to AB and its adjoint. At $\Gamma$ its four
+bond phases equal one, so only their symmetric sum survives.\footnote{For
+the structure factors normalized by $1/4$, see
+\href{https://github.com/eragasa/projectkoios-formal/blob/67450dc36f6e1f6635a177624056456e4bb89a09/ProjectKoios/SolidState/TightBinding/TetrahedralStructureFactors.lean\#L29}{ProjectKoios Formal, \texttt{SS-TB-THM-020}},
+\path{tetrahedralStructureFactors_atGamma}. This identity concerns the four
+first-shell phases only.}
+The second shell contributes to AA and BB. At $\Gamma$ the sum of the twelve
+longitudinal projectors is $4I_3$: cubic symmetry makes the sum scalar and
+its trace is twelve. Hence $H^{AA}_{xx}(\Gamma)=4u_2+8v_2$.
+
+At $X$ the eight second neighbors with nonzero Cartesian $x$ displacement
+have phase $-1$ and squared $x$ direction cosine $1/2$. The remaining four
+have phase $+1$ and zero $x$ displacement. Their sum is
+$H^{AA}_{xx}(X)=-8(u_2+v_2)/2+4v_2=-4u_2$. We can therefore determine
+$u_2$ from $X$ and then $v_2$ from $\Gamma$. An unknown onsite $p$ energy
+would enter both AA observations and would require a further constraint.
+
+To compare sample choices, take $a=4\,\text{\AA}$ and the primitive vectors
+\begin{equation*}
+  \mathbf a_1=\tfrac a2(1,0,1)^{\mathsf T},\quad
+  \mathbf a_2=\tfrac a2(1,1,0)^{\mathsf T},\quad
+  \mathbf a_3=\tfrac a2(0,1,1)^{\mathsf T}.
+\end{equation*}
+In primitive reciprocal coordinates $X=(1/2,1/2,0)$. Choose a generic
+sample $G=(1/8,1/4,1/3)$ and write $z_j=\exp(-2\pi i q_j)$. In the order
+$\mathbf0,-\mathbf a_1,-\mathbf a_2,-\mathbf a_3$, the first-shell $yz$
+signs are $(+,-,-,+)$. For the second-shell $xy$ entry, the only contributing
+bonds are the opposite pairs along $\mathbf a_2$ and
+$\mathbf a_1-\mathbf a_3$. Thus
+\begin{align}
+  H^{AB}_{yz}(\mathbf q)&=\tfrac13(u_1-v_1)(1-z_1-z_2+z_3),
+  \label{eq:sk-pp-ab-yz}\\
+  H^{AA}_{xy}(\mathbf q)&=(u_2-v_2)
+    [\cos(2\pi q_2)-\cos(2\pi(q_1-q_3))].
+  \label{eq:sk-pp-aa-xy}
+\end{align}
+At $G$ the imaginary part of the first entry is $j(u_1-v_1)$ and the real
+part of the second is $c(u_2-v_2)$, where
+\begin{equation*}
+  j=\tfrac13(1+\sqrt{2}/2-\sqrt{3}/2),\qquad
+  c=\tfrac14(\sqrt{2}-\sqrt{6}).
+\end{equation*}
+Both coefficients are nonzero. These two contrasts can replace the two
+$X$ entries, although their smaller magnitudes affect the conditioning.
+
+Now let $B_{1\sigma}$ and $B_{1\pi}$ denote the dimensionless first-shell
+Bloch matrices multiplying $u_1$ and $v_1$. Split each hopping coefficient
+of $2B_{1\sigma}-B_{1\pi}$ equally between two translations displaced from
+its original location by $\pm2\mathbf a_1$. For a fifth energy $w$, the
+added term in Eq.~\eqref{eq:sk-cell-bloch} is
+\begin{equation}
+  w\cos(4\pi q_1)\,[2B_{1\sigma}(\mathbf q)-B_{1\pi}(\mathbf q)].
+  \label{eq:sk-pp-translated-contrast}
+\end{equation}
+The two translations preserve Hermitian reverses and opposite-sublattice
+support. They single out one primitive axis, so this synthetic interaction
+does not represent a complete third shell of diamond.
+
+Stack the two observations at each point in the order AB, AA. Use real
+parts except for the imaginary AB entry at $G$. The dimensionless matrix
+mapping $(u_1,v_1,u_2,v_2,w)^{\mathsf T}$ to these six energies is
+\begin{equation}
+  M=\begin{bmatrix}
+    4/3&8/3&0&0&0\\
+    0&0&4&8&0\\
+    4/3&-4/3&0&0&4\\
+    0&0&-4&0&0\\
+    j&-j&0&0&0\\
+    0&0&c&-c&0
+  \end{bmatrix},\qquad
+  \begin{matrix}
+    \Gamma: AB\,xx\\ \Gamma: AA\,xx\\
+    X: AB\,yz\\ X: AA\,xx\\
+    G: AB\,yz\\ G: AA\,xy
+  \end{matrix}
+  \label{eq:sk-pp-observation-map}
+\end{equation}
+Drop the last column for the two-shell model. For each row selection in
+Table~\ref{tab:sk-pp-observability}, let $r$ be its rank and let
+$\kappa_+=\sigma_1/\sigma_r$ be the ratio of the largest to the smallest
+nonzero singular value. We use equal row weights and Euclidean norms with
+all energies in eV. This ratio measures conditioning on the orthogonal
+complement of the kernel. A finite value does not imply uniqueness.
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{Identifiability of the selected signed entries in
+  Eq.~\eqref{eq:sk-pp-observation-map}. Each point supplies both rows
+  unless a single entry is specified. The last two cases include $w$.}
+  \label{tab:sk-pp-observability}
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    Observations & Unknowns & Rank & $\kappa_+$ \\
+    \midrule
+    $\Gamma$ & 4 & 2 & 3.000000 \\
+    $\Gamma,X$ & 4 & 4 & 5.269316 \\
+    $\Gamma,G$ & 4 & 4 & 25.762342 \\
+    $\Gamma,X$ & 5 & 4 & 3.121069 \\
+    $\Gamma,X$, and $\operatorname{Im} H^{AB}_{yz}(G)$ & 5 & 5 & 26.689324 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+At $\Gamma$ alone each shell has its own invisible direction $(2,-1)$.
+With $w$ included, the $\Gamma,X$ kernel is spanned by $(2,-1,0,0,-1)$.
+Indeed, the cosine in Eq.~\eqref{eq:sk-pp-translated-contrast} equals one
+at both points. The vectors $(3,-1,2,-2,1)$ and $(5,-2,2,-2,0)$ in eV
+therefore give identical \emph{complete} matrices at both points. At $G$
+the cosine vanishes, and the second vector gives an imaginary AB $yz$ entry
+larger by $3j$ eV. This one observation restores uniqueness in the extended
+model.
+
+We withhold $Q=(1/4,1/4,1/4)$ from all three invertible systems. Here each
+$z_j=-i$ and the translated term changes sign. The recovered strengths must
+predict both parts of the complex AB entry and the real AA entry:
+\begin{equation*}
+  H^{AB}_{xy}(Q)=(1+i)\left(\frac{u_1-v_1}{3}-w\right),\qquad
+  H^{AA}_{xy}(Q)=v_2-u_2.
+\end{equation*}
+For the two indistinguishable vectors above, the first AB prediction minus
+the second is $-2-2i$ eV. The ambiguity concerns which translations produced
+the observations, even with the site frames fixed exactly.
+
+\subsection{Can equal zone-center Hamiltonians have opposite curvatures?}
+\label{sec:sk-pp-cluster-curvature}
+\index{curvature!isolated band group}
+
+Return to the first shell alone. We vary $(u,v)$ along the invisible
+direction of Eq.~\eqref{eq:sk-pp-gamma} by taking $u=1\,\mathrm{eV}+2\delta$
+and $v=1\,\mathrm{eV}-\delta$. All other entries of the parameter vector
+are zero. Every model has the same ten-dimensional Hamiltonian at $\Gamma$:
+its AB and BA $p$ blocks are $gI_3$ with $g=4\,\mathrm{eV}$, and all other
+entries vanish. The contrast $x$ in Eq.~\eqref{eq:sk-pp-x} is $4\delta$.
+
+Choose $a=8\,\text{\AA}$ for this synthetic derivative test. Along the
+Cartesian $x$ axis, a wave number $k$ gives
+$\mathbf q=(ak/(4\pi),ak/(4\pi),0)$. The primitive translations project
+onto this axis with lengths $a/2,a/2,0$, but the signed bond projections
+are $\pm d$ with $d=a/4$. In the full-center gauge each bond phase is
+$\cos(dk)+i s_x\sin(dk)$. Equations~\eqref{eq:sk-pp-gamma}
+and~\eqref{eq:sk-pp-x} then give the full-center AB block and the
+six-dimensional $p$ Hamiltonian:
+\begin{equation}
+  B(k)=g\cos(dk)I_3+i x\sin(dk)S,\qquad
+  H_p(k)=\begin{bmatrix}0&B(k)\\ B(k)^\dagger&0\end{bmatrix},
+  \label{eq:sk-pp-axial-block}
+\end{equation}
+where $S=\mathbf e_y\mathbf e_z^{\mathsf T}+\mathbf e_z\mathbf e_y^{\mathsf T}$
+exchanges the two transverse coordinates and annihilates $\mathbf e_x$.
+
+Squaring $H_p$ gives diagonal blocks $BB^\dagger$ and $B^\dagger B$.
+Since $S^2=\operatorname{diag}(0,1,1)$, the positive levels near $\Gamma$
+are $g\cos(dk)$ and the repeated root
+$g\sqrt{1+b\sin^2(dk)}$, where $b=(x/g)^2-1$. Reversing the sign of the
+B-site amplitudes pairs each positive level with its negative. The four
+$s$ and $s^{\ast}$ coordinates remain at zero. For
+$|k|\leq 1/64\,\text{\AA}^{-1}$, the gap between the upper three levels
+and the rest is at least $g\cos(1/32)>3.99\,\mathrm{eV}$.
+
+At $\Gamma$ no eigenvector within the upper triple is preferred by the
+Hamiltonian. As in Eq.~\eqref{eq:training-degenerate-projector}, a change
+of orthonormal frame leaves the group projector invariant. We take the
+mean energy of this isolated group. Its exact dispersion and Cartesian
+curvature are
+\begin{align}
+  \bar E(k)&=\frac{g}{3}\left[\cos(dk)+2\sqrt{1+b\sin^2(dk)}\right],
+  \label{eq:sk-pp-cluster-mean}\\
+  \bar E''(0)&=-gd^2+\frac{2x^2d^2}{3g}.
+  \label{eq:sk-pp-cluster-curvature}
+\end{align}
+
+Why does the second term vary when $H_p(0)$ is fixed? Write
+$U_{\pm}=2^{-1/2}[I_3,\,\pm I_3]^{\mathsf T}$ for the frames at energies
+$\pm g$. The direct contribution is
+$\operatorname{tr}(U_+^\dagger H_p''(0)U_+)/3=-gd^2$. The slope from the
+upper to the lower frame is $U_-^\dagger H_p'(0)U_+=ixdS$. The two
+transverse couplings contribute through the energy gap $2g$.
+Indeed, the transverse root squared is $g^2\cos^2(dk)+x^2\sin^2(dk)$;
+the second summand adds $x^2d^2/g$ to each transverse curvature. Their
+contribution to the mean is
+\begin{equation*}
+  \frac{2}{3}\frac{\lVert U_-^\dagger H_p'(0)U_+\rVert_F^2}{2g}
+  =\frac{2x^2d^2}{3g}.
+\end{equation*}
+This separation uses the full-center gauge. The group mean is independent
+of that choice.
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{Synthetic shifts at fixed $H(\Gamma)$. The slope column gives the
+  imaginary part of the forward $yz$ derivative in $\mathrm{eV}\,\text{\AA}$.
+  The last three columns give curvatures in $\mathrm{eV}\,\text{\AA}^2$.}
+  \label{tab:sk-pp-cluster-curvature}
+  \begin{tabular}{@{}rrrrr@{}}
+    \toprule
+    $\delta$ (eV) & Slope & Direct & Interband & $\bar E''(0)$ \\
+    \midrule
+    $0$ & $0$ & $-16$ & $0$ & $-16$ \\
+    $-1$ & $-8$ & $-16$ & $32/3$ & $-16/3$ \\
+    $1$ & $8$ & $-16$ & $32/3$ & $-16/3$ \\
+    $2$ & $16$ & $-16$ & $128/3$ & $80/3$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Table~\ref{tab:sk-pp-cluster-curvature} distinguishes two losses of
+information. Opposite contrasts give the same axial spectrum but opposite
+signed slopes. Changing the magnitude of the contrast can reverse the sign
+of the mean curvature while preserving every zone-center entry. This group
+curvature does not define an individual silicon band mass.
+
+For a centered step $h$ in inverse angstroms, the first difference of the
+operator multiplies the slope by $\operatorname{sinc}(dh)$; the second
+difference multiplies the direct term by $\operatorname{sinc}^2(dh/2)$.
+The sum of the corresponding finite-step contributions need not equal the
+second difference of the eigenvalue mean. We check the latter separately
+against Eq.~\eqref{eq:sk-pp-cluster-mean} at both step sizes,
+$h\in\{1/64,1/128\}\,\text{\AA}^{-1}$.
+With $D_h^2 f(0)=[f(h)-2f(0)+f(-h)]/h^2$, its bias satisfies
+\begin{equation}
+  \left|D_h^2\bar E(0)-\bar E''(0)\right|
+  \leq\frac{gd^4h^2}{3}\left[
+    \frac{1}{12}+2\left(\frac{|b|}{3}+b^2\right)\right].
+  \label{eq:sk-pp-cluster-bias}
+\end{equation}
+The cosine remainder supplies $1/12$. For each transverse root, put $t=dh$
+and $y=b\sin^2 t$. Then $|\sin^2t-t^2|\leq t^4/3$ and
+$2(\sqrt{1+y}-1)=y-y^2/(1+\sqrt{1+y})^2$. The first term differs from
+$bt^2$ by at most $|b|t^4/3$ and the second has magnitude at most $b^2t^4$.
+This bound describes the finite step in exact arithmetic. The numerical
+comparison allows separately for floating-point error.
+
 \section{Common-space admission before operator comparison}
 \index{common space!tight-binding and Wannier}
 \index{principal angles!trial and retained spaces}
