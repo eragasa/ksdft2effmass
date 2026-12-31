@@ -1,40 +1,23 @@
 """Software verification for periodic2d isolated-band input serialization."""
 
-from pathlib import Path
-
 import pytest
 
 from ksdft2effmass.periodic2d.campaign.nbands_1 import (
     Periodic2DIsolatedBandCampaignJsonSerializer,
 )
 
-pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 
 
 class TestPeriodic2DIsolatedBandCampaignJsonSerializer:
     """Own strict decoding and deterministic canonical encoding evidence."""
 
-    @staticmethod
-    def payload() -> bytes:
-        """Return the retained version-one input bytes."""
-        root = Path(__file__).resolve().parents[7]
-        input_path = (
-            root
-            / "python/tests/resources/historical_calculations/periodic-2d-repository"
-            / "calculations/research-monograph/periodic-2d/input.json"
-        )
-        if not input_path.is_file():
-            pytest.skip(
-                "historical calculation tree is intentionally absent from this branch"
-            )
-        return input_path.read_bytes()
-
     def test__Periodic2DIsolatedBandCampaignJsonSerializer__deserialize_serialize__retained_input__round_trips_semantically(  # noqa: E501
-        self,
+        self, retained_input: bytes
     ) -> None:
         """Every retained control survives deterministic canonical reconstruction."""
         serializer = Periodic2DIsolatedBandCampaignJsonSerializer()
-        definition = serializer.deserialize(self.payload())
+        definition = serializer.deserialize(retained_input)
 
         encoded = serializer.serialize(definition)
         reconstructed = serializer.deserialize(encoded)
@@ -55,20 +38,20 @@ class TestPeriodic2DIsolatedBandCampaignJsonSerializer:
             )
 
     def test__Periodic2DIsolatedBandCampaignJsonSerializer__deserialize__integer_float_field__raises_type_error(  # noqa: E501
-        self,
+        self, retained_input: bytes
     ) -> None:
         """Integer syntax is not coerced into a documented floating-point control."""
-        payload = self.payload().replace(b"6.283185307179586", b"6", 1)
+        payload = retained_input.replace(b"6.283185307179586", b"6", 1)
 
         with pytest.raises(TypeError, match="JSON floating-point number"):
             Periodic2DIsolatedBandCampaignJsonSerializer().deserialize(payload)
 
     def test__Periodic2DIsolatedBandCampaignJsonSerializer__deserialize__extra_nested_field__raises_value_error(  # noqa: E501
-        self,
+        self, retained_input: bytes
     ) -> None:
         """Nested objects are closed rather than silently discarding unknown data."""
         marker = b'"chern_integer_defect": 1e-10'
-        payload = self.payload().replace(
+        payload = retained_input.replace(
             marker,
             marker + b',\n    "unknown": 0.0',
             1,

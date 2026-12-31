@@ -70,7 +70,8 @@ Implementation and evidence mapping
 * Calculation consumer:
   ``python/src/ksdft2effmass/periodic2d/campaign/nbands_1/calculate.py``
 * Software verification:
-  ``python/tests/software_verification/ksdft2effmass/periodic2d/campaign/nbands_1/``
+  ``python/tests/ksdft2effmass/periodic2d/campaign/nbands_1/definition/`` and
+  ``python/tests/ksdft2effmass/periodic2d/campaign/nbands_1/serialization/codec/``
 * Retained numerical integration evidence:
   ``python/tests/ksdft2effmass/periodic2d/campaign/nbands_1/``
 
