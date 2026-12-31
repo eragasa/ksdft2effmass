@@ -1,5 +1,12 @@
 # Bulk-silicon controlled-reduction research protocol
 
+The [atom-to-bulk operator study](../protocol/decisions/atom-to-bulk-operator-reduction.md)
+connects three questions: can a dimer predict crystal bond blocks, what operator
+content does a hopping restriction remove, and which models reproduce the bands?
+A common parameter vector must pass both operator and spectral checks. The study
+is exploratory; it does not change the controlling sequence below or select a
+successor to the failed alignment.
+
 A [reader-oriented successor draft](../protocol/protocol.tex) now contains
 [Chapter 1: Study Location and Computational Environment](../protocol/chapters/study-location-and-computational-environment.tex).
 The chapter follows Abstract, Introduction, Theory, Methodology, Data and Results,

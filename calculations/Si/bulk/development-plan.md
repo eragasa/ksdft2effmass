@@ -374,6 +374,10 @@ Before fitting, declare:
 - thresholds justified from measured numerical floors.
 
 Separate channel optima do not constitute a common witness.
+The exploratory [atom-to-bulk comparison](protocol/decisions/atom-to-bulk-operator-reduction.md)
+asks a stronger question for selected bond channels: does the same witness retain
+independent dimer predictions? Keep that test separate from a bulk refit and from
+source-relative spectral feasibility. It adds no mandatory stage or execution authority.
 
 The calculation-local Vogl 1983 LCAO `sp3s*` control now provides the accepted complete
 Table 1 transcription and an independently implemented spinless ten-band Bloch

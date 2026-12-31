@@ -115,6 +115,9 @@ library owners. Workflow integration is intentionally outside this extraction.
 - [`protocol/decisions/qe-simulation-design-from-rankn.md`](protocol/decisions/qe-simulation-design-from-rankn.md)
   — new-parent QE campaign design derived from finite-rank workflow lessons and the
   authoritative bulk specifications; planning only, with no execution authority.
+- [Atom-to-bulk operator reduction](protocol/decisions/atom-to-bulk-operator-reduction.md)
+  — exploratory test of whether a Si dimer can predict crystal hopping blocks
+  without a bulk refit. Includes a first-shell example of cancellation at Γ.
 - [`development-plan.md`](development-plan.md) — gated calculation sequence from the
   audited bootstrap through a retained joint-fidelity result.
 - [`provisional-use-disposition.md`](provisional-use-disposition.md) — successor
