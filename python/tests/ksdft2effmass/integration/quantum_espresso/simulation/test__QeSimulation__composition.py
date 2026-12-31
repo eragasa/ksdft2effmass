@@ -34,7 +34,7 @@ import ksdft2effmass.workflows as workflows
 from ksdft2effmass.calculators.dft.pw import PlaneWaveCalculator
 from ksdft2effmass.integration.quantum_espresso import QeSimulation
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 SUT = QeSimulation
 
 

@@ -23,7 +23,7 @@ import pytest
 
 from ksdft2effmass.calculators.dft.pw import PlaneWaveReciprocalMesh
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = PlaneWaveReciprocalMesh
 
 

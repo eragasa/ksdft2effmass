@@ -31,7 +31,7 @@ from ksdft2effmass.calculators.dft.pw import (
     PlaneWaveBackendCompilationOutcome,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = PlaneWaveBackendCompilationFailure
 
 _VALID_PAIRS = (

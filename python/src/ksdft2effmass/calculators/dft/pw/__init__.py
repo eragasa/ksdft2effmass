@@ -5,8 +5,8 @@ ESPRESSO's ``pw.x`` executable. Concrete native records and effects remain owned
 packages such as :mod:`ksdft2effmass.integration.quantum_espresso`.
 """
 
-from ._calculator import PlaneWaveCalculator
-from ._specification import (
+from .calculator import PlaneWaveCalculator
+from .specification import (
     PlaneWaveBackendBinding,
     PlaneWaveBackendBindingIdentity,
     PlaneWaveBackendCompilationCompiled,
