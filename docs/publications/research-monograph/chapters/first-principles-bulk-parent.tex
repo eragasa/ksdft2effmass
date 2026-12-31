@@ -213,3 +213,124 @@ This distinction allows operational learning to proceed without contaminating
 the evidentiary status of the research calculation. The parent model becomes a
 calculated project result only through its own authorized execution,
 convergence record, and scientific interpretation.
+
+\section{Proposed extension: magnetic order in a periodic parent}
+\label{sec:parent-magnetic-evidence}
+\index{magnetic order!evidence}
+\index{magnetization!initial and converged}
+
+Two cells can have the same zero net spin moment for different reasons.
+In one, the spin density vanishes everywhere. In the other, regions with
+opposite spin polarization cancel on integration. The unpolarized silicon
+pilot restricts the spin degree of freedom from the outset. It therefore
+cannot distinguish these possibilities. For a separate magnetic parent,
+we propose to compare the requested spin pattern with the moments of the
+converged state.\footnote{See the proposed scientific contract in
+\path{specification/magnetic-evidence/v1/index.md}. This extension leaves the
+silicon branches unchanged.}
+
+\subsection{What the initial state specifies}
+
+We propose to study iron and nickel in both the body-centred cubic (bcc)
+and face-centred cubic (fcc) structures. We would begin with bcc Fe and
+fcc Ni and use fcc Fe and bcc Ni as comparisons. For each element we would
+compare competing spin patterns at a specified volume per atom. The choice
+of structures presupposes neither a stable phase nor a magnetic ground state.
+
+The first comparison uses collinear spin on a common axis without spin--orbit
+coupling. In Quantum ESPRESSO this corresponds to \path{nspin=2}; we reserve
+\path{nspin=1} for an unpolarized reference. To seed opposite moments on
+sites of one element, the two sublattices need distinct atomic types with
+the same chemical identity and pseudopotential. The starting polarizations
+then refer to those types.
+Fixing the total spin population difference poses a different problem:
+zero total moment leaves the spatial distribution unspecified. The
+\texttt{pw.x} input convention excludes using these starts together with a
+fixed total.\footnote{Quantum ESPRESSO 7.5, \texttt{pw.x} input reference,
+entries \path{nspin}, \path{starting_magnetization} and
+\path{tot_magnetization}, consulted 31 December 2026~\cite{quantumEspressoPwInput}.}
+A cell must also accommodate the proposed magnetic period. For example,
+assign opposite signs to the corner and body-centre sites of a conventional
+bcc cell. The centring translation preserves the chemical structure but
+reverses the assigned signs. Ordinary repetition of a one-site primitive
+cell would exclude this pattern. In a conventional fcc cell we can instead
+assign opposite signs to successive $(001)$ layers. This example represents
+one possible ordering, not a search over all magnetic periods.
+
+\subsection{Cell integrals and sublattice moments}
+\index{antiferromagnetism!staggered moment}
+\index{ferromagnetism!uniform moment}
+
+Let $s(\mathbf r)=n_\uparrow(\mathbf r)-n_\downarrow(\mathbf r)$ denote the
+collinear electron-number density difference in a cell $\Omega$. In the
+spin-channel sign convention, the net and absolute spin moments per cell are
+\begin{equation}
+  M_{\mathrm{cell}}=\mu_B\int_\Omega s(\mathbf r)\,d^3r,\qquad
+  M_{\mathrm{abs}}=\mu_B\int_\Omega |s(\mathbf r)|\,d^3r,
+  \label{eq:parent-magnetic-cell-moments}
+\end{equation}
+where $\mu_B$ is the Bohr magneton. The triangle inequality gives
+$|M_{\mathrm{cell}}|\leq M_{\mathrm{abs}}$. Equal positive and negative
+integrated contributions give a strict inequality whenever either is
+nonzero. These integrals do not locate the polarized regions. To assign a
+moment to a site we must specify a real-space partition or a projection
+onto local orbitals. Projected populations need not exhaust the cell moment.
+
+Suppose the site weights $w_i(\mathbf r)$ are nonnegative and sum to one
+at each point in the cell. The signed moments
+$m_i=\mu_B\int_\Omega w_i(\mathbf r)s(\mathbf r)\,d^3r$ then sum to
+$M_{\mathrm{cell}}$. Applying the triangle inequality to that sum and to
+each weighted integral gives
+\begin{equation}
+  |M_{\mathrm{cell}}|\leq\sum_i |m_i|\leq M_{\mathrm{abs}}.
+  \label{eq:parent-magnetic-partition-bound}
+\end{equation}
+The second inequality can be strict because opposite contributions can
+cancel inside a single region. We cannot apply this partition test to
+arbitrary orbital projections.
+
+Consider two equally populated sublattices $A$ and $B$ of equivalent magnetic
+sites. Let $m_A$ and $m_B$ be their mean signed moments per site in the same
+convention. Define the uniform and staggered moments per site by
+\begin{equation}
+  M=\tfrac12(m_A+m_B),\qquad L=\tfrac12(m_A-m_B).
+  \label{eq:parent-magnetic-order-components}
+\end{equation}
+Equal nonzero moments give $L=0$, the ideal ferromagnetic sublattice pattern.
+Equal and opposite nonzero moments give $M=0$, the ideal antiferromagnetic
+sublattice pattern. Neither result determines the cell moment from incomplete
+projections. For example, projected moments of $+2\mu_B$ and $-2\mu_B$ on
+two sites cancel even if the rest of the cell contributes $+1\mu_B$.
+
+We therefore require an independently resolved cell moment of the same sign
+as $M$ for a ferromagnetic assignment and a cell moment within the declared
+zero tolerance for compensated antiferromagnetism. We also check for
+cancellation within each sublattice. We report collapse of a seeded pattern
+only if the applied seed was resolved and the final cell moment and all
+selected site moments are small under their respective tolerances. A
+constrained solution leaves stability after release an open question.
+
+\subsection{Why a zero average does not identify a paramagnet}
+\index{paramagnetism!ensemble interpretation}
+
+Take one site on each sublattice and restrict its signed moment to
+$+\mu_B$ or $-\mu_B$. In the following illustrative ensembles, let angle brackets
+denote the arithmetic mean over the listed configurations. Expanding the
+squares in Eq.~\eqref{eq:parent-magnetic-order-components} gives
+\begin{equation}
+  \langle M^2\rangle-\langle L^2\rangle=\langle m_A m_B\rangle.
+  \label{eq:parent-magnetic-pair-correlation}
+\end{equation}
+An equal mixture of $(+,+)$ and $(-,-)$ has zero mean $M$ and $L$, yet its
+pair correlation is $+\mu_B^2$. Mixing $(+,-)$ and $(-,+)$ equally gives
+the same means and correlation $-\mu_B^2$. Independent equiprobable signs
+give all four configurations equal weight and zero pair correlation. In
+all three examples the local second moment is $\mu_B^2$ on each site.
+
+The first two mixtures average over reversed ordered patterns. The third
+removes the two-site correlation, but says nothing about order at larger
+separations. To evaluate a disordered-local-moment approximation to a
+paramagnet, we would specify the statistical weights and temperature or
+disorder limit, then examine how correlations vary with distance and cell
+size. We would also check whether the local moments survive self-consistency.
+An average over the initial signs alone cannot answer that question.

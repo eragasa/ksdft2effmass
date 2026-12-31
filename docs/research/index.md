@@ -11,6 +11,7 @@ the applicable versioned specifications.
 - [Workflow semantics](https://github.com/eragasa/ksdft2effmass/blob/dev/docs/research/ksdft2effmass.workflow-semantics.md)
 - [Proof program](https://github.com/eragasa/ksdft2effmass/blob/dev/docs/research/proofs/ksdft2effmass/README.md)
 - [Formal theorem catalog](https://github.com/eragasa/ksdft2effmass/tree/dev/docs/research/proofs/formal/theorem-catalog)
+- [Magnetic order: assumptions and proposed synthetic verification](magnetic-evidence-verification.md)
 - [One-dimensional impurity literature review](https://github.com/eragasa/ksdft2effmass/blob/dev/docs/research/literature-reviews/impurity-defect-1d/README.md)
 - [Two-dimensional periodic controlled exercise](https://github.com/eragasa/ksdft2effmass/blob/dev/calculations/research-monograph/periodic-2d/README.md)
 - [Periodic-2D optimizer-basin follow-up](https://github.com/eragasa/ksdft2effmass/blob/dev/calculations/research-monograph/periodic-2d-optimizer-basin/README.md)
