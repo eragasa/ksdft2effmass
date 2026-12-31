@@ -111,6 +111,59 @@ represented as the identity, and spin--orbit coupling is absent. A
 nonorthogonal basis, generalized eigenproblem, explicit spin, or spinor model
 is a different model class rather than an optional formatting of this one.
 
+\subsection{Which orbitals does the silicon pseudopotential supply?}
+\label{sec:sk-silicon-radial-inventory}
+\index{pseudopotential!silicon radial channels}
+
+We compared the silicon pseudopotential files retained with the historical
+S1 self-consistent parent and the two non-self-consistent calculations on
+$6^3$ and $12^3$ construction meshes (C6 and C12). All three copies are
+byte-identical.\footnote{File inspection only. Under \path{calculations/Si/bulk/},
+\href{https://github.com/eragasa/ksdft2effmass/blob/8564555f79791fc7c1310d8a4ee0b8a4525a0c09/calculations/Si/bulk/simulations/accepted-stable-pair.json\#L55}{the S1 record}
+gives the SHA-256 digest. The
+\href{https://github.com/eragasa/ksdft2effmass/blob/8564555f79791fc7c1310d8a4ee0b8a4525a0c09/calculations/Si/bulk/protocol/path-migrations/native-storage-001/migration.json}{native storage map}
+identifies the parent and C6 and C12 construction directories. In each we
+compared \path{run/Si.pbe-n-rrkjus_psl.1.0.0.UPF} (1,299,382 bytes).}
+This rules out a change of pseudopotential file as an explanation for a
+difference between these constructions. It leaves the choice of retained
+subspace and localized frame open.
+
+The \path{PP_PSWFC} section of this ultrasoft pseudopotential contains one
+\texttt{3S} and one \texttt{3P} radial function. Combining each with its
+$2\ell+1$ angular components gives one $s$ and three $p$ trial functions
+per site. The nonlocal projectors in \path{PP_BETA} enter the pseudopotential;
+counting them as additional valence orbitals would change the trial space.
+The two-site cell therefore supplies eight candidate spatial functions from
+these radial records. The plane-wave calculation has no such eight-state
+restriction.
+
+Where do the other two coordinates come from? In the retained C6 construction,
+Wannier90 starts from four tetrahedral hybrids and an additional one-node
+radial $s$ trial at each site.\footnote{See the
+\href{https://github.com/eragasa/ksdft2effmass/blob/8564555f79791fc7c1310d8a4ee0b8a4525a0c09/calculations/Si/bulk/protocol/input-records/source-associations.md\#L66-L89}{native projection order and radial conventions}.}
+Changing the four hybrid coordinates back to $(s,p_x,p_y,p_z)$ cannot
+create the fifth coordinate. The extra trial supplies it by construction.
+Its label does not identify a silicon $4s$ eigenstate.
+
+An alternative interpretation of $s^{\ast}$ is an auxiliary coordinate that
+represents coupling to states outside an $sp^3$ model. To see what this
+hypothesis entails, fix a wavevector and partition a ten-coordinate
+orthonormal model into eight $sp^3$ coordinates and two auxiliary coordinates:
+\begin{equation}
+  H=\begin{pmatrix} H_8 & K \\ K^\dagger & H_2 \end{pmatrix},
+  \qquad H_{\mathrm{eff}}(E)=H_8+K(EI_2-H_2)^{-1}K^\dagger .
+  \label{eq:sk-auxiliary-elimination}
+\end{equation}
+Here $H_8$ and $H_2$ are Hermitian, $K$ is the $8\times2$ coupling block,
+and all three blocks and the energy $E$ use eV. For $E$ outside the spectrum
+of $H_2$, eliminating the last two components of the eigenvector gives the
+second expression by the argument in
+Chapter~\ref{ch:training-projection-retained-spaces}. Deleting those components
+would retain only $H_8$. The difference has rank at most two at each such
+energy because its range lies in the range of $K$. This gives a testable
+restriction on the energy dependence that two auxiliary coordinates can
+represent. It does not establish that the retained trials play this role.
+
 \section{Ordinary-cell hopping representation}
 \index{cell gauge}
 \index{hopping coefficient}
@@ -534,6 +587,75 @@ $sp^3s^{\ast}$ class is adequate for silicon. Adequacy requires the spectral,
 aligned-operator, withheld-observable, and error-accounting tests defined in
 later chapters.
 
+\subsection{Which operator entries identify the two first-neighbor hopping strengths?}
+\label{sec:sk-diamond-pp-identification}
+\index{identifiability!diamond first-neighbor hopping}
+
+Consider the $3\times3$ block with rows $(p_x,p_y,p_z)$ at center $c_0$ and
+columns in the same Cartesian order at $c_1$. Fix the phases of both real
+orbital frames. We isolate the four first-neighbor bonds in
+Eq.~\eqref{eq:diamond-nearest-directions} and assign them the same two real
+energies $u=V_{pp\sigma}$ and $v=V_{pp\pi}$ in eV. For a unit direction
+$\mathbf d$, Eq.~\eqref{eq:sk-sp3sstar-matrix} gives the bond block
+\begin{equation}
+  M(\mathbf d)=uP_{\parallel}+vP_{\perp},\qquad
+  P_{\parallel}=\mathbf d\mathbf d^{\mathsf T},\qquad
+  P_{\perp}=I_3-P_{\parallel}.
+  \label{eq:sk-pp-directional-block}
+\end{equation}
+A $p$ orbital along the bond samples $u$; either transverse direction samples
+$v$. How much of this distinction survives the Bloch sum?
+
+Write $\mathbf s=\sqrt{3}\,\mathbf d$ for each of the four sign vectors.
+Choose the intracell bond $\mathbf r_0=a(1,1,1)^{\mathsf T}/4$. The bond
+$\mathbf r_{\mathbf s}=a\mathbf s/4$ then has cell translation
+$\mathbf r_{\mathbf s}-\mathbf r_0$. In the cell gauge, the first-shell
+block at Cartesian wavevector $\mathbf k$ is
+\begin{equation}
+  F(\mathbf k)=\sum_{\mathbf s}
+    e^{i\mathbf k\cdot(\mathbf r_{\mathbf s}-\mathbf r_0)}
+    M(\mathbf s/\sqrt{3}).
+  \label{eq:sk-pp-shell-sum}
+\end{equation}
+At $\Gamma$, every phase equals one. Each sign occurs twice in each
+component and $s_xs_ys_z=1$, so the off-diagonal sums vanish and
+$\sum_{\mathbf s}\mathbf s\mathbf s^{\mathsf T}=4I_3$.\footnote{The sign
+identity is the lower $3\times3$ block of the row orthogonality relation in
+\href{https://github.com/eragasa/projectkoios-formal/blob/67450dc36f6e1f6635a177624056456e4bb89a09/ProjectKoios/SolidState/TightBinding/TetrahedralSp3.lean\#L36}{ProjectKoios Formal, \texttt{SS-TB-THM-001}},
+\path{tetrahedralHadamard_mul_transpose}. We derive the shell inversion here.}
+Thus
+\begin{equation}
+  F(\mathbf 0)=g I_3,\qquad g=\tfrac43(u+2v).
+  \label{eq:sk-pp-gamma}
+\end{equation}
+For any real energy $\delta$, replacing $(u,v)$ by
+$(u+2\delta,v-\delta)$ leaves the entire block unchanged. On each bond the
+change is $\delta(2P_{\parallel}-P_{\perp})$, with Frobenius norm
+$\sqrt{6}\,|\delta|$. Agreement at $\Gamma$ can therefore conceal an error
+on every bond.
+
+At $\mathbf k_X=(2\pi/a)(1,0,0)^{\mathsf T}$ the cell phase is
+$\exp[i\pi(s_x-1)/2]=s_x$. In the $yz$ entry this phase cancels the sign
+of the angular factor $s_ys_z/3$. All four contributions now add:
+\begin{equation}
+  x=F(\mathbf k_X)_{yz}
+    =\frac{u-v}{3}\sum_{\mathbf s}s_xs_ys_z=\tfrac43(u-v).
+  \label{eq:sk-pp-x}
+\end{equation}
+Solving Eqs.~\eqref{eq:sk-pp-gamma} and~\eqref{eq:sk-pp-x} gives
+\begin{equation}
+  V_{pp\sigma}=\frac{g+2x}{4},\qquad
+  V_{pp\pi}=\frac{g-x}{4}.
+  \label{eq:sk-pp-inversion}
+\end{equation}
+For the same directed block in the full-center gauge,
+Eq.~\eqref{eq:sk-full-center} multiplies $x$ by
+$\exp(i\mathbf k_X\cdot\mathbf r_0)=i$. We must remove this phase before
+using Eq.~\eqref{eq:sk-pp-inversion}. The inputs are signed matrix entries
+of one shell. Two band energies do not supply these entries, and other
+opposite-sublattice shells can contribute to the same entries of the full
+operator.
+
 \section{Common-space admission before operator comparison}
 \index{common space!tight-binding and Wannier}
 \index{principal angles!trial and retained spaces}
@@ -588,6 +710,47 @@ That defines a different alignment family. Allowing an arbitrary
 $Q(\mathbf q)$ would generally absorb momentum-dependent gauge structure and
 could alter real-space locality, so it is not equivalent to one global orbital
 identification.
+
+\subsection{Testing a bond prediction without a bulk refit}
+\label{sec:sk-pp-transfer}
+
+The radial inventory in Section~\ref{sec:sk-silicon-radial-inventory} motivates
+an initial test confined to the $p$ channels. This restriction still requires
+an independent identification of the two site frames. In particular, the
+count of pseudoatomic functions does not explain the two rank-nine overlaps
+in the retained C6 ten-coordinate test.\footnote{See the
+\href{https://github.com/eragasa/ksdft2effmass/blob/8564555f79791fc7c1310d8a4ee0b8a4525a0c09/calculations/Si/bulk/reduction/common-space/rank-diagnosis/README.md\#L34-L42}{C6 rank diagnosis}.}
+Without a justified correspondence of the $p$ subspaces, even the restricted
+comparison remains undefined.
+
+Suppose a silicon dimer and a bulk bond at the same separation admit compatible
+spin sectors and orthonormal site frames with fixed orbital phases. For a real
+directed $p$ block $L$ in eV, the closest two-center block in Frobenius norm
+has coefficients
+\begin{equation}
+  u_L=\operatorname{tr}(P_{\parallel}L),\qquad
+  v_L=\tfrac12\operatorname{tr}(P_{\perp}L),\qquad
+  D_L=L-u_LP_{\parallel}-v_LP_{\perp}.
+\end{equation}
+Indeed, the projectors in Eq.~\eqref{eq:sk-pp-directional-block} are
+Frobenius-orthogonal with squared norms one and two, respectively. These
+coefficients make $D_L$ orthogonal to both. Extract $u_d,v_d$ this way from
+the dimer and retain its remainder separately. With $L$ now the bulk block,
+Pythagoras gives the prediction error in $\mathrm{eV}^2$:
+\begin{equation}
+  \lVert L-u_dP_{\parallel}-v_dP_{\perp}\rVert_F^2
+  =(u_L-u_d)^2+2(v_L-v_d)^2+\lVert D_L\rVert_F^2.
+  \label{eq:sk-pp-transfer-error}
+\end{equation}
+A bulk refit can remove the first two terms for this bond. No choice of the
+two strengths can remove the last. We propose to track these terms as
+neighbors are added around a fixed pair, controlling for the electronic state,
+cluster boundary and mixing of sites during orthogonalization. A comparison
+between real-space blocks and their own Fourier sum checks representation
+consistency. Only a prediction fixed independently of the bulk data tests
+transfer. Neither test alone establishes that a complete model reproduces
+the bulk spectrum.\footnote{The proposed comparison and its scope are set out in
+\href{https://github.com/eragasa/ksdft2effmass/blob/8564555f79791fc7c1310d8a4ee0b8a4525a0c09/calculations/Si/bulk/protocol/decisions/atom-to-bulk-operator-reduction.md}{the atom-to-bulk study design}.}
 
 \section{Scientific scope and exclusions}
 \index{model boundary!Slater--Koster}

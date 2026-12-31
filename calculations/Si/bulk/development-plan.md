@@ -385,6 +385,35 @@ Hamiltonian. It can test representation conventions and later reduction machiner
 it neither freezes the candidate hierarchy nor supplies evidence of adequacy against the
 future accepted first-principles parent.
 
+### Proposed operator-reduction work packages
+
+The [atom-to-bulk design](protocol/decisions/atom-to-bulk-operator-reduction.md)
+and [Chapter 21](../../../docs/publications/research-monograph/chapters/tight-binding-slater-koster.tex)
+motivate the following work. These are research questions and completion checks,
+not a change to the stage order. Start with A1, A2, B1 and B2. Use synthetic
+matrices for A1, A2 and B2; B1 is a read-only provenance check with synthetic
+negative controls. No entry below grants calculator or evidence-admission authority.
+
+| ID | Question | Completion check |
+|---|---|---|
+| A1 | Which first-shell interactions can Γ and X distinguish? | Recover both signed `pp` strengths from independent block entries, verify both gauges and exhibit the Γ ambiguity. |
+| A2 | Can changing the strengths remove the bond error? | Separate the projected channel errors from the orthogonal remainder; test reversal, rotation and a nonzero remainder. |
+| A3 | What happens when more shells contribute? | After A1, tabulate rank, null directions and conditioning by observation set; test held-out entries. |
+| A4 | Does equality at Γ preserve curvature? | After A3, compare derivatives along an invisible parameter direction on an isolated band or an explicitly defined cluster. |
+| B1 | Which atomic trials does the historical UPF supply? | Check S1/C6/C12 identities and radial channels separately from projectors. Report unavailable bytes explicitly. |
+| B2 | What can two auxiliary coordinates represent? | Compare deletion with elimination in an eight-plus-two synthetic model; check coupling rank, energy dependence and excluded poles. |
+| B3 | What is the role of the second radial trial? | After B1/B2, specify distinct tests of atomic, crystal-localized and auxiliary interpretations. |
+| B4 | Can the retained spaces be identified? | Preserve the rank failure. Determine whether CSD2 has sufficient symmetry evidence; obtain the human CSD3 disposition before continuation. |
+| C1 | Which atomic reference can be compared? | After B1, prepare a QE atomic test design binding charge, spin, configuration, radial convention and the exact file. |
+| C2 | Can a dimer supply a signed bond block? | Specify state tracking, separation, isolation, overlap and frame checks. A level splitting alone is insufficient. |
+| C3 | Does the block transfer across environments? | With compatible states and A2/C2, vary coordination at fixed separation; separate termination and orthogonalization effects from the no-refit prediction. |
+| C4 | Can a second solver read the same file? | Assess exact-file, augmentation, metric and matrix-output support separately from format support. |
+| D1 | Which C6/C12 records can be reconciled? | Map historical provider, model and artifact identities; separate construction and interpolated references, roles and admission status. |
+| D2 | What support is necessary? | Under the CSD/HF sequence, retain the full-support control and separate channel frontiers. |
+| D3 | Which models reproduce the spectrum? | For a separately authorized branch, freeze one source, sampling roles, classes and observables. Distinguish development from confirmation. |
+| D4 | Is one candidate compatible? | Report a common witness, justified separation or an inconclusive result. Test dimer transfer separately from bulk fitting. |
+| D5 | Which errors reach the effective masses? | Check valley identity, isolation, Cartesian units and stencil stability before attributing curvature errors. |
+
 ## Stage 6 — perform joint admissibility analysis
 
 For every candidate, evaluate the spectral set and aligned-operator set under the same
