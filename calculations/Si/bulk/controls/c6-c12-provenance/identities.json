@@ -1,0 +1,286 @@
+{
+  "scope": "historical identity crosswalk only; no evidence admission",
+  "ksd_donor": "b0af45f4eea97ee41eb0e2ae23a35a986a6c6e78",
+  "ksd_audit_base": "b3a4af14739aab7bc0e36908c9b7c38567b8bf24",
+  "bulk_root": "calculations/Si/bulk/",
+  "structure": {
+    "simulations/structures/Si.PrimitiveUnitCell.RightHanded.RelaxedS1.json": "d131107753512c53dc0a32b9e07e0081f8277d8eeafcb9fad5f1fc7f153ded03"
+  },
+  "migration_sha256": "1b9b55d1534f5ff8ec6fbdc0d40cd0c6af4cbf4352403d764d6637d45b77903f",
+  "sources": {
+    "C6": {
+      "stages": {
+        "NSCF": {
+          "occurrence": "si-accepted-s1-wannier-nscf-6x6x6-b20-david-c6-b20-v1",
+          "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier-nscf-6x6x6-b20-david-c6-b20/",
+          "sha256": {
+            "external-artifact-inventory.json": "daa08323c81d54d36308f14c5d17f20fab741907783651d770f878077d24eeea",
+            "input/authorization-request.json": "33a36570545ef5e7e5ffcc3a5d7b3aea5ca461359f4f80c24491e2811562633e",
+            "input/authorization.json": "6ed3170283e53ac9acc18b90be69520dc8c9afba1c1b16d3998c34ae4be0f68d",
+            "result/campaign-result.json": "d726d0d89c65ebcabe94f1374916a4650d6bce0015977fc60f8c3c4d3a294492",
+            "result/execution.json": "8368206f1f8840ec500ee2c8944d7ba0f2557fdf7b49bec2c584f520730737f1",
+            "result/artifact-manifest.json": "1fd895476bb232013b0904cd782d8cb259757268636c786530b35c3d03f87665",
+            "input/pw.in": "20a6ee6e55d632bb66b1afcaac91592bf49c73a3e53e275659d1ccb03e47e1f9",
+            "result/parent-saved-state-manifest.json": "2b80acf2bc53dcbc5c667d50c4747036704a640c86cdf5902a98e998e21aefb9",
+            "result/nscf-saved-state-manifest.json": "24ee9d483141ab54d099bc6e6403d0da46108cc7a30c5b019992da3a1d7ef3ac"
+          }
+        },
+        "preprocessing": {
+          "occurrence": "si-accepted-s1-wannier90-preprocess-c6-b20-w21-aiida-precise-v1",
+          "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-wannier90-3.1.0-accepted-s1-preprocess-c6-b20-w21-aiida-precise/",
+          "sha256": {
+            "external-artifact-inventory.json": "747604bb4d4f130251befc040f9618bf58703eb36d19700f7404d0f51e2a9f98",
+            "input/authorization-request.json": "c7d18564bfc163aea72f0975f343cfea409c4f66c6618333d7c7da54ca06996d",
+            "result/authorization.json": "809d9fbc3a801aede1937c58e24ed2f7b66258a2aff6ea3b7966a594ece0c278",
+            "result/campaign-result.json": "406dd32755f52f39a01365d27a90eb970c49774d3abf21808963f02d592a32ad",
+            "result/execution.json": "c568c33a24b18331538438afc75fc41ae7b846124864162175f40716df0e24bf",
+            "result/artifact-manifest.json": "28f83bb16f51665de0044aab623c966d0bf3557aebcba0876c05f5da5910fc65",
+            "input/silicon.win": "b48069e4f8ecd7209a318c47c77691de063bd0575658eb88a1e662a359d3dcc8",
+            "result/silicon.nnkp": "608b8e0aacb8adddcfc2b8e0090ce48f5b916aec0d321bb69aabf01af9462575"
+          }
+        },
+        "conversion": {
+          "occurrence": "si-accepted-s1-pw2wannier90-c6-b20-w21-aiida-precise-v1",
+          "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-pw2wannier90-c6-b20-w21-aiida-precise/",
+          "sha256": {
+            "external-artifact-inventory.json": "b32bbd4edecb04ceaed2ab3871efadabecaf619ab749154ad6726b58bbbefe6c",
+            "input/authorization-request.json": "fbd250691cd7b5836ac3ad3ecda038efd906379ed3c1527569dfafb27c44da5f",
+            "input/authorization.json": "1fb9753041b5a5107a7e080be4fcc072580ec609eaa49c7150191aa2cf904243",
+            "result/campaign-result.json": "9aded6afad54e636b3711aca7203d3cb5580a36bbed241982633696ce677a7e2",
+            "result/execution.json": "5f8e6197de845f4beed67e8201ae851d7ca24874936f35e61d16e49c65007fb2",
+            "result/artifact-manifest.json": "4f50b7bd7195d6babb2b0312bb777b95bce1e05e95cac409488e53239364b9ac",
+            "input/pw2wannier90.in": "1e920e99e272598fa2364d3ae9185c748e7e17e5dc826db69367de448ab11b67",
+            "result/parent-saved-state-manifest.json": "24ee9d483141ab54d099bc6e6403d0da46108cc7a30c5b019992da3a1d7ef3ac",
+            "result/silicon.nnkp": "608b8e0aacb8adddcfc2b8e0090ce48f5b916aec0d321bb69aabf01af9462575",
+            "result/converter-result.json": "b8cc1b5df05fdda09fbbad13374635aed08aa630d11b16d554010f12ed8ed37a"
+          }
+        },
+        "localization": {
+          "occurrence": "si-accepted-s1-wannier90-localization-c6-b20-w21-aiida-precise-v1",
+          "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-wannier90-3.1.0-accepted-s1-localization-c6-b20-w21-aiida-precise-eligible/",
+          "sha256": {
+            "external-artifact-inventory.json": "9158c61d9997e34662e9512c9442a318bb260fc819f7b32816fcb771e734ce54",
+            "input/authorization-request.json": "02375507dbe487f1ad5dee2569151faf04c2e5a5fa3aadd9b0007d977bc26aa7",
+            "input/authorization.json": "a55301c171769bf17e90a1bea88c7909f93fb7b1ba0fc649f31fe031c299245c",
+            "result/campaign-result.json": "5727bb294590868e28a1fb57e0b847863c6b02b7ab669a8d71ac2a12bd5b9d3c",
+            "result/execution.json": "bf0eb923835adfbad0e2e58900ffb890d9f6b7ec2118726a7b0dac98f1e656d0",
+            "result/artifact-manifest.json": "07824b94f83127379a455a4518d5d974af099b9362d1478e12bfbf2d4e30b67e",
+            "input/silicon.win": "6a6fe1b3193455038a0c4a14038f174f3c0e6244113ee9fb17ff1f42a145a2f3",
+            "input/localization-input-manifest.json": "523515dffc883abf1bc0ff3e1427eea13e85a12774a5ce2040e3dd43c396568e",
+            "result/provider-result.json": "2c373ab63e23b3be86b1c66c9da809e596805eaccbd052e2db2e441926cb2b64",
+            "result/provider-reverification-result.json": "23a0a6fe182abd0b5d2f7dcd142f27f81d6d6cca4fe9852be1950b5b622548b6",
+            "result/silicon.wout": "a909141e854129380aebd42acf58570d68df0451277c2bc0675a2c26ef3dd300"
+          }
+        }
+      },
+      "native": {
+        "silicon.eig": {
+          "stage": "conversion",
+          "byte_size": 168480,
+          "relative_path": "run/silicon.eig",
+          "sha256": "a54f31f8f72cd32b63ad78e47378cd0a8ce97474ad223606f88d48c97c890dd2"
+        },
+        "silicon_u.mat": {
+          "stage": "localization",
+          "byte_size": 679824,
+          "relative_path": "run/silicon_u.mat",
+          "sha256": "41758b721b79cae233689b4fb9fa359e750b82da8ed5bcd13b1d5faf3c5d8bf3"
+        },
+        "silicon_u_dis.mat": {
+          "stage": "localization",
+          "byte_size": 1349424,
+          "relative_path": "run/silicon_u_dis.mat",
+          "sha256": "3c1d3574f3bf783cf7b54d8e9fd00fa5811ef05a56240850d46f43a2c95b7ace"
+        },
+        "silicon_hr.dat": {
+          "stage": "localization",
+          "byte_size": 1396475,
+          "relative_path": "run/silicon_hr.dat",
+          "sha256": "24a411c875b3e66bba37e28cc6bf2d95c38ef521c39f81fde40cd0bfa294ea55"
+        },
+        "silicon_wsvec.dat": {
+          "stage": "localization",
+          "byte_size": 1365185,
+          "relative_path": "run/silicon_wsvec.dat",
+          "sha256": "f40fa7f81afaa9bcf9614c6e3c53c14db0db6b0b429b84bfd10f2e40474de1a0"
+        },
+        "silicon.wout": {
+          "stage": "localization",
+          "byte_size": 603491,
+          "relative_path": "run/silicon.wout",
+          "sha256": "a909141e854129380aebd42acf58570d68df0451277c2bc0675a2c26ef3dd300"
+        }
+      },
+      "feasibility_simulations_commit": "57f1c811e8238e908048885017f9dc85ac9e7cdf",
+      "parser_sha256": {
+        "src/python/projectkoios/integrations/wannier90/__init__.py": "26f568e7446d2721983ec0e0a3e7131ba8c2e6442c88b91d92d81c4b296a36ad",
+        "src/python/projectkoios/integrations/wannier90/_parsing.py": "07de9ab225fbc7cfd5317f1592b5dcd0105d5eaec982d814980272cdd578439a",
+        "src/python/projectkoios/integrations/wannier90/_matrix_conventions.py": "95d7d19b520548cc860d6c56d53b0cec477b078a307c3e4bcb2feddbc8f2ee65",
+        "src/python/projectkoios/integrations/wannier90/interface_data.py": "5b4033f5b99373eca5bd7ce1b492f52f3d16cad43945e0e2ddf845121193b078",
+        "src/python/projectkoios/integrations/wannier90/unitary_matrices.py": "33ebad1a82f887f0dd59787c066bded1989b6dd9b7220c3e551b0c5cb798e75f",
+        "src/python/projectkoios/integrations/wannier90/disentanglement_matrices.py": "64ede7d0e45b9d1b200026322f48d832fe7587b5b99c7eb292bfae2d7390fdd7"
+      }
+    },
+    "C12": {
+      "stages": {
+        "NSCF": {
+          "occurrence": "si-accepted-s1-wannier-nscf-12x12x12-b20-david-c12-b20-v1",
+          "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-wannier-nscf-12x12x12-b20-david-c12-b20/",
+          "sha256": {
+            "external-artifact-inventory.json": "8ebeb9947850037c031c0ccbac4c828ed6f99b980771ec6182ccfe886ada14d2",
+            "input/authorization-request.json": "e084675fbb9ade3faf32f9ddbc8d2bab0b536b17ffb61a144f945a19f38a2d35",
+            "input/authorization.json": "12a91b4c7565b7a3e7a631fcbaf721961ac4fdd297ae484dfdd8a13227279cf2",
+            "result/campaign-result.json": "c1b099ef0603d506ba7f5f88289c8d441f228ee19aa06c1a8d856cecdbdd2c26",
+            "result/execution.json": "1b82b4be80c14e256e814556fc91795806779ef76e76218235116ee316fbcac0",
+            "result/artifact-manifest.json": "abaf42f72ca64ed5457af03c64e1218d18dd10630a0f8e009da47acb4d8ec0dd",
+            "input/pw.in": "17a632218c2eac010272025087b8a6933529bbb6fb3c353fe97bc98e9c69336f",
+            "result/parent-saved-state-manifest.json": "2b80acf2bc53dcbc5c667d50c4747036704a640c86cdf5902a98e998e21aefb9",
+            "result/nscf-saved-state-manifest.json": "bc672c3afe132194bec39e174b0395350bfc4e472c3321ad0aafb3e0ca1801a9"
+          }
+        },
+        "preprocessing": {
+          "occurrence": "si-accepted-s1-wannier90-preprocess-c12-b20-w21-aiida-precise-v1",
+          "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-wannier90-3.1.0-accepted-s1-preprocess-c12-b20-w21-aiida-precise/",
+          "sha256": {
+            "external-artifact-inventory.json": "6805f2f158254493ea2eebe53c2720b1d2939224b2298addeca1f082b3be20de",
+            "input/authorization-request.json": "d2981b1ecbc90c02ea8cc75309852ed744c4fb47cdd96bdd0073ece3eb9c752e",
+            "result/authorization.json": "5b4259d0dca8a0cdfd7857ff407a59d9234366b6b9f40ca4b8e34480f41a9195",
+            "result/campaign-result.json": "ed411a185610e86148b55dfa0aff7e075d90f0f26cc07ba4f5d3d755d0fe4bcb",
+            "result/execution.json": "20e4f3a9c029cb28513d5cacd4cd7e5adb67277119417ff73bd009638cb24571",
+            "result/artifact-manifest.json": "4aa09f4bf25d3954169f5ec86b953c8e2f90716505e2b73784216f58d7aceca0",
+            "input/silicon.win": "ac5edd3b0be72ba588eaa38807b7bcb2decf46bcb4c34a3df9ae7112b54823b5",
+            "result/silicon.nnkp": "5ac1c1f981b8a97816805892f716768cf85f56f2154500a183821c94c6300804"
+          }
+        },
+        "conversion": {
+          "occurrence": "si-accepted-s1-pw2wannier90-c12-b20-w21-aiida-precise-v1",
+          "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-pw2wannier90-c12-b20-w21-aiida-precise/",
+          "sha256": {
+            "external-artifact-inventory.json": "a9c69d346daa9923a8740be203e568936aaa8524f221732017f38ff88032103b",
+            "input/authorization-request.json": "884c232e379ba218db06522b02eace9a82962aeafcbc593f715658ff2639c08d",
+            "result/authorization.json": "3bc04fd21d17ca1b813b6b559c80e0405d588f6021e856f07b5cb49673c0b9ed",
+            "result/campaign-result.json": "c9a40c10a0a74ac9a54e3f7bd6b7725b463469bf3a08bf5d080864ccecc3f9fd",
+            "result/execution.json": "976d21ddcf133eed50527968ac5232ae24ea86c526143827826ef55bd9c07451",
+            "result/artifact-manifest.json": "9994c29b5b281fe2a88e5d48423a162239901e54a203dff9fb646a524aa7e634",
+            "input/pw2wannier90.in": "1e920e99e272598fa2364d3ae9185c748e7e17e5dc826db69367de448ab11b67",
+            "result/parent-saved-state-manifest.json": "bc672c3afe132194bec39e174b0395350bfc4e472c3321ad0aafb3e0ca1801a9",
+            "result/silicon.nnkp": "5ac1c1f981b8a97816805892f716768cf85f56f2154500a183821c94c6300804",
+            "result/converter-result.json": "cfcb31360dd0e9bf8e68bbd87b012cdf6b685942afa735a595d70bbf1ccfb087"
+          }
+        },
+        "localization": {
+          "occurrence": "si-accepted-s1-wannier90-localization-c12-b20-w21-aiida-precise-v1",
+          "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-wannier90-3.1.0-accepted-s1-localization-c12-b20-w21-aiida-precise-eligible/",
+          "sha256": {
+            "external-artifact-inventory.json": "ccd47d6f928c7ba6bb5f026ddf1208bb77937e24a80abc62193a0dd565e1fa9d",
+            "input/authorization-request.json": "e06f1d603215b78ef3f1e4ebe4dd78ba52078986f7aaca050185a696c79432b8",
+            "input/authorization.json": "5d583ead4a46190473beb39cb39fe0e908b1ce8ceb9e42ec25b390cfad838a27",
+            "result/campaign-result.json": "8707ab18ba494d42411fb8279493fcbab3840eaae73c1dfd4a7bcb0a53bed1a4",
+            "result/execution.json": "99cb2e3cb9088e3889a2023d3f19146712af6bdc1e3520a90c80069244a5ec37",
+            "result/artifact-manifest.json": "8bb9f8892f1fdc0c7548edbab239fd6737548418f96452c80ec4014363910fcf",
+            "input/silicon.win": "af641da87c70f448bfb0e0dd0618068a00144f87e3268968b201d3f85c92022f",
+            "input/localization-input-manifest.json": "51fe4c8822dfc61ad1edf4bfb12431dcb5e4b0aba4d4ec6b1f1fde33124a6faf",
+            "result/provider-result.json": "5bfcf03dca7255794c499e6608588aeaebf335b8595ac112968ae7d4593add30",
+            "result/provider-reverification-result.json": "6addbe6832bcc7966d92ebfd11c35b2dd1000ad069e1342572c816e50b546aa3",
+            "result/silicon.wout": "b90183a2aee99f3904db1cd5fd4a9bdd944caafbb4994c5780f42b526fadc85d"
+          }
+        }
+      },
+      "native": {
+        "silicon.eig": {
+          "stage": "conversion",
+          "byte_size": 1347840,
+          "relative_path": "run/silicon.eig",
+          "sha256": "d658ba882e6d08e55b3a877fec30c4c9497ef02b9798608d4bbf5091f09c1ad3"
+        },
+        "silicon_u.mat": {
+          "stage": "localization",
+          "byte_size": 5438088,
+          "relative_path": "run/silicon_u.mat",
+          "sha256": "fa0611b800f4ca59fce107d56afced018ce46bbcc32cef9646ed08e1933185c5"
+        },
+        "silicon_u_dis.mat": {
+          "stage": "localization",
+          "byte_size": 10794888,
+          "relative_path": "run/silicon_u_dis.mat",
+          "sha256": "fe229599356bd21c37c34d6a35a4b74a66644d3c0fe303eacbad486507e5c79b"
+        },
+        "silicon_hr.dat": {
+          "stage": "localization",
+          "byte_size": 9794977,
+          "relative_path": "run/silicon_hr.dat",
+          "sha256": "f55937b0454991e87dc361d2664d48a07c5006b4a0671ac5c834323ac380b40e"
+        },
+        "silicon_wsvec.dat": {
+          "stage": "localization",
+          "byte_size": 9477441,
+          "relative_path": "run/silicon_wsvec.dat",
+          "sha256": "1d639b328938c37422b596f09204ca62c9eda4d6d5f3822283a9933f6db134f2"
+        },
+        "silicon.wout": {
+          "stage": "localization",
+          "byte_size": 1565309,
+          "relative_path": "run/silicon.wout",
+          "sha256": "b90183a2aee99f3904db1cd5fd4a9bdd944caafbb4994c5780f42b526fadc85d"
+        }
+      },
+      "feasibility_simulations_commit": "ec670681466f3ce0cc58db589d45c13a011f9b10",
+      "parser_sha256": {
+        "src/python/projectkoios/integrations/wannier90/__init__.py": "26f568e7446d2721983ec0e0a3e7131ba8c2e6442c88b91d92d81c4b296a36ad",
+        "src/python/projectkoios/integrations/wannier90/_parsing.py": "07de9ab225fbc7cfd5317f1592b5dcd0105d5eaec982d814980272cdd578439a",
+        "src/python/projectkoios/integrations/wannier90/_matrix_conventions.py": "95d7d19b520548cc860d6c56d53b0cec477b078a307c3e4bcb2feddbc8f2ee65",
+        "src/python/projectkoios/integrations/wannier90/interface_data.py": "5b4033f5b99373eca5bd7ce1b492f52f3d16cad43945e0e2ddf845121193b078",
+        "src/python/projectkoios/integrations/wannier90/unitary_matrices.py": "33ebad1a82f887f0dd59787c066bded1989b6dd9b7220c3e551b0c5cb798e75f",
+        "src/python/projectkoios/integrations/wannier90/disentanglement_matrices.py": "64ede7d0e45b9d1b200026322f48d832fe7587b5b99c7eb292bfae2d7390fdd7"
+      }
+    }
+  },
+  "analysis_sha256": {
+    "analysis/c6-b20-w21-untruncated-characterization/run_analysis.py": "985dcc7e000fdd0aea76e046f8cfbf8cf12b73990decdc2808be517fd50a538e",
+    "analysis/c6-b20-w21-untruncated-characterization/characterization-result.json": "37f654ae31bc21e43b768bf2b9da5edabd88c195e3f6e1c87708eaa1c4773c18",
+    "analysis/c6-b20-w21-slater-koster-spectral-feasibility/run_feasibility_initial.py": "1ef4674d5624e9a1f66c7c2ce30fc74083080115574c1ea4824037d833db1137",
+    "analysis/c6-b20-w21-slater-koster-spectral-feasibility/spectral-feasibility-result.json": "991142005e0f8643678f8d775086345aabb1a84881db5aee7ff06aa642d3d7bd",
+    "analysis/c6-b20-w21-slater-koster-spectral-feasibility/M1-selected-model.json": "2a4d65d9bcdccaf32b13b337a26ced8cef0d63585d554b91a263bbed17a6d955",
+    "analysis/c6-b20-w21-slater-koster-spectral-feasibility/M2-selected-model.json": "309abfb93de56a963edf35e616f1038f8727a42acc48f6a882f02c3679be3180",
+    "analysis/c12-b20-w21-untruncated-characterization/run_analysis.py": "e120a7753b3cbb0fda65ab07d41291e8603d64391c5719dfd681a5531eb6dff1",
+    "analysis/c12-b20-w21-untruncated-characterization/characterization-result.json": "5a81a5c75bd450fbc7b68329f8965b9d9e9cd571c6c6a3aaa9429431b120d919",
+    "analysis/c12-b20-w21-slater-koster-spectral-feasibility/run_feasibility.py": "c8862af1969f6b5bad967995c78d712909d925f22a799274b243dcaf3ab2c100",
+    "analysis/c12-b20-w21-slater-koster-spectral-feasibility/spectral-feasibility-result.json": "c0165e0b21edd802bb97ceb70f4025b06b8f0dff8ec4f489ac6fc50a8d5c4112",
+    "analysis/c12-b20-w21-slater-koster-spectral-feasibility/M1-selected-model.json": "a10b546261e99a847debc9431021428c0be80716a301db27ab87daee3395503e",
+    "analysis/c12-b20-w21-slater-koster-spectral-feasibility/M2-selected-model.json": "4cd9dced8fbe5ab254bc0ab410fad0ef68b9c28110a375f143c545185df6274e",
+    "analysis/c6-b20-w21-untruncated-characterization/characterization-result-initial-fixed-gate.json": "f038459542ab2d7801ce83630274fd27db60275c6694b53fbcb904980a22ef89",
+    "analysis/c6-b20-w21-untruncated-characterization/serialization-bound-correction.md": "680cf0aeaa25c85915e8315ce06d1a821c9172333b43e5046dc8f75ba06a3ef9",
+    "analysis/c6-b20-w21-slater-koster-spectral-feasibility/spectral-feasibility-design.json": "0324e46b2d0201272b01f85cc78838856335be7c4438580e466f7de7db640863",
+    "analysis/c6-c12-comparison-and-figure-recommendation/comparison-design.json": "58b868aa44ce73b117c85e96dc0002c36ffc6eb2b81e3f5b328a72952dea2874",
+    "analysis/c6-c12-comparison-and-figure-recommendation/authorization-boundary.json": "bb301389f8621eaf1e93565cf11bf0ca7ef9c7c8db3e7d51e0f13ad2675b66e5",
+    "analysis/c6-c12-comparison-and-figure-recommendation/figure-contract.json": "3949c886afd4c61cf0c1838168aca9df65a59465c26ad0235851d7012299574d",
+    "analysis/c6-c12-comparison-and-figure-recommendation/c12-spectral-feasibility-design.json": "475fe1aaf2086273791ebe3c0d54a10b7552a470f98b2cfcbccd74b92a05e0d6",
+    "analysis/c6-c12-operator-spectral-comparison/run_comparison.py": "18ab22df0e15a38bede50ed08270df648b3c38a6c39dcf5d33d21fe389f93e11",
+    "analysis/c6-c12-operator-spectral-comparison/comparison-result.json": "d9085a81f5f6c3fd74ce03565412b7ab9ef07e997459f43b232800e84ce9879d",
+    "analysis/c6-c12-figures/render_figures.py": "b135890a41266da844ffb7d9886511e65c6956ab3887d9cd1ec9387b20b527f8",
+    "analysis/c6-c12-figures/figure-manifest.json": "d89353790ae742c970ac2413dfeba9e649495ea0452e83e65445b32e29756657",
+    "analysis/c6-c12-figures/figure-manifest-initial-unbounded-tail-axis.json": "e52dc79756200bde1215beb079e68720356732b9b4026290828e5b88faa3fbc7",
+    "analysis/c6-c12-figures/initial-rendering-failure.md": "0154ef00cca2ed4a97c658a1c11ba77d6345d741df13277f81d40c346c63be5e",
+    "analysis/c6-c12-figures/locality-figure-axis-correction.md": "10cfac6a6401674281eec500b09086ef5f8adbb2c7fe671b47f83e854e72706e",
+    "analysis/c6-b20-w21-slater-koster-spectral-feasibility/spectral-feasibility-result-initial-invalid-valley-label-comparison.json": "0d905209f4653cfac18d24ed2a7b8308301d6821cdd3da38b2e6ae840476b3c6",
+    "analysis/c6-b20-w21-slater-koster-spectral-feasibility/correct_observable_disposition.py": "b7fa6f4797142de9c760c1cbe7bc228c2573abd9f0eb188456fc6c0cb24de4cf"
+  },
+  "parent": {
+    "occurrence": "si-accepted-s1-parent-scf-gamma-k10-c42-20261031T070321Z",
+    "donor_directory": "simulations/evidence/sssp-1.3.0-pbe-efficiency-qe-7.5-accepted-s1-parent-scf-gamma-k10-c42/",
+    "sha256": {
+      "external-artifact-inventory.json": "6604d4d9d192ed902fe341a586f2848db38916fade58f8b82e7f4f136dd50142",
+      "result/scf-saved-state-manifest.json": "2b80acf2bc53dcbc5c667d50c4747036704a640c86cdf5902a98e998e21aefb9"
+    },
+    "upf": {
+      "byte_size": 1299382,
+      "path": "run/Si.pbe-n-rrkjus_psl.1.0.0.UPF",
+      "sha256": "ae3aefd0811f9499dbc4a72f1f9ae02ef4fc7f3568bf6f559b68668719c69e2b"
+    }
+  },
+  "feasibility_ksd_sha256": {
+    "python/src/ksdft2effmass/model_systems/slater_koster/geometry.py": "f26a0505e908c972b79d57bd8899f28048f15f8380a4811701fa3f835ec32e99",
+    "python/src/ksdft2effmass/model_systems/slater_koster/model.py": "c1c651bf5d51c1377014f0e3793b39207efc90584481b4f01162a80ed8d4fd81",
+    "python/src/ksdft2effmass/model_systems/slater_koster/parameters.py": "f0f01f0d224f059cee83a60d5d36c5f76726e7add23dd8216cc95900d63efe06"
+  }
+}
