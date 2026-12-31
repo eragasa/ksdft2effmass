@@ -274,8 +274,9 @@ the frozen gate. The subsequent authorized [independent CSD1-V checkpoint](reduc
 now authenticates the complete real bundle and verifies/correlates all 216 points under
 the declared source/uncertainty contract. A strict declaration-link repair kept legacy
 request descriptions distinct from content-addressed IDs, without rewriting historical
-inputs or changing numeric bounds. CSD2 electronic symmetry actions/cause remain
-unestablished and unrun; CSD3, HF gates and candidate selection remain stopped.
+inputs or changing numeric bounds. The [B4 evidence assessment](controls/orbital-evidence.md)
+finds insufficient retained data to authenticate electronic symmetry actions.
+No CSD2 sector calculation was run; CSD3, HF gates and candidate selection remain stopped.
 
 - [x] Retain and review the compact window-diagnostic results and reproduction scripts,
   with input identities, error assumptions, and the distinction between sampled
@@ -394,8 +395,11 @@ not a change to the stage order. Start with A1, A2, B1 and B2. Use synthetic
 matrices for A1, A2 and B2; B1 is a read-only provenance check with synthetic
 negative controls. The [A3 and A4 synthetic controls](controls/diamond-pp-identifiability.md)
 tabulate which signed entries identify the two shells and how a Γ-invisible
-change can reverse the curvature of a band group's mean energy. No entry
-below grants calculator or evidence-admission authority.
+change can reverse the curvature of a band group's mean energy. The
+[B3 and B4 orbital evidence note](controls/orbital-evidence.md) specifies tests
+for the second radial trial and distinguishes the Γ window obstruction from the
+retained-space overlap failure at index 12. No entry below grants calculator or
+evidence-admission authority.
 
 | ID | Question | Completion check |
 |---|---|---|
