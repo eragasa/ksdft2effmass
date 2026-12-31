@@ -134,9 +134,9 @@ class TestSiliconNativeStorageMigration:
         assert ast.dump(bulk_assignment) == ast.dump(
             ast.parse("BULK = Path(__file__).resolve().parents[3]").body[0]
         )
-        bulk_assignment.value = (
-            ast.parse("BULK = Path(__file__).resolve().parents[2]").body[0].value
-        )
+        bulk_assignment.value = ast.parse(
+            "Path(__file__).resolve().parents[2]", mode="eval"
+        ).body
         changed = next(
             node
             for node in ast.walk(after)
