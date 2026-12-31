@@ -40,7 +40,7 @@ from ksdft2effmass.calculators.dft.pw import (
 )
 from ksdft2effmass.units import UnitIdentity, UnitScalar
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = PlaneWaveBackendBinding
 
 

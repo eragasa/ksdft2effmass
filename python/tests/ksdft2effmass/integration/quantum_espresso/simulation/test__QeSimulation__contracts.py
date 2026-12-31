@@ -32,11 +32,11 @@ import ksdft2effmass.integration.quantum_espresso as qe
 import ksdft2effmass.workflows as workflows
 from ksdft2effmass.integration.quantum_espresso import QeSimulation
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 SUT = QeSimulation
 
 
-class TestQeSimulationContract:
+class TestQeSimulation:
     """Own public-surface and dependency evidence for the QE Simulation contract."""
 
     def test_public_api__package__exports_simulation_from_qe_only(self) -> None:
@@ -56,7 +56,9 @@ class TestQeSimulationContract:
         assert not hasattr(workflows, "QeSimulation")
         assert not hasattr(qe, "QuantumEspressoSimulation")
 
-    def test_artifact__dependency__generic_ports_import_no_qe_owner(self) -> None:
+    def test_artifact__dependency__generic_ports_import_no_qe_owner(
+        self, repository_root: Path
+    ) -> None:
         """Evidence ID: SV-QE-SIM-005
 
         Requirement: The defining generic calculator and Workflow effect-port modules
@@ -65,9 +67,9 @@ class TestQeSimulationContract:
         Acceptance: Parsed syntax trees for both port-defining modules contain no
         ``ksdft2effmass.integration.quantum_espresso`` import target.
         """
-        source_root = Path(__file__).resolve().parents[5] / "src" / "ksdft2effmass"
+        source_root = repository_root / "python" / "src" / "ksdft2effmass"
         calculator_tree = ast.parse(
-            (source_root / "calculators/dft/pw/_calculator.py").read_text(
+            (source_root / "calculators/dft/pw/calculator.py").read_text(
                 encoding="utf-8"
             )
         )

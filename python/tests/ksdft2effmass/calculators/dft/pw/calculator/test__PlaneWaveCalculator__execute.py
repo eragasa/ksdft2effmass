@@ -38,7 +38,7 @@ from ksdft2effmass.workflows import (
     WorkflowRunIdentity,
 )
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.unit, pytest.mark.software_verification]
 SUT = PlaneWaveCalculator
 
 
@@ -80,7 +80,7 @@ class TestPlaneWaveCalculator:
         Acceptance: The protocol's exact defining module is calculator-owned and
         contains no Quantum ESPRESSO package name.
         """
-        assert SUT.__module__ == "ksdft2effmass.calculators.dft.pw._calculator"
+        assert SUT.__module__ == "ksdft2effmass.calculators.dft.pw.calculator"
         assert "quantum_espresso" not in SUT.__module__
 
     def test_protocol__runtime_checkable__accepts_typed_structural_executor(

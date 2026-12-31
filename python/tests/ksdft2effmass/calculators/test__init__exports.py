@@ -31,7 +31,7 @@ import ksdft2effmass.calculators as calculators
 import ksdft2effmass.calculators.dft as dft
 import ksdft2effmass.calculators.dft.pw as plane_wave
 
-pytestmark = pytest.mark.software_verification
+pytestmark = [pytest.mark.integration, pytest.mark.software_verification]
 
 
 class TestCalculatorPublicApi:
