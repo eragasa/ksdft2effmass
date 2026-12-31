@@ -401,8 +401,10 @@ tabulate which signed entries identify the two shells and how a Γ-invisible
 change can reverse the curvature of a band group's mean energy. The
 [B3 and B4 orbital evidence note](controls/orbital-evidence.md) specifies tests
 for the second radial trial and distinguishes the Γ window obstruction from the
-retained-space overlap failure at index 12. No entry below grants calculator or
-evidence-admission authority.
+retained-space overlap failure at index 12. The [D1 provenance dossier](controls/c6-c12-provenance/)
+reconciles the historical C6/C12 source spectra and fixed-model predictions.
+Evidence admission, figure history and publication remain unresolved. No entry
+below grants calculator or evidence-admission authority.
 
 | ID | Question | Completion check |
 |---|---|---|
