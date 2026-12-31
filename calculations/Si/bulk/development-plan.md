@@ -392,7 +392,10 @@ and [Chapter 21](../../../docs/publications/research-monograph/chapters/tight-bi
 motivate the following work. These are research questions and completion checks,
 not a change to the stage order. Start with A1, A2, B1 and B2. Use synthetic
 matrices for A1, A2 and B2; B1 is a read-only provenance check with synthetic
-negative controls. No entry below grants calculator or evidence-admission authority.
+negative controls. The [A3 and A4 synthetic controls](controls/diamond-pp-identifiability.md)
+tabulate which signed entries identify the two shells and how a Γ-invisible
+change can reverse the curvature of a band group's mean energy. No entry
+below grants calculator or evidence-admission authority.
 
 | ID | Question | Completion check |
 |---|---|---|
