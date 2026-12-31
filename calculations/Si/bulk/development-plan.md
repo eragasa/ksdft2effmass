@@ -276,7 +276,10 @@ the declared source/uncertainty contract. A strict declaration-link repair kept 
 request descriptions distinct from content-addressed IDs, without rewriting historical
 inputs or changing numeric bounds. The [B4 evidence assessment](controls/orbital-evidence.md)
 finds insufficient retained data to authenticate electronic symmetry actions.
-No CSD2 sector calculation was run; CSD3, HF gates and candidate selection remain stopped.
+The [native symmetry preflight](reduction/common-space/native-symmetry-preflight.md)
+distinguishes available wavefunction records and closed Miller sets from the
+missing qualified metric action and electronic closure checks. No CSD2 sector
+calculation was run; CSD3, HF gates and candidate selection remain stopped.
 
 - [x] Retain and review the compact window-diagnostic results and reproduction scripts,
   with input identities, error assumptions, and the distinction between sampled
