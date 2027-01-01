@@ -145,8 +145,10 @@ $$
 Use the same zero and include reconstruction errors. A bound on this sum
 cannot be inverted into a density bound without further assumptions. The last
 PS iteration file does not expose $U_o$ or $\rho(U_o)$. One would need a
-separate bound on their effect or direct observations. Rebuilding the charge
-from $U_f$ and calling it the old density would assume the required result.
+separate bound on their effect or direct observations. The [augmented-density
+bound](atomic-density-bound.md) shows how a cross-overlap or residual evidence
+from both calls could constrain the change. Rebuilding the charge from $U_f$
+and calling it the old density would assume the required result.
 Include the projector contributions to the density, core correction in
 exchange and correlation, radial gradients and threshold branches
 (`chargeps.f90:44–102`, `new_potential.f90:46–110`,
