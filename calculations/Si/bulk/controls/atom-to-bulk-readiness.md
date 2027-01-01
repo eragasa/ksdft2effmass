@@ -3,7 +3,9 @@
 **No C1–C4 calculation is ready to request.** The first question is whether a
 provider can verify the final occupied atomic states it returns. Even a
 complete set of radial files and a successful process exit leave that question
-open. Resolve it before planning a dimer run.
+open. Resolve it before planning a dimer run. The [C1 V qualification
+checklist](atomic-qualification.md) separates source findings from the
+remaining observation, numerical and execution requirements.
 
 This assessment covers the [exploratory S1 comparison](../protocol/decisions/atom-to-bulk-operator-reduction.md),
 not a new bulk parent, a replacement for the [bulk readiness record](../simulations/readiness.md)
