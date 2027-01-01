@@ -38,14 +38,12 @@ not from an observed failure of this atom.
 | `run_pseudo.f90:81,147–168`, `ascheqps_drv.f90:59–97` | The error check at convergence concerns the preceding occupied-state call. The final all-state call resets the aggregate, accumulates individual `nstop` values and returns a new `nerr` that the caller does not test before continuing. **V also takes this path.** | Require final per-state status tied to the emitted columns or independently qualified residual evidence for those states and the actual operator. A clean earlier iteration cannot substitute. For S also preserve the all-electron status before the empty-state reset in `scf.f90:60–77`. |
 | `normalize.f90:39–79` | For an ultrasoft state the norm includes augmentation. When the absolute squared norm is below `1e-10`, the routine warns and replaces the divisor by one. | Reject the fallback. Independently check the radial norms with the imported integration endpoints, quadrature and `qq` before using the functions. Do not normalize away a discrepancy. |
 
-**Next verification task, without a calculator:** map each required observation
-to a specific stock output field or mark it unavailable. Start with the final
-pseudo solve. For any missing field, specify what an independent residual check
-would consume, including the actual screened operator, state, grid, boundary
-conditions and precision. Such a check can assess a state, not recover an
-unrecorded solver status or override a known error. If neither route suffices,
-ask the provider to assess how to observe the missing quantities. Do not infer
-success from silence.
+The [residual feasibility assessment](atomic-residual-feasibility.md) distinguishes
+an independent check of the emitted states from recovery of the solver status.
+Neither the radial equations nor consistency with the screening have qualified
+error bounds yet. Test the proposed bounds on synthetic rounded records before
+asking the provider to assess missing observations. A residual cannot recover
+an unrecorded solver status or override a known error.
 
 A proposed verification fixture should distinguish the following cases. These
 are expected decisions on invented records, not results of an implemented reader.
