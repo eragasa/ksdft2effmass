@@ -421,7 +421,7 @@ below grants calculator or evidence-admission authority.
 | B4 | Can the retained spaces be identified? | Preserve the rank failure. Determine whether CSD2 has sufficient symmetry evidence; obtain the human CSD3 disposition before continuation. |
 | C1 | Which atomic reference can be compared? | After B1, prepare a QE atomic test design binding charge, spin, configuration, radial convention and the exact file. |
 | C2 | Can a dimer supply a signed bond block? | The [Si₂ extraction design](controls/dimer-hopping.md) specifies state tracking, separation, isolation, overlap and frame checks. A level splitting alone is insufficient. |
-| C3 | Does the block transfer across environments? | With compatible states and A2/C2, vary coordination at fixed separation; separate termination and orthogonalization effects from the no-refit prediction. |
+| C3 | Does the block transfer across environments? | The [coordination and bulk transfer design](controls/coordination-transfer.md) uses A2/C2 at fixed separation. Compare compatible states and distinguish changes in termination and orthogonalization from the no-refit prediction error. |
 | C4 | Can a second solver read the same file? | Assess exact-file, augmentation, metric and matrix-output support separately from format support. |
 | D1 | Which C6/C12 records can be reconciled? | Map historical provider, model and artifact identities; separate construction and interpolated references, roles and admission status. |
 | D2 | What support is necessary? | Under the CSD/HF sequence, retain the full-support control and separate channel frontiers. |
