@@ -108,6 +108,10 @@ aggregate warning branch and complete warning-free output could imply five
 zeros (`scf.f90:38–77,128–147`); that is conditional inference, not a raw
 record. The final PS aggregate is not checked (`run_pseudo.f90:147–168`).
 
+The [charge and grid assessment](atomic-charge-grid.md) examines two more
+questions: the first read of the ionic valence and subtraction outside the
+active radial grid.
+
 Before a native proposal, require a separate review of source coverage and
 alternatives, observation effects, test oracles, build identity and numerical
 budgets. A changed source is a distinct candidate, not a validated equivalent
