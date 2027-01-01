@@ -179,6 +179,10 @@ one row concerns only that check. No reader or maintained test is added here.
 | Difference flag | Exact synthetic AE-minus-PS differences `0.004999` and `0.005001` Ry both round to `0.00500` in the low-verbosity table. Expect `!` only for the second. The `P.test` format has no such marker. Do not infer the flag or state success from that file. |
 | Screening diagnostic | For a synthetic pre-mixing row with difference `0.25` and new screening `1.5` in Ry, expect input `1.25` Ry. With local ionic term `-2` Ry the restored value is `-0.75` Ry, not `-0.5` Ry. This checks signs and ordering only, not convergence or a complete action. |
 
+The [rounded-record experiments](atomic-rounded-records.md) compare which
+level, column, potential and density observations can resolve a decision in
+small synthetic problems.
+
 Keep explicit failures distinct from missing evidence. Neither permits V to
 supply [dimer trials](dimer-hopping.md). The optional empty channel, other
 spin profiles and cross-solver comparisons require their own checks. This note
