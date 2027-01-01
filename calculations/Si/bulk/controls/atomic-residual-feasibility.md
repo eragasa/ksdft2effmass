@@ -14,6 +14,8 @@ PBE, the historical S1 ultrasoft model, no PAW. This assessment extends the
 Source locations refer to [QE 7.5 `atomic/src`](https://github.com/QEF/q-e/tree/770a0b2d12928a67048e2f3da8d10d057e52179e/atomic/src).
 There is no native-data read, calculator result, selected tolerance or
 approved change to the [readiness requirements](atom-to-bulk-readiness.md).
+The [uncertainty framework](atomic-uncertainty.md) shows how to propagate
+record errors into separate state, density and screening decisions.
 
 ## Three different questions
 
