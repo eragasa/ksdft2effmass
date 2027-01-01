@@ -404,7 +404,10 @@ for the second radial trial and distinguishes the Γ window obstruction from the
 retained-space overlap failure at index 12. The [C1 atomic-reference design](controls/atomic-reference.md)
 separates the proposed occupied Si reference from a zero-occupation probe and
 specifies the verification needed before transferring site functions. No atomic
-calculation has been run for C1. The [D1 provenance dossier](controls/c6-c12-provenance/)
+calculation has been run for C1. The [C1–C4 readiness assessment](controls/atom-to-bulk-readiness.md)
+identifies the first missing check: verify the final occupied atomic solves
+independently of process exit. No C1–C4 calculation is ready to request.
+The [D1 provenance dossier](controls/c6-c12-provenance/)
 reconciles the historical C6/C12 source spectra and fixed-model predictions.
 Evidence admission, figure history and publication remain unresolved. No entry
 below grants calculator or evidence-admission authority.
