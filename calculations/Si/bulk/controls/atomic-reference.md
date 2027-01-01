@@ -118,6 +118,9 @@ warnings, zero-norm fallback, failed positivity, iteration exhaustion or an
 unexplained state change. If ordinary outputs are insufficient, record **not
 established**. A provider-side observation design would need separate review;
 no new QE hook, parser, linked build or invocation is approved here.
+The [V output audit and synthetic controls](atomic-output-audit.md) trace the
+unchecked final pseudo solve, repeated radial roles and limits of the optional
+potential diagnostics.
 
 ## Radial comparison and the bound-state test
 
