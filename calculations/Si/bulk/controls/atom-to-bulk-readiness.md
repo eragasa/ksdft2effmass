@@ -41,9 +41,11 @@ not from an observed failure of this atom.
 The [residual feasibility assessment](atomic-residual-feasibility.md) distinguishes
 an independent check of the emitted states from recovery of the solver status.
 Neither the radial equations nor consistency with the screening have qualified
-error bounds yet. Test the proposed bounds on synthetic rounded records before
-asking the provider to assess missing observations. A residual cannot recover
-an unrecorded solver status or override a known error.
+error bounds yet. The [rounded-record experiments](atomic-rounded-records.md)
+distinguish precision limits from missing information. The [proposal for
+Simulations](atomic-observation-requirements.md) asks how to establish final
+state codes and the earlier augmented density. A residual cannot recover an
+unrecorded solver status or override a known error.
 
 A proposed verification fixture should distinguish the following cases. These
 are expected decisions on invented records, not results of an implemented reader.
