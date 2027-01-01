@@ -15,6 +15,8 @@ orbital history or a new residual calculation inside QE. It assumes verified
 stock outputs and sufficient precision to reconstruct the final density.
 The [observation comparison](https://github.com/eragasa/ksdft2effmass/blob/b37417e101a18a9420e782c657bf74f6691dad23/calculations/Si/bulk/controls/atomic-observation-comparison.md)
 explains why a direct density comparison is preferred here.
+The [source assessment](atomic-portability.md) identifies two portability
+concerns and separates proposed corrections from observation requirements.
 
 ## Scope and event identities
 
