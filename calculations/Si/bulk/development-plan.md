@@ -422,7 +422,7 @@ below grants calculator or evidence-admission authority.
 | C1 | Which atomic reference can be compared? | After B1, prepare a QE atomic test design binding charge, spin, configuration, radial convention and the exact file. |
 | C2 | Can a dimer supply a signed bond block? | The [Si₂ extraction design](controls/dimer-hopping.md) specifies state tracking, separation, isolation, overlap and frame checks. A level splitting alone is insufficient. |
 | C3 | Does the block transfer across environments? | The [coordination and bulk transfer design](controls/coordination-transfer.md) uses A2/C2 at fixed separation. Compare compatible states and distinguish changes in termination and orthogonalization from the no-refit prediction error. |
-| C4 | Can a second solver read the same file? | Assess exact-file, augmentation, metric and matrix-output support separately from format support. |
+| C4 | Can a second solver read the same file? | The [JDFTx source assessment](controls/calculator-compatibility.md) distinguishes format, augmentation, metric and output support. Exact-file loading and signed trial actions remain unverified. |
 | D1 | Which C6/C12 records can be reconciled? | Map historical provider, model and artifact identities; separate construction and interpolated references, roles and admission status. |
 | D2 | What support is necessary? | Under the CSD/HF sequence, retain the full-support control and separate channel frontiers. |
 | D3 | Which models reproduce the spectrum? | For a separately authorized branch, freeze one source, sampling roles, classes and observables. Distinguish development from confirmation. |
