@@ -185,6 +185,9 @@ does not bound the change.
    independently checkable bound on its change. The final density must also
    be established. Do not infer either from a scalar SCF diagnostic.
 
+The [observation comparison](atomic-observation-comparison.md) tests direct
+density, overlap and residual checks on the same two-channel examples.
+
 These examples distinguish missing information from inadequate precision;
 they do not determine a minimal QE modification or approve any. Native
 observation remains with Simulations. [C1 V](atomic-reference.md) remains
