@@ -9,7 +9,9 @@ budgets for state accuracy, the change in density and screening consistency.
 This is a conditional framework for [occupied V](atomic-reference.md) and the
 [qualification checklist](atomic-qualification.md).
 It selects no physical tolerance, weights, solver settings or observation
-mechanism. No bound below has been qualified for silicon.
+mechanism. No bound below has been qualified for silicon. The
+[QE sensitivity assessment](atomic-sensitivity.md) separates source-level
+coefficients from those requiring a grid, imported data or state evidence.
 
 ## What to record for each decision
 
