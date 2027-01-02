@@ -219,4 +219,7 @@ endpoint selections, followed by the absolute row sums and fit conditioning.
 They could be assessed from separately authorized authenticated inputs without
 solving an atom. Actual branch choices, state-dependent errors and evidence of
 what an executable consumed remain distinct [qualification requirements](atomic-qualification.md).
-No native input was read, no calculator was run and no readiness decision changes.
+No native input was read for this source assessment, no calculator was run
+and no readiness decision changes. A separate [binary64 fit study](atomic-gradient-precision.md)
+uses authenticated S1 radii and invented gradient values to distinguish
+conditioning from observed arithmetic differences.
