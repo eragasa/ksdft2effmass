@@ -98,8 +98,12 @@ would not demonstrate that the operation respects this boundary.
 
 ## Scope of the conclusion
 
-These two source requirements do not qualify a changed build, establish
-that the stock program produced wrong numbers, or supply the [seven returns
+The [array coverage assessment](atomic-array-coverage.md) examines separate
+AE copies, definition across iterations and argument extent in the PS energy call.
+
+The valence-charge and radial-grid requirements do not qualify a changed
+build, establish that the stock program produced wrong numbers, or supply the
+[seven returns
 and earlier density](atomic-observation-requirements.md). Simulations owns
 provider implementation and observation mechanics. KSD owns the configuration,
 identity and scientific checks. No native access, implementation, execution
