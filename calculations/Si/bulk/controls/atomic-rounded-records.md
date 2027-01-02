@@ -187,6 +187,8 @@ does not bound the change.
 
 The [observation comparison](atomic-observation-comparison.md) tests direct
 density, overlap and residual checks on the same two-channel examples.
+The [precision study](atomic-precision.md) varies several uncertainties together
+to distinguish rounding limits from map uncertainty and missing branch evidence.
 
 These examples distinguish missing information from inadequate precision;
 they do not determine a minimal QE modification or approve any. Native
