@@ -28,7 +28,9 @@ Require Si, UPF 2.0.1, four valence electrons, scalar PBE ultrasoft without SOC
 or PAW, nonlinear core correction and the angular-momentum-dependent augmentation
 records. Check the imported radial grid, projector order and cutoffs, nonlocal
 coefficients, integrated overlap charges, augmentation and core density against
-the source. A successful XML read is not this check.
+the source. A successful XML read is not this check. The [S1 grid
+assessment](atomic-grid-sensitivity.md) quantifies input-dependent integration,
+projector and gradient sensitivities without verifying a native import.
 
 The file fixes the ionic model, not screening, occupation, spin, energy zero
 or the shape of a self-consistent orbital. Keep the UPF generating data, the
